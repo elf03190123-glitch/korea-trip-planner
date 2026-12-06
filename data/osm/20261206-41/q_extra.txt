@@ -1,0 +1,8 @@
+[out:json][timeout:180];
+area(id:3602306392)->.a;
+(
+ nwr["place"~"village|hamlet|neighbourhood|quarter|island|islet"]["name"]["wikidata"](area.a);
+ nwr["boundary"~"national_park|protected_area"]["name"]["wikidata"](area.a);
+ nwr["name"~"수원화성|화성행궁|에버랜드|한국민속촌|남한산성|두물머리|쁘띠프랑스|아침고요수목원|헤이리|임진각|광명동굴|대부도|제부도|용인 와우정사|서울랜드|서울대공원|국립현대미술관|가평 레일바이크|남이섬|산정호수|화담숲|곤지암|양평 레일바이크|세미원|호암미술관|백운호수|월곶|소래|오이도|궁평항|전곡항|파주 출판도시|DMZ|도라전망대|마장호수|용문사|광교호수|행주산성|일산 호수공원|롯데월드타워"](area.a);
+);
+out center tags;

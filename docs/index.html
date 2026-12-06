@@ -98,6 +98,7 @@ main{padding:24px clamp(16px,3vw,36px) 48px;min-width:0;display:flex;flex-direct
 .body .ln a,.body .ln button{color:var(--accent);background:none;border:0;padding:0;cursor:pointer;font-size:12.5px;text-decoration:none;font-weight:600}
 .slot.move .body{color:var(--muted);font-size:13.5px}
 .tag{display:inline-block;font-size:11.5px;padding:0 7px;border-radius:999px;background:var(--sunk);color:var(--muted);margin-left:4px;vertical-align:1px}
+.tag.wh{background:var(--accent-soft);color:var(--accent);font-weight:600}
 .tag.warn{background:var(--warm-soft);color:var(--warm)}
 .saved{display:flex;flex-direction:column;gap:4px}
 .saved button{display:flex;justify-content:space-between;gap:8px;text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:7px 10px;cursor:pointer;font-size:13.5px}
@@ -142,7 +143,7 @@ footer.src{font-size:12px;color:var(--muted);line-height:1.5}
   <div class="brand"><h1>국내여행 플래너</h1><p>조건을 고르면 관광지·식당·숙소를 이어 일정을 짜 드립니다.</p></div>
   <div class="row2">
     <div class="fld"><label for="origin">출발지</label><select id="origin"></select></div>
-    <div class="fld"><label for="region">여행 지역</label><select id="region"><option value="47">경상북도</option><option value="46">전라남도·광주</option><option value="41" disabled>경기도 (준비 중)</option></select></div>
+    <div class="fld"><label for="region">여행 지역</label><select id="region"><option value="47">경상북도</option><option value="46">전라남도·광주</option><option value="41">경기도</option></select></div>
   </div>
   <div class="fld"><span class="lb">가고 싶은 시·군 <span style="font-weight:400">(비우면 자동 추천)</span></span><div class="chips" id="sggs"></div></div>
   <div class="row2">
@@ -198,22 +199,22 @@ function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");cl
 const ORIGINS={서울:[37.5547,126.9707],인천:[37.4563,126.7052],수원:[37.2659,127.0],청주:[36.6200,127.3270],대전:[36.3326,127.4345],대구:[35.8792,128.6283],부산:[35.1151,129.0422],울산:[35.5514,129.1387],창원:[35.2156,128.6826],광주:[35.1379,126.7930],전주:[35.8497,127.1617],강릉:[37.7637,128.8990]};
 // 출발 도시 → 역 (분, 가장 빠른 보통 열차 기준 추정)
 const TRAIN={
- 서울:{"광주송정":105,"나주":120,"목포":150,"장성":100,"곡성":140,"구례구":150,"순천":160,"여천":170,"여수엑스포":180,"광양":210,"벌교":225,"보성":240,"김천(구미)":80,"서대구":105,"동대구":110,"경주":125,"포항":150,"안동":120,"영주":100,"영천":160,"의성":140,"문경":95,"영덕":185,"울진":225,"후포":215,"구미":160,"경산":125,"점촌":200,"상주":210,"예천":210,"봉화":150,"청도":135},
- 부산:{"광양":130,"순천":150,"벌교":175,"보성":195,"동대구":45,"서대구":55,"김천(구미)":80,"경주":30,"포항":50,"영천":70,"안동":120,"영주":150,"의성":100,"영덕":85,"울진":125,"후포":115,"경산":55,"청도":35,"구미":95},
- 대전:{"광주송정":65,"나주":80,"목포":105,"장성":60,"곡성":90,"구례구":100,"순천":110,"여천":120,"여수엑스포":130,"김천(구미)":30,"서대구":45,"동대구":50,"경주":75,"포항":95,"구미":60,"경산":65,"청도":70},
- 대구:{"경주":20,"포항":35,"김천(구미)":20,"영천":25,"안동":75,"영주":100,"의성":55,"구미":30,"경산":10,"청도":20,"영덕":70,"울진":110},
+ 서울:{"광명":15,"수원":30,"행신":15,"평택지제":35,"동탄":20,"평택":50,"오산":40,"양평":40,"용문":50,"가평":55,"청평":45,"지평":60,"연천":80,"광주송정":105,"나주":120,"목포":150,"장성":100,"곡성":140,"구례구":150,"순천":160,"여천":170,"여수엑스포":180,"광양":210,"벌교":225,"보성":240,"김천(구미)":80,"서대구":105,"동대구":110,"경주":125,"포항":150,"안동":120,"영주":100,"영천":160,"의성":140,"문경":95,"영덕":185,"울진":225,"후포":215,"구미":160,"경산":125,"점촌":200,"상주":210,"예천":210,"봉화":150,"청도":135},
+ 부산:{"광명":150,"수원":170,"평택지제":120,"동탄":130,"광양":130,"순천":150,"벌교":175,"보성":195,"동대구":45,"서대구":55,"김천(구미)":80,"경주":30,"포항":50,"영천":70,"안동":120,"영주":150,"의성":100,"영덕":85,"울진":125,"후포":115,"경산":55,"청도":35,"구미":95},
+ 대전:{"광명":45,"수원":60,"평택지제":35,"동탄":40,"광주송정":65,"나주":80,"목포":105,"장성":60,"곡성":90,"구례구":100,"순천":110,"여천":120,"여수엑스포":130,"김천(구미)":30,"서대구":45,"동대구":50,"경주":75,"포항":95,"구미":60,"경산":65,"청도":70},
+ 대구:{"광명":100,"평택지제":85,"동탄":95,"경주":20,"포항":35,"김천(구미)":20,"영천":25,"안동":75,"영주":100,"의성":55,"구미":30,"경산":10,"청도":20,"영덕":70,"울진":110},
  울산:{"경주":15,"포항":30,"동대구":25,"서대구":30,"영덕":60,"울진":100,"후포":90},
- 강릉:{"울진":90,"후포":100,"영덕":130,"포항":160},
- 광주:{"나주":12,"목포":30,"장성":15,"함평":25,"무안":35,"화순":40,"보성":100,"벌교":125,"순천":150},
- 전주:{"곡성":35,"구례구":45,"순천":60,"여천":75,"여수엑스포":85,"광주송정":60,"나주":75,"목포":100}
+ 강릉:{"양평":50,"용문":55,"울진":90,"후포":100,"영덕":130,"포항":160},
+ 광주:{"광명":105,"수원":125,"평택지제":95,"동탄":100,"나주":12,"목포":30,"장성":15,"함평":25,"무안":35,"화순":40,"보성":100,"벌교":125,"순천":150},
+ 전주:{"광명":100,"수원":120,"곡성":35,"구례구":45,"순천":60,"여천":75,"여수엑스포":85,"광주송정":60,"나주":75,"목포":100}
 };
 const TRAIN_VIA={인천:["서울",40],수원:["서울",15],청주:["대전",20],광주:["대전",75],전주:["대전",70],창원:["부산",60]};
-const REGION_INFO={"47":"경상북도 22개 시·군","46":"전라남도 22개 시·군과 광주 5개 구"};
-const STYLE=[["history","역사·유적"],["temple","사찰"],["nature","자연·바다"],["museum","박물관·전시"],["theme","테마파크·체험"],["food","맛집"],["cafe","카페"],["market","전통시장"]];
-const SUB_STYLE={history:["history"],temple:["temple","history"],view:["nature"],nature:["nature"],beach:["nature"],museum:["museum","history"],gallery:["museum"],theme:["theme"],attraction:["history","nature"],market:["market"],mall:[]};
+const REGION_INFO={"47":"경상북도 22개 시·군","46":"전라남도 22개 시·군과 광주 5개 구","41":"경기도 31개 시·군"};
+const STYLE=[["heritage","세계유산"],["history","역사·유적"],["temple","사찰"],["nature","자연·바다"],["museum","박물관·전시"],["theme","테마파크·체험"],["food","맛집"],["cafe","카페"],["market","전통시장"]];
+const SUB_STYLE={heritage:["history","heritage"],history:["history"],temple:["temple","history"],view:["nature"],nature:["nature"],beach:["nature"],museum:["museum","history"],gallery:["museum"],theme:["theme"],attraction:["history","nature"],market:["market"],mall:[]};
 const CUI={korean:"한식",chinese:"중식",japanese:"일식",italian:"이탈리안",western:"양식",pizza:"피자",burger:"버거",chicken:"치킨",noodle:"국수",coffee_shop:"커피",regional:"향토음식",seafood:"해산물",barbecue:"고기구이",sushi:"초밥",bakery:"베이커리",cafe:"카페",dessert:"디저트",fish:"생선",soup:"탕·국밥",steak_house:"스테이크",asian:"아시안",french:"프렌치",ice_cream:"아이스크림",fast_food:"패스트푸드",kimbap:"김밥",tteokbokki:"떡볶이"};
 const CAT_KO={sight:"관광지",culture:"박물관·전시",food:"식당",cafe:"카페",stay:"숙소",shop:"시장·쇼핑"};
-const SUB_KO={history:"유적·문화유산",temple:"사찰",view:"전망",nature:"자연",beach:"해변",museum:"박물관",gallery:"미술관",theme:"테마파크·체험",attraction:"명소",restaurant:"식당",cafe:"카페",hotel:"호텔",resort:"리조트",guest:"게스트하우스·한옥",market:"전통시장",mall:"쇼핑"};
+const SUB_KO={heritage:"세계유산",history:"유적·문화유산",temple:"사찰",view:"전망",nature:"자연",beach:"해변",museum:"박물관",gallery:"미술관",theme:"테마파크·체험",attraction:"명소",restaurant:"식당",cafe:"카페",hotel:"호텔",resort:"리조트",guest:"게스트하우스·한옥",market:"전통시장",mall:"쇼핑"};
 const D={};const S={origin:"서울",region:"47",sggs:[],date:"",dep:"08:00",n:2,a:2,k:0,mode:"car",pace:"3",styles:["history","food"],stay:"hotel",seed:0};
 let PLAN=null,MAP=null,LAYER=null;
 
@@ -240,7 +241,7 @@ function access(origin,target,mode){const O=ORIGINS[origin],data=D[S.region];
   const d=km(O,bt.ll);return {kind:"bus",from:origin,hub:bt.nm,hubLL:bt.ll,min:r5(d*1.3/80*60+25),km:Math.round(d*1.3),links:[["고속버스 예매","https://www.kobus.co.kr/"],["시외버스 예매","https://txbus.t-money.co.kr/"]],fallback:mode!=="bus"}}
 
 /* ---------- 점수 ---------- */
-function eff(p){const st=new Set(S.styles);let s=p[7];
+function eff(p){const st=new Set(S.styles);let s=p[7];if(p[9].wh){s+=1.5;if(st.has("heritage"))s+=5}
   if(p[1]==="sight"||p[1]==="culture"||p[2]==="market"){if((SUB_STYLE[p[2]]||[]).some(x=>st.has(x)))s+=3.5;
     if(S.k>0){if(p[2]==="theme")s+=3;if(["beach","museum"].includes(p[2]))s+=1;if(p[2]==="temple")s-=1}}
   return s}
@@ -262,7 +263,7 @@ function generate(){const data=D[S.region],P=data.places,rand=rng(S.seed+1),jit=
   // 2) 거점별 숙소
   const hotels={};bases.forEach(b=>{const top=P.filter(p=>p[6]===b&&sightOK(p)).sort((x,y)=>eff(y)-eff(x)).slice(0,6),c=top.length?[top.reduce((s,p)=>s+p[4],0)/top.length,top.reduce((s,p)=>s+p[5],0)/top.length]:data.sgg[b].c;
     const ok=p=>p[1]==="stay"&&(S.stay==="all"||p[2]!=="guest");let pool=P.filter(p=>ok(p)&&km(ll(p),c)<25);if(!pool.length)pool=P.filter(ok).filter(p=>km(ll(p),c)<60);
-    hotels[b]=pool.map(p=>[p[7]*1.2-km(ll(p),c)*0.25+jit(),p]).sort((x,y)=>y[0]-x[0]).map(x=>x[1])[0]||null});
+    hotels[b]=pool.map(p=>[p[7]*1.2-km(ll(p),c)*0.25-(p[6]!==b?3:0)+jit(),p]).sort((x,y)=>y[0]-x[0]).map(x=>x[1])[0]||null});
   // 3) 날짜별 관광지 고르기
   const used=new Set(),usedLL=[],usedNm=[],days=[];const nk=n=>n.replace(/\s|\(.*?\)/g,"");const near=(p)=>usedLL.some(q=>km(q,ll(p))<0.45)||usedNm.some(u=>{const a=nk(p[3]);return a.length>=3&&u.length>=3&&(a.includes(u)||u.includes(a))});
   const there=access(S.origin,data.sgg[dayBase[0]].c,S.mode);const back=access(S.origin,data.sgg[dayBase[nDays-1]].c,S.mode);
@@ -312,7 +313,7 @@ function schedule(plan){const mode=S.mode==="car"?"car":"pt",nDays=plan.days.len
 function dcol(i){return cssv("--d"+((i%6)+1))}
 function pTypeTxt(p){return [SUB_KO[p[2]]||CAT_KO[p[1]],D[S.region].sgg[p[6]].n].join(" · ")}
 function fcTag(p){const f=p[9].fc;if(!f)return "";const [v,l]=f,b=D[S.region].foodBase||"";const m=b?` (${+b.slice(4)}월)`:"";return `<span class="tag warn" title="한국관광공사 맛집차트: 티맵 내비게이션 검색 순위">맛집차트 ${v?`외지인 ${v}위`:`현지인 ${l}위`}${m}</span>`}
-function placeLinks(p){const q=encodeURIComponent(p[3]),nq=encodeURIComponent(p[3]+" "+D[S.region].sgg[p[6]].n.replace(/^광주 /,"광주 "));const fd=p[1]==="food"||p[1]==="cafe";return `${fd?`<a href="https://map.naver.com/p/search/${nq}" target="_blank" rel="noopener">네이버 지도 (영업시간·메뉴)</a>`:""}<a href="https://map.kakao.com/link/map/${q},${p[4]},${p[5]}" target="_blank" rel="noopener">카카오맵</a>${fd?"":`<a href="https://map.naver.com/p/search/${nq}" target="_blank" rel="noopener">네이버 지도</a>`}${p[9].kto?`<a href="${esc(p[9].kto)}" target="_blank" rel="noopener">구석구석 소개</a>`:""}<a href="https://www.google.com/maps/search/?api=1&query=${p[4]},${p[5]}" target="_blank" rel="noopener">구글 지도</a>${p[9].w?`<a href="${esc(p[9].w)}" target="_blank" rel="noopener">웹사이트</a>`:""}`}
+function placeLinks(p){const q=encodeURIComponent(p[3]),nq=encodeURIComponent(p[3]+" "+D[S.region].sgg[p[6]].n.replace(/^광주 /,"광주 "));const fd=p[1]==="food"||p[1]==="cafe";return `${fd?`<a href="https://map.naver.com/p/search/${nq}" target="_blank" rel="noopener">네이버 지도 (영업시간·메뉴)</a>`:""}<a href="https://map.kakao.com/link/map/${q},${p[4]},${p[5]}" target="_blank" rel="noopener">카카오맵</a>${fd?"":`<a href="${p[9].sid?`https://map.naver.com/p/entry/place/${p[9].sid}`:`https://map.naver.com/p/search/${nq}`}" target="_blank" rel="noopener">네이버 지도</a>`}${p[9].kto?`<a href="${esc(p[9].kto)}" target="_blank" rel="noopener">구석구석 소개</a>`:""}<a href="https://www.google.com/maps/search/?api=1&query=${p[4]},${p[5]}" target="_blank" rel="noopener">구글 지도</a>${p[9].w?`<a href="${esc(p[9].w)}" target="_blank" rel="noopener">웹사이트</a>`:""}`}
 function render(){const plan=PLAN,sch=plan.sched,data=plan.data,nD=plan.days.length;
   const bn=[...new Set(plan.days.map(d=>data.sgg[d.b].n))];
   $("#title").textContent=`${bn.join(" · ")} ${S.n?`${S.n}박 ${nD}일`:"당일치기"}`;
@@ -322,7 +323,7 @@ function render(){const plan=PLAN,sch=plan.sched,data=plan.data,nD=plan.days.len
     H.push(`<section class="card day" style="--dc:${dc}"><div class="dayhead"><span class="dnum">DAY ${di+1}</span><h3>${esc(data.sgg[plan.days[di].b].n)}</h3><span class="sub">${esc(date)}</span></div>`);
     items.forEach((it,ii)=>{if(it.kind==="move"||it.kind==="note"){H.push(`<div class="slot move"><div class="tm">${hm(it.t)}</div><div class="rail"><i class="dot"></i></div><div class="body">${esc(it.txt)}${(it.links||[]).length?`<div class="ln">${it.links.map(([l,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a>`).join("")}</div>`:""}</div></div>`);return}
       const p=it.p;no++;it.no=no;const cc=`var(--c-${p[1]})`;
-      H.push(`<div class="slot" style="--cc:${cc}"><div class="tm">${hm(it.t)}</div><div class="rail"><i class="dot"></i></div><div class="body"><div class="nm"><span class="no">${no}</span>${esc(p[3])}${it.label?`<span class="tag">${esc(it.label)}</span>`:""}${p[7]>=5&&it.kind==="sight"?`<span class="tag warn">대표 명소</span>`:""}${fcTag(p)}</div>
+      H.push(`<div class="slot" style="--cc:${cc}"><div class="tm">${hm(it.t)}</div><div class="rail"><i class="dot"></i></div><div class="body"><div class="nm"><span class="no">${no}</span>${esc(p[3])}${it.label?`<span class="tag">${esc(it.label)}</span>`:""}${p[9].wh?`<span class="tag wh" title="유네스코 세계유산 「${esc(p[9].wh)}」">유네스코 세계유산 · ${p[9].wy}</span>`:p[7]>=5&&it.kind==="sight"?`<span class="tag warn">대표 명소</span>`:""}${fcTag(p)}</div>
         <div class="ty">${esc(pTypeTxt(p))}${it.kind==="stay"?"":` · ${it.kind==="sight"||it.kind==="cafe"?"머무는 시간 ":""}${it.dwell?dur(it.dwell):""}`}${it.mv?` · 이동 ${dur(it.mv)}`:""}${p[9].k?` · ${esc(p[9].k)}`:p[9].cu?` · ${esc(CUI[p[9].cu]||p[9].cu)}`:""}</div>
         <div class="ln">${placeLinks(p)}<button type="button" data-swap="${di}:${ii}">다른 곳으로</button></div></div></div>`)});
     H.push(`</section>`)});

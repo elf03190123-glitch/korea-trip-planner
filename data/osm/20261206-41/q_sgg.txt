@@ -1,0 +1,4 @@
+[out:json][timeout:240];
+area(id:3602306392)->.a;
+rel["boundary"="administrative"]["admin_level"="6"](area.a);
+out geom;

@@ -190,6 +190,44 @@ if os.path.exists(cur_fn):
         si = sgg_of(la, ln)
         if si >= 0:
             places.append([f"c{AREA}-{i}", cat, sub, nm, la, ln, si, sc, dwell, {"cur": 1}])
+# ---------- 유네스코 세계유산 (data/curated/world-heritage.json, EJ 네이버 지도 폴더 기준) ----------
+whf = os.path.join(ROOT, "data", "curated", "world-heritage.json")
+if os.path.exists(whf):
+    WH = json.load(open(whf, encoding="utf8"))
+    props = {p["id"]: p for p in WH["props"]}
+    DW = {"tombs": 50, "villages": 120, "sansa": 80, "seowon": 60, "dolmen": 50, "getbol": 60}
+    nk2 = lambda n: re.sub(r"\s|\(.*?\)", "", n)
+    n_add = n_mark = 0
+    ANNEX = re.compile(r"박물관|전시관|기념관|문화관|역사관|비$|대종|안내소|매표소|주차장|휴게소|식당")
+    ALIAS = {"seokguram": ["불국사"], "gyeongju": ["첨성대", "대릉원", "동궁과 월지", "황룡사지", "분황사", "남산"]}
+    for pid, names in ALIAS.items():
+        for p in places:
+            if p[1] in ("sight", "culture") and any(nk2(p[3]) == nk2(n) or nk2(p[3]).startswith(nk2("경주 " + n)) or nk2(p[3]) == nk2("경주 " + n) for n in names) and not ANNEX.search(p[3]):
+                pr = props[pid]
+                p[9].update({"wh": pr["kr"], "wy": pr["y"]})
+                p[7] = max(p[7], 12)
+    for i, x in enumerate(WH["sites"]):
+        si = sgg_of(x["lat"], x["lng"])
+        if si < 0 or not Point(x["lng"], x["lat"]).within(unary_union([g["geom"] for g in sgg]).buffer(0.005)):
+            continue
+        pr = props[x["p"]]
+        info = {"wh": pr["kr"], "wy": pr["y"]}
+        if x.get("sid"):
+            info["sid"] = x["sid"]
+        ko = nk2(x["ko"])
+        sim = lambda n: (len(n) >= 3 and len(ko) >= 3) and (n[:3] in ko or ko[:3] in n or n in ko or ko in n)
+        near = [p for p in places if p[1] in ("sight", "culture") and abs(p[4] - x["lat"]) < 0.008 and abs(p[5] - x["lng"]) < 0.01
+                and sim(nk2(p[3])) and not ANNEX.search(p[3])]
+        if near:
+            for p in near:
+                p[9].update(info)
+                p[7] = max(p[7], 12)
+            n_mark += 1
+        else:
+            places.append([f"w{AREA}-{i}", "sight", "heritage", x["ko"], round(x["lat"], 5), round(x["lng"], 5), si, 12, DW.get(x["p"], 90), {**info, "cur": 1}])
+            n_add += 1
+    print("세계유산", n_mark, "곳 표시 ·", n_add, "곳 추가")
+
 # ---------- 관광공사 맛집차트 (data/foodchart/<기준월>/<시도>.json, 가장 최근 것) ----------
 import glob
 fc_files = sorted(glob.glob(os.path.join(ROOT, "data", "foodchart", "*", f"{AREA}.json")))
@@ -228,7 +266,10 @@ from collections import Counter
 print(Counter((p[1], p[2]) for p in places))
 
 # ---------- 교통 거점 ----------
-STATIONS_BY_AREA = {"46": {
+STATIONS_BY_AREA = {"41": {
+    "광명": "k", "수원": "k", "행신": "k", "평택지제": "k", "동탄": "k", "양평": "e", "용문": "e",
+    "평택": "i", "오산": "i", "가평": "i", "청평": "i", "지평": "i", "연천": "i", "안성": "i",
+}, "46": {
     "광주송정": "k", "나주": "k", "목포": "k", "장성": "k", "순천": "k", "여천": "k", "여수엑스포": "k", "곡성": "k", "구례구": "k",
     "광주": "i", "광양": "i", "보성": "i", "벌교": "i", "화순": "i", "함평": "i", "무안": "i", "백양사": "i", "영암": "i", "강진": "i", "해남": "i", "전남장흥": "i",
 }}
