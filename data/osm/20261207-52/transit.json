@@ -1,0 +1,1615 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-06T23:11:22Z",
+    "timestamp_areas_base": "2026-12-06T20:39:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 368636158,
+  "lat": 35.9039125,
+  "lon": 127.0659487,
+  "tags": {
+    "addr:city": "완주군",
+    "addr:housenumber": "85-32",
+    "addr:street": "삼례역로",
+    "name": "삼례",
+    "name:en": "Samnye",
+    "name:ja": "サムニェ",
+    "name:ko": "삼례",
+    "name:ko-Latn": "Samnyeyeok",
+    "network": "코레일",
+    "network:en": "Korail",
+    "network:ko": "코레일",
+    "network:wikidata": "Q18169",
+    "not:network:wikidata": "Q167674",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "삼례",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1233640",
+    "wikipedia": "ko:삼례역"
+  }
+},
+{
+  "type": "node",
+  "id": 368636231,
+  "lat": 35.8500537,
+  "lon": 127.1623649,
+  "tags": {
+    "addr:housenumber": "680",
+    "addr:street": "동부대로",
+    "alt_name": "전주역",
+    "alt_name:en": "Jeonju station",
+    "name": "전주",
+    "name:en": "Jeonju",
+    "name:ja": "全州",
+    "name:ko": "전주",
+    "network": "코레일",
+    "network:en": "Korail",
+    "network:ko": "코레일",
+    "network:wikidata": "Q18169",
+    "not:network:wikidata": "Q167674",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "전주",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q624605",
+    "wikipedia": "ko:전주역"
+  }
+},
+{
+  "type": "node",
+  "id": 368636340,
+  "lat": 35.7931619,
+  "lon": 126.9042184,
+  "tags": {
+    "addr:city": "김제시",
+    "addr:housenumber": "198",
+    "addr:street": "두월로",
+    "name": "김제",
+    "name:en": "Gimje",
+    "name:ja": "金堤",
+    "name:ko": "김제",
+    "name:ko-Latn": "Gimje",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "김제",
+    "wikidata": "Q624708",
+    "wikipedia": "ko:김제역"
+  }
+},
+{
+  "type": "node",
+  "id": 368636513,
+  "lat": 35.4112509,
+  "lon": 127.3613332,
+  "tags": {
+    "name": "남원",
+    "name:en": "Namwon",
+    "name:ja": "南原",
+    "name:ko": "남원",
+    "name:ko-Hani": "南原",
+    "name:zh": "南原",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "남원",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1232590"
+  }
+},
+{
+  "type": "node",
+  "id": 368636646,
+  "lat": 35.9993608,
+  "lon": 126.7602959,
+  "tags": {
+    "building": "train_station",
+    "int_name": "Gunsan Station",
+    "name": "군산",
+    "name:en": "Gunsan",
+    "name:ja": "群山",
+    "name:ko": "군산",
+    "name:ko-Latn": "Gunsany",
+    "old_name": "신군산역",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "platforms": "2",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "군산",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1239993",
+    "wikipedia": "ko:군산역"
+  }
+},
+{
+  "type": "node",
+  "id": 368637330,
+  "lat": 35.6877264,
+  "lon": 126.8841325,
+  "tags": {
+    "addr:city": "정읍시",
+    "addr:housenumber": "1163",
+    "addr:street": "정신로",
+    "alt_name": "신태인역",
+    "alt_name:en": "Sintaein station",
+    "name": "신태인",
+    "name:en": "Sintaein",
+    "name:ja": "新泰仁",
+    "name:ko": "신태인",
+    "name:ko-Latn": "Sintaein",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "신태인",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q914578",
+    "wikipedia": "ko:신태인역"
+  }
+},
+{
+  "type": "node",
+  "id": 368637440,
+  "lat": 35.5430825,
+  "lon": 127.3204028,
+  "tags": {
+    "addr:housenumber": "1967-19",
+    "addr:street": "충효로",
+    "name": "오수",
+    "name:en": "Osu",
+    "name:ko": "오수",
+    "name:ko-Latn": "Osuyeok",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "오수",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1232964"
+  }
+},
+{
+  "type": "node",
+  "id": 368637685,
+  "lat": 36.0801666,
+  "lon": 126.9565697,
+  "tags": {
+    "alt_name": "함열역",
+    "alt_name:en": "Hamyeol station",
+    "name": "함열",
+    "name:en": "Hamyeol",
+    "name:ja": "咸悦",
+    "name:ko": "함열",
+    "name:ko-Latn": "Hamyeol",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "함열",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q914545",
+    "wikipedia": "ko:함열역"
+  }
+},
+{
+  "type": "node",
+  "id": 368736456,
+  "lat": 35.9781902,
+  "lon": 126.7244044,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "군산고속버스터미널",
+    "name:en": "Gunsan Express Bus Terminal",
+    "name:ja": "群山高速ターミナル",
+    "name:ko": "군산고속버스터미널",
+    "name:ko-Latn": "Gunsan Teomineol",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 368736457,
+  "lat": 35.9465780,
+  "lon": 126.8103050,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "대야공용버스터미널",
+    "name:en": "Daeyagongyong Bus Terminal",
+    "name:ko": "대야공용버스터미널",
+    "name:ko-Latn": "Daeyagongyongbeoseuteomineol"
+  }
+},
+{
+  "type": "node",
+  "id": 368736468,
+  "lat": 35.9466755,
+  "lon": 126.8101890,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "대야고속터미널",
+    "name:en": "Daeyagosok Terminal",
+    "name:ko": "대야고속터미널",
+    "name:ko-Latn": "Daeyagosokteomineol"
+  }
+},
+{
+  "type": "node",
+  "id": 368736479,
+  "lat": 35.9898321,
+  "lon": 127.0536303,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "금마버스터미널",
+    "name:en": "Geumma Bus Terminal",
+    "name:ko": "금마버스터미널",
+    "name:ko-Latn": "Geummabeoseuteomineol",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 368736558,
+  "lat": 35.8030410,
+  "lon": 126.8930760,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "김제 터미널",
+    "name:en": "Gimje Terminal",
+    "name:ko": "김제 터미널",
+    "name:ko-Latn": "Gimje Teomineol",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 368736561,
+  "lat": 35.8033520,
+  "lon": 126.8935920,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "김제공용버스터미널",
+    "name:en": "Gimjegongyong Bus Terminal",
+    "name:ko": "김제공용버스터미널",
+    "name:ko-Latn": "Gimjegongyongbeoseuteomineol",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 368736569,
+  "lat": 35.8412927,
+  "lon": 126.7210307,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "신광공용정류장",
+    "name:en": "Singwang Terminal",
+    "name:ko": "신광공용정류장",
+    "name:ko-Latn": "Singwanggongyongjeongnyujang",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 368736591,
+  "lat": 35.5728410,
+  "lon": 126.8456972,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "정읍공용버스터미널",
+    "name:en": "Jeongeup Bus Terminal",
+    "name:ja": "井邑公営バスターミナル",
+    "name:ko": "정읍공용버스터미널",
+    "name:ko-Latn": "Jeongeup Teomineol",
+    "wikidata": "Q16101292",
+    "wikipedia": "ko:정읍버스터미널"
+  }
+},
+{
+  "type": "node",
+  "id": 368736592,
+  "lat": 35.6844905,
+  "lon": 126.8871826,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "신태인공용버스터미널",
+    "name:en": "Sintaeingongyong Bus Terminal",
+    "name:ko": "신태인공용버스터미널",
+    "name:ko-Latn": "Sintaeingongyongbeoseuteomineol"
+  }
+},
+{
+  "type": "node",
+  "id": 368737168,
+  "lat": 35.8674661,
+  "lon": 127.6538141,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "안성공용정류장 Anseong Terminal",
+    "name:en": "Anseong Terminal",
+    "name:ko": "안성공용정류장 Anseong Terminal",
+    "name:ko-Latn": "Anseonggongyongjeongnyujang",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 368737303,
+  "lat": 35.6220704,
+  "lon": 126.4718895,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "격포터미널",
+    "name:en": "Gyeokpo Terminal",
+    "name:ko": "격포터미널",
+    "name:ko-Latn": "Gyeokpoteomineol"
+  }
+},
+{
+  "type": "node",
+  "id": 368737305,
+  "lat": 35.5913120,
+  "lon": 126.6782290,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "줄포공용정류장",
+    "name:en": "Julpo Terminal",
+    "name:ko": "줄포공용정류장",
+    "name:ko-Latn": "Julpogongyongjeongnyujang"
+  }
+},
+{
+  "type": "node",
+  "id": 368737318,
+  "lat": 35.9757964,
+  "lon": 127.4263771,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "주천공용정류장",
+    "name:en": "Jucheon Terminal",
+    "name:ko": "주천공용정류장",
+    "name:ko-Latn": "Jucheongongyongjeongnyujang"
+  }
+},
+{
+  "type": "node",
+  "id": 368737330,
+  "lat": 35.8965576,
+  "lon": 127.5509651,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "안천공용정류장",
+    "name:en": "Ancheon Terminal",
+    "name:ko": "안천공용정류장",
+    "name:ko-Latn": "Ancheongongyongjeongnyujang"
+  }
+},
+{
+  "type": "node",
+  "id": 368737332,
+  "lat": 35.6479870,
+  "lon": 127.5184058,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "장수버스터미널 Jangsu Bus Terminal",
+    "name:en": "Jangsu Bus Terminal",
+    "name:ko": "장수버스터미널 Jangsu Bus Terminal",
+    "name:ko-Latn": "Jangsubeoseuteomineol",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 368737344,
+  "lat": 35.5970140,
+  "lon": 127.4615100,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "대성리정류장 Daeseongni Terminal",
+    "name:en": "Daeseongni Terminal",
+    "name:ko-Latn": "Daeseongnijeongnyujang",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 368737358,
+  "lat": 35.5852720,
+  "lon": 127.3937760,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "산서정류장",
+    "name:en": "Sanseo Terminal",
+    "name:ko": "산서정류장",
+    "name:ko-Latn": "Sanseojeongnyujang"
+  }
+},
+{
+  "type": "node",
+  "id": 368737380,
+  "lat": 35.7024600,
+  "lon": 127.5780500,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "계남정류장 Gyenam Terminal",
+    "name:en": "Gyenam Terminal",
+    "name:ko": "계남정류장",
+    "name:ko-Latn": "Gyenamjeongnyujang",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 368737391,
+  "lat": 35.6150737,
+  "lon": 127.2828564,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "임실시외버스터미널",
+    "name:en": "Imsil Intercity Bus Terminal",
+    "name:ja": "任実市外バスターミナル",
+    "name:ko": "임실시외버스터미널",
+    "name:ko-Latn": "Imsioebeoseuteomineol",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 368737393,
+  "lat": 35.5202790,
+  "lon": 127.2822790,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "송정공용정류장",
+    "name:en": "Songjeong Terminal",
+    "name:ko": "송정공용정류장",
+    "name:ko-Latn": "Songjeonggongyongjeongnyujang"
+  }
+},
+{
+  "type": "node",
+  "id": 368737405,
+  "lat": 35.5690630,
+  "lon": 127.2014470,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "청웅터미널",
+    "name:en": "Cheongung Terminal",
+    "name:ko": "청웅터미널",
+    "name:ko-Latn": "Cheongungteomineol"
+  }
+},
+{
+  "type": "node",
+  "id": 368737418,
+  "lat": 35.5396104,
+  "lon": 127.3265415,
+  "tags": {
+    "addr:housenumber": "173",
+    "addr:street": "오수로",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "오수공용정류장",
+    "name:en": "Osu Terminal",
+    "name:ko": "오수공용정류장",
+    "name:ko-Latn": "Osugongyongjeongnyujang",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 368737433,
+  "lat": 35.6290150,
+  "lon": 127.3315260,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "성수공용정류장",
+    "name:en": "Seongsu Terminal",
+    "name:ko": "성수공용정류장",
+    "name:ko-Latn": "Seongsugongyongjeongnyujang"
+  }
+},
+{
+  "type": "node",
+  "id": 368737466,
+  "lat": 35.5187465,
+  "lon": 126.6992244,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "흥덕터미널",
+    "name:en": "Heungdeok Terminal",
+    "name:ko": "흥덕터미널",
+    "name:ko-Latn": "Heungdeokteomineol"
+  }
+},
+{
+  "type": "node",
+  "id": 368737478,
+  "lat": 35.4191087,
+  "lon": 126.5594050,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "무장터미널",
+    "name:en": "Mujang Terminal",
+    "name:ko": "무장터미널",
+    "name:ko-Latn": "Mujangteomineol"
+  }
+},
+{
+  "type": "node",
+  "id": 368737484,
+  "lat": 35.4563007,
+  "lon": 126.5424478,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "해리터미널",
+    "name:en": "Haeri Terminal",
+    "name:ko": "해리터미널",
+    "name:ko-Latn": "Haeriteomineol"
+  }
+},
+{
+  "type": "node",
+  "id": 368737492,
+  "lat": 35.3767742,
+  "lon": 127.1412289,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "순창터미널",
+    "name:en": "Sunchang Terminal",
+    "name:ko": "순창 터미널",
+    "name:ko-Latn": "Sunchang Teomineol"
+  }
+},
+{
+  "type": "node",
+  "id": 368898778,
+  "lat": 36.0104989,
+  "lon": 127.7867433,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "설천버스정류장",
+    "name:en": "Seolcheon Bus Stop",
+    "name:ko": "설천버스정류장",
+    "name:ko-Latn": "Seolcheonbeoseujeongnyujang",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 368898779,
+  "lat": 35.8113500,
+  "lon": 127.1386100,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "완산공용정류장",
+    "name:en": "Wansan Terminal",
+    "name:ko": "완산공용정류장",
+    "name:ko-Latn": "Wansangongyongjeongnyujang",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 368898785,
+  "lat": 35.8440940,
+  "lon": 127.1241030,
+  "tags": {
+    "addr:city": "전주시",
+    "addr:housename": "덕진정류장",
+    "addr:housenumber": "3",
+    "addr:postcode": "54897",
+    "addr:street": "덕진광장로",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "덕진공용정류장",
+    "name:en": "Deokjin Terminal",
+    "name:ko": "덕진공용정류장",
+    "name:ko-Latn": "Deokjingongyongjeongnyujang",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 368898790,
+  "lat": 35.8118600,
+  "lon": 127.1490600,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "전동공용정류장",
+    "name:en": "Jeondong Terminal",
+    "name:ko": "전동공용정류장",
+    "name:ko-Latn": "Jeondonggongyongjeongnyujang",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 368898809,
+  "lat": 35.9775480,
+  "lon": 126.7244408,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "군산시외버스터미널",
+    "name:en": "Gunsan Intercity Bus Terminal",
+    "name:ja": "群山市外バス共用停留場",
+    "name:ko": "군산시외버스터미널",
+    "name:ko-Latn": "Gunsansioebeoseugongyongjeongnyujang",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 946636583,
+  "lat": 35.6331938,
+  "lon": 127.2902071,
+  "tags": {
+    "name": "임실",
+    "name:en": "Imsil",
+    "name:ja": "イムシル",
+    "name:ko": "임실",
+    "name:ko-Latn": "Imsil",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "임실",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1232973"
+  }
+},
+{
+  "type": "node",
+  "id": 1741072835,
+  "lat": 35.8202445,
+  "lon": 127.0230450,
+  "tags": {
+    "amenity": "bus_station",
+    "bench": "yes",
+    "bus": "yes",
+    "name": "이서버스정류장",
+    "name:en": "Iseo",
+    "name:ko": "이서버스정류장",
+    "public_transport": "station",
+    "ref": "30686",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1741073342,
+  "lat": 35.8203943,
+  "lon": 127.0233977,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "이서버스정류장",
+    "name:ko": "이서버스정류장",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 2214112873,
+  "lat": 35.7308537,
+  "lon": 127.5817961,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "장계 시외 버스 터미날",
+    "name:ko": "장계 시외 버스 터미날",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 3954711388,
+  "lat": 35.8697338,
+  "lon": 127.0706898,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "호남제일문",
+    "name:ko": "호남제일문"
+  }
+},
+{
+  "type": "node",
+  "id": 4290056455,
+  "lat": 35.9611653,
+  "lon": 127.1291165,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "둔산공원시외버스하차장",
+    "name:ko": "서울시외버스터미널하차장",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 4290056456,
+  "lat": 35.9610697,
+  "lon": 127.1295456,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "서울남부터미널행시외버스승차장",
+    "name:ko": "서울시외버스터미널승차장",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 4441726689,
+  "lat": 35.7922774,
+  "lon": 127.4309922,
+  "tags": {
+    "amenity": "bus_station",
+    "name:en": "Bus Station"
+  }
+},
+{
+  "type": "node",
+  "id": 4634017802,
+  "lat": 35.9735470,
+  "lon": 127.5592731,
+  "tags": {
+    "amenity": "bus_station"
+  }
+},
+{
+  "type": "node",
+  "id": 4637937028,
+  "lat": 35.6796001,
+  "lon": 126.7055553,
+  "tags": {
+    "amenity": "bus_station"
+  }
+},
+{
+  "type": "node",
+  "id": 4688725874,
+  "lat": 35.9554310,
+  "lon": 127.1389630,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "삼례3공단시외버스정류장",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 4738822334,
+  "lat": 35.8328713,
+  "lon": 127.0994319,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name:en": "Seogok Elementary School",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6307202250,
+  "lat": 35.8166597,
+  "lon": 127.0894920,
+  "tags": {
+    "addr:city": "전주시",
+    "addr:housename": "전주대학교 시외버스정류소",
+    "addr:housenumber": "303",
+    "addr:postcode": "55069",
+    "addr:street": "천잠로",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "전주대학교 시외버스정류소",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6635439331,
+  "lat": 35.8329994,
+  "lon": 127.0563033,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "전북혁신도시",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6651610811,
+  "lat": 35.8341440,
+  "lon": 127.1337335,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "전주공항리무진터미널",
+    "name:en": "Airport Limousine",
+    "name:ko": "공항 리무진",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6703102252,
+  "lat": 35.4443296,
+  "lon": 126.4906412,
+  "tags": {
+    "addr:housenumber": "792",
+    "addr:street": "선운대로",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "상하버스터미널",
+    "name:en": "Shangha Bus Terminal",
+    "name:ko": "상하버스터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6723624275,
+  "lat": 35.3386473,
+  "lon": 126.6003506,
+  "tags": {
+    "addr:housenumber": "234",
+    "addr:street": "대성로",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "대산공용정류장",
+    "name:en": "Daesan Bus Terminal",
+    "name:ko": "대산공용정류장",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6919549476,
+  "lat": 35.8697166,
+  "lon": 127.0698238,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "전주호남제일문"
+  }
+},
+{
+  "type": "node",
+  "id": 7520840889,
+  "lat": 35.6510225,
+  "lon": 126.9414276,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 7527750359,
+  "lat": 35.8241566,
+  "lon": 127.1813182,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 7839145082,
+  "lat": 35.9412564,
+  "lon": 126.9459134,
+  "tags": {
+    "addr:city": "익산시",
+    "addr:housenumber": "153",
+    "addr:street": "익산대로",
+    "level": "3",
+    "name": "익산",
+    "name:en": "Iksan",
+    "name:ja": "益山",
+    "name:ko": "익산",
+    "name:ko-Hani": "益山",
+    "name:zh": "益山",
+    "network": "코레일",
+    "network:en": "Korail",
+    "network:ko": "코레일",
+    "network:wikidata": "Q18169",
+    "not:network:wikidata": "Q167674",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "익산",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q100882",
+    "wikipedia": "ko:익산역"
+  }
+},
+{
+  "type": "node",
+  "id": 7839157504,
+  "lat": 35.5757734,
+  "lon": 126.8419169,
+  "tags": {
+    "addr:city": "정읍시",
+    "addr:housenumber": "305",
+    "addr:street": "서부산업도로",
+    "name": "정읍",
+    "name:en": "Jeongeup",
+    "name:ja": "チョンウプ(井邑)",
+    "name:ko": "정읍",
+    "name:zh": "井邑",
+    "network": "코레일",
+    "network:en": "Korail",
+    "network:ko": "코레일",
+    "network:wikidata": "Q18169",
+    "not:network:wikidata": "Q167674",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "정읍",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q625983",
+    "wikipedia": "ko:정읍역"
+  }
+},
+{
+  "type": "node",
+  "id": 8234193098,
+  "lat": 35.9449320,
+  "lon": 126.8242542,
+  "tags": {
+    "name": "대야",
+    "name:en": "Daeya",
+    "name:ja": "大野",
+    "name:ko": "대야",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "대야",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1239999",
+    "wikipedia": "ko:대야역"
+  }
+},
+{
+  "type": "node",
+  "id": 10203931376,
+  "lat": 35.9646441,
+  "lon": 126.9546171,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "원광대학교 시외버스정류소",
+    "name:ko": "원광대학교 시외버스정류소",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 10821614177,
+  "lat": 35.9750519,
+  "lon": 127.2068976,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "고산공용터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 10860910012,
+  "lat": 35.9383021,
+  "lon": 127.1683514,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "봉동터미널(폐쇄)",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 10887552762,
+  "lat": 36.0360813,
+  "lon": 127.2061538,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "화산정류소",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 11054076921,
+  "lat": 35.6730755,
+  "lon": 127.2702960,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "관촌공용버스터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 11336292274,
+  "lat": 36.0781026,
+  "lon": 126.9595338,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "함열시외버스정류장",
+    "name:en": "Hamyeol Intercity Bus Stop",
+    "name:ko": "함열시외버스정류장",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 11414353493,
+  "lat": 35.4615993,
+  "lon": 127.6032122,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "인월지리산공용터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13699827954,
+  "lat": 35.3967594,
+  "lon": 127.2076083,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "적성터미널"
+  }
+},
+{
+  "type": "node",
+  "id": 14137235716,
+  "lat": 35.8222010,
+  "lon": 127.0899974,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "공항버스 터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 71368804,
+  "center": {
+    "lat": 35.9007153,
+    "lon": 127.7761384
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "구천동버스터미널 (Gucheon-dong Bus Stop)",
+    "name:ko": "구천동버스터미널 (Gucheon-dong Bus Stop)",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 116909691,
+  "center": {
+    "lat": 35.8350236,
+    "lon": 127.1327773
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "전주시외버스터미널",
+    "name:ko": "전주시외버스터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 452845894,
+  "center": {
+    "lat": 35.4615257,
+    "lon": 127.6033458
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "인월 지리산 공용터미널",
+    "name:en": "Inwol Jirisan Terminal",
+    "name:ko": "인월 지리산 공용터미널",
+    "name:ko-Latn": "Inwol jirisan gongyongteomineol",
+    "public_transport": "station",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 470146163,
+  "center": {
+    "lat": 35.5907066,
+    "lon": 126.6785682
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "name": "줄포버스터미널",
+    "name:ko": "줄포버스터미널"
+  }
+},
+{
+  "type": "way",
+  "id": 474821540,
+  "center": {
+    "lat": 35.8345372,
+    "lon": 127.1292691
+  },
+  "tags": {
+    "addr:city": "전주시",
+    "addr:district": "덕진구",
+    "addr:housenumber": "70",
+    "addr:postcode": "54933",
+    "addr:province": "전북특별자치도",
+    "addr:street": "가리내로",
+    "addr:subdistrict": "금암동",
+    "amenity": "bus_station",
+    "building": "public",
+    "building:levels": "2",
+    "bus": "yes",
+    "name": "전주고속버스터미널",
+    "name:en": "Jeonju Express Bus Terminal",
+    "name:ja": "全州高速バスターミナル",
+    "name:ko": "전주고속버스터미널",
+    "public_transport": "station",
+    "smoking": "isolated",
+    "wikidata": "Q12615299",
+    "wikimedia_commons": "Category:Jeonju Express Bus Terminal",
+    "wikipedia": "ko:전주고속버스터미널"
+  }
+},
+{
+  "type": "way",
+  "id": 474821541,
+  "center": {
+    "lat": 35.8349025,
+    "lon": 127.1290295
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "전주고속터미널",
+    "name:ko": "전주고속터미널",
+    "public_transport": "station",
+    "wikidata": "Q12615299",
+    "wikipedia": "ko:전주고속버스터미널"
+  }
+},
+{
+  "type": "way",
+  "id": 492144706,
+  "center": {
+    "lat": 36.1181133,
+    "lon": 127.3343528
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "대둔산공용버스터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 503532620,
+  "center": {
+    "lat": 36.0047376,
+    "lon": 127.6643679
+  },
+  "tags": {
+    "addr:city": "무주군",
+    "addr:housenumber": "351",
+    "addr:postcode": "55515",
+    "addr:province": "전북특별자치도",
+    "addr:street": "한풍루로",
+    "addr:subdistrict": "당산리",
+    "addr:town": "무주읍",
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "무주시외버스공용정류장",
+    "name:en": "Muju Intercity Bus Terminal",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 546230160,
+  "center": {
+    "lat": 35.4096895,
+    "lon": 127.3879442
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "남원공용버스터미널",
+    "name:en": "Namwon bus station",
+    "name:ja": "南原市外バスターミナル",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 546230166,
+  "center": {
+    "lat": 35.4216596,
+    "lon": 127.3942990
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "name": "남원고속버스터미널",
+    "name:en": "Namwon Express Bus Terminal",
+    "name:ja": "南原高速バスターミナル"
+  }
+},
+{
+  "type": "way",
+  "id": 568594009,
+  "center": {
+    "lat": 35.5294684,
+    "lon": 127.1608446
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "강진공용버스터미널",
+    "name:en": "Gangjin Bus Terminal",
+    "name:ko": "강진공용버스터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 659520912,
+  "center": {
+    "lat": 35.9098979,
+    "lon": 127.0750739
+  },
+  "tags": {
+    "addr:city": "완주군",
+    "addr:housename": "삼례공용터미널",
+    "addr:housenumber": "24",
+    "addr:postcode": "55342",
+    "addr:street": "동학로",
+    "amenity": "bus_station",
+    "building": "public",
+    "level": "2",
+    "name": "삼례공용터미널",
+    "name:en": "Samnye Bus Terminal",
+    "name:ko": "삼례공용터미널",
+    "name:ko-Latn": "Samnyegongyongbeoseujeongnyujang",
+    "phone": "+82 063-291-1450"
+  }
+},
+{
+  "type": "way",
+  "id": 751013009,
+  "center": {
+    "lat": 35.9312706,
+    "lon": 126.9438348
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "internet_access": "wlan",
+    "name": "익산시외고속버스터미널",
+    "name:en": "Iksan Bus Terminal",
+    "name:ja": "益山共用バスターミナル",
+    "name:ko": "익산시외고속버스터미널",
+    "name:ko-Latn": "Iksansioegosokbeoseuteomineol",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 807155889,
+  "center": {
+    "lat": 35.7122498,
+    "lon": 126.9915698
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 980744037,
+  "center": {
+    "lat": 35.8343908,
+    "lon": 127.1325537
+  },
+  "tags": {
+    "addr:city": "전주시",
+    "addr:district": "덕진구",
+    "addr:province": "전북특별자치도",
+    "addr:subdistrict": "금암동",
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "height": "4",
+    "name": "전주시외버스터미널",
+    "name:ja": "全州市外バスターミナル",
+    "public_transport": "station",
+    "wikidata": "Q16101051",
+    "wikipedia": "ko:전주시외버스공용터미널"
+  }
+},
+{
+  "type": "way",
+  "id": 1163587801,
+  "center": {
+    "lat": 35.9750552,
+    "lon": 127.2069068
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "고산공용터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1163587802,
+  "center": {
+    "lat": 35.9751563,
+    "lon": 127.2070288
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "고산공용터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1171741809,
+  "center": {
+    "lat": 36.0360741,
+    "lon": 127.2061497
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "화산정류소",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1220076189,
+  "center": {
+    "lat": 36.0786396,
+    "lon": 126.9588208
+  },
+  "tags": {
+    "addr:city": "익산시",
+    "addr:housenumber": "7",
+    "addr:street": "미력3길",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "함열환승장",
+    "old_name": "함열공용버스터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1234551665,
+  "center": {
+    "lat": 35.7267447,
+    "lon": 126.7369118
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "부안터미널",
+    "operator": "부안군",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1253833295,
+  "center": {
+    "lat": 35.6151919,
+    "lon": 127.2830276
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1253839927,
+  "center": {
+    "lat": 35.6731200,
+    "lon": 127.2702417
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1346282683,
+  "center": {
+    "lat": 35.8674947,
+    "lon": 127.6538585
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1359273653,
+  "center": {
+    "lat": 35.7377787,
+    "lon": 127.5347405
+  },
+  "tags": {
+    "addr:city": "장수군",
+    "addr:housenumber": "1",
+    "addr:postcode": "55607",
+    "addr:province": "전북특별자치도",
+    "addr:street": "송탄4길",
+    "addr:subdistrict": "춘송리",
+    "addr:town": "천천면",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "천천정류소",
+    "name:en": "Cheoncheon Bus Terminal",
+    "name:ko": "천천정류소",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1546262841,
+  "center": {
+    "lat": 35.4615417,
+    "lon": 127.6031902
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1553311699,
+  "center": {
+    "lat": 35.4382331,
+    "lon": 126.6939428
+  },
+  "tags": {
+    "addr:city": "고창군",
+    "addr:housenumber": "675-2",
+    "addr:postcode": "56436",
+    "addr:province": "전북특별자치도",
+    "addr:subdistrict": "읍내리",
+    "addr:town": "고창읍",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "고창임시터미널",
+    "name:en": "Gochang Temporary Terminal",
+    "name:fr": "Terminal temporaire de Gochang",
+    "public_transport": "station"
+  }
+}
+
+  ]
+}

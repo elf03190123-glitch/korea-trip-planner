@@ -1,0 +1,5861 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-06T23:13:25Z",
+    "timestamp_areas_base": "2026-12-06T20:39:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 368631079,
+  "lat": 35.4931430,
+  "lon": 126.9277480,
+  "tags": {
+    "leisure": "nature_reserve",
+    "name": "내장산 국립공원",
+    "name:en": "Naejangsan National Park",
+    "name:ko": "내장산 국립공원",
+    "name:ko-Latn": "Naejangsan Gungnipgongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368631123,
+  "lat": 35.9005550,
+  "lon": 127.7751890,
+  "tags": {
+    "leisure": "nature_reserve",
+    "name": "덕유산 국립공원",
+    "name:en": "Deokyusan National Park",
+    "name:ko": "덕유산 국립공원",
+    "name:ko-Latn": "Deokyusan Gungnipgongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368632926,
+  "lat": 36.0128120,
+  "lon": 127.7584630,
+  "tags": {
+    "name": "반디랜드천문과학관",
+    "name:en": "Bandiraendeucheonmun Science Museum",
+    "name:ko": "반디랜드천문과학관",
+    "name:ko-Latn": "Bandiraendeucheonmungwahakgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368633367,
+  "lat": 35.8142614,
+  "lon": 127.1501706,
+  "tags": {
+    "information": "board",
+    "name": "경기전관광안내소",
+    "name:en": "Gyeonggijeon Tourist Information Center",
+    "name:ko": "경기전관광안내소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 368633380,
+  "lat": 35.9140030,
+  "lon": 127.7556700,
+  "tags": {
+    "name": "무주군관광안내소",
+    "name:en": "Mujugun Tourist Information Center",
+    "name:ko": "무주군관광안내소",
+    "name:ko-Latn": "Mujugungwangwangannaeso",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 368633393,
+  "lat": 35.4879274,
+  "lon": 126.9257560,
+  "tags": {
+    "name": "정읍시관광안내소",
+    "name:en": "Jeongeupsi Tourist Information Center",
+    "name:ko": "정읍시관광안내소",
+    "name:ko-Latn": "Jeongeupsigwangwangannaeso",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 368633591,
+  "lat": 35.8151786,
+  "lon": 127.1538888,
+  "tags": {
+    "information": "office",
+    "name": "전주한옥마을관광안내소",
+    "name:en": "Jeonju Hanok Village Tourist Information Center",
+    "name:ko": "전주한옥마을관광안내소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 368633724,
+  "lat": 35.8036000,
+  "lon": 126.8804100,
+  "tags": {
+    "name": "벽골제관광안내소",
+    "name:en": "Byeokgolje Tourist Information Center",
+    "name:ko": "벽골제관광안내소",
+    "name:ko-Latn": "Byeokgoljegwangwangannaeso",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 368658504,
+  "lat": 35.5521120,
+  "lon": 126.8614880,
+  "tags": {
+    "museum": "art",
+    "name": "정읍시립미술관",
+    "name:en": "Jeongeup City Art Museum",
+    "name:ja": "井邑市立美術館",
+    "name:ko": "정읍시립미술관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368662818,
+  "lat": 35.4230200,
+  "lon": 127.6206921,
+  "tags": {
+    "name": "일성 지리산콘도 Ilseong Jirisan Condominium",
+    "name:en": "Ilseong Jirisan Condominium",
+    "name:ko": "일성 지리산콘도 Ilseong Jirisan Condominium",
+    "name:ko-Latn": "Ilseong Jirisankondo",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368663024,
+  "lat": 35.9088640,
+  "lon": 127.7787440,
+  "tags": {
+    "name": "무주밸리콘도",
+    "name:en": "Mujubaelli Condominium",
+    "name:ko": "무주밸리콘도",
+    "name:ko-Latn": "Mujubaellikondo",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368663141,
+  "lat": 35.6315780,
+  "lon": 126.4700227,
+  "tags": {
+    "name": "소노벨 변산",
+    "name:en": "Sono Belle Byeonsan",
+    "name:ko": "소노벨 변산",
+    "tourism": "hotel",
+    "website": "https://www.sonohotelsresorts.com/bs/"
+  }
+},
+{
+  "type": "node",
+  "id": 368664175,
+  "lat": 35.8461827,
+  "lon": 126.8174897,
+  "tags": {
+    "name": "김제지평선마린리조트",
+    "name:en": "Gimjejipyeongseonmarin Resort Hotel",
+    "name:ko": "김제지평선마린리조트",
+    "name:ko-Latn": "Gimjejipyeongseonmarillijoteu",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368722123,
+  "lat": 35.7303419,
+  "lon": 127.1086737,
+  "tags": {
+    "name": "모악산모텔",
+    "name:en": "Moaksan Motel",
+    "name:ko": "모악산모텔",
+    "name:ko-Latn": "Moaksanmotel",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368729208,
+  "lat": 35.8132112,
+  "lon": 126.4144173,
+  "tags": {
+    "addr:housenumber": "73",
+    "addr:street": "선유북길",
+    "name": "선유도펜션",
+    "name:en": "Seonyudo Pension",
+    "name:ko": "선유도펜션",
+    "name:ko-Latn": "Seonyuminbak",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368732277,
+  "lat": 35.8998650,
+  "lon": 127.7771290,
+  "tags": {
+    "name": "무주콘도민박",
+    "name:en": "Mujukondo Homestay",
+    "name:ko": "무주콘도민박",
+    "name:ko-Latn": "Mujukondominbak",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368732378,
+  "lat": 35.9061050,
+  "lon": 127.7784530,
+  "tags": {
+    "name": "무주구천동정민박",
+    "name:en": "Mujugucheondongjeong Homestay",
+    "name:ko": "무주구천동정민박",
+    "name:ko-Latn": "Mujugucheondongjeongminbak",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368732427,
+  "lat": 35.7322980,
+  "lon": 127.1117890,
+  "tags": {
+    "name": "모악산민박",
+    "name:en": "Moaksan Homestay",
+    "name:ko": "모악산민박",
+    "name:ko-Latn": "Moaksanminbak",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368734980,
+  "lat": 35.4016461,
+  "lon": 127.3870487,
+  "tags": {
+    "name": "남원향토박물관",
+    "name:en": "Namwon Local Museum",
+    "name:ja": "南原郷土博物館",
+    "name:ko": "남원향토박물관",
+    "name:ko-Latn": "Namwonhyangtobangmulgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368735656,
+  "lat": 36.0137742,
+  "lon": 127.7574383,
+  "tags": {
+    "name": "반디랜드곤충박물관",
+    "name:en": "Bandiraendeugonchung Museum",
+    "name:ko": "반디랜드곤충박물관",
+    "name:ko-Latn": "Bandiraendeugonchungbangmulgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368857044,
+  "lat": 35.9668850,
+  "lon": 127.7130290,
+  "tags": {
+    "name": "무주참숫가마찜질방",
+    "name:en": "Mujuchamsutgama Jjimjilbang",
+    "name:ko": "무주참숫가마찜질방",
+    "name:ko-Latn": "Mujuchamsutgamajjimjilbang",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "node",
+  "id": 368857119,
+  "lat": 35.5909760,
+  "lon": 126.6145270,
+  "tags": {
+    "name": "곰소황토찜질방",
+    "name:en": "Gomsohwangto Jjimjilbang",
+    "name:ko": "곰소황토찜질방",
+    "name:ko-Latn": "Gomsohwangtojjimjilbang",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "node",
+  "id": 368860377,
+  "lat": 36.0076729,
+  "lon": 127.6650831,
+  "tags": {
+    "leisure": "sauna",
+    "name": "무주그린모텔사우나",
+    "name:en": "Muju Green Motel Sauna",
+    "name:ko": "무주그린모텔사우나",
+    "name:ko-Latn": "Mujugeurinmotelsauna"
+  }
+},
+{
+  "type": "node",
+  "id": 368860387,
+  "lat": 36.0006360,
+  "lon": 127.6716850,
+  "tags": {
+    "leisure": "sauna",
+    "name": "무주그린모텔사우나",
+    "name:en": "Muju Green Motel Sauna",
+    "name:ko": "무주그린모텔사우나",
+    "name:ko-Latn": "Mujugeurinmotelsauna"
+  }
+},
+{
+  "type": "node",
+  "id": 368862812,
+  "lat": 35.7171250,
+  "lon": 127.0424262,
+  "tags": {
+    "name": "모악산장",
+    "name:en": "Moak Mountain Villa",
+    "name:ko": "모악산장",
+    "name:ko-Latn": "Moaksanjang",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368862836,
+  "lat": 35.8211290,
+  "lon": 127.1746520,
+  "tags": {
+    "name": "강변산장",
+    "name:en": "Gangbyeon Mountain Villa",
+    "name:ko": "강변산장",
+    "name:ko-Latn": "Gangbyeonsanjang",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368862870,
+  "lat": 35.4963500,
+  "lon": 126.9274520,
+  "tags": {
+    "name": "내장산단풍산장",
+    "name:en": "Naejangsandanpung Mountain Villa",
+    "name:ko": "내장산단풍산장",
+    "name:ko-Latn": "Naejangsandanpungsanjang",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368862894,
+  "lat": 35.3839743,
+  "lon": 127.5852474,
+  "tags": {
+    "name": "뱀사골산장 Baemsagol Mountain Villa",
+    "name:en": "Baemsagol Mountain Villa",
+    "name:ko": "뱀사골산장 Baemsagol Mountain Villa",
+    "name:ko-Latn": "Baemsagolsanjang",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368863781,
+  "lat": 35.6077470,
+  "lon": 126.5839840,
+  "tags": {
+    "name": "내변산장",
+    "name:en": "Naebyeon Mountain Villa",
+    "name:ko": "내변산장",
+    "name:ko-Latn": "Naebyeonsanjang",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368863789,
+  "lat": 35.6886470,
+  "lon": 126.5585489,
+  "tags": {
+    "name": "변산온천산장",
+    "name:en": "Byeonsan Hot Spring Mountain Villa",
+    "name:ko": "변산온천산장",
+    "name:ko-Latn": "Byeonsanoncheonsanjang",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368863842,
+  "lat": 36.1181271,
+  "lon": 127.3328301,
+  "tags": {
+    "name": "대둔산장",
+    "name:en": "Daedun Mountain Villa",
+    "name:ko": "대둔산장",
+    "name:ko-Latn": "Daedunsanjang",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368863943,
+  "lat": 35.5939064,
+  "lon": 127.1045652,
+  "tags": {
+    "name": "옥정호산장",
+    "name:en": "Okjeongho Mountain Villa",
+    "name:ko": "옥정호산장",
+    "name:ko-Latn": "Okjeonghosanjang",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368866498,
+  "lat": 35.8225015,
+  "lon": 126.8936420,
+  "tags": {
+    "leisure": "garden",
+    "name": "김제수목원",
+    "name:en": "Gimje Arboretum",
+    "name:ko": "김제수목원",
+    "name:ko-Latn": "Gimjesumokwon",
+    "tourism": "picnic_site"
+  }
+},
+{
+  "type": "node",
+  "id": 368871269,
+  "lat": 36.0138806,
+  "lon": 127.7574383,
+  "tags": {
+    "name": "반디랜드청소년야영장",
+    "name:en": "Bandiraendeu Youth Camping Site",
+    "name:ko": "반디랜드청소년야영장",
+    "name:ko-Latn": "Bandiraendeucheongsonyeonyayeongjang",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "node",
+  "id": 368874992,
+  "lat": 35.6855180,
+  "lon": 126.5687800,
+  "tags": {
+    "leisure": "sauna",
+    "name": "변산온천",
+    "name:en": "Byeonsan Hot Spring",
+    "name:ko": "변산온천",
+    "name:ko-Latn": "Byeonsanoncheon",
+    "natural": "spring"
+  }
+},
+{
+  "type": "node",
+  "id": 368882227,
+  "lat": 35.8117470,
+  "lon": 126.9007691,
+  "tags": {
+    "leisure": "pitch",
+    "leisure_1": "sports_centre",
+    "name": "김제공설운동장",
+    "name:en": "Gimje Public Stadium",
+    "name:ko": "김제공설운동장",
+    "name:ko-Latn": "Gimjegongseolundongjang"
+  }
+},
+{
+  "type": "node",
+  "id": 368882442,
+  "lat": 35.9933080,
+  "lon": 126.7086620,
+  "tags": {
+    "leisure": "marina",
+    "name": "군산유람선",
+    "name:en": "Gunsan Cruise Ship",
+    "name:ko": "군산유람선",
+    "name:ko-Latn": "Gunsanyuramseon"
+  }
+},
+{
+  "type": "node",
+  "id": 368882677,
+  "lat": 35.3690580,
+  "lon": 127.4376560,
+  "tags": {
+    "name": "지리산유스호스텔",
+    "name:en": "Jirisan Youth Hostel",
+    "name:ko": "지리산유스호스텔",
+    "name:ko-Latn": "Jirisanyuseuhoseutel",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "node",
+  "id": 368882691,
+  "lat": 35.7166567,
+  "lon": 127.0414464,
+  "tags": {
+    "name": "모악산유스호스텔",
+    "name:en": "Moaksan Youth Hostel",
+    "name:ko": "모악산유스호스텔",
+    "name:ko-Latn": "Moaksanyuseuhoseutel",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "node",
+  "id": 368882864,
+  "lat": 35.6273233,
+  "lon": 126.4705423,
+  "tags": {
+    "name": "채석강리조트유스호스텔",
+    "name:en": "Chaeseokgangnijoteu Youth Hostel",
+    "name:ko": "채석강리조트유스호스텔",
+    "name:ko-Latn": "Chaeseokgangnijoteuyuseuhoseutel",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "node",
+  "id": 368882899,
+  "lat": 35.6247891,
+  "lon": 126.4722014,
+  "tags": {
+    "name": "채석강리조트유스호스텔",
+    "name:en": "Chaeseokgangnijoteu Youth Hostel",
+    "name:ko": "채석강리조트유스호스텔",
+    "name:ko-Latn": "Chaeseokgangnijoteuyuseuhoseutel",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "node",
+  "id": 368898162,
+  "lat": 35.6114800,
+  "lon": 126.6517150,
+  "tags": {
+    "name": "부안청자전시관",
+    "name:en": "Buancheongja Exhibition Hall",
+    "name:ko": "부안청자전시관",
+    "name:ko-Latn": "Buancheongjajeonsigwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368948263,
+  "lat": 35.8988530,
+  "lon": 127.7757360,
+  "tags": {
+    "name": "덕유산펜션",
+    "name:en": "Deokyusan Pansion",
+    "name:ko": "덕유산펜션",
+    "name:ko-Latn": "Deokyusanpensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368948277,
+  "lat": 35.9648930,
+  "lon": 127.7129030,
+  "tags": {
+    "name": "무주반딧불펜션",
+    "name:en": "Mujubanditbul Pansion",
+    "name:ko": "무주반딧불펜션",
+    "name:ko-Latn": "Mujubanditbulpensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368948289,
+  "lat": 35.9052780,
+  "lon": 127.7793410,
+  "tags": {
+    "name": "무주설인펜션",
+    "name:en": "Mujuseolin Pansion",
+    "name:ko": "무주설인펜션",
+    "name:ko-Latn": "Mujuseolinpensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368948432,
+  "lat": 35.5331400,
+  "lon": 126.6103390,
+  "tags": {
+    "name": "선운사 산노을 펜션",
+    "name:en": "Seonunsa Sannoeul Pansion",
+    "name:ko": "선운사 산노을 펜션",
+    "name:ko-Latn": "Seonunsa Sannoeul Pensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368950795,
+  "lat": 35.6803181,
+  "lon": 126.5311291,
+  "tags": {
+    "name": "변산해수욕장",
+    "name:en": "Byeonsan Beach",
+    "name:ko": "변산해수욕장",
+    "name:ko-Latn": "Byeonsanhaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368953358,
+  "lat": 35.9763216,
+  "lon": 126.7244520,
+  "tags": {
+    "name": "세빌스호텔군산",
+    "name:en": "Savills Hotel Gunsan",
+    "name:ko": "세빌스호텔군산",
+    "name:ko-Latn": "Savills Hotel Gunsan",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368953469,
+  "lat": 35.3900720,
+  "lon": 127.4493670,
+  "tags": {
+    "name": "남원호텔",
+    "name:en": "Namwon Hotel",
+    "name:ko": "남원호텔",
+    "name:ko-Latn": "Namwonhotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368953476,
+  "lat": 35.4531310,
+  "lon": 127.6094510,
+  "tags": {
+    "name": "지리산구룡관광호텔 Jirisanguryong Tourist Hotel",
+    "name:en": "Jirisanguryong Tourist Hotel",
+    "name:ko": "지리산구룡관광호텔 Jirisanguryong Tourist Hotel",
+    "name:ko-Latn": "Jirisanguryonggwangwanghotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368954518,
+  "lat": 36.0055276,
+  "lon": 127.6671531,
+  "tags": {
+    "name": "무주이리스 모텔",
+    "name:en": "Mujuiriseu Motel",
+    "name:ko": "무주이리스 모텔",
+    "name:ko-Latn": "Mujuiriseu Motel",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368954523,
+  "lat": 35.8926438,
+  "lon": 127.7339006,
+  "tags": {
+    "name": "무주리조트 가족호텔 Mujurijoteu Gajok Hotel",
+    "name:en": "Mujurijoteu Gajok Hotel",
+    "name:ko": "무주리조트 가족호텔 Mujurijoteu Gajok Hotel",
+    "name:ko-Latn": "Mujurijoteu Gajokhotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368954591,
+  "lat": 36.1160960,
+  "lon": 127.3308310,
+  "tags": {
+    "name": "대둔산관광호텔",
+    "name:en": "Daedunsan Tourist Hotel",
+    "name:ko": "대둔산관광호텔",
+    "name:ko-Latn": "Daedunsangwangwanghotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368975500,
+  "lat": 35.4558580,
+  "lon": 127.4140600,
+  "tags": {
+    "name": "남원자연휴양림 Namwon Forest",
+    "name:en": "Namwon Forest",
+    "name:ko-Latn": "Namwonjayeonhyuyangnim",
+    "tourism": "picnic_site",
+    "tourism_1": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 391267214,
+  "lat": 35.6382875,
+  "lon": 126.4642327,
+  "tags": {
+    "name": "적벽강",
+    "name:en": "Jeokbyeokgang",
+    "name:ko": "적벽강",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 391267478,
+  "lat": 35.6270358,
+  "lon": 126.4681785,
+  "tags": {
+    "name": "채석강",
+    "name:en": "Chaeseokgang",
+    "name:ko": "채석강",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 415147986,
+  "lat": 35.5634958,
+  "lon": 126.8543400,
+  "tags": {
+    "name": "시기동",
+    "name:el": "Σίγκι-ντονγκ",
+    "name:en": "Sigi-dong",
+    "name:ko": "시기동",
+    "name:ko-Hani": "市基洞",
+    "name:ko-Latn": "Sigi-dong",
+    "name:zh": "市基洞",
+    "name:zh-Hant": "市基洞",
+    "place": "quarter",
+    "wikidata": "Q12603886"
+  }
+},
+{
+  "type": "node",
+  "id": 444235774,
+  "lat": 35.8600127,
+  "lon": 127.7465185,
+  "tags": {
+    "ele": "1614",
+    "name": "덕유산 향적봉",
+    "name:en": "Deokyusan Hyangjeokbong",
+    "name:ko": "향적봉",
+    "name:ko-Latn": "Hyangjeokbong",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 444311051,
+  "lat": 35.3107163,
+  "lon": 127.5841031,
+  "tags": {
+    "amenity": "shelter",
+    "ele": "1269",
+    "name": "뱀사골탐방지원센터(구.뱀사골대피소)",
+    "name:en": "Baemsagol information center",
+    "name:ko": "뱀사골 탐방지원센터",
+    "name:ko-Latn": "Baemsagoldaepiso",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 854413249,
+  "lat": 36.0062995,
+  "lon": 127.6608127,
+  "tags": {
+    "addr:housenumber": "98",
+    "addr:street": "주계로",
+    "information": "office",
+    "name": "무주군 관광안내소 (Muju Tourist Information)",
+    "name:en": "Muju Tourist Information",
+    "name:ko": "무주군 관광안내소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 946636610,
+  "lat": 35.6353933,
+  "lon": 127.2954280,
+  "tags": {
+    "addr:housenumber": "164-18",
+    "addr:street": "치즈마을길",
+    "name": "치즈마을 (Cheese Village)",
+    "name:en": "Cheese Village",
+    "name:ja": "チーズ村",
+    "name:ko": "치즈마을",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 1014152621,
+  "lat": 35.4588902,
+  "lon": 127.6059342,
+  "tags": {
+    "name": "지리산길 안내센터 Jirisangil Infomation Center",
+    "name:en": "Jirisangil Infomation Center",
+    "name:ko": "지리산길 안내센터",
+    "name:ko-Latn": "Jirisangilannaesenteo",
+    "source": "gps",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 1256287382,
+  "lat": 35.7290729,
+  "lon": 127.0855072,
+  "tags": {
+    "name": "모악산 전망대",
+    "name:ko": "모악산 전망대",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 1364142566,
+  "lat": 35.3749969,
+  "lon": 127.5801041,
+  "tags": {
+    "name": "지리산파크텔 Chirisan Parktel",
+    "name:en": "Jirisan Parktel",
+    "name:ko": "지리산파크텔",
+    "phone": "+82 63 626 2114",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 1364221640,
+  "lat": 35.3716216,
+  "lon": 127.5786805,
+  "tags": {
+    "addr:housenumber": "10",
+    "addr:street": "와운길",
+    "information": "office",
+    "name": "지리산뱀사골탐방안내소 Jirisan Baemsagol Visitor Center",
+    "name:en": "Jirisan Baemsagol Visitor Center",
+    "name:ko": "지리산뱀사골탐방안내소",
+    "opening_hours": "10:00-17:00",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 2972123358,
+  "lat": 35.8905220,
+  "lon": 127.7368433,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "무주덕유산리조트",
+    "name:ko": "Muju Deogyusan Resort",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 3819433157,
+  "lat": 36.1245940,
+  "lon": 127.3204771,
+  "tags": {
+    "ele": "878.9",
+    "name": "대둔산",
+    "name:en": "Daedunsan Peak",
+    "name:ko": "대둔산",
+    "natural": "peak",
+    "wikidata": "Q5208179"
+  }
+},
+{
+  "type": "node",
+  "id": 4245919092,
+  "lat": 35.8181704,
+  "lon": 127.1535973,
+  "tags": {
+    "information": "office",
+    "name": "전주한옥마을 관광안내소",
+    "name:ko": "전주한옥마을 관광안내소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 4374209193,
+  "lat": 35.8473769,
+  "lon": 127.1216640,
+  "tags": {
+    "name": "덕진공원",
+    "name:en": "Deokjin park",
+    "name:ko": "덕진공원",
+    "name:zh": "得津公園",
+    "opening_hours": "Mo-Su 06:00-00:00",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4395733094,
+  "lat": 35.6261008,
+  "lon": 126.4665009,
+  "tags": {
+    "name": "채석강",
+    "name:ko": "채석강",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4520334323,
+  "lat": 35.4777038,
+  "lon": 126.8609954,
+  "tags": {
+    "ele": "509.4",
+    "name": "순창새재",
+    "name:ko": "순창새재",
+    "natural": "saddle"
+  }
+},
+{
+  "type": "node",
+  "id": 4631176196,
+  "lat": 36.0013305,
+  "lon": 127.6660225,
+  "tags": {
+    "leisure": "fitness_centre",
+    "name": "무주국민체욱센터",
+    "name:ko": "무주국민체욱센터"
+  }
+},
+{
+  "type": "node",
+  "id": 4660468413,
+  "lat": 35.9463789,
+  "lon": 126.6926728,
+  "tags": {
+    "leisure": "pitch",
+    "name": "은파 인라인스케이트공원",
+    "name:ko": "은파 인라인스케이트공원",
+    "sport": "skateboard"
+  }
+},
+{
+  "type": "node",
+  "id": 4672372290,
+  "lat": 35.8148783,
+  "lon": 126.9008503,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "김제수영장",
+    "name:ko": "김제수영장",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "node",
+  "id": 4672377101,
+  "lat": 35.8146108,
+  "lon": 126.9017462,
+  "tags": {
+    "leisure": "fitness_centre",
+    "name": "김제공설체육관",
+    "name:ko": "김제공설체육관"
+  }
+},
+{
+  "type": "node",
+  "id": 4675809266,
+  "lat": 35.5233946,
+  "lon": 126.8941172,
+  "tags": {
+    "name": "정읍 임산물 체험단지",
+    "name:ko": "정읍 임산물 체험단지",
+    "operator": "정읍시",
+    "operator:type": "public",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 4675809267,
+  "lat": 35.5276015,
+  "lon": 126.8939966,
+  "tags": {
+    "name": "정읍 시립박물관",
+    "name:ko": "정읍 시립박물관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 4678168147,
+  "lat": 35.5525659,
+  "lon": 126.8938605,
+  "tags": {
+    "name": "내장산 실버아파트",
+    "name:ko": "내장산 실버아파트",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 4761899932,
+  "lat": 35.9813901,
+  "lon": 126.7355670,
+  "tags": {
+    "name": "경암동철길마을",
+    "name:ko": "경암동철길마을",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4880977321,
+  "lat": 36.0095801,
+  "lon": 127.7754294,
+  "tags": {
+    "name": "태권도원",
+    "name:en": "Taekwondowon",
+    "name:ko": "태권도원",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4881118822,
+  "lat": 35.8902563,
+  "lon": 127.7474610,
+  "tags": {
+    "name": "무주 유스호스텔",
+    "name:en": "Youth Hostel",
+    "name:ko": "무주 유스호스텔",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "node",
+  "id": 5084170049,
+  "lat": 35.7285867,
+  "lon": 127.0851739,
+  "tags": {
+    "ele": "793.5",
+    "name": "모악산",
+    "name:en": "Moaksan",
+    "name:ko": "모악산",
+    "name:zh": "母岳山",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 5149945122,
+  "lat": 35.7451225,
+  "lon": 126.5154054,
+  "tags": {
+    "name": "새만금로",
+    "name:ko": "새만금로",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 5149946122,
+  "lat": 35.8790160,
+  "lon": 126.5107482,
+  "tags": {
+    "name": "새만금로",
+    "name:ko": "새만금로",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 5359915480,
+  "lat": 36.1310317,
+  "lon": 126.9218589,
+  "tags": {
+    "checkpoint": "cycling",
+    "checkpoint:type": "stamp",
+    "name": "익산성당포구 인증센터",
+    "name:en": "Iksan Seongdangpogu Certification Center",
+    "name:ko": "익산성당포구 인증센터",
+    "opening_hours": "24/7",
+    "operator": "한국수자원공사",
+    "operator:en": "Korea Water Resources Corporation (K-Water)",
+    "self_service": "yes",
+    "source": "bike.go.kr",
+    "supervised": "no",
+    "tourism": "checkpoint",
+    "website": "https://www.bike.go.kr/content.do?key=2006176999425",
+    "wikimedia_commons": "File:Iksan Seongdangpogu Certification Center.jpg"
+  }
+},
+{
+  "type": "node",
+  "id": 5368979882,
+  "lat": 35.4019200,
+  "lon": 127.0483800,
+  "tags": {
+    "ele": "583",
+    "name": "강천산",
+    "name:ko": "강천산",
+    "natural": "peak",
+    "wikidata": "Q5521102"
+  }
+},
+{
+  "type": "node",
+  "id": 5450966942,
+  "lat": 35.4374024,
+  "lon": 126.7027019,
+  "tags": {
+    "addr:city": "고창군",
+    "addr:housenumber": "27-3",
+    "addr:province": "전북특별자치도",
+    "addr:street": "향교길",
+    "historic": "archaeological_site",
+    "name": "고창향교",
+    "name:en": "Gochang Hanggyo",
+    "name:ja": "高敞郷校",
+    "name:ko": "고창향교"
+  }
+},
+{
+  "type": "node",
+  "id": 5466717335,
+  "lat": 35.4482990,
+  "lon": 126.6497648,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "고창고인돌유적",
+    "name:en": "Gochang Dolmen Ruins",
+    "name:ko": "고창고인돌유적",
+    "phone": "+82 063-560-2224"
+  }
+},
+{
+  "type": "node",
+  "id": 5750036192,
+  "lat": 35.4783324,
+  "lon": 126.8889872,
+  "tags": {
+    "ele": "763",
+    "name": "내장산(신선봉)",
+    "name:en": "Naejang-san Mountain",
+    "name:ko": "내장산(신선봉)",
+    "natural": "peak",
+    "wikipedia": "ko:Naejangsan"
+  }
+},
+{
+  "type": "node",
+  "id": 5779610454,
+  "lat": 35.8185194,
+  "lon": 127.1453005,
+  "tags": {
+    "name": "전주객사",
+    "name:en": "Jeonju Pungpaejigwan (Gaeksa)",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5992449282,
+  "lat": 35.9793703,
+  "lon": 127.0518587,
+  "tags": {
+    "archaeological_site": "petroglyph",
+    "historic": "archaeological_site",
+    "historic:civilization": "korean",
+    "name": "익산 고도리 석조여래입상",
+    "name:en": "Stone Standing Buddhas in Godo-ri, Iksan",
+    "name:ko": "익산 고도리 석조여래입상",
+    "name:ko-Hani": "益山 古都里 石造如來立像",
+    "name:zh-Hans": "益山 古都里 石造如来立像"
+  }
+},
+{
+  "type": "node",
+  "id": 7169189729,
+  "lat": 35.9067485,
+  "lon": 127.8141905,
+  "tags": {
+    "name": "국립덕유산자연휴양림",
+    "tourism": "picnic_site"
+  }
+},
+{
+  "type": "node",
+  "id": 7764833593,
+  "lat": 35.8141604,
+  "lon": 127.1498876,
+  "tags": {
+    "description": "경기전 하마비(慶基殿 下馬碑)는 임진왜란 후 경기전이 중건되던 1614년(광해군 6)에 처음 세워졌으며, 1856년(철종 7)에 중각(重刻)되었다.  비석에는 ‘지차개하마 잡인무득입(至此皆下馬 雜人毋得入)’이라고 새겨 계급의 높고 낮음, 신분의 귀천을 떠나 모두 말에서 내리고, 잡인들의 출입을 금한다는 내용이 담겨져 있다. 경기전 하마비는 여느 하마비와는 다르게 판석위에 비를 올리고 그 판석을 두 마리의 사자(혹은 해태)가 등으로 받치고 있는 특이한 형",
+    "historic": "boundary_stone",
+    "material": "stone",
+    "memorial": "stele",
+    "name": "경기전 하마비",
+    "name:en": "Hamabi",
+    "start_date": "1614",
+    "website": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?VdkVgwKey=21,02220000,35&pageNo=1_1_1_1"
+  }
+},
+{
+  "type": "node",
+  "id": 7782567242,
+  "lat": 35.8142677,
+  "lon": 127.1497690,
+  "tags": {
+    "information": "map",
+    "name": "경기전 안내도",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 7824503166,
+  "lat": 35.8154288,
+  "lon": 126.4707617,
+  "tags": {
+    "ele": "199",
+    "name": "새만금봉",
+    "name:en": "Saemangeumbong Peak",
+    "name:ko": "새만금봉",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 7965868831,
+  "lat": 35.7264434,
+  "lon": 126.7363695,
+  "tags": {
+    "leisure": "sauna",
+    "name": "새만금사우나"
+  }
+},
+{
+  "type": "node",
+  "id": 7965868913,
+  "lat": 35.7269224,
+  "lon": 126.7353325,
+  "tags": {
+    "leisure": "fitness_centre",
+    "name": "신부안요가원",
+    "sport": "yoga"
+  }
+},
+{
+  "type": "node",
+  "id": 7972724237,
+  "lat": 35.8515802,
+  "lon": 127.7472967,
+  "tags": {
+    "ele": "1593.7",
+    "name": "제이덕유산(중봉)",
+    "name:en": "Jungbong",
+    "name:ko": "제이덕유산",
+    "name:ko-Latn": "Jungbong",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 8002561506,
+  "lat": 35.8182584,
+  "lon": 126.4788594,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "obelisk",
+    "name": "새만금방조제준공조형물",
+    "name:en": "Saemangeum Seawall Completion Sculpture",
+    "name:ko": "새만금방조제준공조형물"
+  }
+},
+{
+  "type": "node",
+  "id": 8481292615,
+  "lat": 35.7355505,
+  "lon": 126.7352309,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "부안 동문안당산 상원주장군",
+    "name:ko": "부안 동문안당산 상원주장군",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 8481292616,
+  "lat": 35.7355585,
+  "lon": 126.7352795,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "부안 동문안당산 하원당장군",
+    "name:ko": "부안 동문안당산 하원당장군",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 8508720864,
+  "lat": 36.0257905,
+  "lon": 127.0456649,
+  "tags": {
+    "historic": "castle",
+    "name": "익산 미륵산성",
+    "name:ko": "익산미륵산성",
+    "wikidata": "Q16093045",
+    "wikipedia": "ko:익산 미륵산성"
+  }
+},
+{
+  "type": "node",
+  "id": 9083464659,
+  "lat": 35.8140428,
+  "lon": 127.1541542,
+  "tags": {
+    "ele": "76.5",
+    "name": "오목대",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 9102272217,
+  "lat": 35.6360187,
+  "lon": 126.4612676,
+  "tags": {
+    "name": "적벽강&주차장",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 10000046088,
+  "lat": 35.7067524,
+  "lon": 126.6569034,
+  "tags": {
+    "archaeological_site": "megalith",
+    "historic": "archaeological_site",
+    "historic:civilization": "prehistoric",
+    "name": "통정리 도화동 고인돌",
+    "name:en": "Dolmen in Dohwa, Tongjeong-ri",
+    "name:ko": "통정리 도화동 고인돌",
+    "name:ko-Latn": "Tongjeong-ri Dohwa-dong Goindol"
+  }
+},
+{
+  "type": "node",
+  "id": 10230534291,
+  "lat": 35.7611459,
+  "lon": 127.4162492,
+  "tags": {
+    "ele": "681",
+    "name": "숫마이산",
+    "name:ko": "숫마이산",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 10250375157,
+  "lat": 35.4569722,
+  "lon": 126.4827222,
+  "tags": {
+    "ele": "170.3",
+    "name": "장군산",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 10250399240,
+  "lat": 35.6326200,
+  "lon": 126.5021900,
+  "tags": {
+    "ele": "152",
+    "name": "익산봉",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 10250597358,
+  "lat": 35.7986610,
+  "lon": 127.0547190,
+  "tags": {
+    "ele": "148",
+    "name": "대둔산",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 10286742412,
+  "lat": 35.8897973,
+  "lon": 127.7781284,
+  "tags": {
+    "information": "office",
+    "name": "덕유산국립공원탐방안내소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 10865608341,
+  "lat": 35.9379096,
+  "lon": 127.1746706,
+  "tags": {
+    "leisure": "fitness_centre",
+    "name": "완주국민체육센터"
+  }
+},
+{
+  "type": "node",
+  "id": 10876760672,
+  "lat": 35.4511834,
+  "lon": 126.7444691,
+  "tags": {
+    "name": "고창고개",
+    "natural": "saddle"
+  }
+},
+{
+  "type": "node",
+  "id": 10970410436,
+  "lat": 35.3713581,
+  "lon": 127.5779736,
+  "tags": {
+    "historic": "memorial",
+    "name": "지리산전적기념비"
+  }
+},
+{
+  "type": "node",
+  "id": 10996475806,
+  "lat": 35.4136412,
+  "lon": 127.3771819,
+  "tags": {
+    "name": "남원성",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 10996485505,
+  "lat": 35.4136874,
+  "lon": 127.3771465,
+  "tags": {
+    "name": "남원성",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 11034325892,
+  "lat": 35.9907684,
+  "lon": 126.7042277,
+  "tags": {
+    "historic": "memorial",
+    "name": "해병대 군산장항이리지구 전적비"
+  }
+},
+{
+  "type": "node",
+  "id": 11072214450,
+  "lat": 35.4891783,
+  "lon": 126.9047554,
+  "tags": {
+    "name": "내장산단풍터널",
+    "name:en": "Naejangsan Maple Tree Tunnel",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 11155140464,
+  "lat": 35.6983652,
+  "lon": 126.6716029,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "stone",
+    "name": "부안김씨세천비",
+    "name:ko": "부안김씨세천비",
+    "name:ko-Hani": "扶安金氏世阡碑"
+  }
+},
+{
+  "type": "node",
+  "id": 11380591413,
+  "lat": 35.9642770,
+  "lon": 126.7098450,
+  "tags": {
+    "addr:city": "군산시",
+    "addr:housenumber": "131",
+    "addr:postcode": "54137",
+    "addr:street": "수송로",
+    "leisure": "sports_centre",
+    "name": "군산 폴짐",
+    "phone": "+82507-1404-1218",
+    "sport": "boxing"
+  }
+},
+{
+  "type": "node",
+  "id": 11555413035,
+  "lat": 35.4347367,
+  "lon": 127.5520219,
+  "tags": {
+    "name": "캠핑홀리데이남원점",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "node",
+  "id": 11561461726,
+  "lat": 35.4331872,
+  "lon": 127.5484378,
+  "tags": {
+    "historic": "memorial",
+    "name": "지리산운봉바래봉철쭉비석"
+  }
+},
+{
+  "type": "node",
+  "id": 11664541509,
+  "lat": 35.6363094,
+  "lon": 127.2950325,
+  "tags": {
+    "name": "임실치즈마을펜션",
+    "name:ja": "任実チーズ村ペンション",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 11788841801,
+  "lat": 35.7233912,
+  "lon": 127.0538619,
+  "tags": {
+    "name": "금산사약수",
+    "natural": "spring"
+  }
+},
+{
+  "type": "node",
+  "id": 11788841901,
+  "lat": 35.7241425,
+  "lon": 127.0562920,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "stone",
+    "name": "김제금산사 혜덕황사탑비"
+  }
+},
+{
+  "type": "node",
+  "id": 11885909799,
+  "lat": 35.4085632,
+  "lon": 127.0692485,
+  "tags": {
+    "name": "순창펜션",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 12006496548,
+  "lat": 35.9405626,
+  "lon": 126.9468745,
+  "tags": {
+    "artist_name": "김서경(Kim Seo-kyung), 김운성(Kim Eun-sung)",
+    "artwork_type": "statue",
+    "check_date": "2024-06-24",
+    "direction": "200",
+    "material": "metal",
+    "name": "익산 평화의소녀상",
+    "name:de": "Friedensstatue",
+    "name:en": "Statue of Peace",
+    "name:fr": "Statue de la Paix",
+    "name:it": "Statua della Pace",
+    "name:ja": "平和の少女像",
+    "name:ko": "평화의소녀상",
+    "name:zh": "慰安妇少女铜像",
+    "name:zh-Hans": "慰安妇少女铜像",
+    "name:zh-Hant": "慰安婦少女銅像",
+    "start_date": "2017-08-15",
+    "tourism": "artwork",
+    "wikidata": "Q11482253",
+    "wikipedia": "en:Statue of Peace"
+  }
+},
+{
+  "type": "node",
+  "id": 12040274744,
+  "lat": 35.4060496,
+  "lon": 127.3904547,
+  "tags": {
+    "leisure": "pitch",
+    "name": "남원관덕정",
+    "sport": "archery"
+  }
+},
+{
+  "type": "node",
+  "id": 12040274771,
+  "lat": 35.5634267,
+  "lon": 126.8378961,
+  "tags": {
+    "leisure": "pitch",
+    "name": "정읍 필야정",
+    "sport": "archery"
+  }
+},
+{
+  "type": "node",
+  "id": 12040274793,
+  "lat": 35.7877576,
+  "lon": 127.4287359,
+  "tags": {
+    "leisure": "pitch",
+    "name": "진안군마이정",
+    "sport": "archery"
+  }
+},
+{
+  "type": "node",
+  "id": 12040274900,
+  "lat": 35.3755647,
+  "lon": 127.1513082,
+  "tags": {
+    "leisure": "pitch",
+    "name": "대한궁도협회순창육일정",
+    "sport": "archery"
+  }
+},
+{
+  "type": "node",
+  "id": 12429488613,
+  "lat": 35.8145719,
+  "lon": 127.1352297,
+  "tags": {
+    "museum": "history",
+    "name": "전주시 기독교근대역사기념관",
+    "name:ko": "전주시 기독교근대역사기념관",
+    "tourism": "museum",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13004867731,
+  "lat": 35.9794991,
+  "lon": 127.0497757,
+  "tags": {
+    "archaeological_site": "petroglyph",
+    "historic": "archaeological_site",
+    "historic:civilization": "korean",
+    "name": "익산 고도리 석조여래입상",
+    "name:en": "Stone Standing Buddhas in Godo-ri, Iksan",
+    "name:ko": "익산 고도리 석조여래입상",
+    "name:ko-Hani": "益山 古都里 石造如來立像",
+    "name:zh-Hans": "益山 古都里 石造如来立像"
+  }
+},
+{
+  "type": "node",
+  "id": 13354831096,
+  "lat": 35.5058783,
+  "lon": 127.3724815,
+  "tags": {
+    "historic": "memorial",
+    "name": "남원3.1만세운동발상지 기념탑"
+  }
+},
+{
+  "type": "node",
+  "id": 13417304301,
+  "lat": 35.4033251,
+  "lon": 127.4266618,
+  "tags": {
+    "leisure": "sauna",
+    "name": "남원한증원",
+    "name:en": "Wooden Jimijlbang"
+  }
+},
+{
+  "type": "node",
+  "id": 13474689551,
+  "lat": 35.7299928,
+  "lon": 126.9658114,
+  "tags": {
+    "circumference": "9.8",
+    "genus": "Zelkova",
+    "height": "16.5",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "name": "김제 행촌리 느티나무",
+    "name:en": "Saw-leaf Zelkova of Haengchon-ri, Gimje",
+    "name:ko": "김제 행촌리 느티나무",
+    "natural": "tree",
+    "species": "Zelkova serrata",
+    "species:wikidata": "Q920344",
+    "species:wikipedia": "ko:느티나무",
+    "wikidata": "Q12588620",
+    "wikipedia": "ko:김제 행촌리 느티나무"
+  }
+},
+{
+  "type": "node",
+  "id": 13900024656,
+  "lat": 35.4698929,
+  "lon": 126.6543328,
+  "tags": {
+    "access": "yes",
+    "archaeological_site": "megalith",
+    "historic": "archaeological_site",
+    "historic:civilization": "prehistoric",
+    "megalith_type": "dolmen",
+    "name": "운곡리 고인돌군",
+    "name:en": "Ungok-ri Dolmen",
+    "name:fr": "Dolmen d'Ungok-Ri",
+    "name:ko": "운곡리 고인돌군"
+  }
+},
+{
+  "type": "node",
+  "id": 13902065682,
+  "lat": 35.7593454,
+  "lon": 127.4146581,
+  "tags": {
+    "circumference": "2.5m",
+    "denotation": "natural_monument",
+    "height": "15m",
+    "leaf_cycle": "evergreen",
+    "leaf_type": "broadleaved",
+    "name": "진안 은수사 청실배나무",
+    "name:en": "Chinese Pear of Eunsusa Temple",
+    "name:fr": "Poirier chinois du temple Eunsusa",
+    "name:ko": "진안 은수사 청실배나무",
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 13991263070,
+  "lat": 35.8970482,
+  "lon": 127.7730559,
+  "tags": {
+    "contact:instagram": "http://www.nabomresort.com/",
+    "leisure": "resort",
+    "name": "나봄리조트 무주",
+    "name:en": "Nabom Resort",
+    "name:ko": "나봄리조트 무주"
+  }
+},
+{
+  "type": "node",
+  "id": 14013469775,
+  "lat": 35.8921911,
+  "lon": 127.3763835,
+  "tags": {
+    "information": "board",
+    "name": "진안고원길8구간안내판",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14071693740,
+  "lat": 36.0254137,
+  "lon": 127.8639266,
+  "tags": {
+    "historic": "memorial",
+    "name": "무주대불리마애삼면보살좌상"
+  }
+},
+{
+  "type": "node",
+  "id": 14179698596,
+  "lat": 35.3091812,
+  "lon": 127.5842229,
+  "tags": {
+    "information": "guidepost",
+    "name": "뱀사골이정표",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14187557219,
+  "lat": 35.8227888,
+  "lon": 127.4864855,
+  "tags": {
+    "information": "board",
+    "name": "진안고원길 안내판",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202460018,
+  "lat": 35.8379322,
+  "lon": 127.5680293,
+  "tags": {
+    "information": "board",
+    "name": "진안고원길/천반산안내도",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975682,
+  "lat": 35.8674868,
+  "lon": 127.5852792,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길/안천소운동장 8.0km/동향면행정복지센터 8.7km",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975683,
+  "lat": 35.8676496,
+  "lon": 127.5953533,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길/안천소운동장 10.8km",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975684,
+  "lat": 35.8609927,
+  "lon": 127.5936218,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길/상능/동향면행정복지센터 5.0km",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975685,
+  "lat": 35.8657431,
+  "lon": 127.5787996,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길/동향면행정복지센터 9.4km",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975686,
+  "lat": 35.8713633,
+  "lon": 127.5734501,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975687,
+  "lat": 35.8707176,
+  "lon": 127.5734286,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975688,
+  "lat": 35.8654086,
+  "lon": 127.5748274,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975689,
+  "lat": 35.8603115,
+  "lon": 127.5941990,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975690,
+  "lat": 35.8666688,
+  "lon": 127.5952871,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975691,
+  "lat": 35.8627907,
+  "lon": 127.5940747,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975692,
+  "lat": 35.8619669,
+  "lon": 127.5934471,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975702,
+  "lat": 35.8965835,
+  "lon": 127.5502244,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975705,
+  "lat": 35.8838814,
+  "lon": 127.5574520,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975706,
+  "lat": 35.8829817,
+  "lon": 127.5581092,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975711,
+  "lat": 35.8761620,
+  "lon": 127.5700477,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길/긴재(603.7m)/동향면행정복지센터 12.4km",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975712,
+  "lat": 35.8790401,
+  "lon": 127.5665672,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975716,
+  "lat": 35.8533161,
+  "lon": 127.5819935,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길/추동교",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975717,
+  "lat": 35.8412213,
+  "lon": 127.5811365,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길/차량주의",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975719,
+  "lat": 35.8572681,
+  "lon": 127.5905975,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길/동향명행정복지센터 4.4km",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975720,
+  "lat": 35.8544807,
+  "lon": 127.5867598,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길/동향면행정복지센터 3.9km",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975721,
+  "lat": 35.8414177,
+  "lon": 127.5809879,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길/동향면행정복지센터 1.5km",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975722,
+  "lat": 35.8432120,
+  "lon": 127.5816030,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975723,
+  "lat": 35.8430618,
+  "lon": 127.5813836,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975724,
+  "lat": 35.8531898,
+  "lon": 127.5814548,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975725,
+  "lat": 35.8414583,
+  "lon": 127.5765090,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975726,
+  "lat": 35.8528927,
+  "lon": 127.5794462,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975727,
+  "lat": 35.8432339,
+  "lon": 127.5831034,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975728,
+  "lat": 35.8487625,
+  "lon": 127.5805727,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975729,
+  "lat": 35.8418257,
+  "lon": 127.5756433,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975730,
+  "lat": 35.8416206,
+  "lon": 127.5740016,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975731,
+  "lat": 35.8552486,
+  "lon": 127.5881693,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975732,
+  "lat": 35.8413720,
+  "lon": 127.5775184,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975733,
+  "lat": 35.8426700,
+  "lon": 127.5818738,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975737,
+  "lat": 35.8563646,
+  "lon": 127.5895801,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975738,
+  "lat": 35.8568236,
+  "lon": 127.5910127,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975739,
+  "lat": 35.8541523,
+  "lon": 127.5858805,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975802,
+  "lat": 35.8652978,
+  "lon": 127.5748622,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길/삼거리/동향면행정복지센터 10.5km",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975818,
+  "lat": 35.8715365,
+  "lon": 127.5729880,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길/상노/동향면행정복지센터 11.7km",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14202975831,
+  "lat": 35.8726889,
+  "lon": 127.5728070,
+  "tags": {
+    "information": "guidepost",
+    "name": "진안고원길 표지목",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14353319840,
+  "lat": 35.4334971,
+  "lon": 126.6960760,
+  "tags": {
+    "description": "고창 하거리 당산",
+    "historic": "memorial",
+    "material": "stone",
+    "memorial": "stone",
+    "name": "고창 오거리 당산",
+    "wikidata": "Q31177744"
+  }
+},
+{
+  "type": "node",
+  "id": 14353319850,
+  "lat": 35.4334373,
+  "lon": 126.7022772,
+  "tags": {
+    "description": "고창 중거리 당산",
+    "historic": "memorial",
+    "material": "stone",
+    "memorial": "stone",
+    "name": "고창 오거리 당산",
+    "wikidata": "Q31177744"
+  }
+},
+{
+  "type": "node",
+  "id": 14353319851,
+  "lat": 35.4321557,
+  "lon": 126.7014231,
+  "tags": {
+    "description": "고창 중앙동 당산",
+    "historic": "memorial",
+    "material": "stone",
+    "memorial": "stone",
+    "name": "고창 오거리 당산",
+    "wikidata": "Q31177744"
+  }
+},
+{
+  "type": "node",
+  "id": 14382914997,
+  "lat": 35.4592078,
+  "lon": 127.6019666,
+  "tags": {
+    "gpxicon": "Flag Orange",
+    "information": "guidepost",
+    "name": "지리산둘레길 3구간 시점/구인월교/남원113/금계 20.5km",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14382915018,
+  "lat": 35.4544816,
+  "lon": 127.5811108,
+  "tags": {
+    "gpxicon": "Flag Orange",
+    "information": "guidepost",
+    "name": "남원102",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14382915020,
+  "lat": 35.4532858,
+  "lon": 127.5933072,
+  "tags": {
+    "gpxicon": "Flag Orange",
+    "information": "guidepost",
+    "name": "남원 107",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14382915021,
+  "lat": 35.4517198,
+  "lon": 127.5910500,
+  "tags": {
+    "gpxicon": "Flag Orange",
+    "information": "guidepost",
+    "name": "남원 105",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14382915022,
+  "lat": 35.4553738,
+  "lon": 127.5955313,
+  "tags": {
+    "gpxicon": "Flag Orange",
+    "information": "guidepost",
+    "name": "남원 달오름마을 방문자센터 500m",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14382915023,
+  "lat": 35.4530310,
+  "lon": 127.5932585,
+  "tags": {
+    "gpxicon": "Flag Orange",
+    "information": "guidepost",
+    "name": "남원 106",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14382915024,
+  "lat": 35.4509449,
+  "lon": 127.5898595,
+  "tags": {
+    "gpxicon": "Flag Orange",
+    "information": "guidepost",
+    "name": "남원 104",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14382915026,
+  "lat": 35.4560764,
+  "lon": 127.5770596,
+  "tags": {
+    "gpxicon": "Flag Orange",
+    "information": "guidepost",
+    "name": "남원 101/운봉 5.7km/인월 4.2km",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14382915061,
+  "lat": 35.4567223,
+  "lon": 127.5713979,
+  "tags": {
+    "gpxicon": "Flag Orange",
+    "information": "guidepost",
+    "name": "지리산둘레길/남원 099/군화동",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14382915062,
+  "lat": 35.4571037,
+  "lon": 127.5647034,
+  "tags": {
+    "gpxicon": "Flag Orange",
+    "information": "board",
+    "name": "지리산둘레길 안내판",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14382915072,
+  "lat": 35.4439581,
+  "lon": 127.5322552,
+  "tags": {
+    "gpxicon": "Flag Orange",
+    "information": "guidepost",
+    "name": "남원85/인월 9.3km/운봉 0.6km",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14382915073,
+  "lat": 35.4416199,
+  "lon": 127.5290760,
+  "tags": {
+    "gpxicon": "Flag Orange",
+    "information": "guidepost",
+    "name": "지리산둘레길 2구간시점/서림공원/남원084/주천14.9km/인월9.5km/운봉 0.0km",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 32946109,
+  "center": {
+    "lat": 35.6583541,
+    "lon": 126.5830305
+  },
+  "tags": {
+    "name": "부안호",
+    "name:en": "Buan Lake",
+    "name:ko": "부안호",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 36524723,
+  "center": {
+    "lat": 35.8156713,
+    "lon": 127.1499130
+  },
+  "tags": {
+    "fee": "yes",
+    "historic": "yes",
+    "historic:civilization": "korean",
+    "historic:period": "joseon",
+    "name": "전주 경기전",
+    "name:en": "Gyeonggijeon Hall",
+    "name:ja": "慶基殿",
+    "name:ko": "경기전",
+    "place_of_worship": "shrine",
+    "tourism": "attraction",
+    "wikidata": "Q27951512",
+    "wikipedia": "ko:전주 경기전"
+  }
+},
+{
+  "type": "way",
+  "id": 36900063,
+  "center": {
+    "lat": 35.9509756,
+    "lon": 126.6973071
+  },
+  "tags": {
+    "name": "은파호수공원",
+    "name:ko": "은파호수공원",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 37220674,
+  "center": {
+    "lat": 35.9297350,
+    "lon": 126.7521517
+  },
+  "tags": {
+    "name": "군산호수",
+    "name:ko": "군산호수",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 37221130,
+  "center": {
+    "lat": 35.9622511,
+    "lon": 127.7121750
+  },
+  "tags": {
+    "name": "무주호",
+    "name:ko": "무주호",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 95038747,
+  "center": {
+    "lat": 35.8926990,
+    "lon": 126.6527997
+  },
+  "tags": {
+    "leisure": "golf_course",
+    "name": "군산 컨트리클럽",
+    "name:ko": "군산 컨트리클럽"
+  }
+},
+{
+  "type": "way",
+  "id": 108290543,
+  "center": {
+    "lat": 35.4295758,
+    "lon": 126.7048236
+  },
+  "tags": {
+    "addr:city": "고창군",
+    "addr:housenumber": "21",
+    "addr:province": "전북특별자치도",
+    "addr:street": "판소리길",
+    "barrier": "wall",
+    "castle_type": "shiro",
+    "historic": "castle",
+    "name": "고창읍성",
+    "name:en": "Gochang-eup Castle",
+    "name:fr": "Forteresse Gochangeupseong",
+    "name:ja": "高敞邑城",
+    "name:ko": "고창읍성",
+    "phone": "+820635608067",
+    "website": "http://www.gochang.go.kr/culture/index.gochang?menuCd=DOM_000000601001003002",
+    "wikipedia": "ko:고창읍성"
+  }
+},
+{
+  "type": "way",
+  "id": 110177156,
+  "center": {
+    "lat": 35.7528991,
+    "lon": 126.8529324
+  },
+  "tags": {
+    "addr:housenumber": "422",
+    "addr:street": "벽골제로",
+    "area": "yes",
+    "name": "벽골제",
+    "name:en": "Byeoggolje",
+    "name:ko": "벽골제",
+    "tourism": "attraction",
+    "wikidata": "Q12598151",
+    "wikipedia": "ko:벽골제"
+  }
+},
+{
+  "type": "way",
+  "id": 112654500,
+  "center": {
+    "lat": 35.6221581,
+    "lon": 126.4840113
+  },
+  "tags": {
+    "name": "부안영상테마파크",
+    "name:ko": "부안영상테마파크",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 116910966,
+  "center": {
+    "lat": 35.8152999,
+    "lon": 127.1497287
+  },
+  "tags": {
+    "addr:city": "전주시",
+    "addr:district": "완산구",
+    "addr:province": "전북특별자치도",
+    "addr:subdistrict": "풍남동3가",
+    "building": "yes",
+    "building:levels": "1",
+    "heritage": "2",
+    "heritage:description": "National Treasure of Korea",
+    "heritage:operator": "Cultural Heritage Administration",
+    "historic": "building",
+    "name": "경기전 정전",
+    "name:en": "Gyeonggijeon Main Hall",
+    "ref:cha": "1578",
+    "wikidata": "Q16092201",
+    "wikipedia": "ko:전주 경기전 정전"
+  }
+},
+{
+  "type": "way",
+  "id": 123661749,
+  "center": {
+    "lat": 35.8306414,
+    "lon": 126.9170202
+  },
+  "tags": {
+    "leisure": "golf_course",
+    "name": "김제스파힐스CC",
+    "name:en": "Spa Hills Country Club",
+    "sport": "golf",
+    "website": "https://www.spahillscc.co.kr/"
+  }
+},
+{
+  "type": "way",
+  "id": 160295084,
+  "center": {
+    "lat": 35.7554126,
+    "lon": 126.8535004
+  },
+  "tags": {
+    "addr:housenumber": "442",
+    "addr:street": "벽골제로",
+    "building": "yes",
+    "name": "벽골제 농경문화박물관",
+    "name:en": "Byeokgolje Museum of Agriculture and Culture",
+    "name:ko": "벽골제 농경문화박물관",
+    "name:ko-Latn": "Byeokgolje Suri Minsokyumuljeonsigwan",
+    "opening_hours": "Tu-Su 09:00-18:00",
+    "phone": "+82 63-540-4094",
+    "tourism": "museum",
+    "website": "https://www.gimje.go.kr/tour/index.gimje?menuCd=DOM_000000401001002000"
+  }
+},
+{
+  "type": "way",
+  "id": 264395555,
+  "center": {
+    "lat": 35.9910529,
+    "lon": 126.7112824
+  },
+  "tags": {
+    "addr:housenumber": "244-7",
+    "addr:street": "해망로",
+    "building": "yes",
+    "building:levels": "1",
+    "historic": "building",
+    "name": "호남관세박물관 (옛.군산세관)",
+    "name:en": "Honam Customs Museum (formerly Gunsan Customs Hall)",
+    "name:ja": "湖南(ホナム)関税博物館(旧群山税関)",
+    "name:ko": "호남관세박물관 (옛.군산세관)",
+    "start_date": "1908",
+    "wikidata": "Q55727663",
+    "wikipedia": "ko:구 군산세관 본관"
+  }
+},
+{
+  "type": "way",
+  "id": 270550679,
+  "center": {
+    "lat": 35.9405519,
+    "lon": 126.6887950
+  },
+  "tags": {
+    "leisure": "playground",
+    "name": "군산금강중학교 운동장",
+    "name:ko": "군산금강중학교 운동장"
+  }
+},
+{
+  "type": "way",
+  "id": 312178083,
+  "center": {
+    "lat": 35.6117957,
+    "lon": 126.6519267
+  },
+  "tags": {
+    "name": "부안청자박물관",
+    "name:ko": "부안청자박물관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 373023089,
+  "center": {
+    "lat": 35.9680561,
+    "lon": 127.0089403
+  },
+  "tags": {
+    "leisure": "stadium;pitch",
+    "leisure_1": "sports_centre",
+    "name": "익산공설운동장",
+    "name:en": "Iksan Public Stadium",
+    "name:ko": "익산공설운동장",
+    "name:ko-Latn": "Iksangongseolundongjang"
+  }
+},
+{
+  "type": "way",
+  "id": 376687309,
+  "center": {
+    "lat": 35.4879839,
+    "lon": 126.9074709
+  },
+  "tags": {
+    "building": "yes",
+    "information": "office",
+    "name": "내장산 탐방안내소",
+    "name:ko": "내장산 탐방안내소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 376698659,
+  "center": {
+    "lat": 35.4960163,
+    "lon": 126.9278085
+  },
+  "tags": {
+    "building": "yes",
+    "name": "내장산 제일장",
+    "name:ko": "내장산 제일장",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 376922724,
+  "center": {
+    "lat": 35.7601518,
+    "lon": 127.4117778
+  },
+  "tags": {
+    "name": "암마이산",
+    "natural": "bare_rock"
+  }
+},
+{
+  "type": "way",
+  "id": 376922725,
+  "center": {
+    "lat": 35.7607850,
+    "lon": 127.4158633
+  },
+  "tags": {
+    "name": "숫마이산",
+    "natural": "bare_rock"
+  }
+},
+{
+  "type": "way",
+  "id": 376923201,
+  "center": {
+    "lat": 35.7724258,
+    "lon": 127.4167272
+  },
+  "tags": {
+    "building": "yes",
+    "name": "진안역사박물관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 382873000,
+  "center": {
+    "lat": 35.8143930,
+    "lon": 127.1544981
+  },
+  "tags": {
+    "addr:city": "전주시",
+    "addr:district": "완산구",
+    "addr:province": "전북특별자치도",
+    "addr:subdistrict": "교동",
+    "building": "yes",
+    "historic": "building",
+    "name": "오목대",
+    "wikidata": "Q19349647",
+    "wikipedia": "ko:오목대"
+  }
+},
+{
+  "type": "way",
+  "id": 389621419,
+  "center": {
+    "lat": 35.5210609,
+    "lon": 126.5054907
+  },
+  "tags": {
+    "leisure": "golf_course",
+    "name": "고창칸트리클럽",
+    "name:ko": "고창칸트리클럽"
+  }
+},
+{
+  "type": "way",
+  "id": 392661654,
+  "center": {
+    "lat": 35.8317265,
+    "lon": 127.6337318
+  },
+  "tags": {
+    "leisure": "golf_course",
+    "name": "골프존카운티 무주",
+    "name:en": "Golfzon County Muju",
+    "website": "http://www.golfzoncounty.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 392700177,
+  "center": {
+    "lat": 35.3893155,
+    "lon": 127.1234089
+  },
+  "tags": {
+    "leisure": "golf_course",
+    "name": "순창CC",
+    "name:en": "Sunchang Country Club",
+    "website": "https://www.sunchangcc.co.kr/"
+  }
+},
+{
+  "type": "way",
+  "id": 406608561,
+  "center": {
+    "lat": 35.5531619,
+    "lon": 127.0183799
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "옥정호 구절초테마공원",
+    "name:en": "Okjeongho Chrysanthemum Garden",
+    "name:ja": "玉井湖九折草テーマ公園",
+    "name:ko": "옥정호 구절초테마공원",
+    "phone": "+82 63-539-6170",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 428388534,
+  "center": {
+    "lat": 35.3698347,
+    "lon": 127.1290104
+  },
+  "tags": {
+    "leisure": "stadium",
+    "name": "순창군공설운동장"
+  }
+},
+{
+  "type": "way",
+  "id": 428388535,
+  "center": {
+    "lat": 35.3779549,
+    "lon": 127.1517400
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "순창군생활체육운동장",
+    "sport": "soccer",
+    "surface": "artificial_turf"
+  }
+},
+{
+  "type": "way",
+  "id": 428388536,
+  "center": {
+    "lat": 35.3777984,
+    "lon": 127.1468583
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "swimming_pool",
+    "name": "순창군실내수영장",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "way",
+  "id": 469012218,
+  "center": {
+    "lat": 35.9231222,
+    "lon": 127.1681967
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "완주맥파이스 야구장",
+    "sport": "baseball"
+  }
+},
+{
+  "type": "way",
+  "id": 469946611,
+  "center": {
+    "lat": 35.7313890,
+    "lon": 126.7358068
+  },
+  "tags": {
+    "addr:housenumber": "162",
+    "addr:street": "석정로",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "부안교육문화회관 강당",
+    "name:ko": "부안교육문화회관 강당"
+  }
+},
+{
+  "type": "way",
+  "id": 469957740,
+  "center": {
+    "lat": 35.7311530,
+    "lon": 126.7358111
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "부안 중앙공원",
+    "name:en": "Buan Central Park",
+    "name:ko": "부안 중앙공원"
+  }
+},
+{
+  "type": "way",
+  "id": 470553218,
+  "center": {
+    "lat": 35.7309465,
+    "lon": 126.7372252
+  },
+  "tags": {
+    "addr:housenumber": "165",
+    "addr:street": "석정로",
+    "building": "yes",
+    "layer": "1",
+    "leisure": "swimming_pool",
+    "location": "indoor",
+    "name": "부안국민체육센터 수영장",
+    "name:en": "Buan Public Swimming Pool",
+    "name:ko": "부안국민체육센터 수영장"
+  }
+},
+{
+  "type": "way",
+  "id": 471381476,
+  "center": {
+    "lat": 35.8485742,
+    "lon": 127.1230354
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "덕진공원",
+    "name:en": "Deokjin Park",
+    "name:ko": "덕진공원"
+  }
+},
+{
+  "type": "way",
+  "id": 472043088,
+  "center": {
+    "lat": 35.9655652,
+    "lon": 126.7208902
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "군산수송공원",
+    "name:ko": "군산수송공원"
+  }
+},
+{
+  "type": "way",
+  "id": 472455623,
+  "center": {
+    "lat": 35.9438732,
+    "lon": 126.5386510
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "새만금비응공원",
+    "name:en": "Saemangeumbieung Park",
+    "name:ko": "새만금비응공원"
+  }
+},
+{
+  "type": "way",
+  "id": 472476521,
+  "center": {
+    "lat": 36.0023636,
+    "lon": 127.6659730
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "무주전통공예테마파크"
+  }
+},
+{
+  "type": "way",
+  "id": 473067543,
+  "center": {
+    "lat": 35.8098711,
+    "lon": 126.8992648
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "김제 공설축구장",
+    "name:ko": "김제 공설축구장",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 473464105,
+  "center": {
+    "lat": 35.8052007,
+    "lon": 126.8960247
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "김제체육공원",
+    "name:ko": "김제체육공원"
+  }
+},
+{
+  "type": "way",
+  "id": 473511577,
+  "center": {
+    "lat": 35.8151749,
+    "lon": 127.1538814
+  },
+  "tags": {
+    "addr:city": "전주시",
+    "addr:district": "완산구",
+    "addr:province": "전북특별자치도",
+    "addr:subdistrict": "풍남동3가",
+    "building": "yes",
+    "information": "office",
+    "name": "전주한옥마을관광안내소",
+    "name:ko": "전주한옥마을관광안내소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 474108575,
+  "center": {
+    "lat": 35.8152879,
+    "lon": 127.1484619
+  },
+  "tags": {
+    "addr:city": "전주시",
+    "addr:district": "완산구",
+    "addr:province": "전북특별자치도",
+    "addr:subdistrict": "전동",
+    "building": "yes",
+    "name": "w전주한옥마을 소리울",
+    "name:ko": "w전주한옥마을 소리울",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "way",
+  "id": 475837444,
+  "center": {
+    "lat": 35.9659153,
+    "lon": 126.9653922
+  },
+  "tags": {
+    "building": "yes",
+    "name": "익산유스호스텔",
+    "name:ko": "익산유스호스텔",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 491257634,
+  "center": {
+    "lat": 35.4020449,
+    "lon": 127.3848638
+  },
+  "tags": {
+    "building": "yes",
+    "name": "켄싱턴 리조트 남원",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 503349936,
+  "center": {
+    "lat": 35.4031166,
+    "lon": 127.3925021
+  },
+  "tags": {
+    "name": "남원랜드",
+    "name:en": "Namwonland",
+    "tourism": "theme_park",
+    "website": "http://www.namwonland.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 537066679,
+  "center": {
+    "lat": 35.4135933,
+    "lon": 127.3850786
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "ruins",
+    "name": "(폐쇄)서남대학교남원병원"
+  }
+},
+{
+  "type": "way",
+  "id": 543869440,
+  "center": {
+    "lat": 35.9635367,
+    "lon": 126.9765911
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "익산시민공원",
+    "name:ko": "익산시민공원"
+  }
+},
+{
+  "type": "way",
+  "id": 544671735,
+  "center": {
+    "lat": 35.4023295,
+    "lon": 127.3891887
+  },
+  "tags": {
+    "area": "yes",
+    "name": "춘향테마파크",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 555876046,
+  "center": {
+    "lat": 35.4139752,
+    "lon": 127.3828914
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "구남원역공원"
+  }
+},
+{
+  "type": "way",
+  "id": 555876424,
+  "center": {
+    "lat": 35.4029434,
+    "lon": 127.3795317
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "광한루"
+  }
+},
+{
+  "type": "way",
+  "id": 555901772,
+  "center": {
+    "lat": 35.4019544,
+    "lon": 127.3892643
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "춘향테마파크",
+    "name:ja": "春香テーマパーク"
+  }
+},
+{
+  "type": "way",
+  "id": 566656974,
+  "center": {
+    "lat": 35.4325090,
+    "lon": 126.7243540
+  },
+  "tags": {
+    "addr:city": "고창군",
+    "addr:housenumber": "36",
+    "addr:province": "전북특별자치도",
+    "addr:street": "운동장길",
+    "leisure": "pitch",
+    "name": "고창공설운동장",
+    "name:en": "Gochang Public Stadium",
+    "name:ko": "고창공설운동장",
+    "phone": "+820635608945",
+    "sport": "soccer",
+    "wikidata": "Q104532465"
+  }
+},
+{
+  "type": "way",
+  "id": 566656976,
+  "center": {
+    "lat": 35.4333002,
+    "lon": 126.7229770
+  },
+  "tags": {
+    "addr:city": "고창군",
+    "addr:housenumber": "36",
+    "addr:province": "전북특별자치도",
+    "addr:street": "운동장길",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "고창공설운동장 고창체육관",
+    "name:en": "Gochang Public Stadium Gochang Gymnasium",
+    "name:ko": "고창공설운동장 고창체육관"
+  }
+},
+{
+  "type": "way",
+  "id": 566656979,
+  "center": {
+    "lat": 35.4323349,
+    "lon": 126.7220171
+  },
+  "tags": {
+    "addr:city": "고창군",
+    "addr:housenumber": "36",
+    "addr:province": "전북특별자치도",
+    "addr:street": "운동장길",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "level": "4",
+    "name": "고창군립체육관",
+    "name:en": "Gochang Country Gymnasium",
+    "name:ko": "고창군립체육관"
+  }
+},
+{
+  "type": "way",
+  "id": 567037257,
+  "center": {
+    "lat": 35.4459079,
+    "lon": 126.6476341
+  },
+  "tags": {
+    "addr:city": "고창군",
+    "addr:housenumber": "74",
+    "addr:province": "전북특별자치도",
+    "addr:street": "고인돌공원길",
+    "leisure": "park",
+    "name": "고창고인돌공원",
+    "name:en": "Gochang Goindol Park",
+    "name:fr": "Parc des dolmens de Gochang",
+    "name:ko": "고창고인돌공원"
+  }
+},
+{
+  "type": "way",
+  "id": 619826204,
+  "center": {
+    "lat": 35.5517486,
+    "lon": 126.8616689
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "정읍사 공원",
+    "name:ko": "정읍사 공원"
+  }
+},
+{
+  "type": "way",
+  "id": 619826352,
+  "center": {
+    "lat": 35.5087069,
+    "lon": 126.8998490
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "정읍 조각 공원",
+    "name:ko": "정읍 조각 공원"
+  }
+},
+{
+  "type": "way",
+  "id": 621557551,
+  "center": {
+    "lat": 35.4158410,
+    "lon": 127.2952564
+  },
+  "tags": {
+    "leisure": "golf_course",
+    "name": "남원상록GC",
+    "name:en": "Namwon Sangnok Golf Club",
+    "website": "https://www.sangnokresort.co.kr/main.do?skskType=nc"
+  }
+},
+{
+  "type": "way",
+  "id": 635474271,
+  "center": {
+    "lat": 35.9735563,
+    "lon": 127.0551289
+  },
+  "tags": {
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/1477",
+    "historic": "archaeological_site",
+    "name": "왕궁리유적",
+    "name:en": "Wanggong-ri Historic Site",
+    "name:ja": "王宮里遺跡",
+    "name:ko": "왕궁리유적",
+    "natural": "park",
+    "ref:whc": "1477-007",
+    "tourism": "attraction",
+    "whc:criteria": "(ii)(iii)",
+    "whc:inscription_date": "2015",
+    "wikidata": "Q18142167",
+    "wikipedia": "ko:익산 왕궁리 유적"
+  }
+},
+{
+  "type": "way",
+  "id": 642354179,
+  "center": {
+    "lat": 35.8182122,
+    "lon": 126.4111676
+  },
+  "tags": {
+    "name": "선유도해수욕장",
+    "name:en": "Senyudo Beach",
+    "name:ko": "선유도해수욕장",
+    "natural": "beach",
+    "phone": "+82 063-454-3337",
+    "website": "https://www.gunsan.go.kr/tour/index.gunsan?menuCd=DOM_000005407003003000"
+  }
+},
+{
+  "type": "way",
+  "id": 643237642,
+  "center": {
+    "lat": 35.9617505,
+    "lon": 127.0276716
+  },
+  "tags": {
+    "leisure": "golf_course",
+    "name": "상떼힐익산CC",
+    "name:en": "Iksan Country Club",
+    "website": "https://santehill.co.kr"
+  }
+},
+{
+  "type": "way",
+  "id": 645702323,
+  "center": {
+    "lat": 35.5036512,
+    "lon": 126.8667903
+  },
+  "tags": {
+    "leisure": "golf_course",
+    "name": "내장산골프&리조트",
+    "name:en": "Naejangsan Golf & Resort",
+    "website": "https://www.naejangsancc.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 649166345,
+  "center": {
+    "lat": 36.0119783,
+    "lon": 127.0294563
+  },
+  "tags": {
+    "archaeological_site": "fortification",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/1477",
+    "historic": "archaeological_site",
+    "leisure": "park",
+    "name": "익산 미륵사지",
+    "name:en": "Iksan Mireuksaji (Iksan Mireuk Temple Site)",
+    "name:ja": "益山弥勒寺址",
+    "name:ko": "익산 미륵사지",
+    "ref:whc": "1477-008",
+    "tourism": "attraction",
+    "whc:criteria": "(ii)(iii)",
+    "whc:inscription_date": "2015",
+    "wikidata": "Q6873175",
+    "wikipedia": "ko:익산 미륵사지"
+  }
+},
+{
+  "type": "way",
+  "id": 649166346,
+  "center": {
+    "lat": 36.0115866,
+    "lon": 127.0286123
+  },
+  "tags": {
+    "addr:housenumber": "362",
+    "addr:street": "미륵사지로",
+    "building": "yes",
+    "building:levels": "1",
+    "name": "국립미륵사지 유물전시관",
+    "name:en": "Mireuksaji Relics Exhibition Museum",
+    "name:ja": "国立弥勒寺址遺物展示館",
+    "name:ko": "국립미륵사지 유물전시관",
+    "name:ko-Latn": "Mireuksajiyumuljeonsigwan",
+    "opening_hours": "Tu-Su 10:00-18:00",
+    "phone": "+82 063-830-0900",
+    "tourism": "museum",
+    "website": "https://iksan.museum.go.kr/"
+  }
+},
+{
+  "type": "way",
+  "id": 649550925,
+  "center": {
+    "lat": 35.9791580,
+    "lon": 127.0314776
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "익산쌍릉내공원",
+    "name:en": "Iksan Ssangneung Nae Park",
+    "name:ko": "익산쌍릉내공원"
+  }
+},
+{
+  "type": "way",
+  "id": 649561093,
+  "center": {
+    "lat": 35.9899778,
+    "lon": 126.7127871
+  },
+  "tags": {
+    "addr:housenumber": "230",
+    "addr:street": "해망로",
+    "building": "yes",
+    "name": "군산근대미술관",
+    "name:en": "Gunsan Museum of Modern Art",
+    "name:ja": "群山近代美術館",
+    "name:ko": "군산근대미술관",
+    "tourism": "gallery",
+    "website": "https://museum.gunsan.go.kr/content/sub03/03_02.jsp"
+  }
+},
+{
+  "type": "way",
+  "id": 652088377,
+  "center": {
+    "lat": 35.8838560,
+    "lon": 127.7240750
+  },
+  "tags": {
+    "leisure": "golf_course",
+    "name": "무주덕유산CC",
+    "name:en": "Muju Deogyusan Rresort",
+    "website": "https://www.mdysresort.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 659451051,
+  "center": {
+    "lat": 35.9199956,
+    "lon": 127.0944833
+  },
+  "tags": {
+    "addr:housenumber": "215-12",
+    "addr:street": "삼봉로",
+    "leisure": "pitch",
+    "name": "완주군공설운동장",
+    "name:en": "Wanju County Public Stadium",
+    "name:ja": "完州郡公設運動場",
+    "name:ko": "완주군공설운동장",
+    "name:ko-Latn": "Wanjugunjonghapundongjang",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 659451052,
+  "center": {
+    "lat": 35.9198809,
+    "lon": 127.0933548
+  },
+  "tags": {
+    "addr:housenumber": "215",
+    "addr:street": "삼봉로",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "level": "2",
+    "name": "완주문화체육센터",
+    "name:en": "Wanju Culture and Sports Center",
+    "name:ja": "完州文化体育センター",
+    "name:ko": "완주문화체육센터",
+    "phone": "+82 063-290-2625"
+  }
+},
+{
+  "type": "way",
+  "id": 666037087,
+  "center": {
+    "lat": 35.4046387,
+    "lon": 127.3788796
+  },
+  "tags": {
+    "building:levels": "1",
+    "description": "Korean traditional building (Hanok) style hotel",
+    "name": "한옥호텔 남원예촌 켄싱턴",
+    "name:en": "Hanok Hotel Namwon Yechon by Kensington",
+    "source": "http://www.namwonyechon.com/",
+    "tourism": "hotel",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 669726637,
+  "center": {
+    "lat": 35.5095556,
+    "lon": 126.9072344
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "내장산단풍생태공원"
+  }
+},
+{
+  "type": "way",
+  "id": 699378761,
+  "center": {
+    "lat": 35.9870453,
+    "lon": 126.7423831
+  },
+  "tags": {
+    "addr:city": "군산시",
+    "addr:housenumber": "29",
+    "addr:postcode": "54043",
+    "addr:province": "전북특별자치도",
+    "addr:street": "영명길",
+    "building:levels": "3",
+    "historic": "memorial",
+    "material": "mixed",
+    "memorial": "building",
+    "name": "군산 3.1운동 100주년 기념관"
+  }
+},
+{
+  "type": "way",
+  "id": 731923217,
+  "center": {
+    "lat": 35.9894661,
+    "lon": 127.2615239
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "완주전통문화공원",
+    "name:ko": "완주전통문화공원"
+  }
+},
+{
+  "type": "way",
+  "id": 765305410,
+  "center": {
+    "lat": 35.4323533,
+    "lon": 126.7026532
+  },
+  "tags": {
+    "addr:city": "고창군",
+    "addr:housenumber": "100",
+    "addr:postcode": "56440",
+    "addr:province": "전북특별자치도",
+    "addr:street": "동리로",
+    "addr:subdistrict": "읍내리",
+    "addr:town": "고창읍",
+    "building": "yes",
+    "building:levels": "3",
+    "name": "고창판소리박물관",
+    "name:en": "Gochangpansori Museum",
+    "name:fr": "Musée du pansori de Gochang",
+    "name:ko": "고창판소리박물관",
+    "name:ko-Latn": "Gochangpansoribangmulgwan",
+    "opening_hours": "09:00-18:00; Nov-Feb 09:00-17:00; PH off",
+    "phone": "063-560-8061",
+    "tourism": "museum",
+    "website": "https://www.gochang.go.kr/pansorimuseum/index.gochang"
+  }
+},
+{
+  "type": "way",
+  "id": 813446691,
+  "center": {
+    "lat": 35.7187897,
+    "lon": 126.7275653
+  },
+  "tags": {
+    "addr:housenumber": "79",
+    "addr:street": "매창로",
+    "leisure": "golf_course",
+    "name": "부안스크린골프"
+  }
+},
+{
+  "type": "way",
+  "id": 813819114,
+  "center": {
+    "lat": 35.7211769,
+    "lon": 126.7344738
+  },
+  "tags": {
+    "addr:housenumber": "15-1",
+    "addr:street": "봉동길",
+    "building": "yes",
+    "leisure": "pitch",
+    "name": "부안탁구장",
+    "sport": "table_tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 826467271,
+  "center": {
+    "lat": 35.7251629,
+    "lon": 126.7452392
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "부안 자연마당"
+  }
+},
+{
+  "type": "way",
+  "id": 840388975,
+  "center": {
+    "lat": 35.7269830,
+    "lon": 126.7435473
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "부안 해뜰마루",
+    "name:ko": "부안 해뜰마루",
+    "name:ko-Latn": "Buan Haeddeulmaru"
+  }
+},
+{
+  "type": "way",
+  "id": 841031418,
+  "center": {
+    "lat": 35.7316213,
+    "lon": 126.7279521
+  },
+  "tags": {
+    "addr:housenumber": "25",
+    "addr:street": "향교길",
+    "historic": "archaeological_site",
+    "name": "부안향교",
+    "name:en": "Buan Hyanggyo",
+    "name:ko": "부안향교",
+    "name:zh-Hant": "扶安鄕校"
+  }
+},
+{
+  "type": "way",
+  "id": 842713151,
+  "center": {
+    "lat": 35.9893196,
+    "lon": 126.7141748
+  },
+  "tags": {
+    "addr:city": "군산시",
+    "addr:housenumber": "214",
+    "addr:street": "해망로",
+    "building": "yes",
+    "building:levels": "2",
+    "museum": "history",
+    "name": "군산근대건축관",
+    "name:ja": "群山近代建築館",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 851987960,
+  "center": {
+    "lat": 35.7282761,
+    "lon": 126.7329320
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "부안초등학교 강당"
+  }
+},
+{
+  "type": "way",
+  "id": 859587347,
+  "center": {
+    "lat": 35.7181232,
+    "lon": 126.7287664
+  },
+  "tags": {
+    "addr:housenumber": "90",
+    "addr:street": "매창로",
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "부안게이트볼장"
+  }
+},
+{
+  "type": "way",
+  "id": 859924107,
+  "center": {
+    "lat": 35.9834730,
+    "lon": 126.6825085
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "군산 야외수영장",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "way",
+  "id": 864851575,
+  "center": {
+    "lat": 35.7089651,
+    "lon": 126.7323220
+  },
+  "tags": {
+    "addr:housenumber": "125",
+    "addr:street": "문정로",
+    "leisure": "golf_course",
+    "name": "부안골프연습장"
+  }
+},
+{
+  "type": "way",
+  "id": 868999327,
+  "center": {
+    "lat": 35.9801765,
+    "lon": 127.0329916
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "name": "익산쌍릉 대왕릉",
+    "name:en": "Iksan Ssangneung Tomb",
+    "name:ko": "익산쌍릉 대왕릉",
+    "tomb": "tumulus",
+    "wikidata": "Q498007",
+    "wikipedia": "ko:무왕 (백제)"
+  }
+},
+{
+  "type": "way",
+  "id": 868999328,
+  "center": {
+    "lat": 35.9788920,
+    "lon": 127.0314525
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "name": "익산쌍릉내공원 소왕릉",
+    "name:en": "Iksan Ssangneung Nae Park Tomb of Small",
+    "name:ko": "익산쌍릉내공원 소왕릉"
+  }
+},
+{
+  "type": "way",
+  "id": 873390278,
+  "center": {
+    "lat": 35.9923011,
+    "lon": 127.0374639
+  },
+  "tags": {
+    "area": "yes",
+    "historic": "castle",
+    "name": "익산토성",
+    "name:en": "Iksan Earthen Fortification",
+    "name:ja": "益山 土城",
+    "name:ko": "익산토성",
+    "wikidata": "Q16095922",
+    "wikipedia": "ko:익산 토성"
+  }
+},
+{
+  "type": "way",
+  "id": 875684282,
+  "center": {
+    "lat": 35.9518404,
+    "lon": 126.9873794
+  },
+  "tags": {
+    "addr:city": "익산시",
+    "addr:housenumber": "490",
+    "addr:postcode": "54567",
+    "addr:province": "전북특별자치도",
+    "addr:street": "동서로",
+    "building": "yes",
+    "name": "익산예술의전당 미술관",
+    "name:en": "Iksan Arts Center Gallery",
+    "name:ko": "익산예술의전당 미술관",
+    "tourism": "gallery",
+    "website": "http://arts.iksan.go.kr/index.iksan"
+  }
+},
+{
+  "type": "way",
+  "id": 875685222,
+  "center": {
+    "lat": 36.0124022,
+    "lon": 127.0305718
+  },
+  "tags": {
+    "building": "yes",
+    "height": "14",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "historic": "building",
+    "name": "익산 미륵사지 석탑",
+    "name:en": "Mireuksaji Stone Pagoda",
+    "name:ja": "益山弥勒寺址石塔",
+    "name:ko": "익산 미륵사지 석탑",
+    "ref:whc": "1477",
+    "whc:criteria": "(ii),(iii)",
+    "whc:inscription_date": "2015",
+    "wikidata": "Q16093040",
+    "wikipedia": "ko:익산 미륵사지 석탑"
+  }
+},
+{
+  "type": "way",
+  "id": 876129255,
+  "center": {
+    "lat": 35.6019647,
+    "lon": 126.9838723
+  },
+  "tags": {
+    "archaeological_site": "temple",
+    "area": "yes",
+    "barrier": "wall",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/1498/",
+    "historic": "heritage",
+    "name": "무성서원",
+    "name:en": "Museong Seowon",
+    "ref:whc": "1498-008",
+    "whc:criteria": "(iii)",
+    "whc:inscription_date": "2019",
+    "wikidata": "Q12595557",
+    "wikipedia": "ko:정읍 무성서원"
+  }
+},
+{
+  "type": "way",
+  "id": 876129256,
+  "center": {
+    "lat": 35.6018434,
+    "lon": 126.9837354
+  },
+  "tags": {
+    "addr:city": "정읍시",
+    "addr:housenumber": "44-12",
+    "addr:postcode": "56130",
+    "addr:province": "전북특별자치도",
+    "addr:street": "원촌1길",
+    "addr:town": "칠보면",
+    "building": "yes",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "historic": "building",
+    "name": "정읍 무성서원",
+    "name:en": "Museong Seowon",
+    "name:ko": "무성서원",
+    "ref:whc": "1498",
+    "whc:criteria": "(iii),(iv)",
+    "whc:inscription_date": "2019"
+  }
+},
+{
+  "type": "way",
+  "id": 878042739,
+  "center": {
+    "lat": 36.0159866,
+    "lon": 126.7589059
+  },
+  "tags": {
+    "name": "군산금강랜드",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 878651880,
+  "center": {
+    "lat": 35.7295427,
+    "lon": 126.7146330
+  },
+  "tags": {
+    "addr:city": "부안군",
+    "addr:housenumber": "64-6",
+    "addr:postcode": "56303",
+    "addr:province": "전북특별자치도",
+    "addr:street": "변산로",
+    "addr:subdistrict": "역리",
+    "addr:town": "행안면",
+    "building": "yes",
+    "building:levels": "5",
+    "name": "변산장모텔",
+    "name:en": "Byeonsan Sauna Motel",
+    "name:ko": "변산장모텔",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "way",
+  "id": 891841705,
+  "center": {
+    "lat": 35.4199559,
+    "lon": 127.3736805
+  },
+  "tags": {
+    "building": "yes",
+    "name": "지리산 중앙하이츠콘도",
+    "name:en": "Jirisan Junganghaicheu Condominium",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 891852326,
+  "center": {
+    "lat": 35.4302167,
+    "lon": 127.4047446
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "남원공설운동장"
+  }
+},
+{
+  "type": "way",
+  "id": 891852328,
+  "center": {
+    "lat": 35.4305698,
+    "lon": 127.4022110
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "춘향골 체육관"
+  }
+},
+{
+  "type": "way",
+  "id": 893000521,
+  "center": {
+    "lat": 36.0096266,
+    "lon": 127.7765378
+  },
+  "tags": {
+    "leisure": "stadium",
+    "name": "태권도원 경기장",
+    "sport": "Taekwondo"
+  }
+},
+{
+  "type": "way",
+  "id": 893614554,
+  "center": {
+    "lat": 35.9606724,
+    "lon": 126.5841709
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "군산시어린이교통공원",
+    "name:en": "Gunsansi Children Gyotong Park",
+    "name:ko": "군산시어린이교통공원",
+    "name:ko-Latn": "Gunsansieorinigyotonggongwon"
+  }
+},
+{
+  "type": "way",
+  "id": 915341903,
+  "center": {
+    "lat": 36.0108485,
+    "lon": 127.0278038
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "1",
+    "museum": "history",
+    "name": "국립익산박물관",
+    "name:en": "National Iksan Museum",
+    "name:ko": "국립익산박물관",
+    "operator": "문화체육관광부 (Ministry of Culture, Sports and Tourism)",
+    "tourism": "museum",
+    "website": "https://iksan.museum.go.kr/",
+    "wikidata": "Q18013370",
+    "wikipedia": "ko:국립익산박물관"
+  }
+},
+{
+  "type": "way",
+  "id": 915341905,
+  "center": {
+    "lat": 36.0090306,
+    "lon": 127.0310197
+  },
+  "tags": {
+    "building": "yes",
+    "information": "office",
+    "name": "미륵사지 관광안내소",
+    "name:ko": "미륵사지 관광안내소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 924421515,
+  "center": {
+    "lat": 35.7011246,
+    "lon": 126.7222185
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "부안스포츠파크",
+    "name:en": "Buan Sports Park",
+    "name:ko": "부안스포츠파크"
+  }
+},
+{
+  "type": "way",
+  "id": 924421546,
+  "center": {
+    "lat": 35.7004621,
+    "lon": 126.7220716
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "부안공설운동장",
+    "name:en": "Buan Public Stadium",
+    "name:ko": "부안공설운동장",
+    "name:ko-Latn": "Buangongseorundongjang"
+  }
+},
+{
+  "type": "way",
+  "id": 924421571,
+  "center": {
+    "lat": 35.7021498,
+    "lon": 126.7220740
+  },
+  "tags": {
+    "leisure": "stadium",
+    "name": "부안스포츠파크 체육관",
+    "sport": "basketball"
+  }
+},
+{
+  "type": "way",
+  "id": 946849576,
+  "center": {
+    "lat": 35.7079389,
+    "lon": 126.6545222
+  },
+  "tags": {
+    "archaeological_site": "megalith",
+    "historic": "archaeological_site",
+    "historic:civilization": "prehistoric",
+    "leisure": "park",
+    "name": "부안 구암리 지석묘군",
+    "name:en": "Buan Guam-ri Dolmen Site",
+    "name:ko": "부안 구암리 지석묘군",
+    "name:ko-Latn": "Buan Guamri Jiseokmyogun",
+    "wikidata": "Q19940026",
+    "wikipedia": "ko:부안 구암리 지석묘군"
+  }
+},
+{
+  "type": "way",
+  "id": 955985065,
+  "center": {
+    "lat": 35.7398593,
+    "lon": 126.6140746
+  },
+  "tags": {
+    "building": "yes",
+    "information": "office",
+    "layer": "1",
+    "name": "새만금 환경생태지구 방문자센터",
+    "name:en": "Saemangeum Environmental Ecological District Visitor Center",
+    "name:ko": "새만금 환경생태지구 방문자센터",
+    "name:ko-Latn": "Saemangeum Hwangyeongsaengtaejigu Bangmunjasenteo",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 955985119,
+  "center": {
+    "lat": 35.7413614,
+    "lon": 126.6069649
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "새만금 환경생태지구",
+    "name:en": "Saemangeum Environmental Ecological District",
+    "name:ko": "새만금 환경생태지구",
+    "name:ko-Latn": "Saemangeum Hwangyeongsaengtaejigu"
+  }
+},
+{
+  "type": "way",
+  "id": 966904607,
+  "center": {
+    "lat": 35.6917441,
+    "lon": 126.6348464
+  },
+  "tags": {
+    "addr:city": "부안군",
+    "addr:housenumber": "57-9",
+    "addr:postcode": "56333",
+    "addr:province": "전북특별자치도",
+    "addr:street": "용와1길",
+    "addr:subdistrict": "석상리",
+    "addr:town": "하서면",
+    "building": "yes",
+    "name": "내변산황토힐링타운",
+    "name:ko": "내변산황토힐링타운",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "way",
+  "id": 966945708,
+  "center": {
+    "lat": 35.8010591,
+    "lon": 126.8816358
+  },
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "김제 관아"
+  }
+},
+{
+  "type": "way",
+  "id": 966945710,
+  "center": {
+    "lat": 35.8010074,
+    "lon": 126.8798075
+  },
+  "tags": {
+    "museum": "history",
+    "name": "김제 향교",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 970278417,
+  "center": {
+    "lat": 35.7274027,
+    "lon": 126.7427595
+  },
+  "tags": {
+    "leisure": "playground",
+    "name": "아이뜨락 부안생태놀이터",
+    "name:ko": "아이뜨락 부안생태놀이터"
+  }
+},
+{
+  "type": "way",
+  "id": 990436676,
+  "center": {
+    "lat": 35.7121993,
+    "lon": 126.6594688
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "고인돌공원",
+    "name:ko": "고인돌공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1017860282,
+  "center": {
+    "lat": 35.6072747,
+    "lon": 127.2837472
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "임실군 공설운동장",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 1079254861,
+  "center": {
+    "lat": 35.3820409,
+    "lon": 127.1121375
+  },
+  "tags": {
+    "addr:housenumber": "673",
+    "addr:street": "구룡리",
+    "leisure": "pitch",
+    "name": "순창팔덕야구장",
+    "sport": "baseball"
+  }
+},
+{
+  "type": "way",
+  "id": 1079383881,
+  "center": {
+    "lat": 35.3841994,
+    "lon": 127.3442419
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "남원애견놀이공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1083726825,
+  "center": {
+    "lat": 35.5618647,
+    "lon": 126.8371187
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "정읍시공설운동장",
+    "name:en": "Jeongeupsi Public Stadium"
+  }
+},
+{
+  "type": "way",
+  "id": 1111450567,
+  "center": {
+    "lat": 35.4691086,
+    "lon": 126.6563948
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "고창운곡 람사르습지 자연생태공원",
+    "name:en": "Ungok Ramsar Wetland Ecological Park",
+    "name:fr": "Parc écologique de la zone humide d'Ungok"
+  }
+},
+{
+  "type": "way",
+  "id": 1118017057,
+  "center": {
+    "lat": 35.6332425,
+    "lon": 127.3028981
+  },
+  "tags": {
+    "name": "임실치즈테마파크",
+    "name:en": "Imsil Cheese Theme Park",
+    "name:ko": "임실치즈테마파크",
+    "tourism": "theme_park",
+    "website": "https://www.cheesepark.kr/"
+  }
+},
+{
+  "type": "way",
+  "id": 1120707267,
+  "center": {
+    "lat": 35.5076015,
+    "lon": 126.9059254
+  },
+  "tags": {
+    "building": "yes",
+    "information": "office",
+    "name": "내장산국립공원서래탐방지원센터",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 1131426305,
+  "center": {
+    "lat": 35.8868253,
+    "lon": 127.8207254
+  },
+  "tags": {
+    "building": "yes",
+    "name": "무주 토비스콘도",
+    "name:ko": "무주 토비스콘도",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "way",
+  "id": 1151642833,
+  "center": {
+    "lat": 35.9493865,
+    "lon": 127.6711153
+  },
+  "tags": {
+    "name": "무주서창향토박물관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1155015705,
+  "center": {
+    "lat": 36.0922364,
+    "lon": 126.8976059
+  },
+  "tags": {
+    "name": "고창제",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1158623096,
+  "center": {
+    "lat": 35.4245794,
+    "lon": 127.4438846
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "남원어린이교통공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1163244835,
+  "center": {
+    "lat": 35.7547503,
+    "lon": 127.4031928
+  },
+  "tags": {
+    "name": "진안군청소년야영장",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1163244867,
+  "center": {
+    "lat": 35.7659164,
+    "lon": 127.4150042
+  },
+  "tags": {
+    "name": "진안가위박물관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1167779167,
+  "center": {
+    "lat": 35.9541853,
+    "lon": 127.1721694
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "완주야구장"
+  }
+},
+{
+  "type": "way",
+  "id": 1168330356,
+  "center": {
+    "lat": 35.9379077,
+    "lon": 127.1746970
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "완주국민체육센터"
+  }
+},
+{
+  "type": "way",
+  "id": 1181282922,
+  "center": {
+    "lat": 35.3705302,
+    "lon": 127.5760705
+  },
+  "tags": {
+    "name": "뱀사골자동차야영장",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1181283145,
+  "center": {
+    "lat": 35.3701289,
+    "lon": 127.5797452
+  },
+  "tags": {
+    "name": "뱀사골야영장",
+    "name:en": "Baemsagol Camping Site",
+    "name:ko": "뱀사골야영장",
+    "name:ko-Latn": "Baemsagol Camping Site",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1184946126,
+  "center": {
+    "lat": 35.4306597,
+    "lon": 127.4045925
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "남원종합 스포츠타운",
+    "name:ko": "남원종합 스포츠타운"
+  }
+},
+{
+  "type": "way",
+  "id": 1184946129,
+  "center": {
+    "lat": 35.5560250,
+    "lon": 126.8694734
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "정읍어린이교통공원",
+    "name:en": "Jeongeup Children Gyotong Park",
+    "name:ko": "정읍어린이교통공원",
+    "name:ko-Latn": "Jeongeupeorinigyotonggongwon"
+  }
+},
+{
+  "type": "way",
+  "id": 1187215479,
+  "center": {
+    "lat": 35.9552934,
+    "lon": 126.6899868
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "은파호수공원",
+    "name:ko": "은파호수공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1192771862,
+  "center": {
+    "lat": 35.6100544,
+    "lon": 126.5882654
+  },
+  "tags": {
+    "building": "yes",
+    "information": "office",
+    "name": "내소사탐방지원센터",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 1192776735,
+  "center": {
+    "lat": 35.5074364,
+    "lon": 126.9043821
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "내장산생태탐방원"
+  }
+},
+{
+  "type": "way",
+  "id": 1194977165,
+  "center": {
+    "lat": 35.6963016,
+    "lon": 126.5564605
+  },
+  "tags": {
+    "building": "museum",
+    "name": "국립새만금간척박물관",
+    "name:en": "National Saemangeum Reclamation Museum",
+    "name:ko": "국립새만금간척박물관",
+    "name:ko-Hani": "國立新萬金干拓博物館",
+    "name:ko-Latn": "Gungnipsaemangeumgancheoksabangmulgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1195523069,
+  "center": {
+    "lat": 35.4114124,
+    "lon": 127.3995154
+  },
+  "tags": {
+    "disused": "yes",
+    "name": "효산 지리산콘도(폐업)",
+    "name:en": "Hyosan Jirisan Condominiums",
+    "name:ko": "효산 지리산콘도",
+    "name:ko-Latn": "Hyosan Jirisankondo",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "way",
+  "id": 1196173167,
+  "center": {
+    "lat": 35.4001699,
+    "lon": 127.5076150
+  },
+  "tags": {
+    "name": "남원백두대간캠핑장",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1198398885,
+  "center": {
+    "lat": 35.9080224,
+    "lon": 127.8150822
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "덕유산자연휴양림"
+  }
+},
+{
+  "type": "way",
+  "id": 1198725151,
+  "center": {
+    "lat": 35.9739914,
+    "lon": 127.0693616
+  },
+  "tags": {
+    "access": "yes",
+    "archaeological_site": "temple",
+    "historic": "archaeological_site",
+    "name": "익산 제석사지",
+    "name:en": "Jeseoksa Temple Site, Iksan",
+    "name:ko": "익산 제석사지",
+    "wikidata": "Q17504020",
+    "wikipedia": "ko:익산 제석사지"
+  }
+},
+{
+  "type": "way",
+  "id": 1221805984,
+  "center": {
+    "lat": 36.0803557,
+    "lon": 126.9645249
+  },
+  "tags": {
+    "access": "yes",
+    "addr:housenumber": "26",
+    "addr:street": "함열6길",
+    "indoor": "yes",
+    "leisure": "pitch",
+    "name": "익산시 게이트볼장",
+    "sport": "cricket"
+  }
+},
+{
+  "type": "way",
+  "id": 1222300575,
+  "center": {
+    "lat": 35.5821253,
+    "lon": 126.6692348
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "부안 줄포만 노을빛 정원",
+    "name:en": "Buan Julpo Bay Tidal Flat Ecological Park",
+    "name:ko": "부안 줄포만 노을빛 정원"
+  }
+},
+{
+  "type": "way",
+  "id": 1229630383,
+  "center": {
+    "lat": 36.0099732,
+    "lon": 126.7582099
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "군산장애인체육관"
+  }
+},
+{
+  "type": "way",
+  "id": 1229817089,
+  "center": {
+    "lat": 36.0044218,
+    "lon": 126.7542213
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "군산리틀야구장",
+    "name:ko": "군산리틀야구장",
+    "sport": "baseball"
+  }
+},
+{
+  "type": "way",
+  "id": 1230062446,
+  "center": {
+    "lat": 35.9823127,
+    "lon": 126.7078105
+  },
+  "tags": {
+    "building": "yes",
+    "museum": "history",
+    "name": "일제강점기 군산역사관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1236165411,
+  "center": {
+    "lat": 35.6403949,
+    "lon": 126.5804808
+  },
+  "tags": {
+    "building": "yes",
+    "information": "office",
+    "name": "내변산탐방지원센터",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 1236165412,
+  "center": {
+    "lat": 35.6449386,
+    "lon": 126.5804035
+  },
+  "tags": {
+    "building": "yes",
+    "information": "office",
+    "name": "국립공원내변산분소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 1239811797,
+  "center": {
+    "lat": 35.6294378,
+    "lon": 126.4705308
+  },
+  "tags": {
+    "building": "yes",
+    "information": "office",
+    "layer": "-1",
+    "name": "변산반도국립공원탐방안내소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 1243337928,
+  "center": {
+    "lat": 35.4326857,
+    "lon": 127.5421092
+  },
+  "tags": {
+    "building": "yes",
+    "information": "office",
+    "name": "지리산국립공원운봉분소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 1251849959,
+  "center": {
+    "lat": 35.9503151,
+    "lon": 126.8157547
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "군산국민체육센터"
+  }
+},
+{
+  "type": "way",
+  "id": 1253815373,
+  "center": {
+    "lat": 35.6081066,
+    "lon": 127.2813844
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "임실군민체육센터"
+  }
+},
+{
+  "type": "way",
+  "id": 1253889057,
+  "center": {
+    "lat": 35.6109650,
+    "lon": 127.2877437
+  },
+  "tags": {
+    "building": "yes",
+    "name": "임실힐링펜션",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "way",
+  "id": 1254792648,
+  "center": {
+    "lat": 35.6345588,
+    "lon": 127.3055078
+  },
+  "tags": {
+    "building": "yes",
+    "name": "임실치즈펜션",
+    "name:ja": "任実チーズペンション",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "way",
+  "id": 1266353328,
+  "center": {
+    "lat": 35.8362068,
+    "lon": 127.6723083
+  },
+  "tags": {
+    "name": "무주솔밭야영장",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1269228128,
+  "center": {
+    "lat": 35.7199540,
+    "lon": 127.0460205
+  },
+  "tags": {
+    "leisure": "playground",
+    "name": "모악산숲속놀이터"
+  }
+},
+{
+  "type": "way",
+  "id": 1269228130,
+  "center": {
+    "lat": 35.7188499,
+    "lon": 127.0401820
+  },
+  "tags": {
+    "information": "office",
+    "name": "모악산관광안내소",
+    "name:en": "Moaksan Tourist Information Center",
+    "name:ko": "모악산관광안내소",
+    "name:ko-Latn": "Moaksangwangwangannaeso",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 1290697743,
+  "center": {
+    "lat": 35.9479840,
+    "lon": 126.5969942
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "새만금골프연습장",
+    "name:ko": "새만금골프연습장",
+    "phone": "+82 63 445 8100",
+    "sport": "golf"
+  }
+},
+{
+  "type": "way",
+  "id": 1316853429,
+  "center": {
+    "lat": 35.4355444,
+    "lon": 126.7073809
+  },
+  "tags": {
+    "addr:city": "고창군",
+    "addr:housenumber": "292",
+    "addr:postcode": "56428",
+    "addr:province": "전북특별자치도",
+    "addr:street": "중앙로",
+    "addr:subdistrict": "교촌리",
+    "addr:town": "고창읍",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "고창군 실내체육관"
+  }
+},
+{
+  "type": "way",
+  "id": 1318345649,
+  "center": {
+    "lat": 35.9468064,
+    "lon": 126.5907196
+  },
+  "tags": {
+    "name": "새만금어린이랜드",
+    "name:en": "Saemangeum Children's Land",
+    "name:ko": "새만금어린이랜드",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1322881454,
+  "center": {
+    "lat": 36.0192495,
+    "lon": 126.7645670
+  },
+  "tags": {
+    "leisure": "bird_hide",
+    "name": "군산철새조망대",
+    "name:en": "Geumgang Migratory Bird Observatory",
+    "name:ko": "군산철새조망대"
+  }
+},
+{
+  "type": "way",
+  "id": 1329123246,
+  "center": {
+    "lat": 35.9625541,
+    "lon": 126.7087545
+  },
+  "tags": {
+    "leisure": "stadium",
+    "name": "군산실내배드민턴장",
+    "sport": "badminton"
+  }
+},
+{
+  "type": "way",
+  "id": 1337324392,
+  "center": {
+    "lat": 35.9086372,
+    "lon": 127.7607783
+  },
+  "tags": {
+    "name": "무주수목원캠핑장",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1338317471,
+  "center": {
+    "lat": 35.9683894,
+    "lon": 126.9978821
+  },
+  "tags": {
+    "addr:city": "익산시",
+    "addr:housenumber": "823",
+    "addr:postcode": "54548",
+    "addr:province": "전북특별자치도",
+    "addr:street": "선화로",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "익산문화체육센터",
+    "name:en": "Iksan Culture and Sports Center",
+    "name:ja": "益山文化体育センター",
+    "name:ko": "익산문화체육센터",
+    "nat_name": "익산문화체육센터",
+    "nat_name:ko": "익산문화체육센터",
+    "official_name": "익산문화체육센터",
+    "official_name:ko": "익산문화체육센터",
+    "opening_hours": "Mo-Fr 06:00-22:00",
+    "phone": "+82 063-839-2860",
+    "website": "https://www.iksancmc.or.kr/index.iksan?menuCd=DOM_000000102004000000"
+  }
+},
+{
+  "type": "way",
+  "id": 1341670377,
+  "center": {
+    "lat": 35.9068799,
+    "lon": 127.1642280
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "완주군청 축구장",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 1346556327,
+  "center": {
+    "lat": 36.0022517,
+    "lon": 127.6625603
+  },
+  "tags": {
+    "addr:city": "무주군",
+    "addr:housenumber": "326-17",
+    "addr:postcode": "55514",
+    "addr:province": "전북특별자치도",
+    "addr:street": "한풍루로",
+    "addr:subdistrict": "당산리",
+    "addr:town": "무주읍",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "무주예술체육문화관"
+  }
+},
+{
+  "type": "way",
+  "id": 1347204736,
+  "center": {
+    "lat": 36.0081823,
+    "lon": 127.6658456
+  },
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "무주향교"
+  }
+},
+{
+  "type": "way",
+  "id": 1347238181,
+  "center": {
+    "lat": 36.0092108,
+    "lon": 127.6657430
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "무주어린이공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1383679218,
+  "center": {
+    "lat": 35.4368843,
+    "lon": 127.3868219
+  },
+  "tags": {
+    "leisure": "miniature_golf",
+    "name": "남원스포츠"
+  }
+},
+{
+  "type": "way",
+  "id": 1383745990,
+  "center": {
+    "lat": 35.8096261,
+    "lon": 126.9001485
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "김제 공설축구장",
+    "name:ko": "김제 공설축구장",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 1524923460,
+  "center": {
+    "lat": 35.4416919,
+    "lon": 126.6525362
+  },
+  "tags": {
+    "addr:city": "고창군",
+    "addr:housenumber": "74",
+    "addr:postcode": "56443",
+    "addr:province": "전북특별자치도",
+    "addr:street": "고인돌공원길",
+    "addr:subdistrict": "도산리",
+    "addr:town": "고창읍",
+    "building": "yes",
+    "museum": "history",
+    "name": "고창 고인돌 박물관",
+    "name:en": "Gochang Dolmen Museum",
+    "name:fr": "Musée des dolmens de Gochang",
+    "name:ko": "고창 고인돌 박물관",
+    "name:ko-Latn": "Gochanggoindolbangmulgwan",
+    "opening_hours": "Nov-Feb Mo-Fr 09:00-17:00; Mar-Oct 09:00-18:00; PH off",
+    "phone": "063-560-8666",
+    "tourism": "museum",
+    "website": "https://www.gochang.go.kr/gcdolmen/index.gochang"
+  }
+},
+{
+  "type": "way",
+  "id": 1524923478,
+  "center": {
+    "lat": 35.4427335,
+    "lon": 126.6520573
+  },
+  "tags": {
+    "name": "고인돌공원",
+    "name:en": "Dolmen Park",
+    "name:fr": "Parc des dolmens",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1524923488,
+  "center": {
+    "lat": 35.4481317,
+    "lon": 126.6502870
+  },
+  "tags": {
+    "building": "yes",
+    "information": "visitor_centre",
+    "name": "운곡습지 고인돌탐방안내소",
+    "name:en": "Ungok Ramsar Wetlands Ecopark Visitor Center",
+    "name:fr": "Office de tourisme de l'ecopark de la zone humide d'Ungok",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 1524923505,
+  "center": {
+    "lat": 35.4693318,
+    "lon": 126.6540522
+  },
+  "tags": {
+    "building": "yes",
+    "information": "visitor_centre",
+    "name": "고창운곡람사르습지자연생태공원",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 1525183005,
+  "center": {
+    "lat": 35.4494067,
+    "lon": 126.6538434
+  },
+  "tags": {
+    "access": "yes",
+    "archaeological_site": "megalith",
+    "historic": "archaeological_site",
+    "historic:civilization": "prehistoric",
+    "megalith_type": "dolmen",
+    "name": "고창 고인돌 유적 : 제 2 코스",
+    "name:en": "2nd course of Gochang Dolmen Sites",
+    "name:fr": "2ème parcours des sites de dolmens de Gochang",
+    "name:ko": "고창 고인돌 유적 : 제 2 코스"
+  }
+},
+{
+  "type": "way",
+  "id": 1525183006,
+  "center": {
+    "lat": 35.4503498,
+    "lon": 126.6558979
+  },
+  "tags": {
+    "access": "yes",
+    "archaeological_site": "megalith",
+    "historic": "archaeological_site",
+    "historic:civilization": "prehistoric",
+    "megalith_type": "dolmen",
+    "name": "고창 고인돌 유적 : 제 1 코스",
+    "name:en": "1st course of Gochang Dolmen Sites",
+    "name:fr": "1er parcours des sites de dolmens de Gochang",
+    "name:ko": "고창 고인돌 유적 : 제 1 코스"
+  }
+},
+{
+  "type": "way",
+  "id": 1525183013,
+  "center": {
+    "lat": 35.4487800,
+    "lon": 126.6489490
+  },
+  "tags": {
+    "access": "yes",
+    "archaeological_site": "megalith",
+    "historic": "archaeological_site",
+    "historic:civilization": "prehistoric",
+    "megalith_type": "dolmen",
+    "name": "고창 고인돌 유적 : 제 3 코스",
+    "name:en": "3rd course of Gochang Dolmen Sites",
+    "name:fr": "3ème parcours des sites de dolmens de Gochang",
+    "name:ko": "고창 고인돌 유적 : 제 3 코스"
+  }
+},
+{
+  "type": "way",
+  "id": 1525183014,
+  "center": {
+    "lat": 35.4463609,
+    "lon": 126.6430390
+  },
+  "tags": {
+    "access": "yes",
+    "archaeological_site": "megalith",
+    "historic": "archaeological_site",
+    "historic:civilization": "prehistoric",
+    "megalith_type": "dolmen",
+    "name": "고창 고인돌 유적 : 제 5 코스",
+    "name:en": "5th course of Gochang Dolmen Sites",
+    "name:fr": "5ème parcours des sites de dolmens de Gochang",
+    "name:ko": "고창 고인돌 유적 : 제 5 코스"
+  }
+},
+{
+  "type": "way",
+  "id": 1525183015,
+  "center": {
+    "lat": 35.4497008,
+    "lon": 126.6484346
+  },
+  "tags": {
+    "access": "yes",
+    "archaeological_site": "megalith",
+    "historic": "archaeological_site",
+    "historic:civilization": "prehistoric",
+    "megalith_type": "dolmen",
+    "name": "고창 고인돌 유적 : 제 4 코스",
+    "name:en": "4th course of Gochang Dolmen Sites",
+    "name:fr": "4ème parcours des sites de dolmens de Gochang",
+    "name:ko": "고창 고인돌 유적 : 제 4 코스"
+  }
+},
+{
+  "type": "way",
+  "id": 1525183038,
+  "center": {
+    "lat": 35.4371304,
+    "lon": 126.6563376
+  },
+  "tags": {
+    "access": "yes",
+    "archaeological_site": "megalith",
+    "historic": "archaeological_site",
+    "historic:civilization": "prehistoric",
+    "megalith_type": "dolmen",
+    "name": "고창 고인돌 유적 : 제 2 코스",
+    "name:en": "6th course of Gochang Dolmen Sites",
+    "name:fr": "6ème parcours des sites de dolmens de Gochang",
+    "name:ko": "고창 고인돌 유적 : 제 2 코스"
+  }
+},
+{
+  "type": "way",
+  "id": 1530244470,
+  "center": {
+    "lat": 35.9811719,
+    "lon": 127.3040356
+  },
+  "tags": {
+    "name": "완주에코오토캠핑장",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1532540499,
+  "center": {
+    "lat": 35.6833161,
+    "lon": 127.3778768
+  },
+  "tags": {
+    "leisure": "garden",
+    "name": "진안고원화목원"
+  }
+},
+{
+  "type": "way",
+  "id": 1547178180,
+  "center": {
+    "lat": 36.0856937,
+    "lon": 127.3542908
+  },
+  "tags": {
+    "name": "대둔산부엉빌리지 캠핑클럽",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1560784010,
+  "center": {
+    "lat": 35.9489959,
+    "lon": 126.6578338
+  },
+  "tags": {
+    "leisure": "stadium",
+    "name": "서군산체육센터"
+  }
+},
+{
+  "type": "way",
+  "id": 1562516783,
+  "center": {
+    "lat": 35.9906756,
+    "lon": 127.1024752
+  },
+  "tags": {
+    "name": "익산보석박물관",
+    "name:en": "Iksan Boseok Museum",
+    "name:ko": "익산보석박물관",
+    "name:ko-Latn": "Iksanboseokbangmulgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1562516784,
+  "center": {
+    "lat": 35.9912351,
+    "lon": 127.1029646
+  },
+  "tags": {
+    "name": "익산보석박물관",
+    "name:en": "Iksan Boseok Museum",
+    "name:ko": "익산보석박물관",
+    "name:ko-Latn": "Iksanboseokbangmulgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1564298892,
+  "center": {
+    "lat": 35.7214314,
+    "lon": 127.3026046
+  },
+  "tags": {
+    "name": "마이산풍혈냉천캠핑장",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1571414338,
+  "center": {
+    "lat": 35.4273948,
+    "lon": 126.7091722
+  },
+  "tags": {
+    "addr:city": "고창군",
+    "addr:housenumber": "35",
+    "addr:postcode": "56441",
+    "addr:province": "전북특별자치도",
+    "addr:subdistrict": "노동리",
+    "addr:town": "고창읍",
+    "leisure": "park",
+    "name": "고창꽃정원",
+    "name:en": "Gochang Flower Garden",
+    "name:fr": "Jardin de fleurs de Gochang",
+    "name:ko": "고창꽃정원"
+  }
+},
+{
+  "type": "way",
+  "id": 1582969173,
+  "center": {
+    "lat": 35.4428313,
+    "lon": 126.6980534
+  },
+  "tags": {
+    "addr:city": "고창군",
+    "addr:housenumber": "24",
+    "addr:postcode": "56434",
+    "addr:province": "전북특별자치도",
+    "addr:street": "새마을공원길",
+    "addr:subdistrict": "교촌리",
+    "addr:town": "고창읍",
+    "area": "yes",
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "고창인공암벽장",
+    "sport": "climbing"
+  }
+},
+{
+  "type": "way",
+  "id": 1582969190,
+  "center": {
+    "lat": 35.4426343,
+    "lon": 126.6972707
+  },
+  "tags": {
+    "addr:city": "고창군",
+    "addr:housenumber": "24",
+    "addr:postcode": "56434",
+    "addr:province": "전북특별자치도",
+    "addr:street": "새마을공원길",
+    "addr:subdistrict": "교촌리",
+    "addr:town": "고창읍",
+    "leisure": "park",
+    "name": "고창나들목공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1583185583,
+  "center": {
+    "lat": 35.4408492,
+    "lon": 126.6981265
+  },
+  "tags": {
+    "addr:city": "고창군",
+    "addr:postcode": "56434",
+    "addr:province": "전북특별자치도",
+    "addr:subdistrict": "교촌리",
+    "addr:town": "고창읍",
+    "leisure": "park",
+    "name": "고창새마을공원"
+  }
+},
+{
+  "type": "relation",
+  "id": 5614945,
+  "center": {
+    "lat": 35.5961409,
+    "lon": 127.1034336
+  },
+  "tags": {
+    "name": "옥정호",
+    "name:en": "Okjeongho Lake",
+    "name:ja": "玉井湖",
+    "name:ja-Hira": "オクチョンホ",
+    "name:ko": "옥정호",
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "lake",
+    "wikidata": "Q19940561",
+    "wikipedia": "ko:옥정호"
+  }
+},
+{
+  "type": "relation",
+  "id": 7802098,
+  "center": {
+    "lat": 35.4029434,
+    "lon": 127.3795317
+  },
+  "tags": {
+    "addr:housenumber": "1447",
+    "addr:street": "요천로",
+    "name": "광한루원",
+    "name:en": "Gwanghalluwon Garden",
+    "name:ja": "広寒楼苑",
+    "name:ko": "광한루원",
+    "note": "Tourist Attraction beautiful places to visit in Korea by CNN",
+    "tourism": "attraction",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 8507345,
+  "center": {
+    "lat": 35.5556042,
+    "lon": 126.5934994
+  },
+  "tags": {
+    "alt_name:ko": "줄포만",
+    "name": "곰소만",
+    "name:en": "Gomso Bay",
+    "name:ko": "곰소만",
+    "natural": "bay",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9075171,
+  "center": {
+    "lat": 35.8814365,
+    "lon": 127.7390832
+  },
+  "tags": {
+    "alt_name": "덕유산리조트 (Deogyusan Resort)",
+    "alt_name:en": "Deogyusan Resort",
+    "alt_name:ko": "덕유산리조트",
+    "landuse": "winter_sports",
+    "leisure": "resort",
+    "name": "무주덕유산리조트 (Muju Deogyusan Resort)",
+    "name:en": "Muju Deogyusan Resort",
+    "name:ko": "무주덕유산리조트",
+    "old_name": "무주리조트 (Muju Resort)",
+    "old_name:en": "Muju Resort",
+    "old_name:ko": "무주리조트",
+    "piste:type": "yes",
+    "type": "multipolygon",
+    "website": "http://www.mdysresort.com"
+  }
+},
+{
+  "type": "relation",
+  "id": 11564073,
+  "center": {
+    "lat": 35.9908180,
+    "lon": 126.7119858
+  },
+  "tags": {
+    "addr:city": "군산시",
+    "addr:housenumber": "240",
+    "addr:street": "해망로",
+    "building": "yes",
+    "building:levels": "1",
+    "museum": "history",
+    "name": "군산근대역사박물관",
+    "name:en": "Gunsan Modern History Museum",
+    "name:ja": "群山近代歴史博物館",
+    "name:ko": "군산근대역사박물관",
+    "phone": "+82 63 454 7870",
+    "tourism": "museum",
+    "type": "multipolygon",
+    "website": "https://museum.gunsan.go.kr/index.jsp"
+  }
+},
+{
+  "type": "relation",
+  "id": 11579365,
+  "center": {
+    "lat": 36.1187978,
+    "lon": 125.9810145
+  },
+  "tags": {
+    "name": "어청도",
+    "name:en": "Eocheongdo Island",
+    "name:ja": "於青島",
+    "name:ko": "어청도",
+    "name:ko-Hani": "於靑島",
+    "name:zh": "於靑島",
+    "name:zh-Hans": "于靑岛",
+    "name:zh-Hant": "於靑島",
+    "place": "island",
+    "type": "multipolygon",
+    "wikidata": "Q11696977"
+  }
+},
+{
+  "type": "relation",
+  "id": 11580139,
+  "center": {
+    "lat": 35.6279277,
+    "lon": 126.2834973
+  },
+  "tags": {
+    "name": "식도",
+    "name:en": "Sik-to",
+    "name:ko": "식도",
+    "place": "islet",
+    "type": "multipolygon",
+    "wikidata": "Q27267835"
+  }
+},
+{
+  "type": "relation",
+  "id": 11597766,
+  "center": {
+    "lat": 35.5943621,
+    "lon": 126.2820234
+  },
+  "tags": {
+    "name": "위도",
+    "name:en": "Wi-do",
+    "name:ko": "위도",
+    "name:ko-Hani": "蝟島",
+    "name:zh": "蝟島",
+    "name:zh-Hans": "猬岛",
+    "name:zh-Hant": "蝟島",
+    "place": "island",
+    "type": "multipolygon",
+    "wikidata": "Q27266981"
+  }
+},
+{
+  "type": "relation",
+  "id": 12131256,
+  "center": {
+    "lat": 35.3987265,
+    "lon": 127.3896030
+  },
+  "tags": {
+    "building": "yes",
+    "name": "남원 시립 김병종 미술관",
+    "tourism": "gallery",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 12322843,
+  "center": {
+    "lat": 36.0389186,
+    "lon": 126.5479396
+  },
+  "tags": {
+    "name": "개야도",
+    "name:ko": "개야도",
+    "name:ko-Hani": "開也島",
+    "name:zh": "開也島",
+    "name:zh-Hans": "开也岛",
+    "name:zh-Hant": "開也島",
+    "place": "island",
+    "type": "multipolygon",
+    "wikidata": "Q27283929"
+  }
+},
+{
+  "type": "relation",
+  "id": 12336578,
+  "center": {
+    "lat": 35.8188431,
+    "lon": 126.6533699
+  },
+  "tags": {
+    "name": "새만금호",
+    "name:en": "Saemangeum Lake",
+    "name:ko": "새만금호",
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "reservoir",
+    "wikidata": "Q31179015",
+    "wikipedia": "ko:새만금호"
+  }
+},
+{
+  "type": "relation",
+  "id": 12337235,
+  "center": {
+    "lat": 35.8024628,
+    "lon": 126.4281008
+  },
+  "tags": {
+    "name": "무녀도",
+    "name:el": "Μούνιοντο",
+    "name:ko": "무녀도",
+    "name:ko-Hani": "巫女島",
+    "name:zh": "巫女島",
+    "name:zh-Hans": "巫女岛",
+    "name:zh-Hant": "巫女島",
+    "place": "island",
+    "type": "multipolygon",
+    "wikidata": "Q27275720"
+  }
+},
+{
+  "type": "relation",
+  "id": 12337237,
+  "center": {
+    "lat": 35.8184624,
+    "lon": 126.4123271
+  },
+  "tags": {
+    "name": "선유도",
+    "name:el": "Σόνιουντο",
+    "name:en": "Seonyudo island",
+    "name:ja": "仙遊島",
+    "name:ko": "선유도",
+    "name:ko-Hani": "仙遊島",
+    "name:ko-Latn": "Seonyudo",
+    "name:ru": "Сонюдо",
+    "name:zh": "仙遊島",
+    "name:zh-Hans": "仙游岛",
+    "name:zh-Hant": "仙遊島",
+    "place": "island",
+    "type": "multipolygon",
+    "wikidata": "Q12601737",
+    "wikipedia": "ko:선유도 (군산시)"
+  }
+},
+{
+  "type": "relation",
+  "id": 12337241,
+  "center": {
+    "lat": 35.8108043,
+    "lon": 126.3970353
+  },
+  "tags": {
+    "name": "장자도",
+    "name:el": "Τζάνγκτζαντο",
+    "name:en": "Jangjado Island",
+    "name:ko": "장자도",
+    "name:ko-Hani": "壯子島",
+    "name:ko-Latn": "Jangjado",
+    "name:zh": "壯子島",
+    "name:zh-Hans": "壮子岛",
+    "name:zh-Hant": "壯子島",
+    "place": "islet",
+    "type": "multipolygon",
+    "wikidata": "Q12614660",
+    "wikipedia": "ko:장자도"
+  }
+},
+{
+  "type": "relation",
+  "id": 12337245,
+  "center": {
+    "lat": 35.8555845,
+    "lon": 126.3206704
+  },
+  "tags": {
+    "name": "말도",
+    "name:ko": "말도",
+    "name:ko-Hani": "末島",
+    "name:zh": "末島",
+    "name:zh-Hans": "末岛",
+    "name:zh-Hant": "末島",
+    "place": "island",
+    "type": "multipolygon",
+    "wikidata": "Q27278515"
+  }
+},
+{
+  "type": "relation",
+  "id": 13237548,
+  "center": {
+    "lat": 35.7899157,
+    "lon": 126.6323908
+  },
+  "tags": {
+    "name": "계화도",
+    "name:en": "Gyehwa Island",
+    "name:ko": "계화도",
+    "name:ko-Hani": "界火島",
+    "name:ko-Latn": "Gyehwado",
+    "place": "island",
+    "type": "multipolygon",
+    "was:place": "island",
+    "wikidata": "Q22972778",
+    "wikipedia": "ko:계화도"
+  }
+},
+{
+  "type": "relation",
+  "id": 16104604,
+  "center": {
+    "lat": 35.8199434,
+    "lon": 126.4595805
+  },
+  "tags": {
+    "name": "신시도",
+    "name:el": "Σίνσιντο",
+    "name:en": "Sinsido Island",
+    "name:ko": "신시도",
+    "name:ko-Hani": "新侍島",
+    "name:ko-Latn": "Sinsido",
+    "name:zh": "新侍島",
+    "name:zh-Hans": "新侍岛",
+    "name:zh-Hant": "新侍島",
+    "place": "island",
+    "type": "multipolygon",
+    "wikidata": "Q12604403",
+    "wikipedia": "ko:신시도"
+  }
+},
+{
+  "type": "relation",
+  "id": 16162517,
+  "center": {
+    "lat": 35.6972141,
+    "lon": 126.5586018
+  },
+  "tags": {
+    "addr:city": "부안군",
+    "addr:housenumber": "6",
+    "addr:postcode": "56343",
+    "addr:province": "전북특별자치도",
+    "addr:street": "새만금로",
+    "addr:town": "변산면",
+    "building": "yes",
+    "building:levels": "3",
+    "name": "한국농어촌공사 새만금홍보관",
+    "name:en": "Saemangeum Exhibition Center",
+    "name:ko": "한국농어촌공사 새만금홍보관",
+    "opening_hours": "Tu-Su 09:00-17:00",
+    "phone": "+82 63-584-6822",
+    "tourism": "museum",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 17335465,
+  "center": {
+    "lat": 35.3311418,
+    "lon": 127.6512884
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "지리산국립공원",
+    "name:el": "Εθνικό Πάρκο Τζίρισαν",
+    "name:en": "Jirisan National Park",
+    "name:ja": "智異山國立公園",
+    "name:ko": "지리산국립공원",
+    "name:ko-Hani": "智異山國立公園",
+    "name:ko-Latn": "Jirisan Gungnipgongwon",
+    "name:zh-Hans": "智異山國立公園",
+    "name:zh-Hant": "智異山國立公園",
+    "operator": "국립공원공단",
+    "operator:en": "Korea National Park Service",
+    "operator:ko": "국립공원공단",
+    "operator:type": "public",
+    "operator:website": "https://www.knps.or.kr/",
+    "operator:wikidata": "Q12585691",
+    "operator:wikipedia": "ko:국립공원공단",
+    "source": "Korea National Park Service",
+    "type": "multipolygon",
+    "wikidata": "Q717804",
+    "wikipedia": "ko:지리산국립공원"
+  }
+},
+{
+  "type": "relation",
+  "id": 17336114,
+  "center": {
+    "lat": 35.6369635,
+    "lon": 126.4534967
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "변산반도국립공원",
+    "name:el": "Εθνικό Πάρκο Μπιόνσαν-Μπάντο",
+    "name:en": "Byeonsanbando National Park",
+    "name:ja": "辺山半島国立公園",
+    "name:ko": "변산반도국립공원",
+    "name:ko-Hani": "邊山半島國立公園",
+    "name:zh": "邊山半島國立公園",
+    "name:zh-Hans": "边山半岛国立公园",
+    "name:zh-Hant": "邊山半島國立公園",
+    "operator": "국립공원공단",
+    "operator:en": "Korea National Park Service",
+    "operator:ko": "국립공원공단",
+    "operator:type": "public",
+    "operator:website": "https://www.knps.or.kr/",
+    "operator:wikidata": "Q12585691",
+    "operator:wikipedia": "ko:국립공원공단",
+    "type": "multipolygon",
+    "wikidata": "Q15206232"
+  }
+},
+{
+  "type": "relation",
+  "id": 17336302,
+  "center": {
+    "lat": 35.4691945,
+    "lon": 126.8695537
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "내장산국립공원",
+    "name:en": "Naejangsan National Park",
+    "name:ja": "内蔵山国立公園",
+    "name:ko-Hani": "內藏山國立公園",
+    "name:zh": "內藏山國立公園",
+    "name:zh-Hans": "內藏山國立公園",
+    "name:zh-Hant": "內藏山國立公園",
+    "operator": "국립공원공단",
+    "operator:en": "Korea National Park Service",
+    "operator:ko": "국립공원공단",
+    "operator:type": "public",
+    "operator:website": "https://www.knps.or.kr/",
+    "operator:wikidata": "Q12585691",
+    "operator:wikipedia": "ko:국립공원공단",
+    "type": "multipolygon",
+    "wikidata": "Q6958106"
+  }
+},
+{
+  "type": "relation",
+  "id": 17336375,
+  "center": {
+    "lat": 35.8721387,
+    "lon": 127.7377541
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "덕유산 국립공원",
+    "name:en": "Deogyusan National Park",
+    "name:ja": "徳裕山国立公園",
+    "name:ko": "덕유산국립공원",
+    "name:ko-Hani": "德裕山國立公園",
+    "name:zh": "德裕山國立公園",
+    "name:zh-Hans": "德裕山国立公园",
+    "name:zh-Hant": "德裕山國立公園",
+    "operator": "국립공원공단",
+    "operator:en": "Korea National Park Service",
+    "operator:ko": "국립공원공단",
+    "operator:type": "public",
+    "operator:website": "https://www.knps.or.kr/",
+    "operator:wikidata": "Q12585691",
+    "operator:wikipedia": "ko:국립공원공단",
+    "type": "multipolygon",
+    "wikidata": "Q130718"
+  }
+},
+{
+  "type": "relation",
+  "id": 18469144,
+  "center": {
+    "lat": 36.0030334,
+    "lon": 127.6661975
+  },
+  "tags": {
+    "addr:city": "무주군",
+    "addr:province": "전북특별자치도",
+    "addr:subdistrict": "읍내리",
+    "addr:town": "무주읍",
+    "building": "yes",
+    "name": "무주전통생활문화체험관",
+    "tourism": "museum",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

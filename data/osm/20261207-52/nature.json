@@ -1,0 +1,1105 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-06T23:12:21Z",
+    "timestamp_areas_base": "2026-12-06T20:39:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 368866613,
+  "lat": 35.8681659,
+  "lon": 127.1173488,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "수산시장",
+    "name:en": "Fish Market",
+    "name:ko": "수산시장",
+    "name:ko-Latn": "Susansijang"
+  }
+},
+{
+  "type": "node",
+  "id": 368950780,
+  "lat": 35.5825881,
+  "lon": 126.5074799,
+  "tags": {
+    "name": "모항해수욕장",
+    "name:en": "Mohang Beach",
+    "name:ko": "모항해수욕장",
+    "name:ko-Latn": "Mohanghaesuyokjang",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "node",
+  "id": 368950795,
+  "lat": 35.6803181,
+  "lon": 126.5311291,
+  "tags": {
+    "name": "변산해수욕장",
+    "name:en": "Byeonsan Beach",
+    "name:ko": "변산해수욕장",
+    "name:ko-Latn": "Byeonsanhaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 1237958949,
+  "lat": 35.8305099,
+  "lon": 127.1144920,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "서신동 시장",
+    "name:ko": "서신동 시장"
+  }
+},
+{
+  "type": "node",
+  "id": 1741074248,
+  "lat": 35.8201239,
+  "lon": 127.0209346,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "이서중앙정미소",
+    "name:ko": "이서중앙정미소"
+  }
+},
+{
+  "type": "node",
+  "id": 1841958819,
+  "lat": 35.5472116,
+  "lon": 127.5789160,
+  "tags": {
+    "ele": "919.8",
+    "name": "봉화산",
+    "name:en": "Mt. Bonghwa",
+    "name:ko": "봉화산",
+    "name:ko-Latn": "Bonghwa-san",
+    "natural": "peak",
+    "note": "2001.09.23",
+    "source": "gps",
+    "source:ele": "marker",
+    "wikidata": "Q55730399"
+  }
+},
+{
+  "type": "node",
+  "id": 3819433157,
+  "lat": 36.1245940,
+  "lon": 127.3204771,
+  "tags": {
+    "ele": "878.9",
+    "name": "대둔산",
+    "name:en": "Daedunsan Peak",
+    "name:ko": "대둔산",
+    "natural": "peak",
+    "wikidata": "Q5208179"
+  }
+},
+{
+  "type": "node",
+  "id": 4461885178,
+  "lat": 35.9590304,
+  "lon": 126.9722714,
+  "tags": {
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4641572886,
+  "lat": 35.7289264,
+  "lon": 127.5816191,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "장계 시장",
+    "name:ko": "장계 시장"
+  }
+},
+{
+  "type": "node",
+  "id": 5368979882,
+  "lat": 35.4019200,
+  "lon": 127.0483800,
+  "tags": {
+    "ele": "583",
+    "name": "강천산",
+    "name:ko": "강천산",
+    "natural": "peak",
+    "wikidata": "Q5521102"
+  }
+},
+{
+  "type": "node",
+  "id": 5371885873,
+  "lat": 35.9463800,
+  "lon": 127.6901900,
+  "tags": {
+    "ele": "1030",
+    "name": "적상산",
+    "name:ko": "적상산",
+    "natural": "peak",
+    "wikidata": "Q8533740"
+  }
+},
+{
+  "type": "node",
+  "id": 5397216642,
+  "lat": 35.9113453,
+  "lon": 127.3576515,
+  "tags": {
+    "ele": "1125.8",
+    "name": "운장산",
+    "name:en": "Unjangsan",
+    "name:ko": "운장산",
+    "natural": "peak",
+    "wikidata": "Q7896931"
+  }
+},
+{
+  "type": "node",
+  "id": 5750035874,
+  "lat": 35.8833642,
+  "lon": 127.8527685,
+  "tags": {
+    "ele": "1254.0",
+    "name": "삼봉산",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27270555"
+  }
+},
+{
+  "type": "node",
+  "id": 5750036142,
+  "lat": 35.6292129,
+  "lon": 127.5950425,
+  "tags": {
+    "ele": "1237",
+    "name": "장안산",
+    "name:en": "Jang An San",
+    "name:ko": "장안산",
+    "name:zh": "長安山",
+    "natural": "peak",
+    "sota:summit_code": "HL/JB-012",
+    "wikidata": "Q6154017"
+  }
+},
+{
+  "type": "node",
+  "id": 6174914266,
+  "lat": 35.9105968,
+  "lon": 127.0734827,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "삼례재래시장",
+    "name:en": "Samnye Traditional Market",
+    "name:ko": "삼례재래시장"
+  }
+},
+{
+  "type": "node",
+  "id": 6723624260,
+  "lat": 35.3401752,
+  "lon": 126.5991747,
+  "tags": {
+    "addr:housenumber": "935",
+    "addr:street": "공음대산로",
+    "amenity": "marketplace",
+    "name": "대산시장",
+    "name:en": "Daesan Market",
+    "name:ko": "대산시장"
+  }
+},
+{
+  "type": "node",
+  "id": 6876524854,
+  "lat": 35.6206300,
+  "lon": 127.4656067,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/JB-015",
+    "ele": "1151",
+    "name": "팔공산",
+    "name:ko": "팔공산",
+    "natural": "peak",
+    "wikidata": "Q7127485"
+  }
+},
+{
+  "type": "node",
+  "id": 7663180068,
+  "lat": 35.9230637,
+  "lon": 127.4166459,
+  "tags": {
+    "ele": "1002",
+    "name": "구봉산",
+    "name:en": "Gubongsan",
+    "name:ko": "구봉산",
+    "natural": "peak",
+    "wikidata": "Q12585452"
+  }
+},
+{
+  "type": "node",
+  "id": 7972716264,
+  "lat": 35.5257166,
+  "lon": 127.4504430,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/JB-028",
+    "ele": "910",
+    "name": "천황산",
+    "natural": "peak",
+    "wikidata": "Q27287428"
+  }
+},
+{
+  "type": "node",
+  "id": 7972716267,
+  "lat": 35.6093368,
+  "lon": 127.5355651,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/JB-025",
+    "ele": "1015",
+    "name": "사두봉",
+    "name:ko": "사두봉",
+    "natural": "peak",
+    "wikidata": "Q27323716"
+  }
+},
+{
+  "type": "node",
+  "id": 8658641695,
+  "lat": 35.9595418,
+  "lon": 126.7399819,
+  "tags": {
+    "ele": "58.2",
+    "name": "통매산",
+    "natural": "peak",
+    "wikidata": "Q27295415"
+  }
+},
+{
+  "type": "node",
+  "id": 13412955191,
+  "lat": 36.0441452,
+  "lon": 126.5484808,
+  "tags": {
+    "name": "개야도해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 37105428,
+  "center": {
+    "lat": 35.8325821,
+    "lon": 127.1202438
+  },
+  "tags": {
+    "addr:city": "전주시",
+    "addr:district": "완산구",
+    "addr:province": "전북특별자치도",
+    "addr:subdistrict": "서신동",
+    "building": "yes",
+    "building:colour": "orange",
+    "building:levels": "3",
+    "name": "이마트",
+    "name:en": "E-Mart",
+    "name:ja": "イーマート",
+    "name:ko": "이마트",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 108191556,
+  "center": {
+    "lat": 35.7270014,
+    "lon": 126.7330147
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "부안상설시장",
+    "name:ko": "부안상설시장"
+  }
+},
+{
+  "type": "way",
+  "id": 112950803,
+  "center": {
+    "lat": 35.5793247,
+    "lon": 126.8397947
+  },
+  "tags": {
+    "name": "LOTTE Mart",
+    "name:ko": "LOTTE Mart",
+    "operator": "Lotte",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 116912948,
+  "center": {
+    "lat": 35.8255311,
+    "lon": 127.1445648
+  },
+  "tags": {
+    "addr:city": "전주시",
+    "addr:district": "완산구",
+    "addr:province": "전북특별자치도",
+    "addr:subdistrict": "서노송동",
+    "building": "yes",
+    "building:levels": "8",
+    "name": "세이브존",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 118119816,
+  "center": {
+    "lat": 35.8682008,
+    "lon": 127.1172172
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "농수산시장"
+  }
+},
+{
+  "type": "way",
+  "id": 310332435,
+  "center": {
+    "lat": 35.7996967,
+    "lon": 126.9028280
+  },
+  "tags": {
+    "building": "yes",
+    "name": "홈플러스",
+    "name:ko": "홈플러스",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 428420409,
+  "center": {
+    "lat": 35.8332987,
+    "lon": 127.1435956
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "amenity_1": "retail",
+    "landuse": "commercial",
+    "name": "모래내시장",
+    "name:ko": "모래내시장"
+  }
+},
+{
+  "type": "way",
+  "id": 428420421,
+  "center": {
+    "lat": 35.8236467,
+    "lon": 127.1500145
+  },
+  "tags": {
+    "addr:city": "전주시",
+    "addr:district": "완산구",
+    "addr:province": "전북특별자치도",
+    "addr:subdistrict": "중노송동",
+    "building": "yes",
+    "building:levels": "6",
+    "closed": "yes",
+    "name": "홈플러스",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 429823271,
+  "center": {
+    "lat": 35.8164309,
+    "lon": 127.1024250
+  },
+  "tags": {
+    "addr:city": "전주시",
+    "addr:district": "완산구",
+    "addr:province": "전북특별자치도",
+    "addr:subdistrict": "효자동2가",
+    "building": "yes",
+    "name": "롯데마트",
+    "name:en": "Lotte Mart",
+    "name:ko": "롯데마트",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 468964734,
+  "center": {
+    "lat": 36.0045883,
+    "lon": 127.6540120
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "반딧불시장"
+  }
+},
+{
+  "type": "way",
+  "id": 469038143,
+  "center": {
+    "lat": 35.4144544,
+    "lon": 126.5605709
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "무장면 전통시장",
+    "name:ko": "무장면 전통시장"
+  }
+},
+{
+  "type": "way",
+  "id": 469055672,
+  "center": {
+    "lat": 35.8545555,
+    "lon": 127.1205012
+  },
+  "tags": {
+    "addr:city": "전주시",
+    "addr:district": "덕진구",
+    "addr:housename": "롯데마트맥스 전주송천점",
+    "addr:housenumber": "82",
+    "addr:postcode": "54837",
+    "addr:province": "전북특별자치도",
+    "addr:street": "송천중앙로",
+    "addr:subdistrict": "송천동1가",
+    "building": "yes",
+    "name": "롯데마트맥스 전주송천점",
+    "name:ko": "롯데마트맥스 전주송천점",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 471356772,
+  "center": {
+    "lat": 35.7936215,
+    "lon": 127.1093286
+  },
+  "tags": {
+    "addr:city": "전주시",
+    "addr:district": "완산구",
+    "addr:province": "전북특별자치도",
+    "addr:subdistrict": "삼천동2가",
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "전주농협공판장",
+    "name:en": "Jeonju National Agricultural Cooperative Federation Gongpanjang",
+    "name:ko": "전주농협공판장",
+    "name:ko-Latn": "Jeonjunonghyeopgongpanjang"
+  }
+},
+{
+  "type": "way",
+  "id": 473916804,
+  "center": {
+    "lat": 35.8065947,
+    "lon": 127.1141433
+  },
+  "tags": {
+    "addr:city": "전주시",
+    "addr:district": "완산구",
+    "addr:province": "전북특별자치도",
+    "addr:subdistrict": "효자동1가",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "yes",
+    "height": "40",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 481217417,
+  "center": {
+    "lat": 35.8290515,
+    "lon": 127.0211617
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "지사울공원",
+    "name:ko": "지사울공원",
+    "wikidata": "Q73594150"
+  }
+},
+{
+  "type": "way",
+  "id": 555876658,
+  "center": {
+    "lat": 35.4194149,
+    "lon": 127.3778433
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "만인의총",
+    "name:ko": "만인의총",
+    "name:ko-Hani": "萬人義塚",
+    "wikidata": "Q16092911",
+    "wikipedia": "ko:남원 만인의총"
+  }
+},
+{
+  "type": "way",
+  "id": 568594007,
+  "center": {
+    "lat": 35.5290279,
+    "lon": 127.1610385
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "강진시장",
+    "name:ko": "강진시장"
+  }
+},
+{
+  "type": "way",
+  "id": 632119515,
+  "center": {
+    "lat": 36.0589133,
+    "lon": 127.0834356
+  },
+  "tags": {
+    "addr:housenumber": "16",
+    "addr:street": "여강로",
+    "amenity": "marketplace",
+    "name": "익산여산시장",
+    "name:en": "Iksan Yeosan Market",
+    "name:ko": "익산여산시장"
+  }
+},
+{
+  "type": "way",
+  "id": 641779146,
+  "center": {
+    "lat": 35.8075259,
+    "lon": 126.4098508
+  },
+  "tags": {
+    "name": "옥돌해수욕장",
+    "name:en": "Okdol Beach",
+    "name:ko": "옥돌해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 642354179,
+  "center": {
+    "lat": 35.8182122,
+    "lon": 126.4111676
+  },
+  "tags": {
+    "name": "선유도해수욕장",
+    "name:en": "Senyudo Beach",
+    "name:ko": "선유도해수욕장",
+    "natural": "beach",
+    "phone": "+82 063-454-3337",
+    "website": "https://www.gunsan.go.kr/tour/index.gunsan?menuCd=DOM_000005407003003000"
+  }
+},
+{
+  "type": "way",
+  "id": 649166345,
+  "center": {
+    "lat": 36.0119783,
+    "lon": 127.0294563
+  },
+  "tags": {
+    "archaeological_site": "fortification",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/1477",
+    "historic": "archaeological_site",
+    "leisure": "park",
+    "name": "익산 미륵사지",
+    "name:en": "Iksan Mireuksaji (Iksan Mireuk Temple Site)",
+    "name:ja": "益山弥勒寺址",
+    "name:ko": "익산 미륵사지",
+    "ref:whc": "1477-008",
+    "tourism": "attraction",
+    "whc:criteria": "(ii)(iii)",
+    "whc:inscription_date": "2015",
+    "wikidata": "Q6873175",
+    "wikipedia": "ko:익산 미륵사지"
+  }
+},
+{
+  "type": "way",
+  "id": 658623210,
+  "center": {
+    "lat": 35.9388865,
+    "lon": 126.5332211
+  },
+  "tags": {
+    "addr:housenumber": "51",
+    "addr:street": "비응동로",
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "비응항궁전 수산시장",
+    "name:en": "Bieunghanggungjeon Fish Market",
+    "name:ko": "비응항궁전 수산시장"
+  }
+},
+{
+  "type": "way",
+  "id": 658623211,
+  "center": {
+    "lat": 35.9387659,
+    "lon": 126.5343337
+  },
+  "tags": {
+    "addr:housenumber": "111",
+    "addr:street": "비응남로",
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "새만금종합수산시장",
+    "name:en": "Saemangeum Fish Market",
+    "name:ko": "새만금종합수산시장",
+    "phone": "+82 063-452-9757"
+  }
+},
+{
+  "type": "way",
+  "id": 673861229,
+  "center": {
+    "lat": 35.5735529,
+    "lon": 126.8467435
+  },
+  "tags": {
+    "addr:housenumber": "41",
+    "addr:street": "연지시장3길",
+    "amenity": "marketplace",
+    "name": "연지시장",
+    "name:en": "Yeonji Market",
+    "name:ko": "연지시장",
+    "phone": "+82 063-532-5380"
+  }
+},
+{
+  "type": "way",
+  "id": 868962525,
+  "center": {
+    "lat": 35.6051815,
+    "lon": 126.2820262
+  },
+  "tags": {
+    "name": "위도해수욕장",
+    "name:en": "Wido Beach",
+    "name:ko": "위도해수욕장",
+    "natural": "beach",
+    "surface": "sand",
+    "website": "https://www.buan.go.kr/tour/board/view.buan?boardId=BBS_0000241&menuCd=DOM_000003001004000000&startPage=1&dataSid=161486"
+  }
+},
+{
+  "type": "way",
+  "id": 877900939,
+  "center": {
+    "lat": 35.9764509,
+    "lon": 126.7391251
+  },
+  "tags": {
+    "building": "yes",
+    "name": "롯데몰 군산점",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 911708810,
+  "center": {
+    "lat": 35.9832097,
+    "lon": 126.7203573
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "군산공설시장"
+  }
+},
+{
+  "type": "way",
+  "id": 919631243,
+  "center": {
+    "lat": 35.9941033,
+    "lon": 126.7052558
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "retail",
+    "name": "군산수산물종합센터"
+  }
+},
+{
+  "type": "way",
+  "id": 946849576,
+  "center": {
+    "lat": 35.7079389,
+    "lon": 126.6545222
+  },
+  "tags": {
+    "archaeological_site": "megalith",
+    "historic": "archaeological_site",
+    "historic:civilization": "prehistoric",
+    "leisure": "park",
+    "name": "부안 구암리 지석묘군",
+    "name:en": "Buan Guam-ri Dolmen Site",
+    "name:ko": "부안 구암리 지석묘군",
+    "name:ko-Latn": "Buan Guamri Jiseokmyogun",
+    "wikidata": "Q19940026",
+    "wikipedia": "ko:부안 구암리 지석묘군"
+  }
+},
+{
+  "type": "way",
+  "id": 979743237,
+  "center": {
+    "lat": 35.6784976,
+    "lon": 127.2680723
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "관촌전통시장",
+    "name:en": "Gwanchon Traditional Market",
+    "name:ko": "관촌전통시장"
+  }
+},
+{
+  "type": "way",
+  "id": 982134527,
+  "center": {
+    "lat": 35.8344679,
+    "lon": 127.1219235
+  },
+  "tags": {
+    "addr:city": "전주시",
+    "addr:district": "완산구",
+    "addr:province": "전북특별자치도",
+    "addr:subdistrict": "서신동",
+    "branch": "전주점",
+    "brand": "롯데백화점",
+    "brand:en": "Lotte Department Store",
+    "brand:ko": "롯데백화점",
+    "brand:wikidata": "Q489905",
+    "brand:wikipedia": "ko:롯데백화점",
+    "building": "yes",
+    "building:levels": "7",
+    "height": "27",
+    "name": "롯데백화점",
+    "name:en": "Lotte Department Store",
+    "name:ko": "롯데백화점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 997710493,
+  "center": {
+    "lat": 35.7941540,
+    "lon": 126.6371954
+  },
+  "tags": {
+    "addr:housenumber": "12",
+    "addr:street": "양지길",
+    "historic": "archaeological_site",
+    "leisure": "park",
+    "name": "간재선생유지",
+    "name:ko": "간재선생유지",
+    "name:ko-Hani": "艮齋先生遺址",
+    "name:ko-Latn": "Ganjaeseonsaengyuji",
+    "wikidata": "Q28698475",
+    "wikipedia": "ko:간재선생유지"
+  }
+},
+{
+  "type": "way",
+  "id": 1013492888,
+  "center": {
+    "lat": 35.8724933,
+    "lon": 127.1236376
+  },
+  "tags": {
+    "addr:city": "전주시",
+    "addr:district": "덕진구",
+    "addr:housenumber": "9",
+    "addr:postcode": "55149",
+    "addr:province": "전북특별자치도",
+    "addr:street": "세병서로",
+    "addr:subdistrict": "송천동2가",
+    "building": "yes",
+    "name": "디케이몰",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1014087169,
+  "center": {
+    "lat": 35.8475805,
+    "lon": 127.1528984
+  },
+  "tags": {
+    "addr:city": "전주시",
+    "addr:district": "덕진구",
+    "addr:housenumber": "771",
+    "addr:postcode": "54909",
+    "addr:province": "전북특별자치도",
+    "addr:street": "백제대로",
+    "addr:subdistrict": "우아동3가",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "brand:wikipedia": "ko:홈플러스",
+    "building": "yes",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 1164325005,
+  "center": {
+    "lat": 35.9740981,
+    "lon": 127.2053783
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "고산미소시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1164338689,
+  "center": {
+    "lat": 35.9753185,
+    "lon": 127.2080422
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "고산시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1167794588,
+  "center": {
+    "lat": 35.9386600,
+    "lon": 127.1673045
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "봉동생강골시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1221805977,
+  "center": {
+    "lat": 36.0808143,
+    "lon": 126.9584950
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "함열시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1253810132,
+  "center": {
+    "lat": 35.6144379,
+    "lon": 127.2830758
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "임실시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1319794111,
+  "center": {
+    "lat": 35.5832480,
+    "lon": 126.2537121
+  },
+  "tags": {
+    "name": "논금해수욕장",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 1319794117,
+  "center": {
+    "lat": 35.5912283,
+    "lon": 126.2711022
+  },
+  "tags": {
+    "name": "깊은금해수욕장",
+    "name:en": "Gipeungeum Beach",
+    "name:ko": "깊은금해수욕장",
+    "name:ko-Latn": "Gipeungeumhaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1319824957,
+  "center": {
+    "lat": 35.6604354,
+    "lon": 126.5047829
+  },
+  "tags": {
+    "name": "고사포해수욕장",
+    "name:en": "Gosapo Beach",
+    "name:ko": "고사포해수욕장",
+    "name:ko-Latn": "Gosapohaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1335375776,
+  "center": {
+    "lat": 35.4436964,
+    "lon": 126.4343147
+  },
+  "tags": {
+    "addr:city": "고창군",
+    "addr:housenumber": "545",
+    "addr:province": "전북특별자치도",
+    "addr:street": "진암구시포로",
+    "name": "구시포해수욕장",
+    "name:en": "Gusipo Beach",
+    "name:ko": "구시포해수욕장",
+    "natural": "beach",
+    "phone": "063-560-8272"
+  }
+},
+{
+  "type": "way",
+  "id": 1335375881,
+  "center": {
+    "lat": 35.5153549,
+    "lon": 126.4815483
+  },
+  "tags": {
+    "name": "동호해수욕장",
+    "name:en": "Dongho Beach",
+    "name:ko": "동호해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1337627911,
+  "center": {
+    "lat": 35.6016229,
+    "lon": 126.4788607
+  },
+  "tags": {
+    "name": "상록해수욕장",
+    "name:en": "Sangnok Beach",
+    "name:ko": "상록해수욕장",
+    "name:ko-Latn": "Sangnokhaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1343032258,
+  "center": {
+    "lat": 35.8670848,
+    "lon": 127.1209148
+  },
+  "tags": {
+    "addr:city": "전주시",
+    "addr:district": "덕진구",
+    "addr:housenumber": "225",
+    "addr:postcode": "54827",
+    "addr:province": "전북특별자치도",
+    "addr:street": "송천중앙로",
+    "addr:subdistrict": "송천동2가",
+    "building": "yes",
+    "name": "파인트리몰",
+    "name:ko": "파인트리몰",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1546262840,
+  "center": {
+    "lat": 35.4614788,
+    "lon": 127.6020333
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "commercial",
+    "building:levels": "1",
+    "name": "인월전통시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1573949488,
+  "center": {
+    "lat": 35.4324209,
+    "lon": 126.6983780
+  },
+  "tags": {
+    "addr:city": "고창군",
+    "addr:housenumber": "62-11",
+    "addr:postcode": "56438",
+    "addr:province": "전북특별자치도",
+    "addr:street": "동리로",
+    "addr:subdistrict": "읍내리",
+    "addr:town": "고창읍",
+    "amenity": "marketplace",
+    "building": "yes",
+    "layer": "1",
+    "name": "고창전통시장",
+    "name:en": "Gochang Traditional Market",
+    "name:fr": "Marché traditionnel de Gochang"
+  }
+}
+
+  ]
+}
