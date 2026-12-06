@@ -1,0 +1,985 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-06T23:28:43Z",
+    "timestamp_areas_base": "2026-12-06T20:39:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 368767688,
+  "lat": 36.3562753,
+  "lon": 127.3781602,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "다솜의원",
+    "name:en": "Dasomuiwon",
+    "name:ko": "다솜의원",
+    "name:ko-Latn": "Dasomuiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 448093385,
+  "lat": 36.3289170,
+  "lon": 127.2809780,
+  "tags": {
+    "ele": "532",
+    "name": "금수봉",
+    "name:en": "Geumsubong",
+    "name:ko": "금수봉",
+    "natural": "peak",
+    "wikidata": "Q27320245"
+  }
+},
+{
+  "type": "node",
+  "id": 3817486110,
+  "lat": 36.4875221,
+  "lon": 127.3120892,
+  "tags": {
+    "ele": "200",
+    "name": "괴화산",
+    "name:en": "Goehwasan (Mountain)",
+    "name:ko": "괴화산",
+    "natural": "peak",
+    "wikidata": "Q27320675"
+  }
+},
+{
+  "type": "node",
+  "id": 4408878614,
+  "lat": 36.3138662,
+  "lon": 127.3190466,
+  "tags": {
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4634725516,
+  "lat": 36.3212760,
+  "lon": 127.3935223,
+  "tags": {
+    "addr:city": "대전광역시",
+    "addr:district": "중구",
+    "addr:housenumber": "58",
+    "addr:street": "평촌로",
+    "branch": "유천점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4639657378,
+  "lat": 36.3062542,
+  "lon": 127.3877325,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "산성시장"
+  }
+},
+{
+  "type": "node",
+  "id": 4642557503,
+  "lat": 36.3082099,
+  "lon": 127.3363013,
+  "tags": {
+    "branch": "익스프레스",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4646863389,
+  "lat": 36.3503956,
+  "lon": 127.4371505,
+  "tags": {
+    "name": "신세계 스타일마켓",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 4810827953,
+  "lat": 36.3488082,
+  "lon": 127.3864948,
+  "tags": {
+    "name": "샤크존",
+    "name:en": "Shark Zone",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 6583248785,
+  "lat": 36.3672740,
+  "lon": 127.3805891,
+  "tags": {
+    "name": "Nha hàng vesta",
+    "name:vi": "nhà hàng vesta",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 7922029756,
+  "lat": 36.6491341,
+  "lon": 127.2566821,
+  "tags": {
+    "ele": "209.5",
+    "name": "송학산",
+    "name:ko": "송학산",
+    "natural": "peak",
+    "wikidata": "Q27340651"
+  }
+},
+{
+  "type": "node",
+  "id": 7922029758,
+  "lat": 36.6855926,
+  "lon": 127.2425192,
+  "tags": {
+    "ele": "459.9",
+    "name": "운주산",
+    "name:ko": "운주산",
+    "natural": "peak",
+    "wikidata": "Q27290243"
+  }
+},
+{
+  "type": "node",
+  "id": 7922029759,
+  "lat": 36.6515578,
+  "lon": 127.2244730,
+  "tags": {
+    "ele": "197.4",
+    "name": "고장산",
+    "name:ko": "고장산",
+    "natural": "peak",
+    "wikidata": "Q27340663"
+  }
+},
+{
+  "type": "node",
+  "id": 7922029762,
+  "lat": 36.6323382,
+  "lon": 127.2033673,
+  "tags": {
+    "ele": "424.1",
+    "name": "금성산",
+    "name:ko": "금성산",
+    "natural": "peak",
+    "wikidata": "Q27340673"
+  }
+},
+{
+  "type": "node",
+  "id": 8038332869,
+  "lat": 36.3847181,
+  "lon": 127.4391907,
+  "tags": {
+    "ele": "424",
+    "name": "계족산",
+    "natural": "peak",
+    "wikidata": "Q27320692"
+  }
+},
+{
+  "type": "node",
+  "id": 8190314716,
+  "lat": 36.3964787,
+  "lon": 127.2788511,
+  "tags": {
+    "ele": "574",
+    "name": "우산봉",
+    "natural": "peak",
+    "wikidata": "Q27266960"
+  }
+},
+{
+  "type": "node",
+  "id": 8276812926,
+  "lat": 36.2961884,
+  "lon": 127.4218597,
+  "tags": {
+    "ele": "457.4",
+    "name": "보문산",
+    "natural": "peak",
+    "wikidata": "Q27320702"
+  }
+},
+{
+  "type": "node",
+  "id": 12111897591,
+  "lat": 36.4994251,
+  "lon": 127.2563675,
+  "tags": {
+    "name": "AK 플라자 세종",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 30123734,
+  "center": {
+    "lat": 36.3583353,
+    "lon": 127.3542657
+  },
+  "tags": {
+    "addr:housenumber": "502",
+    "addr:postcode": "34184",
+    "addr:street": "한밭대로",
+    "branch": "유성점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "brand:wikipedia": "ko:홈플러스",
+    "building": "commercial",
+    "building:levels": "3",
+    "check_date": "2026-05-28",
+    "check_date:opening_hours": "2026-05-28",
+    "name": "홈플러스 유성점",
+    "name:en": "Homeplus",
+    "opening_hours": "Mo-Sa 10:00-22:00",
+    "phone": "+82 42 841 2080",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 30373448,
+  "center": {
+    "lat": 36.2842524,
+    "lon": 127.3880932
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "뿌리공원",
+    "name:en": "Ppuri Park",
+    "name:ko": "뿌리공원",
+    "wikidata": "Q27320639"
+  }
+},
+{
+  "type": "way",
+  "id": 30659296,
+  "center": {
+    "lat": 36.3202535,
+    "lon": 127.4077425
+  },
+  "tags": {
+    "addr:city": "대전광역시",
+    "addr:district": "중구",
+    "addr:housenumber": "1690",
+    "addr:postcode": "34956",
+    "addr:street": "계백로",
+    "branch": "문화점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "brand:wikipedia": "ko:홈플러스",
+    "building": "yes",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 30758011,
+  "center": {
+    "lat": 36.3479138,
+    "lon": 127.4577896
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "우암사적공원",
+    "name:en": "Wooam Historic Park",
+    "name:ko": "우암사적공원",
+    "wikidata": "Q64769089"
+  }
+},
+{
+  "type": "way",
+  "id": 78487991,
+  "center": {
+    "lat": 36.3068810,
+    "lon": 127.4580161
+  },
+  "tags": {
+    "branch": "가오점 (Home Plus Gao)",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "yes",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 79213431,
+  "center": {
+    "lat": 36.3605326,
+    "lon": 127.3784211
+  },
+  "tags": {
+    "historic": "archaeological_site",
+    "leisure": "park",
+    "name": "둔산선사유적지",
+    "name:en": "Dunsan Prehistoric Site",
+    "name:ja": "屯山先史遺跡地",
+    "name:ko": "둔산선사유적지",
+    "wikidata": "Q19483738",
+    "wikipedia": "ko:대전 둔산 선사유적지"
+  }
+},
+{
+  "type": "way",
+  "id": 98092097,
+  "center": {
+    "lat": 36.3520375,
+    "lon": 127.3782107
+  },
+  "tags": {
+    "addr:city": "대전광역시",
+    "addr:district": "서구",
+    "addr:housenumber": "211",
+    "addr:postcode": "35229",
+    "addr:street": "대덕대로",
+    "building": "commercial",
+    "building:levels": "12",
+    "name": "갤러리아 타임월드",
+    "name:en": "The Galleria Timeworld",
+    "shop": "department_store",
+    "source": "Bing (adjusted)"
+  }
+},
+{
+  "type": "way",
+  "id": 180381754,
+  "center": {
+    "lat": 36.3406729,
+    "lon": 127.3895557
+  },
+  "tags": {
+    "brand": "롯데백화점",
+    "brand:ko": "롯데백화점",
+    "brand:wikidata": "Q489905",
+    "brand:wikipedia": "ko:롯데백화점",
+    "building": "yes",
+    "name": "롯데백화점",
+    "name:en": "Lotte Department Store",
+    "name:ja": "ロッテ百貨店",
+    "name:ko": "롯데백화점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 469025659,
+  "center": {
+    "lat": 36.5073736,
+    "lon": 127.2588277
+  },
+  "tags": {
+    "addr:housenumber": "154",
+    "addr:postcode": "30102",
+    "addr:street": "절재로",
+    "building": "yes",
+    "name": "홈플러스 세종점",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스 세종점",
+    "shop": "mall",
+    "smoking": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 470182342,
+  "center": {
+    "lat": 36.3637484,
+    "lon": 127.3564696
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Hanbit Plaza",
+    "name:ko": "한빛프라자",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 487345798,
+  "center": {
+    "lat": 36.3473150,
+    "lon": 127.3879888
+  },
+  "tags": {
+    "addr:city": "대전광역시",
+    "addr:district": "서구",
+    "addr:housenumber": "77",
+    "addr:postcode": "35260",
+    "addr:street": "문정로",
+    "addr:subdistrict": "탄방동",
+    "building": "yes",
+    "name": "로데오타운",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 498835176,
+  "center": {
+    "lat": 36.3648426,
+    "lon": 127.3201980
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "청과물동",
+    "operator": "노은농수산물도매시장"
+  }
+},
+{
+  "type": "way",
+  "id": 504718708,
+  "center": {
+    "lat": 36.3267400,
+    "lon": 127.4339192
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "중앙메가프라자"
+  }
+},
+{
+  "type": "way",
+  "id": 504718710,
+  "center": {
+    "lat": 36.3273077,
+    "lon": 127.4335899
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "신중앙시장",
+    "name:en": "Sin Jungang Market",
+    "name:ko": "신중앙시장"
+  }
+},
+{
+  "type": "way",
+  "id": 504718713,
+  "center": {
+    "lat": 36.3277810,
+    "lon": 127.4333434
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "중앙도매시장"
+  }
+},
+{
+  "type": "way",
+  "id": 504718716,
+  "center": {
+    "lat": 36.3290568,
+    "lon": 127.4319720
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "자유도매시장"
+  }
+},
+{
+  "type": "way",
+  "id": 504718718,
+  "center": {
+    "lat": 36.3285840,
+    "lon": 127.4322220
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "중앙종합시장",
+    "name:ja": "中央総合市場"
+  }
+},
+{
+  "type": "way",
+  "id": 554387448,
+  "center": {
+    "lat": 36.3642030,
+    "lon": 127.3185601
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "채소A동",
+    "operator": "노은농수산물도매시장"
+  }
+},
+{
+  "type": "way",
+  "id": 554387449,
+  "center": {
+    "lat": 36.3650959,
+    "lon": 127.3185922
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "채소B동",
+    "operator": "노은농수산물도매시장"
+  }
+},
+{
+  "type": "way",
+  "id": 566845547,
+  "center": {
+    "lat": 36.4426213,
+    "lon": 127.4101199
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "을미기공원",
+    "name:en": "Eulmigi Park",
+    "name:ko": "을미기공원",
+    "wikidata": "Q27320633"
+  }
+},
+{
+  "type": "way",
+  "id": 727934845,
+  "center": {
+    "lat": 36.3288141,
+    "lon": 127.4252292
+  },
+  "tags": {
+    "addr:city": "대전광역시",
+    "addr:district": "중구",
+    "addr:housenumber": "141",
+    "addr:postcode": "34838",
+    "addr:street": "중앙로",
+    "addr:subdistrict": "선화동",
+    "building": "yes",
+    "name": "NC백화점 중앙로역점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 745539001,
+  "center": {
+    "lat": 36.3517348,
+    "lon": 127.3957730
+  },
+  "tags": {
+    "building": "yes",
+    "name": "세이브존",
+    "name:en": "Save Zone",
+    "name:ko": "세이브존",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 769546308,
+  "center": {
+    "lat": 36.3577185,
+    "lon": 127.4064776
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "수산1경매장",
+    "operator": "대전광역시오정농수산물도매시장관리사업소"
+  }
+},
+{
+  "type": "way",
+  "id": 769546309,
+  "center": {
+    "lat": 36.3589395,
+    "lon": 127.4053162
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "양파경매동",
+    "operator": "대전광역시오정농수산물도매시장관리사업소"
+  }
+},
+{
+  "type": "way",
+  "id": 769546310,
+  "center": {
+    "lat": 36.3588306,
+    "lon": 127.4066559
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "building:levels": "3",
+    "name": "복합상가동",
+    "operator": "대전광역시오정농수산물도매시장관리사업소"
+  }
+},
+{
+  "type": "way",
+  "id": 777474570,
+  "center": {
+    "lat": 36.6004745,
+    "lon": 127.3004212
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "세종전통시장",
+    "name:en": "Sejong Traditional Market",
+    "name:ko": "세종전통시장",
+    "name:ko-Latn": "sejong jeontong si-jang"
+  }
+},
+{
+  "type": "way",
+  "id": 789316389,
+  "center": {
+    "lat": 36.4666426,
+    "lon": 127.2821248
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "대평전통시장",
+    "name:ko": "대평전통시장"
+  }
+},
+{
+  "type": "way",
+  "id": 799013764,
+  "center": {
+    "lat": 36.4950549,
+    "lon": 127.2848034
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "국립세종수목원",
+    "name:en": "Sejong National Arboretum",
+    "name:ja": "国立世宗樹木園",
+    "name:ko": "국립세종수목원",
+    "name:ko-Hani": "國立世宗樹木園",
+    "opening_hours:covid19": "off",
+    "wikidata": "Q12585765"
+  }
+},
+{
+  "type": "way",
+  "id": 817917095,
+  "center": {
+    "lat": 36.3599375,
+    "lon": 127.4040542
+  },
+  "tags": {
+    "addr:city": "대전광역시",
+    "addr:district": "대덕구",
+    "addr:housenumber": "161-67",
+    "addr:postcode": "34377",
+    "addr:street": "한밭대로1003번길",
+    "addr:subdistrict": "오정동",
+    "amenity": "marketplace",
+    "landuse": "commercial",
+    "name": "축산물도매시장"
+  }
+},
+{
+  "type": "way",
+  "id": 886827031,
+  "center": {
+    "lat": 36.4351551,
+    "lon": 127.3869801
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "landuse": "retail",
+    "name": "송강전통시장",
+    "name:en": "Songgang Market",
+    "name:ko": "송강전통시장"
+  }
+},
+{
+  "type": "way",
+  "id": 923326999,
+  "center": {
+    "lat": 36.3753042,
+    "lon": 127.3822383
+  },
+  "tags": {
+    "addr:city": "대전광역시",
+    "addr:district": "유성구",
+    "addr:housenumber": "1",
+    "addr:postcode": "34126",
+    "addr:street": "엑스포로",
+    "building": "yes",
+    "layer": "2",
+    "name": "대전신세계백화점 Art & Science",
+    "name:en": "Daejeon Shinsegae Department Store Art & Science",
+    "name:ja": "大田新世界百貨店 Art & Science",
+    "name:ko": "대전신세계백화점 Art & Science",
+    "shop": "department_store",
+    "website": "https://www.shinsegae.com/daejeon/index.do"
+  }
+},
+{
+  "type": "way",
+  "id": 1026587944,
+  "center": {
+    "lat": 36.3009073,
+    "lon": 127.3354105
+  },
+  "tags": {
+    "addr:city": "대전광역시",
+    "addr:district": "서구",
+    "addr:housenumber": "98",
+    "addr:street": "관저중로",
+    "building": "yes",
+    "layer": "1",
+    "name": "리틀파워존",
+    "phone": "+82 42 542 0991",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1095641085,
+  "center": {
+    "lat": 36.3661779,
+    "lon": 127.3199617
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "양념동",
+    "operator": "노은농수산물도매시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1095641086,
+  "center": {
+    "lat": 36.3662199,
+    "lon": 127.3213423
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "수산물 시장",
+    "operator": "노은농수산물도매시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1098227632,
+  "center": {
+    "lat": 36.3661983,
+    "lon": 127.3191147
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "저온 경매장",
+    "operator": "노은농수산물도매시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1098227633,
+  "center": {
+    "lat": 36.3658839,
+    "lon": 127.3194460
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "구근류동",
+    "operator": "노은농수산물도매시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1098227634,
+  "center": {
+    "lat": 36.3657049,
+    "lon": 127.3186841
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "친환경 경매장",
+    "operator": "노은농수산물도매시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1098227635,
+  "center": {
+    "lat": 36.3649633,
+    "lon": 127.3206574
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "노은농수산물도매시장",
+    "operator": "노은농수산물도매시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1123123774,
+  "center": {
+    "lat": 36.3661771,
+    "lon": 127.4317408
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "roof",
+    "layer": "1",
+    "name": "법동전통시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1139526703,
+  "center": {
+    "lat": 36.3126368,
+    "lon": 127.3190145
+  },
+  "tags": {
+    "building": "commercial",
+    "name": "모다아울렛",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1282007851,
+  "center": {
+    "lat": 36.3596750,
+    "lon": 127.4066220
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "채소경매동",
+    "operator": "대전광역시오정농수산물도매시장관리사업소",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "way",
+  "id": 1282007853,
+  "center": {
+    "lat": 36.3576669,
+    "lon": 127.4066719
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "건해산물경매장",
+    "operator": "대전광역시오정농수산물도매시장관리사업소"
+  }
+},
+{
+  "type": "way",
+  "id": 1282007854,
+  "center": {
+    "lat": 36.3575256,
+    "lon": 127.4058813
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "수산1경매장",
+    "operator": "대전광역시오정농수산물도매시장관리사업소"
+  }
+},
+{
+  "type": "way",
+  "id": 1314311175,
+  "center": {
+    "lat": 36.3537277,
+    "lon": 127.3440638
+  },
+  "tags": {
+    "addr:housenumber": "119",
+    "addr:postcode": "34187",
+    "addr:street": "계룡로",
+    "building": "yes",
+    "check_date": "2026-05-08",
+    "check_date:opening_hours": "2026-05-08",
+    "name": "NC 대전유성점",
+    "name:en": "NC Department Store",
+    "opening_hours": "Mo-Su 10:30-21:00",
+    "phone": "+82 42 332 0000",
+    "shop": "department_store",
+    "website": "https://www.elandretail.com/store01.do?branchID=00110054"
+  }
+},
+{
+  "type": "relation",
+  "id": 12031863,
+  "center": {
+    "lat": 36.4234827,
+    "lon": 127.3986345
+  },
+  "tags": {
+    "addr:city": "대전광역시",
+    "addr:district": "유성구",
+    "addr:housenumber": "123",
+    "addr:postcode": "34030",
+    "addr:street": "테크노중앙로",
+    "building": "yes",
+    "level": "0",
+    "name": "현대프리미엄아울렛 대전점",
+    "name:en": "Hyundai Premium Outlet Daejeon",
+    "name:ko": "현대프리미엄아울렛 대전점",
+    "shop": "department_store",
+    "type": "multipolygon",
+    "website": "https://www.ehyundai.com/newPortal/outlet/DP/DP000000_V.do?branchCd=B00177000"
+  }
+}
+
+  ]
+}

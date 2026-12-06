@@ -1,0 +1,754 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-06T23:29:38Z",
+    "timestamp_areas_base": "2026-12-06T20:39:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 368975476,
+  "lat": 36.2192960,
+  "lon": 127.3394828,
+  "tags": {
+    "name": "장태산자연휴양림",
+    "name:en": "Jangtaesan Forest",
+    "name:ko": "장태산자연휴양림",
+    "name:ko-Latn": "Jangtaesanjayeonhyuyangnim",
+    "tourism": "picnic_site",
+    "tourism_1": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 3714943689,
+  "lat": 36.3769388,
+  "lon": 127.3887329,
+  "tags": {
+    "charge": "2500 KRW",
+    "fee": "yes",
+    "name": "세계엑스포기념품박물관",
+    "name:en": "Daejeon Expo Commemorate Center / World Expo Souvenirs Museum",
+    "name:ja": "世界エキスポ記念品博物館",
+    "name:ko": "세계엑스포기념품박물관",
+    "opening_hours": "Tu-Su 10:00-17:30",
+    "phone": "+82 42 869 5246",
+    "source": "survay",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 4191276792,
+  "lat": 36.3771623,
+  "lon": 127.3749849,
+  "tags": {
+    "addr:housenumber": "481",
+    "addr:street": "대덕대로 (Daedeokdaero)",
+    "name": "과학관역",
+    "name:en": "Maglev Science Station - National Science Museum",
+    "name:ja": "科学館駅",
+    "name:ko": "과학관역",
+    "opening_hours": "Tu-Su 09:30-17:50",
+    "tourism": "attraction",
+    "website": "https://www.science.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 4633135411,
+  "lat": 36.5062228,
+  "lon": 127.2580856,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "정부세종청사 스포츠센터",
+    "name:ko": "정부세종청사 스포츠센터"
+  }
+},
+{
+  "type": "node",
+  "id": 4750120723,
+  "lat": 36.3717968,
+  "lon": 127.3880939,
+  "tags": {
+    "historic": "monument",
+    "name": "엑스포다리",
+    "name:en": "EXPO Bridge",
+    "name:ja": "エキスポ橋",
+    "name:ko": "엑스포다리"
+  }
+},
+{
+  "type": "node",
+  "id": 5359447346,
+  "lat": 36.4749758,
+  "lon": 127.4796337,
+  "tags": {
+    "checkpoint": "cycling",
+    "checkpoint:type": "stamp",
+    "name": "대청댐 인증센터",
+    "name:en": "Daecheong Dam Certification Center",
+    "name:ko": "대청댐 인증센터",
+    "opening_hours": "24/7",
+    "operator": "한국수자원공사",
+    "operator:en": "Korea Water Resources Corporation (K-Water)",
+    "self_service": "yes",
+    "source": "bike.go.kr",
+    "supervised": "no",
+    "tourism": "checkpoint",
+    "website": "https://www.bike.go.kr/content.do?key=2006176999425",
+    "wikimedia_commons": "https://commons.wikimedia.org/wiki/File:Daechong_Dam_Certification_Center.jpg"
+  }
+},
+{
+  "type": "node",
+  "id": 5579704721,
+  "lat": 36.4405483,
+  "lon": 127.4893847,
+  "tags": {
+    "name": "대청호 전망좋은 곳",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 7339663485,
+  "lat": 36.4767842,
+  "lon": 127.4807736,
+  "tags": {
+    "name": "대청댐",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 7997232257,
+  "lat": 36.5909102,
+  "lon": 127.2922456,
+  "tags": {
+    "leisure": "fitness_centre",
+    "name": "써밋주짓수 조치원점",
+    "name:ko": "써밋주짓수 조치원점"
+  }
+},
+{
+  "type": "node",
+  "id": 8038332869,
+  "lat": 36.3847181,
+  "lon": 127.4391907,
+  "tags": {
+    "ele": "424",
+    "name": "계족산",
+    "natural": "peak",
+    "wikidata": "Q27320692"
+  }
+},
+{
+  "type": "node",
+  "id": 10980021805,
+  "lat": 36.2188641,
+  "lon": 127.3402937,
+  "tags": {
+    "addr:street": "장안로",
+    "name": "장태산 자연휴양림",
+    "name:en": "Jangtaesan Natural Recreation Forest",
+    "tourism": "attraction",
+    "website": "https://www.jangtaesan.or.kr:454/covid_intro.asp"
+  }
+},
+{
+  "type": "node",
+  "id": 11189809558,
+  "lat": 36.3885341,
+  "lon": 127.4390459,
+  "tags": {
+    "name": "계족산전망대",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 11192494350,
+  "lat": 36.3770387,
+  "lon": 127.4351835,
+  "tags": {
+    "name": "계족산약수",
+    "natural": "spring"
+  }
+},
+{
+  "type": "node",
+  "id": 11192529010,
+  "lat": 36.3748986,
+  "lon": 127.4527091,
+  "tags": {
+    "name": "계족산약수터",
+    "natural": "spring"
+  }
+},
+{
+  "type": "node",
+  "id": 11701089351,
+  "lat": 36.5052784,
+  "lon": 127.2622310,
+  "tags": {
+    "access": "permit",
+    "description": "정부세종청사는 국가보안시설로 신분증 필요.",
+    "fee": "no",
+    "fixme": "옥상을 따라 정원을 영역으로 그려야 합니다.(누구라도 짬이 되시는 분이 먼저 해 주시면 고맙겠습니다.)",
+    "leisure": "garden",
+    "name": "정부세종청사 옥상정원",
+    "operator": "정부세종청사",
+    "operator:type": "government",
+    "website": "https://www.gbmo.go.kr/chungsa/cm/cntnts/cntntsView.do?mi=1159&cntntsId=1043"
+  }
+},
+{
+  "type": "node",
+  "id": 12777369036,
+  "lat": 36.3753735,
+  "lon": 127.3808242,
+  "tags": {
+    "name": "대전 엑스포 아쿠아리움",
+    "tourism": "aquarium"
+  }
+},
+{
+  "type": "node",
+  "id": 13991796110,
+  "lat": 36.5955853,
+  "lon": 127.2881527,
+  "tags": {
+    "access": "yes",
+    "leisure": "swimming_pool",
+    "location": "indoor",
+    "name": "조치원수영장",
+    "name:ko": "조치원수영장"
+  }
+},
+{
+  "type": "node",
+  "id": 14018867789,
+  "lat": 36.3861492,
+  "lon": 127.4866095,
+  "tags": {
+    "information": "board",
+    "name": "대청호오백리길 4구간 안내판",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14018906459,
+  "lat": 36.3774431,
+  "lon": 127.4769764,
+  "tags": {
+    "information": "board",
+    "name": "대청호오백리길 안내판",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14323053956,
+  "lat": 36.5914294,
+  "lon": 127.2920706,
+  "tags": {
+    "leisure": "fitness_centre",
+    "name": "골든타임핏 헬스 PT 조치원점",
+    "name:ko": "골든타임핏 헬스 PT 조치원점"
+  }
+},
+{
+  "type": "node",
+  "id": 14436227160,
+  "lat": 36.3505423,
+  "lon": 127.4639828,
+  "tags": {
+    "information": "guidepost",
+    "name": "세천공원 3.0km/계족산성 7.1km/옥정사 0.5km",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 30373448,
+  "center": {
+    "lat": 36.2842524,
+    "lon": 127.3880932
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "뿌리공원",
+    "name:en": "Ppuri Park",
+    "name:ko": "뿌리공원",
+    "wikidata": "Q27320639"
+  }
+},
+{
+  "type": "way",
+  "id": 30614864,
+  "center": {
+    "lat": 36.3690557,
+    "lon": 127.3908372
+  },
+  "tags": {
+    "leisure": "garden",
+    "name": "한밭수목원동",
+    "name:en": "Hanbat Arboretum East",
+    "name:ja": "ハンバッ樹木園東",
+    "name:ko": "한밭수목원동",
+    "name:ko-Latn": "Hanbatsumokwondong"
+  }
+},
+{
+  "type": "way",
+  "id": 30614866,
+  "center": {
+    "lat": 36.3691582,
+    "lon": 127.3851554
+  },
+  "tags": {
+    "leisure": "garden",
+    "name": "한밭수목원서",
+    "name:en": "Hanbat Arboretum West",
+    "name:ja": "ハンバッ樹木園西",
+    "name:ko": "한밭수목원서",
+    "name:ko-Latn": "Hanbatsumokwonseo"
+  }
+},
+{
+  "type": "way",
+  "id": 32660867,
+  "center": {
+    "lat": 36.3760416,
+    "lon": 127.3880080
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "엑스포과학공원",
+    "name:en": "Daejeon Expo Science Park",
+    "name:ja": "大田エキスポ科学公園",
+    "name:ko": "엑스포과학공원"
+  }
+},
+{
+  "type": "way",
+  "id": 183944876,
+  "center": {
+    "lat": 36.6057509,
+    "lon": 127.2381146
+  },
+  "tags": {
+    "name": "고복저수지",
+    "name:en": "Gobok Reservoir",
+    "name:ko": "고복저수지",
+    "natural": "water",
+    "review": "no",
+    "source": "Bing (adjusted)",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 468982891,
+  "center": {
+    "lat": 36.3985073,
+    "lon": 127.4056983
+  },
+  "tags": {
+    "addr:city": "대전광역시",
+    "addr:district": "유성구",
+    "addr:housenumber": "476",
+    "addr:postcode": "34049",
+    "addr:street": "엑스포로",
+    "addr:subdistrict": "전민동",
+    "description": "전민동내에 위치한 도시공원. 전민동사람들의 휴게공간이자 삶의 쉼터",
+    "leisure": "park",
+    "name": "엑스포근린공원"
+  }
+},
+{
+  "type": "way",
+  "id": 469645168,
+  "center": {
+    "lat": 36.6068273,
+    "lon": 127.3003297
+  },
+  "tags": {
+    "addr:housenumber": "75-21",
+    "addr:postcode": "30024",
+    "addr:street": "수원지길",
+    "leisure": "park",
+    "name": "조치원문화정원",
+    "name:en": "Jochiwon Cultural Garden",
+    "name:ko": "조치원문화정원",
+    "name:ko-Latn": "jochiwon munhwa jeong-won"
+  }
+},
+{
+  "type": "way",
+  "id": 471323757,
+  "center": {
+    "lat": 36.5951899,
+    "lon": 127.2843650
+  },
+  "tags": {
+    "addr:housenumber": "116",
+    "addr:postcode": "30030",
+    "addr:street": "대첩로",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "세종시민체육관",
+    "name:en": "Sejong Civic Gymnasium",
+    "name:ko": "세종시민체육관",
+    "name:ko-Latn": "sejongsimin cheyuggwan"
+  }
+},
+{
+  "type": "way",
+  "id": 472545129,
+  "center": {
+    "lat": 36.6708149,
+    "lon": 127.2094231
+  },
+  "tags": {
+    "addr:housenumber": "217",
+    "addr:postcode": "30009",
+    "addr:street": "신송로",
+    "leisure": "park",
+    "name": "베어트리파크",
+    "name:ko": "베어트리파크"
+  }
+},
+{
+  "type": "way",
+  "id": 499298420,
+  "center": {
+    "lat": 36.3604006,
+    "lon": 127.2831791
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "엑스포 기념동산"
+  }
+},
+{
+  "type": "way",
+  "id": 778324437,
+  "center": {
+    "lat": 36.5984541,
+    "lon": 127.2968982
+  },
+  "tags": {
+    "addr:city": "세종특별자치시",
+    "addr:subdistrict": "원리",
+    "addr:town": "조치원읍",
+    "leisure": "park",
+    "name": "조치원 도시숲공원",
+    "name:en": "Jochiwon Urban Forest Park",
+    "name:ko": "조치원 도시숲공원"
+  }
+},
+{
+  "type": "way",
+  "id": 781339673,
+  "center": {
+    "lat": 36.6086411,
+    "lon": 127.1703628
+  },
+  "tags": {
+    "building": "yes",
+    "name": "세종시립민속박물관",
+    "name:ko": "세종시립민속박물관",
+    "operator": "세종특별자치시",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 783894652,
+  "center": {
+    "lat": 36.5948990,
+    "lon": 127.2847556
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "세종시민체육관 보조체육관",
+    "name:ko": "세종시민체육관 보조체육관"
+  }
+},
+{
+  "type": "way",
+  "id": 795278960,
+  "center": {
+    "lat": 36.6708850,
+    "lon": 127.3002518
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "세종시시민스포츠센터",
+    "name:ko": "세종시시민스포츠센터"
+  }
+},
+{
+  "type": "way",
+  "id": 798279056,
+  "center": {
+    "lat": 36.5978261,
+    "lon": 127.2878329
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "조치원수변공원",
+    "name:en": "Jochiwon Waterfront Park",
+    "name:ko": "조치원수변공원",
+    "name:ko-Latn": "jochiwon subyeon gong-won"
+  }
+},
+{
+  "type": "way",
+  "id": 799013764,
+  "center": {
+    "lat": 36.4950549,
+    "lon": 127.2848034
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "국립세종수목원",
+    "name:en": "Sejong National Arboretum",
+    "name:ja": "国立世宗樹木園",
+    "name:ko": "국립세종수목원",
+    "name:ko-Hani": "國立世宗樹木園",
+    "opening_hours:covid19": "off",
+    "wikidata": "Q12585765"
+  }
+},
+{
+  "type": "way",
+  "id": 799290659,
+  "center": {
+    "lat": 36.5991158,
+    "lon": 127.2901978
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "조치원무궁화정원",
+    "name:ko": "조치원무궁화정원"
+  }
+},
+{
+  "type": "way",
+  "id": 804532129,
+  "center": {
+    "lat": 36.5904393,
+    "lon": 127.3009472
+  },
+  "tags": {
+    "addr:housenumber": "98",
+    "addr:postcode": "30036",
+    "addr:street": "허만석로",
+    "leisure": "park",
+    "name": "조치원체육공원",
+    "name:en": "Jochiwon Sports Park",
+    "name:ko": "조치원체육공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1105721370,
+  "center": {
+    "lat": 36.5071816,
+    "lon": 127.2639189
+  },
+  "tags": {
+    "addr:city": "세종특별자치시",
+    "addr:housenumber": "11-10",
+    "addr:postcode": "30103",
+    "addr:street": "도움8로",
+    "addr:subdistrict": "어진동",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "정부세종청사 체육관",
+    "opening_hours": "Mo-Fr 06:00-22:00, Sa-Su 09:00-18:00",
+    "sport": "swimming;pilates;fitness;futsal;badminton;basketball;table_tennis",
+    "website": "http://sjcs-sporex.co.kr"
+  }
+},
+{
+  "type": "way",
+  "id": 1208648826,
+  "center": {
+    "lat": 36.3726933,
+    "lon": 127.4741765
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "대청호자연수변공원",
+    "name:en": "Daecheong Lake Park"
+  }
+},
+{
+  "type": "way",
+  "id": 1222369407,
+  "center": {
+    "lat": 36.5968239,
+    "lon": 127.2841712
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "세종시민운동장"
+  }
+},
+{
+  "type": "way",
+  "id": 1281336567,
+  "center": {
+    "lat": 36.2336607,
+    "lon": 127.4717072
+  },
+  "tags": {
+    "attraction": "formal_garden",
+    "name": "상소동산림욕장",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 1549258355,
+  "center": {
+    "lat": 36.5924963,
+    "lon": 127.3003519
+  },
+  "tags": {
+    "access": "yes",
+    "covered": "yes",
+    "leisure": "pitch",
+    "name": "조치원게이트볼장",
+    "name:ko": "조치원게이트볼장",
+    "sport": "cricket"
+  }
+},
+{
+  "type": "way",
+  "id": 1549258357,
+  "center": {
+    "lat": 36.5923336,
+    "lon": 127.3001887
+  },
+  "tags": {
+    "access": "yes",
+    "leisure": "pitch",
+    "name": "조치원배드민턴장",
+    "name:ko": "조치원배드민턴장",
+    "sport": "badminton"
+  }
+},
+{
+  "type": "relation",
+  "id": 413915,
+  "center": {
+    "lat": 36.4186112,
+    "lon": 127.5718091
+  },
+  "tags": {
+    "name": "대청호",
+    "name:en": "Daecheongho Lake",
+    "name:ko": "대청호",
+    "natural": "water",
+    "ref": "Daecheon Lake",
+    "type": "multipolygon",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "relation",
+  "id": 9734480,
+  "center": {
+    "lat": 36.4978638,
+    "lon": 127.2749096
+  },
+  "tags": {
+    "addr:housenumber": "155",
+    "addr:street": "호수공원길",
+    "leisure": "park",
+    "name": "세종호수공원",
+    "name:ja": "世宗湖水公園",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 12662149,
+  "center": {
+    "lat": 36.3755939,
+    "lon": 127.3761959
+  },
+  "tags": {
+    "addr:city": "대전광역시",
+    "addr:district": "유성구",
+    "addr:housenumber": "481",
+    "addr:postcode": "34143",
+    "addr:street": "대덕대로",
+    "landuse": "commercial",
+    "name": "국립중앙과학관",
+    "name:en": "National Science Museum",
+    "name:ja": "国立中央科学館",
+    "name:ko": "국립중앙과학관",
+    "tourism": "museum",
+    "type": "multipolygon",
+    "website": "https://www.science.go.kr/",
+    "wikidata": "Q487077",
+    "wikipedia": "ko:국립중앙과학관"
+  }
+},
+{
+  "type": "relation",
+  "id": 17336263,
+  "center": {
+    "lat": 36.3478493,
+    "lon": 127.2354124
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "계룡산국립공원",
+    "name:el": "Εθνικό Πάρκο Γκιέριονγκσαν",
+    "name:en": "Gyeryongsan National Park",
+    "name:ja": "鶏龍山国立公園",
+    "name:ko": "계룡산국립공원",
+    "name:ko-Hani": "鷄龍山國立公園",
+    "name:zh": "鷄龍山國立公園",
+    "name:zh-Hans": "鸡笼山国立公园",
+    "name:zh-Hant": "鷄龍山國立公園",
+    "operator": "국립공원공단",
+    "operator:en": "Korea National Park Service",
+    "operator:ko": "국립공원공단",
+    "operator:type": "public",
+    "operator:website": "https://www.knps.or.kr/",
+    "operator:wikidata": "Q12585691",
+    "operator:wikipedia": "ko:국립공원공단",
+    "type": "multipolygon",
+    "wikidata": "Q5624093"
+  }
+},
+{
+  "type": "relation",
+  "id": 18026883,
+  "center": {
+    "lat": 36.3550177,
+    "lon": 127.3456764
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "유성온천공원",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}
