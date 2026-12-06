@@ -154,7 +154,7 @@ for fn in ("pois.json", "nature.json"):
         cat, sub, dwell = k
         if cat in ("sight", "culture") and not HANGUL.search(name):
             continue  # 한국어 이름이 없는 관광지(대개 영문 중복 항목)는 뺀다
-        if cat in ("sight", "culture") and re.search(r"주차장|화장실|매표소|관리사무소|안내소|관리소$|공영주차", name):
+        if cat in ("sight", "culture") and re.search(r"주차장|화장실|매표소|관리사무소|안내소|관리소$|공영주차|수련원|연수원|청소년수련", name):
             continue  # 편의 시설은 관광지가 아님
         if cat == "sight" and re.search(r"축구|야구|체육|운동장|경기장|골프|테니스|게이트볼|족구|풋살|인조잔디", name):
             continue  # 운동 시설은 관광지에서 뺀다
@@ -217,7 +217,8 @@ if os.path.exists(whf):
     n_add = n_mark = 0
     ANNEX = re.compile(r"박물관|전시관|기념관|문화관|역사관|뮤지엄|미술관|아트|비$|좌상|입상|석등|석탑|철솥|석련지|당간|승탑|부도|대종|안내소|매표소|주차장|휴게소|식당")
     ALIAS = {"seokguram": ["불국사"], "gyeongju": ["첨성대", "대릉원", "동궁과 월지", "황룡사지", "분황사", "남산"]}
-    for pid, names in (ALIAS.items() if AREA == "47" else []):  # 경주 유산 묶음 — 경북에만
+    ALIAS_BY = {"47": ALIAS, "50": {"jeju": ["성산일출봉", "만장굴", "거문오름", "한라산국립공원", "한라산"]}}  # 제주 화산섬과 용암동굴
+    for pid, names in ALIAS_BY.get(AREA, {}).items():
         for p in places:
             if p[1] in ("sight", "culture") and any(nk2(p[3]) == nk2(n) or nk2(p[3]).startswith(nk2("경주 " + n)) or nk2(p[3]) == nk2("경주 " + n) for n in names) and not ANNEX.search(p[3]):
                 pr = props[pid]

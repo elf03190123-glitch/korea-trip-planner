@@ -1,0 +1,4 @@
+[out:json][timeout:180];
+area(id:3602398560)->.a;
+( nwr["railway"="station"](area.a); nwr["amenity"="bus_station"](area.a); );
+out center tags;

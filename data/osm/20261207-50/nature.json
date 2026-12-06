@@ -1,0 +1,2000 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-06T23:37:49Z",
+    "timestamp_areas_base": "2026-12-06T20:39:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 330006952,
+  "lat": 33.4588891,
+  "lon": 126.9408178,
+  "tags": {
+    "addr:city": "서귀포시",
+    "addr:housenumber": "284-12",
+    "addr:postcode": "63643",
+    "addr:province": "제주특별자치도",
+    "addr:street": "일출로",
+    "addr:subdistrict": "성산리",
+    "addr:town": "성산읍",
+    "alt_name:en": "Sunrise Peak",
+    "ele": "182",
+    "name": "성산일출봉",
+    "name:en": "Seongsan Ilchulbong Peak",
+    "name:ja": "城山日出峰",
+    "name:ko": "성산일출봉",
+    "name:ko-Latn": "Seongsan Ilchulbong",
+    "name:zh": "城山日出峰",
+    "name_alt": "Sunrise Peak",
+    "natural": "peak",
+    "note": "Tourist Attraction beautiful places to visit in Korea by CNN. (UNESCO World Natural Heritage)",
+    "phone": "+82 64-710-7923",
+    "tourism": "attraction",
+    "website": "https://visitjeju.net/en/detail/view?contentsid=CONT_000000000500349",
+    "wikidata": "Q122225",
+    "wikipedia": "en:Seongsan Ilchulbong"
+  }
+},
+{
+  "type": "node",
+  "id": 368631100,
+  "lat": 33.3922451,
+  "lon": 126.4942816,
+  "tags": {
+    "leisure": "nature_reserve",
+    "name": "한라산국립공원",
+    "name:en": "Hallasan National Park",
+    "name:ko": "한라산국립공원",
+    "name:ko-Latn": "Hallasangungnipgongwon",
+    "wikidata": "Q5642786"
+  }
+},
+{
+  "type": "node",
+  "id": 368950786,
+  "lat": 33.3951120,
+  "lon": 126.2402796,
+  "tags": {
+    "name": "협재 해수욕장",
+    "name:en": "Hyeopjae Beach",
+    "name:ko": "협재 해수욕장",
+    "name:ko-Latn": "Hyeopjaehaesuyokjang",
+    "natural": "beach",
+    "note": "Tourist Attraction beautiful places to visit in Korea by CNN",
+    "tourism": "attraction",
+    "wikidata": "Q27340792"
+  }
+},
+{
+  "type": "node",
+  "id": 414940339,
+  "lat": 33.4426360,
+  "lon": 126.4021282,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "(유수암상점) (( Yusuamsangjeom ))",
+    "name:en": "( Yusuamsangjeom )",
+    "name:ko": "(유수암상점) (( Yusuamsangjeom ))",
+    "name:ko-Latn": "( Yusuamsangjeom )"
+  }
+},
+{
+  "type": "node",
+  "id": 414941849,
+  "lat": 33.2563061,
+  "lon": 126.5235456,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "(삼우쌀상회) (( Samussalsanghoe ))",
+    "name:en": "( Samussalsanghoe )",
+    "name:ko": "(삼우쌀상회) (( Samussalsanghoe ))",
+    "name:ko-Latn": "( Samussalsanghoe )"
+  }
+},
+{
+  "type": "node",
+  "id": 568996383,
+  "lat": 33.3216825,
+  "lon": 126.7753058,
+  "tags": {
+    "ele": "152.97",
+    "name": "토산망",
+    "name:en": "Tosanmang",
+    "name:ko": "토산망",
+    "natural": "peak",
+    "wikidata": "Q27296101"
+  }
+},
+{
+  "type": "node",
+  "id": 1658613553,
+  "lat": 33.2386514,
+  "lon": 126.2581704,
+  "tags": {
+    "ele": "180.5",
+    "name": "모슬봉",
+    "name:en": "Moseulbong",
+    "name:ja": "モスル峰",
+    "name:ko": "모슬봉",
+    "natural": "peak",
+    "website": "https://www.visitjeju.net/ko/tourView.jto?menuCd=DOM_000001718001000000&areaId=CONT_000000000500193",
+    "wikidata": "Q27290155"
+  }
+},
+{
+  "type": "node",
+  "id": 1658963939,
+  "lat": 33.2428728,
+  "lon": 126.2883304,
+  "tags": {
+    "ele": "158",
+    "name": "단산",
+    "name:en": "Dan-san",
+    "name:ko": "단산",
+    "natural": "peak",
+    "wikidata": "Q27296162"
+  }
+},
+{
+  "type": "node",
+  "id": 1658963947,
+  "lat": 33.2415557,
+  "lon": 126.3133432,
+  "tags": {
+    "ele": "395",
+    "name": "산방산",
+    "name:en": "Sanbangsan",
+    "name:ko": "산방산",
+    "natural": "peak",
+    "wikidata": "Q12600001"
+  }
+},
+{
+  "type": "node",
+  "id": 3736565785,
+  "lat": 33.3329288,
+  "lon": 126.2509465,
+  "tags": {
+    "ele": "270",
+    "name": "저지오름",
+    "name:en": "Jeoji-Oreum",
+    "name:ko": "저지오름",
+    "natural": "peak",
+    "wikidata": "Q27296151"
+  }
+},
+{
+  "type": "node",
+  "id": 3736710065,
+  "lat": 33.4217561,
+  "lon": 126.3073451,
+  "tags": {
+    "alt_name": "도내봉",
+    "alt_name:jje": "도노미",
+    "alt_name:ko": "도내산",
+    "alt_name:ko-Hani": "道內峰",
+    "ele": "143",
+    "name": "어도오름",
+    "name:en": "Eodo-Oreum",
+    "name:jje": "어도오름",
+    "name:ko": "어도오름",
+    "name:ko-Hani": "道內山",
+    "natural": "peak",
+    "wikidata": "Q27296061"
+  }
+},
+{
+  "type": "node",
+  "id": 3736828211,
+  "lat": 33.4730718,
+  "lon": 126.3847108,
+  "tags": {
+    "ele": "118",
+    "name": "수산봉",
+    "name:en": "Susan Peak",
+    "name:ko": "수산봉",
+    "natural": "peak",
+    "wikidata": "Q27340736"
+  }
+},
+{
+  "type": "node",
+  "id": 3738023323,
+  "lat": 33.4593322,
+  "lon": 126.3414694,
+  "tags": {
+    "ele": "175",
+    "name": "고내봉",
+    "name:en": "Gonae Peak",
+    "name:ko": "고내봉",
+    "natural": "peak",
+    "wikidata": "Q27296060"
+  }
+},
+{
+  "type": "node",
+  "id": 3738159450,
+  "lat": 33.2372508,
+  "lon": 126.3894890,
+  "tags": {
+    "description": "제주특별자치도 서귀포시 하예동 전화번호 064-760-4842 카테고리 여행 > 관광,명소 > 해수욕장,해변 시원스레 부서지는 해변의 파도와 시원한 용천수가 만나는 논짓물 해수욕장",
+    "name": "논짓물해변",
+    "name:en": "Nonjimul Beach",
+    "name:ko": "논짓물해변",
+    "natural": "beach",
+    "phone": "+82 064-760-4842",
+    "website": "https://www.visitjeju.net/ko/tourView.jto?menuCd=DOM_000001718001000000&areaId=CONT_000000000500109"
+  }
+},
+{
+  "type": "node",
+  "id": 3738544332,
+  "lat": 33.3684065,
+  "lon": 126.6920759,
+  "tags": {
+    "ele": "508",
+    "name": "물영아리",
+    "name:en": "Mulyeong-ari",
+    "name:ko": "물영아리",
+    "natural": "peak",
+    "wikidata": "Q27296104"
+  }
+},
+{
+  "type": "node",
+  "id": 3738544334,
+  "lat": 33.3997320,
+  "lon": 126.6798823,
+  "tags": {
+    "ele": "569",
+    "name": "붉은오름",
+    "name:en": "Bulgeun-Oreum",
+    "name:ko": "붉은오름",
+    "natural": "peak",
+    "wikidata": "Q27296116"
+  }
+},
+{
+  "type": "node",
+  "id": 3739397621,
+  "lat": 33.5475847,
+  "lon": 126.7582359,
+  "tags": {
+    "ele": "50.8",
+    "name": "입산봉",
+    "name:en": "Ipsanbong",
+    "name:ko": "입산봉",
+    "natural": "peak",
+    "wikidata": "Q27296051"
+  }
+},
+{
+  "type": "node",
+  "id": 3739781345,
+  "lat": 33.5130191,
+  "lon": 126.8987662,
+  "tags": {
+    "name": "Hado Beach",
+    "name:ko": "Hado Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 3739795813,
+  "lat": 33.5080318,
+  "lon": 126.4683629,
+  "tags": {
+    "name": "도두봉",
+    "name:en": "Dodubong Peak",
+    "name:ja": "トドゥ峰",
+    "name:ko": "도두봉",
+    "natural": "peak",
+    "wikidata": "Q27267244"
+  }
+},
+{
+  "type": "node",
+  "id": 3740772731,
+  "lat": 33.2952411,
+  "lon": 126.6008433,
+  "tags": {
+    "ele": "274.4",
+    "name": "영천악",
+    "name:el": "Γιόνγκτσονακ",
+    "name:ko": "영천악",
+    "natural": "peak",
+    "wikidata": "Q27340775"
+  }
+},
+{
+  "type": "node",
+  "id": 3740772746,
+  "lat": 33.2840136,
+  "lon": 126.6028985,
+  "tags": {
+    "ele": "268",
+    "name": "칡오름",
+    "name:el": "Τσίλγκορουμ",
+    "name:en": "Chig-Oreum",
+    "name:ko": "칡오름",
+    "natural": "peak",
+    "wikidata": "Q27296065"
+  }
+},
+{
+  "type": "node",
+  "id": 3740784576,
+  "lat": 33.3012659,
+  "lon": 126.4147861,
+  "tags": {
+    "ele": "511",
+    "name": "모라리오름",
+    "name:en": "Moraiak Peak",
+    "name:ko": "모라이악",
+    "natural": "peak",
+    "wikidata": "Q27296127"
+  }
+},
+{
+  "type": "node",
+  "id": 3740792938,
+  "lat": 33.3435327,
+  "lon": 126.3765879,
+  "tags": {
+    "ele": "612",
+    "name": "왕이메",
+    "name:en": "Wang-imae",
+    "name:ko": "왕이메",
+    "natural": "peak",
+    "wikidata": "Q27296132"
+  }
+},
+{
+  "type": "node",
+  "id": 3740809891,
+  "lat": 33.4087035,
+  "lon": 126.4341119,
+  "tags": {
+    "ele": "654",
+    "name": "산세미오름",
+    "name:en": "Sansaemi-Oreum",
+    "name:ko": "산세미오름",
+    "natural": "peak",
+    "wikidata": "Q27296058"
+  }
+},
+{
+  "type": "node",
+  "id": 3740809983,
+  "lat": 33.3962689,
+  "lon": 126.4499413,
+  "tags": {
+    "ele": "796.3",
+    "name": "천아오름",
+    "name:en": "Cheona-Oreum",
+    "name:ko": "천아오름",
+    "natural": "peak",
+    "wikidata": "Q27296090"
+  }
+},
+{
+  "type": "node",
+  "id": 3746150325,
+  "lat": 33.5181076,
+  "lon": 126.5448002,
+  "tags": {
+    "ele": "146.6",
+    "name": "사라봉",
+    "name:en": "Sara Peak",
+    "name:ja": "サラ峰",
+    "name:ko": "사라봉",
+    "natural": "peak",
+    "wikidata": "Q27295475"
+  }
+},
+{
+  "type": "node",
+  "id": 3752202870,
+  "lat": 33.4046235,
+  "lon": 126.7962598,
+  "tags": {
+    "ele": "323",
+    "name": "영주산",
+    "name:en": "Yeongjusan",
+    "name:ko": "영주산",
+    "natural": "peak",
+    "wikidata": "Q16767694"
+  }
+},
+{
+  "type": "node",
+  "id": 3759122283,
+  "lat": 33.4680422,
+  "lon": 126.4954659,
+  "tags": {
+    "ele": "253.7",
+    "name": "광이오름",
+    "name:ko": "광이오름",
+    "natural": "peak",
+    "wikidata": "Q27295471"
+  }
+},
+{
+  "type": "node",
+  "id": 3776285132,
+  "lat": 33.2166438,
+  "lon": 126.2499516,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "모슬포수협활어직판장",
+    "name:ko": "모슬포수협활어직판장"
+  }
+},
+{
+  "type": "node",
+  "id": 3785865174,
+  "lat": 33.3918426,
+  "lon": 126.2383923,
+  "tags": {
+    "name": "금능 해수욕장 야영장",
+    "name:ko": "금능 해수욕장 야영장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 3785886947,
+  "lat": 33.4513430,
+  "lon": 126.3046849,
+  "tags": {
+    "name": "곽지과물",
+    "name:ko": "곽지과물해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 3786971145,
+  "lat": 33.4959359,
+  "lon": 126.4396111,
+  "tags": {
+    "name": "내도몽돌해변",
+    "name:ko": "내도몽돌해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 4821569236,
+  "lat": 33.2440809,
+  "lon": 126.6196131,
+  "tags": {
+    "name": "게우지코지",
+    "name:ko": "게우지코지",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 4821569237,
+  "lat": 33.2438933,
+  "lon": 126.6194282,
+  "tags": {
+    "name": "생이돌",
+    "name:ko": "생이돌",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 4821569242,
+  "lat": 33.2393325,
+  "lon": 126.6051566,
+  "tags": {
+    "name": "볼레낭개",
+    "name:ko": "볼레낭개",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 4821569244,
+  "lat": 33.2418268,
+  "lon": 126.6093014,
+  "tags": {
+    "ele": "92",
+    "name": "제지기오름",
+    "name:ko": "제지기오름",
+    "natural": "peak",
+    "wikidata": "Q27340771"
+  }
+},
+{
+  "type": "node",
+  "id": 4821569245,
+  "lat": 33.2385203,
+  "lon": 126.6029200,
+  "tags": {
+    "name": "앞개",
+    "name:ko": "앞개",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 4821569246,
+  "lat": 33.2381191,
+  "lon": 126.6031036,
+  "tags": {
+    "name": "앞바당",
+    "name:ko": "앞바당",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 4821569247,
+  "lat": 33.2352407,
+  "lon": 126.5987641,
+  "tags": {
+    "description": "섶섬으로 가는 어귀",
+    "name": "섬도코지",
+    "name:ko": "섬도코지",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 4821569249,
+  "lat": 33.2379142,
+  "lon": 126.5926722,
+  "tags": {
+    "name": "황개",
+    "name:ko": "황개",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 4821569250,
+  "lat": 33.2407089,
+  "lon": 126.5918455,
+  "tags": {
+    "name": "소렛개",
+    "name:ko": "소렛개",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 4821608813,
+  "lat": 33.3241669,
+  "lon": 126.8460168,
+  "tags": {
+    "name": "갯늪",
+    "name:ko": "갯늪",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 4821608818,
+  "lat": 33.3311832,
+  "lon": 126.8424684,
+  "tags": {
+    "name": "소금막해변",
+    "name:ko": "소금막해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 4821608819,
+  "lat": 33.3047356,
+  "lon": 126.8051071,
+  "tags": {
+    "name": "가마리개",
+    "name:ko": "가마리개",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 4821608820,
+  "lat": 33.3043336,
+  "lon": 126.7940721,
+  "tags": {
+    "name": "가는개",
+    "name:ko": "가는개",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 4821608941,
+  "lat": 33.2569375,
+  "lon": 126.6304282,
+  "tags": {
+    "ele": "67",
+    "name": "예촌망",
+    "name:en": "Yechonmang",
+    "name:ko": "예촌망",
+    "natural": "peak",
+    "wikidata": "Q27296086"
+  }
+},
+{
+  "type": "node",
+  "id": 4832613086,
+  "lat": 33.2395251,
+  "lon": 126.5489082,
+  "tags": {
+    "name": "선녀탕",
+    "name:ko": "선녀탕",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 4832613089,
+  "lat": 33.2393972,
+  "lon": 126.5334672,
+  "tags": {
+    "description": "동베낭은 도마나무를 의미한다. 도마처럼 각진 커다란 돌들이 널려있는 해변이다.",
+    "name": "돔베낭골",
+    "name:ko": "돔베낭골",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 5372056580,
+  "lat": 33.3079180,
+  "lon": 126.1726059,
+  "tags": {
+    "ele": "145",
+    "name": "당산봉",
+    "name:en": "Dangsan-bong",
+    "name:ko": "당산봉",
+    "natural": "peak",
+    "wikidata": "Q27296160"
+  }
+},
+{
+  "type": "node",
+  "id": 5496434980,
+  "lat": 33.3246214,
+  "lon": 126.6094508,
+  "tags": {
+    "ele": "472.6",
+    "name": "수악",
+    "name:en": "Su-ak",
+    "name:ko": "수악",
+    "natural": "peak",
+    "wikidata": "Q27296071"
+  }
+},
+{
+  "type": "node",
+  "id": 5496438751,
+  "lat": 33.3840986,
+  "lon": 126.6236078,
+  "tags": {
+    "ele": "837",
+    "name": "물오름",
+    "name:en": "Mul-Oreum",
+    "name:ko": "물오름",
+    "natural": "peak",
+    "wikidata": "Q27296078"
+  }
+},
+{
+  "type": "node",
+  "id": 5500317722,
+  "lat": 33.3833961,
+  "lon": 126.8124489,
+  "tags": {
+    "ele": "168",
+    "name": "남산봉",
+    "name:en": "Namsan-bong",
+    "name:ko": "남산봉",
+    "natural": "peak",
+    "wikidata": "Q27296097"
+  }
+},
+{
+  "type": "node",
+  "id": 5502598788,
+  "lat": 33.3940848,
+  "lon": 126.7683177,
+  "tags": {
+    "name": "모지오름",
+    "name:en": "Moji-Oreum",
+    "name:ko": "모지오름",
+    "natural": "peak",
+    "wikidata": "Q27296110"
+  }
+},
+{
+  "type": "node",
+  "id": 5502598789,
+  "lat": 33.3965817,
+  "lon": 126.7509270,
+  "tags": {
+    "ele": "301.2",
+    "name": "새끼오름",
+    "name:en": "Saekki-Oreum",
+    "name:ko": "새끼오름",
+    "natural": "peak",
+    "wikidata": "Q27296113"
+  }
+},
+{
+  "type": "node",
+  "id": 5555652771,
+  "lat": 33.3608555,
+  "lon": 126.7816683,
+  "tags": {
+    "ele": "182",
+    "name": "갑선이오름",
+    "name:en": "Gapseoni-Oreum",
+    "name:ko": "갑선이오름",
+    "natural": "peak",
+    "wikidata": "Q27296105"
+  }
+},
+{
+  "type": "node",
+  "id": 5555652772,
+  "lat": 33.3710636,
+  "lon": 126.7695394,
+  "tags": {
+    "ele": "239",
+    "name": "설오름",
+    "name:en": "Seol_Oreum",
+    "name:ko": "설오름",
+    "natural": "peak",
+    "wikidata": "Q27296108"
+  }
+},
+{
+  "type": "node",
+  "id": 5555652773,
+  "lat": 33.3669885,
+  "lon": 126.7484050,
+  "tags": {
+    "ele": "288.1",
+    "name": "병곳오름",
+    "name:en": "Byeonggot-Oreum",
+    "name:ko": "병곳오름",
+    "natural": "peak",
+    "wikidata": "Q27296106"
+  }
+},
+{
+  "type": "node",
+  "id": 5555652774,
+  "lat": 33.3742704,
+  "lon": 126.7458968,
+  "tags": {
+    "ele": "272",
+    "name": "번널오름",
+    "name:en": "Beonneol_Oreum",
+    "name:ko": "번널오름",
+    "natural": "peak",
+    "wikidata": "Q27296111"
+  }
+},
+{
+  "type": "node",
+  "id": 5555652775,
+  "lat": 33.3995242,
+  "lon": 126.7291545,
+  "tags": {
+    "ele": "472",
+    "name": "대록산",
+    "name:en": "Mt. Daerok",
+    "name:ko": "대록산",
+    "name:ko-Latn": "Daerok-san",
+    "natural": "peak",
+    "wikidata": "Q27290323"
+  }
+},
+{
+  "type": "node",
+  "id": 5555652776,
+  "lat": 33.4004686,
+  "lon": 126.7228427,
+  "tags": {
+    "ele": "442",
+    "name": "소록산",
+    "name:en": "Mt. Sorok",
+    "name:ko": "소록산",
+    "name:ko-Latn": "Sorok-san",
+    "natural": "peak",
+    "wikidata": "Q27296114"
+  }
+},
+{
+  "type": "node",
+  "id": 5558975011,
+  "lat": 33.3010080,
+  "lon": 126.6769333,
+  "tags": {
+    "ele": "208.5",
+    "name": "자배봉",
+    "name:en": "Jabae-bong",
+    "name:ko": "자배봉",
+    "natural": "peak",
+    "wikidata": "Q27290324"
+  }
+},
+{
+  "type": "node",
+  "id": 5573053153,
+  "lat": 33.5251329,
+  "lon": 126.5993679,
+  "tags": {
+    "ele": "139.3",
+    "name": "원당봉",
+    "name:en": "Wondang-bong",
+    "name:ko": "원당봉",
+    "natural": "peak",
+    "wikidata": "Q27293284"
+  }
+},
+{
+  "type": "node",
+  "id": 5575358555,
+  "lat": 33.3730449,
+  "lon": 126.2887115,
+  "tags": {
+    "ele": "226",
+    "name": "선소오름",
+    "name:en": "Seonso-Oreum",
+    "name:ko": "선소오름",
+    "natural": "peak",
+    "wikidata": "Q27340789"
+  }
+},
+{
+  "type": "node",
+  "id": 5575358557,
+  "lat": 33.3826441,
+  "lon": 126.2786855,
+  "tags": {
+    "name": "명월오름",
+    "name:en": "Myeong-wol-Oreum",
+    "name:ko": "명월오름",
+    "natural": "peak",
+    "wikidata": "Q27340790"
+  }
+},
+{
+  "type": "node",
+  "id": 5652806793,
+  "lat": 33.2843073,
+  "lon": 126.5849297,
+  "tags": {
+    "ele": "228.3",
+    "name": "인정오름",
+    "name:en": "Injeong-Oreum",
+    "name:ko": "인정오름",
+    "natural": "peak",
+    "wikidata": "Q27340773"
+  }
+},
+{
+  "type": "node",
+  "id": 5655320183,
+  "lat": 33.2351332,
+  "lon": 126.2853977,
+  "tags": {
+    "ele": "63.5",
+    "name": "금산",
+    "name:en": "Geumsan",
+    "name:ko": "금산",
+    "natural": "peak",
+    "wikidata": "Q27296161"
+  }
+},
+{
+  "type": "node",
+  "id": 5655320217,
+  "lat": 33.1990813,
+  "lon": 126.2897901,
+  "tags": {
+    "ele": "104",
+    "name": "송악산",
+    "name:en": "Song-aksan",
+    "name:ko": "송악산",
+    "natural": "peak",
+    "wikidata": "Q27296163"
+  }
+},
+{
+  "type": "node",
+  "id": 5657697242,
+  "lat": 33.3441784,
+  "lon": 126.7553653,
+  "tags": {
+    "ele": "162",
+    "name": "소소름",
+    "name:en": "Sos-Oreum",
+    "name:ko": "소소름",
+    "natural": "peak",
+    "wikidata": "Q27296099"
+  }
+},
+{
+  "type": "node",
+  "id": 5658212874,
+  "lat": 33.4462470,
+  "lon": 126.3231774,
+  "tags": {
+    "ele": "257",
+    "name": "과오름",
+    "name:en": "Gwa-Oreum",
+    "name:ko": "과오름",
+    "natural": "peak",
+    "wikidata": "Q27278282"
+  }
+},
+{
+  "type": "node",
+  "id": 5659901371,
+  "lat": 33.4427975,
+  "lon": 126.4977501,
+  "tags": {
+    "ele": "423.8",
+    "name": "검은오름",
+    "name:en": "Geomeun-Oreum",
+    "name:ko": "검은오름",
+    "natural": "peak",
+    "wikidata": "Q27296056"
+  }
+},
+{
+  "type": "node",
+  "id": 5659901381,
+  "lat": 33.3403985,
+  "lon": 126.6460220,
+  "tags": {
+    "ele": "523.6",
+    "name": "사려니",
+    "name:en": "Saryeoni",
+    "name:ko": "사려니",
+    "natural": "peak",
+    "wikidata": "Q27296072"
+  }
+},
+{
+  "type": "node",
+  "id": 5659901383,
+  "lat": 33.3612074,
+  "lon": 126.6276055,
+  "tags": {
+    "ele": "695",
+    "name": "동수악",
+    "name:en": "Dongsu-ak",
+    "name:ko": "동수악",
+    "natural": "peak",
+    "wikidata": "Q27296079"
+  }
+},
+{
+  "type": "node",
+  "id": 5659901384,
+  "lat": 33.3596491,
+  "lon": 126.6104757,
+  "tags": {
+    "ele": "841",
+    "name": "논고악",
+    "name:en": "Nonggo-ak",
+    "name:ko": "논고악",
+    "natural": "peak",
+    "wikidata": "Q27296083"
+  }
+},
+{
+  "type": "node",
+  "id": 5659901385,
+  "lat": 33.3740983,
+  "lon": 126.5918597,
+  "tags": {
+    "ele": "1213.2",
+    "name": "성널오름",
+    "name:en": "Seongneol-Oreum",
+    "name:ko": "성널오름",
+    "natural": "peak",
+    "wikidata": "Q27267426"
+  }
+},
+{
+  "type": "node",
+  "id": 5660103307,
+  "lat": 33.3757183,
+  "lon": 126.4002568,
+  "tags": {
+    "ele": "726",
+    "name": "족은바리메",
+    "name:en": "Jogeun-barimae",
+    "name:ko": "족은바리메",
+    "natural": "peak",
+    "wikidata": "Q27340744"
+  }
+},
+{
+  "type": "node",
+  "id": 5660752211,
+  "lat": 33.3657183,
+  "lon": 126.2607339,
+  "tags": {
+    "ele": "225",
+    "name": "망오름",
+    "name:en": "Mang-Oreum",
+    "name:ko": "망오름",
+    "natural": "peak",
+    "wikidata": "Q27296150"
+  }
+},
+{
+  "type": "node",
+  "id": 5669943770,
+  "lat": 33.3542777,
+  "lon": 126.5275485,
+  "tags": {
+    "ele": "1699",
+    "name": "방애오름",
+    "name:en": "Bang-e-Oreum",
+    "name:ko": "방애오름",
+    "natural": "peak",
+    "wikidata": "Q27340782"
+  }
+},
+{
+  "type": "node",
+  "id": 5669943771,
+  "lat": 33.3738080,
+  "lon": 126.5265339,
+  "tags": {
+    "ele": "1697",
+    "name": "삼각봉",
+    "name:en": "Samgak-bong",
+    "name:ko": "삼각봉",
+    "natural": "peak",
+    "wikidata": "Q27340785"
+  }
+},
+{
+  "type": "node",
+  "id": 5669943776,
+  "lat": 33.3473430,
+  "lon": 126.5299312,
+  "tags": {
+    "ele": "1585",
+    "name": "알방애오름",
+    "name:en": "Albang-e-Oreum",
+    "name:ko": "알방애오름",
+    "natural": "peak",
+    "wikidata": "Q27340777"
+  }
+},
+{
+  "type": "node",
+  "id": 5669943780,
+  "lat": 33.3796900,
+  "lon": 126.5601442,
+  "tags": {
+    "ele": "1383",
+    "name": "흙붉은오름",
+    "name:en": "Heukbulgeun-Oreum",
+    "name:ko": "흙붉은오름",
+    "natural": "peak",
+    "wikidata": "Q27340779"
+  }
+},
+{
+  "type": "node",
+  "id": 5669943784,
+  "lat": 33.3864506,
+  "lon": 126.5062823,
+  "tags": {
+    "ele": "1343",
+    "name": "족은두레왓",
+    "name:en": "Jogeun-Durewat",
+    "name:ko": "족은두레왓",
+    "natural": "peak",
+    "wikidata": "Q27340741"
+  }
+},
+{
+  "type": "node",
+  "id": 5669943785,
+  "lat": 33.3719042,
+  "lon": 126.5709766,
+  "tags": {
+    "ele": "1324",
+    "name": "사라오름",
+    "name:en": "Sara-Oreum",
+    "name:ko": "사라오름",
+    "natural": "peak",
+    "wikidata": "Q27267816"
+  }
+},
+{
+  "type": "node",
+  "id": 5712863774,
+  "lat": 33.3662545,
+  "lon": 126.4393034,
+  "tags": {
+    "ele": "1068",
+    "name": "노로오름",
+    "name:en": "Noro-Oreum",
+    "name:ko": "노로오름",
+    "natural": "peak",
+    "wikidata": "Q27272947"
+  }
+},
+{
+  "type": "node",
+  "id": 5712863775,
+  "lat": 33.3753658,
+  "lon": 126.4589793,
+  "tags": {
+    "ele": "1062.3",
+    "name": "붉은오름",
+    "name:en": "Bulgeun-Oreum",
+    "name:ko": "붉은오름",
+    "natural": "peak",
+    "wikidata": "Q27296089"
+  }
+},
+{
+  "type": "node",
+  "id": 5712863781,
+  "lat": 33.4064234,
+  "lon": 126.5957600,
+  "tags": {
+    "ele": "913",
+    "name": "살손장오리",
+    "name:en": "Salsonjang-ori",
+    "name:ko": "살손장오리",
+    "natural": "peak",
+    "wikidata": "Q27296003"
+  }
+},
+{
+  "type": "node",
+  "id": 5712863783,
+  "lat": 33.3962906,
+  "lon": 126.6257662,
+  "tags": {
+    "ele": "810",
+    "name": "넙거리오름",
+    "name:en": "Neopgeori-Oreum",
+    "name:ko": "넙거리오름",
+    "natural": "peak",
+    "wikidata": "Q27340778"
+  }
+},
+{
+  "type": "node",
+  "id": 5712863785,
+  "lat": 33.3941071,
+  "lon": 126.6338977,
+  "tags": {
+    "ele": "791",
+    "name": "궤펜이오름",
+    "name:en": "Gwepeni-Oreum",
+    "name:ko": "궤펜이오름",
+    "natural": "peak",
+    "wikidata": "Q27296077"
+  }
+},
+{
+  "type": "node",
+  "id": 5712863788,
+  "lat": 33.3625652,
+  "lon": 126.4063162,
+  "tags": {
+    "ele": "712",
+    "name": "검은들먹오름",
+    "name:en": "Geomundeulmeok-Oreum",
+    "name:ko": "검은들먹오름",
+    "natural": "peak",
+    "wikidata": "Q27340742"
+  }
+},
+{
+  "type": "node",
+  "id": 5712863794,
+  "lat": 33.3662548,
+  "lon": 126.3576883,
+  "tags": {
+    "ele": "519",
+    "height": "519.3",
+    "name": "새별오름",
+    "name:en": "Saebyeol-Oreum",
+    "name:ko": "새별오름",
+    "natural": "peak",
+    "wikidata": "Q27296142"
+  }
+},
+{
+  "type": "node",
+  "id": 5712863795,
+  "lat": 33.3641670,
+  "lon": 126.3485106,
+  "tags": {
+    "ele": "489",
+    "name": "이달오름",
+    "name:en": "Idal-Oreum",
+    "name:ko": "이달오름",
+    "natural": "peak",
+    "wikidata": "Q27296141"
+  }
+},
+{
+  "type": "node",
+  "id": 5712863798,
+  "lat": 33.3623643,
+  "lon": 126.3312331,
+  "tags": {
+    "ele": "407",
+    "name": "누운오름",
+    "name:en": "Nu-un-Oreum",
+    "name:ko": "누운오름",
+    "natural": "peak",
+    "wikidata": "Q27296143"
+  }
+},
+{
+  "type": "node",
+  "id": 5712863810,
+  "lat": 33.3190332,
+  "lon": 126.6605969,
+  "tags": {
+    "ele": "301.4",
+    "name": "고이오름",
+    "name:en": "Goi-Oreum",
+    "name:ko": "고이오름",
+    "natural": "peak",
+    "wikidata": "Q27296067"
+  }
+},
+{
+  "type": "node",
+  "id": 7111760285,
+  "lat": 33.5249865,
+  "lon": 126.8536449,
+  "tags": {
+    "name": "농협하나로마트",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 13731490664,
+  "lat": 33.5218129,
+  "lon": 126.5664284,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "화북종합시장",
+    "name:ko": "화북종합시장"
+  }
+},
+{
+  "type": "way",
+  "id": 200720586,
+  "center": {
+    "lat": 33.5432311,
+    "lon": 126.6698583
+  },
+  "tags": {
+    "access": "yes",
+    "name": "함덕해수욕장",
+    "name:en": "Hamdeok Beach",
+    "name:ko": "함덕해수욕장",
+    "name:ko-Hani": "咸德海水浴場",
+    "name:ko-Latn": "Hamdeokhaesuyokjang",
+    "name:zh": "咸德海水浴场",
+    "natural": "beach",
+    "surface": "sand",
+    "wikipedia": "ko:함덕해수욕장"
+  }
+},
+{
+  "type": "way",
+  "id": 238167150,
+  "center": {
+    "lat": 33.4619992,
+    "lon": 126.9389048
+  },
+  "tags": {
+    "name": "우뭇개해안",
+    "name:ko": "우뭇개해안",
+    "natural": "beach",
+    "surface": "fine_gravel"
+  }
+},
+{
+  "type": "way",
+  "id": 242454273,
+  "center": {
+    "lat": 33.2448506,
+    "lon": 126.4103336
+  },
+  "tags": {
+    "addr:city": "서귀포시",
+    "addr:housenumber": "29-51",
+    "addr:postcode": "63535",
+    "addr:province": "제주특별자치도",
+    "addr:street": "중문관광로72번길",
+    "addr:subdistrict": "색달동",
+    "name": "중문색달해수욕장",
+    "name:en": "Jungmun Saekdal Beach",
+    "name:ko": "중문색달해수욕장",
+    "name:ko-Latn": "Jungmunhaesuyokjang",
+    "natural": "beach",
+    "phone": "+82 064-760-4993",
+    "website": "https://www.visitjeju.net/ko/tourView.jto?menuCd=DOM_000001718001000000&areaId=CONT_000000000500604"
+  }
+},
+{
+  "type": "way",
+  "id": 242807257,
+  "center": {
+    "lat": 33.5019104,
+    "lon": 126.9427114
+  },
+  "tags": {
+    "name": "산호-홍조단괴-해빈",
+    "name:en": "Sanho Rhodoliths Beach",
+    "name:ko": "산호-홍조단괴-해빈",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 242815597,
+  "center": {
+    "lat": 33.5050744,
+    "lon": 126.9415002
+  },
+  "tags": {
+    "name": "우도홍조단괴해변",
+    "name:ko": "우도홍조단괴해변",
+    "name:ko-Latn": "Udohongjodangoehaebyeon",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 242824785,
+  "center": {
+    "lat": 33.5143860,
+    "lon": 126.9578753
+  },
+  "tags": {
+    "name": "하고수동 해수욕장",
+    "name:en": "Hagosudong Beach",
+    "name:ko": "하고수동 해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 242863886,
+  "center": {
+    "lat": 33.5128476,
+    "lon": 126.9590363
+  },
+  "tags": {
+    "name": "하고수동 해수욕장",
+    "name:ko": "하고수동 해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 243975557,
+  "center": {
+    "lat": 33.4972094,
+    "lon": 126.9670787
+  },
+  "tags": {
+    "name": "검멀레 해수욕장",
+    "name:en": "Geommeolae Beach",
+    "name:ko": "검멀레 해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 284426473,
+  "center": {
+    "lat": 33.5367270,
+    "lon": 126.6740750
+  },
+  "tags": {
+    "building": "yes",
+    "name": "함덕농협 하나로마트",
+    "shop": "mall",
+    "source:building": "bing"
+  }
+},
+{
+  "type": "way",
+  "id": 288304790,
+  "center": {
+    "lat": 33.4512178,
+    "lon": 126.3051439
+  },
+  "tags": {
+    "name": "곽지해수욕장야영장",
+    "name:ko": "곽지해수욕장야영장",
+    "natural": "beach",
+    "source:natural": "bing"
+  }
+},
+{
+  "type": "way",
+  "id": 289861442,
+  "center": {
+    "lat": 33.4976683,
+    "lon": 126.4518711
+  },
+  "tags": {
+    "name": "이호테우해변",
+    "name:ja": "イホ海水浴場",
+    "name:ko": "이호테우해변",
+    "name:zh": "二胡夏都沙滩",
+    "natural": "beach",
+    "source:natural": "bing",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 291943100,
+  "center": {
+    "lat": 33.9455711,
+    "lon": 126.3344450
+  },
+  "tags": {
+    "name": "모진이몽돌해변",
+    "name:en": "Mojini Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 335845433,
+  "center": {
+    "lat": 33.5560608,
+    "lon": 126.7968492
+  },
+  "tags": {
+    "name": "월정리 해수욕장",
+    "name:en": "Woljeong-Ri Beach",
+    "name:ja": "月井里海水浴場",
+    "name:ko": "월정리 해수욕장",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 351667512,
+  "center": {
+    "lat": 33.4200743,
+    "lon": 126.2742014
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "한림민속5일시장",
+    "name:ko": "한림민속5일시장"
+  }
+},
+{
+  "type": "way",
+  "id": 370329624,
+  "center": {
+    "lat": 33.4517456,
+    "lon": 126.6181717
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "제주 4 3 평화공원",
+    "name:en": "Jeju 4.3 Peace Park",
+    "name:ja": "済州 4.3 平和公園",
+    "name:ko": "제주 4 3 평화공원",
+    "wikidata": "Q12616407"
+  }
+},
+{
+  "type": "way",
+  "id": 371636248,
+  "center": {
+    "lat": 33.4968558,
+    "lon": 126.4751807
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "제주시 민속오일시장",
+    "name:ko": "제주시 민속오일시장"
+  }
+},
+{
+  "type": "way",
+  "id": 372067002,
+  "center": {
+    "lat": 33.3891072,
+    "lon": 126.2402402
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "한림공원(Hallim Park)",
+    "name:en": "Hallim Park",
+    "name:ko": "한림공원(Hallim Park)",
+    "name:zh": "翰林公园",
+    "wikidata": "Q27340793"
+  }
+},
+{
+  "type": "way",
+  "id": 372281809,
+  "center": {
+    "lat": 33.2202964,
+    "lon": 126.2481955
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "대정오일시장",
+    "name:ja": "大静五日市場",
+    "name:ko": "대정오일시장"
+  }
+},
+{
+  "type": "way",
+  "id": 372712350,
+  "center": {
+    "lat": 33.5131640,
+    "lon": 126.5246319
+  },
+  "tags": {
+    "layer": "-1",
+    "level": "-1",
+    "name": "제주지하상가",
+    "name:en": "Underground shopping street",
+    "name:zh": "济州市中央路地下商街",
+    "shop": "mall",
+    "stroller": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 373413305,
+  "center": {
+    "lat": 33.5576295,
+    "lon": 126.7592206
+  },
+  "tags": {
+    "name": "김녕해변",
+    "name:en": "Kymnyoung Beach",
+    "name:ja": "金寧海岸",
+    "name:ko": "김녕해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 374039423,
+  "center": {
+    "lat": 33.4862320,
+    "lon": 126.4875474
+  },
+  "tags": {
+    "building": "retail",
+    "name": "신라면세점",
+    "name:en": "Shilla Duty free",
+    "name:ja": "新羅免税店",
+    "name:ko": "신라면세점",
+    "name:zh": "新罗免税店（济州店）",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 374049585,
+  "center": {
+    "lat": 33.4874599,
+    "lon": 126.4847169
+  },
+  "tags": {
+    "building": "retail",
+    "name": "한국기념품 백화점",
+    "name:ko": "한국기념품 백화점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 375049019,
+  "center": {
+    "lat": 33.2501561,
+    "lon": 126.5635621
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "서귀포매일올레시장",
+    "name:ko": "서귀포매일올레시장"
+  }
+},
+{
+  "type": "way",
+  "id": 375056563,
+  "center": {
+    "lat": 33.3278038,
+    "lon": 126.8386479
+  },
+  "tags": {
+    "name": "표선해비치해변",
+    "name:en": "Pyoseon Beach",
+    "name:ko": "표선해비치해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 375324661,
+  "center": {
+    "lat": 33.4980019,
+    "lon": 126.4748237
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "신오일장농수산물",
+    "name:ko": "신오일장농수산물"
+  }
+},
+{
+  "type": "way",
+  "id": 375882046,
+  "center": {
+    "lat": 33.5131031,
+    "lon": 126.8994862
+  },
+  "tags": {
+    "name": "하도해변",
+    "name:ko": "하도해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 406934946,
+  "center": {
+    "lat": 33.5264905,
+    "lon": 126.5860204
+  },
+  "tags": {
+    "name": "삼양검은모래 해변",
+    "name:en": "Samyang black sand beach",
+    "name:ko": "삼양검은모래 해변",
+    "natural": "beach",
+    "wikidata": "Q12625130"
+  }
+},
+{
+  "type": "way",
+  "id": 468189533,
+  "center": {
+    "lat": 33.2219299,
+    "lon": 126.2546911
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "모슬포중앙시장",
+    "name:en": "Museulpo Jungang Market",
+    "name:ja": "モスルポ中央市場",
+    "name:ko": "모슬포중앙시장"
+  }
+},
+{
+  "type": "way",
+  "id": 580761402,
+  "center": {
+    "lat": 33.4538157,
+    "lon": 126.9257613
+  },
+  "tags": {
+    "name": "광치기해변",
+    "name:ko": "광치기해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 583831951,
+  "center": {
+    "lat": 33.2111466,
+    "lon": 126.2606292
+  },
+  "tags": {
+    "name": "하모해수욕장",
+    "name:en": "Hamo Beach",
+    "name:ko": "하모해수욕장",
+    "natural": "beach",
+    "phone": "+82 064-794-2302",
+    "website": "https://www.visitjeju.net/ko/tourView.jto?menuCd=DOM_000001717008000000&areaId=CNTS_000000000020931",
+    "wikidata": "Q27340786"
+  }
+},
+{
+  "type": "way",
+  "id": 592560810,
+  "center": {
+    "lat": 33.2245706,
+    "lon": 126.2993456
+  },
+  "tags": {
+    "name": "사계해안",
+    "name:en": "Sagye Beach",
+    "name:ko": "사계해안",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 592735488,
+  "center": {
+    "lat": 33.5250276,
+    "lon": 126.8604063
+  },
+  "tags": {
+    "name": "세화해변",
+    "name:en": "Sehwa Beach",
+    "name:ko": "세화해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 596749962,
+  "center": {
+    "lat": 33.5400729,
+    "lon": 126.6683996
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "retail",
+    "name": "함덕오일시장",
+    "name:ko": "함덕오일시장"
+  }
+},
+{
+  "type": "way",
+  "id": 596749965,
+  "center": {
+    "lat": 33.5402110,
+    "lon": 126.6680154
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "retail",
+    "name": "함덕오일시장",
+    "name:ko": "함덕오일시장"
+  }
+},
+{
+  "type": "way",
+  "id": 601080499,
+  "center": {
+    "lat": 33.4347732,
+    "lon": 126.9232584
+  },
+  "tags": {
+    "name": "신양섭지해변",
+    "name:en": "Sinyang Seopji Beach",
+    "name:ko": "신양섭지해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1293959900,
+  "center": {
+    "lat": 33.9622405,
+    "lon": 126.2982945
+  },
+  "tags": {
+    "addr:city": "제주시",
+    "addr:housenumber": "2",
+    "addr:postcode": "63000",
+    "addr:province": "제주특별자치도",
+    "addr:street": "대서1길",
+    "addr:subdistrict": "대서리",
+    "addr:town": "추자면",
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "추자도수협위판장",
+    "operator": "수협"
+  }
+},
+{
+  "type": "way",
+  "id": 1296241315,
+  "center": {
+    "lat": 33.2403847,
+    "lon": 126.3325046
+  },
+  "tags": {
+    "addr:city": "서귀포시",
+    "addr:housenumber": "69",
+    "addr:postcode": "63530",
+    "addr:province": "제주특별자치도",
+    "addr:street": "화순해안로",
+    "addr:subdistrict": "화순리",
+    "addr:town": "안덕면",
+    "name": "화순금모래해수욕장",
+    "name:en": "Hwasun Golden Sand Beach",
+    "name:ko": "화순금모래해수욕장",
+    "natural": "beach",
+    "phone": "+82 064-760-4373",
+    "website": "https://www.visitjeju.net/ko/tourView.jto?menuCd=DOM_000001718002000000&areaId=CONT_000000000500701"
+  }
+},
+{
+  "type": "way",
+  "id": 1296241319,
+  "center": {
+    "lat": 33.2375423,
+    "lon": 126.3180647
+  },
+  "tags": {
+    "name": "황우치 해변",
+    "name:en": "Hwangwoochi Beach",
+    "name:ko": "황우치 해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1297383594,
+  "center": {
+    "lat": 33.9626564,
+    "lon": 126.2892180
+  },
+  "tags": {
+    "name": "후포해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1530453675,
+  "center": {
+    "lat": 33.5129486,
+    "lon": 126.5248607
+  },
+  "tags": {
+    "building": "yes",
+    "name": "제주중앙지하상가 Gate 6",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1530460092,
+  "center": {
+    "lat": 33.5133377,
+    "lon": 126.5244071
+  },
+  "tags": {
+    "building": "yes",
+    "name": "제주중앙지하상가 Gate 7",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1530460095,
+  "center": {
+    "lat": 33.5129838,
+    "lon": 126.5244053
+  },
+  "tags": {
+    "building": "yes",
+    "name": "제주중앙지하상가 Gate 8",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1537196430,
+  "center": {
+    "lat": 33.5139451,
+    "lon": 126.5221528
+  },
+  "tags": {
+    "castle_type": "palace",
+    "historic": "castle",
+    "leisure": "park",
+    "name": "제주목관아",
+    "name:de": "Jeju Mokgwana",
+    "name:en": "Jeju Mokgwana",
+    "name:ko": "제주목관아",
+    "tourism": "museum",
+    "wikidata": "Q12584901"
+  }
+},
+{
+  "type": "relation",
+  "id": 9906640,
+  "center": {
+    "lat": 33.3066030,
+    "lon": 126.3171917
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "1",
+    "name": "신화쇼핑스트리트는",
+    "name:en": "Shinhwa Shoppes",
+    "shop": "mall",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 20996629,
+  "center": {
+    "lat": 33.5116337,
+    "lon": 126.5248973
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "골목시장",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 20998698,
+  "center": {
+    "lat": 33.5122419,
+    "lon": 126.5270595
+  },
+  "tags": {
+    "alt_name": "동문재래시장",
+    "alt_name:en": "Dongmunjaerae Market",
+    "alt_name:ja": "東門在来市場",
+    "alt_name:ko": "동문재래시장",
+    "alt_name:ko-Latn": "Dongmunjaeraesijang",
+    "alt_name:zh": "济州东门市场",
+    "amenity": "marketplace",
+    "name": "동문시장",
+    "name:en": "Dongmun Market",
+    "name:ja": "東門市場",
+    "name:ko": "동문시장",
+    "type": "multipolygon",
+    "wikidata": "Q12593341",
+    "wikimedia_commons": "Category:Dongmun Market",
+    "wikipedia": "ko:동문재래시장",
+    "wikipedia:en": "Jeju Dongmun Traditional Market"
+  }
+}
+
+  ]
+}

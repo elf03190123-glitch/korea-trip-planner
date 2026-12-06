@@ -1,0 +1,111 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-06T23:36:50Z",
+    "timestamp_areas_base": "2026-12-06T20:39:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 368736808,
+  "lat": 33.2484230,
+  "lon": 126.5080700,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "서귀포시외버스터미널",
+    "name:en": "Seogwipo Intercity Bus Terminal",
+    "name:ko": "서귀포시외버스터미널",
+    "name:ko-Latn": "Seogwiposioebeoseuteomineol"
+  }
+},
+{
+  "type": "node",
+  "id": 6248520285,
+  "lat": 33.5075776,
+  "lon": 126.5245105,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Citizens Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 246689253,
+  "center": {
+    "lat": 33.4997596,
+    "lon": 126.5148488
+  },
+  "tags": {
+    "addr:city": "제주시",
+    "addr:housenumber": "174",
+    "addr:postcode": "63188",
+    "addr:province": "제주특별자치도",
+    "addr:street": "서광로",
+    "addr:subdistrict": "오라일동",
+    "amenity": "bus_station",
+    "building": "public",
+    "bus": "yes",
+    "changing_table": "no",
+    "ele": "60.69",
+    "highway": "bus_stop",
+    "name": "제주시외버스터미널",
+    "name:en": "Jeju Intercity Bus Terminal",
+    "name:ja": "済州市外バスターミナル",
+    "name:ko": "제주시외버스터미널",
+    "name:ko-Latn": "Jejusioebeoseuteomineol",
+    "opening_hours": "Mo-Su 05:00-22:30",
+    "operator": "(주)제주종합터미널",
+    "public_transport": "station",
+    "surveillance": "no",
+    "toilets:disposal": "flush",
+    "toilets:position": "seated;urinal",
+    "unisex": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 373863708,
+  "center": {
+    "lat": 33.2489768,
+    "lon": 126.5081718
+  },
+  "tags": {
+    "addr:city": "서귀포시",
+    "addr:housenumber": "9217",
+    "addr:postcode": "63572",
+    "addr:province": "제주특별자치도",
+    "addr:street": "일주동로",
+    "addr:subdistrict": "법환동",
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "서귀포시외버스터미널",
+    "name:en": "Seogwipo Intercity Bus Terminal",
+    "name:ja": "西帰浦市外バスターミナル",
+    "name:ko": "서귀포시외버스터미널",
+    "name:ko-Latn": "Seogwiposioebeoseuteomineol",
+    "phone": "+82 064-739-4645",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1107386552,
+  "center": {
+    "lat": 33.4643138,
+    "lon": 126.8373783
+  },
+  "tags": {
+    "light_rail": "yes",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "light_rail"
+  }
+}
+
+  ]
+}

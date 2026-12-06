@@ -1,0 +1,3654 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-06T23:37:49Z",
+    "timestamp_areas_base": "2026-12-06T20:39:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 324986460,
+  "lat": 33.2549712,
+  "lon": 126.4136831,
+  "tags": {
+    "name": "중문관광안내소",
+    "name:en": "Jungmun Tourist Information",
+    "name:ja": "中文観光案内所",
+    "name:ko": "중문관광안내소",
+    "name:ko-Latn": "Jungmungwangwangannaeso",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 330006952,
+  "lat": 33.4588891,
+  "lon": 126.9408178,
+  "tags": {
+    "addr:city": "서귀포시",
+    "addr:housenumber": "284-12",
+    "addr:postcode": "63643",
+    "addr:province": "제주특별자치도",
+    "addr:street": "일출로",
+    "addr:subdistrict": "성산리",
+    "addr:town": "성산읍",
+    "alt_name:en": "Sunrise Peak",
+    "ele": "182",
+    "name": "성산일출봉",
+    "name:en": "Seongsan Ilchulbong Peak",
+    "name:ja": "城山日出峰",
+    "name:ko": "성산일출봉",
+    "name:ko-Latn": "Seongsan Ilchulbong",
+    "name:zh": "城山日出峰",
+    "name_alt": "Sunrise Peak",
+    "natural": "peak",
+    "note": "Tourist Attraction beautiful places to visit in Korea by CNN. (UNESCO World Natural Heritage)",
+    "phone": "+82 64-710-7923",
+    "tourism": "attraction",
+    "website": "https://visitjeju.net/en/detail/view?contentsid=CONT_000000000500349",
+    "wikidata": "Q122225",
+    "wikipedia": "en:Seongsan Ilchulbong"
+  }
+},
+{
+  "type": "node",
+  "id": 330500325,
+  "lat": 33.3896532,
+  "lon": 126.7996425,
+  "tags": {
+    "historic": "monument",
+    "name": "성읍민속마을",
+    "name:en": "Seongeup Folk Village",
+    "name:ko": "성읍민속마을",
+    "name:ko-Latn": "Seongeupminsokmaeul"
+  }
+},
+{
+  "type": "node",
+  "id": 368631100,
+  "lat": 33.3922451,
+  "lon": 126.4942816,
+  "tags": {
+    "leisure": "nature_reserve",
+    "name": "한라산국립공원",
+    "name:en": "Hallasan National Park",
+    "name:ko": "한라산국립공원",
+    "name:ko-Latn": "Hallasangungnipgongwon",
+    "wikidata": "Q5642786"
+  }
+},
+{
+  "type": "node",
+  "id": 368633501,
+  "lat": 33.2441230,
+  "lon": 126.5649200,
+  "tags": {
+    "name": "정방폭포관광안내소",
+    "name:en": "Jeongbangpokpo Tourist Information Center",
+    "name:ko": "정방폭포관광안내소",
+    "name:ko-Latn": "Jeongbangpokpogwangwangannaeso",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 368662390,
+  "lat": 33.4753370,
+  "lon": 126.3552580,
+  "tags": {
+    "name": "올레리조트",
+    "name:en": "Olle Resort Hotel",
+    "name:ko": "올레리조트",
+    "name:ko-Latn": "Ollerijoteu",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368662902,
+  "lat": 33.4336270,
+  "lon": 126.3965870,
+  "tags": {
+    "name": "애월파라다이스리조트",
+    "name:en": "Aewol Paradise Resort Hotel",
+    "name:ko": "애월파라다이스리조트",
+    "name:ko-Latn": "Aewolparadaiseurijoteu",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368662955,
+  "lat": 33.4476430,
+  "lon": 126.3053160,
+  "tags": {
+    "name": "곽지비치빌리조트",
+    "name:en": "Gwakji Beach Bil Resort Hotel",
+    "name:ko": "곽지비치빌리조트",
+    "name:ko-Latn": "Gwakjibichibillijoteu",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368719788,
+  "lat": 33.3883670,
+  "lon": 126.2326910,
+  "tags": {
+    "name": "한림금능모텔",
+    "name:en": "Hallimgeumneung Motel",
+    "name:ko": "한림금능모텔",
+    "name:ko-Latn": "Hallimgeumneungmotel",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368729571,
+  "lat": 33.4481130,
+  "lon": 126.3093510,
+  "tags": {
+    "name": "곽지해변민박",
+    "name:en": "Gwakjihaebyeon Homestay",
+    "name:ko": "곽지해변민박",
+    "name:ko-Latn": "Gwakjihaebyeonminbak",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368729669,
+  "lat": 33.2498030,
+  "lon": 126.4901140,
+  "tags": {
+    "name": "동백민박",
+    "name:en": "Dongbaek Homestay",
+    "name:ko": "동백민박",
+    "name:ko-Latn": "Dongbaengminbak",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368729705,
+  "lat": 33.2517750,
+  "lon": 126.4244890,
+  "tags": {
+    "name": "중문에덴민박",
+    "name:en": "Jungmuneden Homestay",
+    "name:ko": "중문에덴민박",
+    "name:ko-Latn": "Jungmunedenminbak",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368730103,
+  "lat": 33.5561790,
+  "lon": 126.7552210,
+  "tags": {
+    "name": "김녕민박",
+    "name:en": "Gimnyeong Homestay",
+    "name:ko": "김녕민박",
+    "name:ko-Latn": "Gimnyeongminbak",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368730259,
+  "lat": 33.4616260,
+  "lon": 126.9343190,
+  "tags": {
+    "name": "일출봉민박",
+    "name:en": "Ilchulbong Homestay",
+    "name:ja": "日出峰民泊",
+    "name:ko": "일출봉민박",
+    "name:ko-Latn": "Ilchulbongminbak",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368730332,
+  "lat": 33.1660977,
+  "lon": 126.2730592,
+  "tags": {
+    "name": "가파도민박",
+    "name:en": "Gapado Homestay",
+    "name:ja": "加波島民泊",
+    "name:ko": "가파도민박",
+    "name:ko-Latn": "Gapadominbak",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368856881,
+  "lat": 33.2498530,
+  "lon": 126.4243190,
+  "tags": {
+    "name": "중문사우나찜질방",
+    "name:en": "Jungmun Sauna Jjimjilbang",
+    "name:ko": "중문사우나찜질방",
+    "name:ko-Latn": "Jungmunsaunajjimjilbang",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "node",
+  "id": 368863204,
+  "lat": 33.2799350,
+  "lon": 126.5576150,
+  "tags": {
+    "name": "한라산장",
+    "name:en": "Halla Mountain Villa",
+    "name:ko": "한라산장",
+    "name:ko-Latn": "Hallasanjang",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368863207,
+  "lat": 33.2802680,
+  "lon": 126.3163480,
+  "tags": {
+    "name": "송악산장",
+    "name:en": "Songak Mountain Villa",
+    "name:ko": "송악산장",
+    "name:ko-Latn": "Songaksanjang",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368874931,
+  "lat": 33.2489225,
+  "lon": 126.2990493,
+  "tags": {
+    "leisure": "sauna",
+    "name": "산방산 탄산온천",
+    "name:en": "Sanbangsan Lime Hot Spring",
+    "name:ko": "산방산 탄산온천",
+    "name:ko-Latn": "Sanbangsan Tansanoncheon",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 368944884,
+  "lat": 33.2458180,
+  "lon": 126.2966530,
+  "tags": {
+    "name": "산방산에펜션",
+    "name:en": "Sanbangsane Pansion",
+    "name:ko": "산방산에펜션",
+    "name:ko-Latn": "Sanbangsanepensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368944907,
+  "lat": 33.2654290,
+  "lon": 126.3887380,
+  "tags": {
+    "name": "중문휴양펜션",
+    "name:en": "Jungmunhyuyang Pansion",
+    "name:ko": "중문휴양펜션",
+    "name:ko-Latn": "Jungmunhyuyangpensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368945233,
+  "lat": 33.2564680,
+  "lon": 126.4470490,
+  "tags": {
+    "name": "중문통나무휴양펜션",
+    "name:en": "Jungmuntongnamuhyuyang Pansion",
+    "name:ko": "중문통나무휴양펜션",
+    "name:ko-Latn": "Jungmuntongnamuhyuyangpensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368950786,
+  "lat": 33.3951120,
+  "lon": 126.2402796,
+  "tags": {
+    "name": "협재 해수욕장",
+    "name:en": "Hyeopjae Beach",
+    "name:ko": "협재 해수욕장",
+    "name:ko-Latn": "Hyeopjaehaesuyokjang",
+    "natural": "beach",
+    "note": "Tourist Attraction beautiful places to visit in Korea by CNN",
+    "tourism": "attraction",
+    "wikidata": "Q27340792"
+  }
+},
+{
+  "type": "node",
+  "id": 368953806,
+  "lat": 33.5082927,
+  "lon": 126.5228837,
+  "tags": {
+    "name": "한라산호텔",
+    "name:en": "Hallasan Hotel",
+    "name:ko": "한라산호텔",
+    "name:ko-Latn": "Hallasanhotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368953808,
+  "lat": 33.4989330,
+  "lon": 126.5244010,
+  "tags": {
+    "name": "마라도호텔",
+    "name:en": "Marado Hotel",
+    "name:ko": "마라도호텔",
+    "name:ko-Latn": "Maradohotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368953941,
+  "lat": 33.4993641,
+  "lon": 126.5251210,
+  "tags": {
+    "name": "백록담호텔",
+    "name:en": "Baengnokdam Hotel",
+    "name:ko": "백록담호텔",
+    "name:ko-Latn": "Baengnokdamhotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368954057,
+  "lat": 33.3881860,
+  "lon": 126.2326630,
+  "tags": {
+    "name": "한림금능호텔",
+    "name:en": "Hallimgeumneung Hotel",
+    "name:ko": "한림금능호텔",
+    "name:ko-Latn": "Hallimgeumneunghotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 415164507,
+  "lat": 33.2620020,
+  "lon": 126.4288617,
+  "tags": {
+    "name": "중문동",
+    "name:el": "Τζούνγκμουν-ντονγκ",
+    "name:en": "Jungmun-dong",
+    "name:ja": "中文洞",
+    "name:ko": "중문동",
+    "name:ko-Hani": "中文洞",
+    "name:ko-Latn": "Jungmun-dong",
+    "name:zh": "中文洞",
+    "name:zh-Hans": "中文洞",
+    "name:zh-Hant": "中文洞",
+    "place": "quarter",
+    "wikidata": "Q12617592",
+    "wikipedia": "ko:중문동"
+  }
+},
+{
+  "type": "node",
+  "id": 415164515,
+  "lat": 33.2618400,
+  "lon": 126.5680400,
+  "tags": {
+    "name": "동홍동",
+    "name:el": "Ντόγχονγκ-ντονγκ",
+    "name:en": "Donghong-dong",
+    "name:ja": "東烘洞",
+    "name:ko": "동홍동",
+    "name:ko-Hani": "東烘洞",
+    "name:ko-Latn": "Donghong-dong",
+    "name:zh": "東烘洞",
+    "name:zh-Hans": "东烘洞",
+    "name:zh-Hant": "東烘洞",
+    "place": "quarter",
+    "wikidata": "Q12593625"
+  }
+},
+{
+  "type": "node",
+  "id": 415164518,
+  "lat": 33.2596500,
+  "lon": 126.5517500,
+  "tags": {
+    "name": "서홍동",
+    "name:el": "Σόχονγκ-ντονγκ",
+    "name:en": "Seohong-dong",
+    "name:ja": "西烘洞",
+    "name:ko": "서홍동",
+    "name:ko-Hani": "西烘洞",
+    "name:ko-Latn": "Seohong-dong",
+    "name:zh": "西烘洞",
+    "name:zh-Hans": "西烘洞",
+    "name:zh-Hant": "西烘洞",
+    "place": "quarter",
+    "wikidata": "Q12601547"
+  }
+},
+{
+  "type": "node",
+  "id": 415164519,
+  "lat": 33.2467900,
+  "lon": 126.5639600,
+  "tags": {
+    "name": "서귀동",
+    "name:el": "Σόγκουι-ντονγκ",
+    "name:en": "Seogwi-dong",
+    "name:ja": "西帰洞",
+    "name:ko": "서귀동",
+    "name:ko-Hani": "西歸洞",
+    "name:ko-Latn": "Seogwi-dong",
+    "name:zh": "西歸洞",
+    "name:zh-Hans": "西归洞",
+    "name:zh-Hant": "西歸洞",
+    "place": "quarter",
+    "wikidata": "Q12600810"
+  }
+},
+{
+  "type": "node",
+  "id": 415164603,
+  "lat": 33.4781247,
+  "lon": 126.4754867,
+  "tags": {
+    "name": "노형동",
+    "name:el": "Νόχιονγκ-ντονγκ",
+    "name:en": "Nohyeong-dong",
+    "name:ja": "老衡洞",
+    "name:ko": "노형동",
+    "name:ko-Hani": "老衡洞",
+    "name:ko-Latn": "Nohyeong-dong",
+    "name:zh": "老衡洞",
+    "name:zh-Hans": "老衡洞",
+    "name:zh-Hant": "老衡洞",
+    "place": "quarter",
+    "wikidata": "Q12590482"
+  }
+},
+{
+  "type": "node",
+  "id": 415164608,
+  "lat": 33.5147400,
+  "lon": 126.5393500,
+  "tags": {
+    "name": "건입동",
+    "name:el": "Γκόνιπ-ντονγκ",
+    "name:en": "Geonip-dong",
+    "name:ja": "健入洞",
+    "name:ko": "건입동",
+    "name:ko-Hani": "健入洞",
+    "name:ko-Latn": "Geonip-dong",
+    "name:zh": "健入洞",
+    "name:zh-Hans": "健入洞",
+    "name:zh-Hant": "健入洞",
+    "place": "quarter",
+    "wikidata": "Q12583403"
+  }
+},
+{
+  "type": "node",
+  "id": 415164614,
+  "lat": 33.4841880,
+  "lon": 126.5993497,
+  "tags": {
+    "name": "봉개동",
+    "name:el": "Μπόνγκε-ντονγκ",
+    "name:en": "Bonggae-dong",
+    "name:ja": "奉蓋洞",
+    "name:ko": "봉개동",
+    "name:ko-Hani": "奉蓋洞",
+    "name:ko-Latn": "Bonggae-dong",
+    "name:zh": "奉蓋洞",
+    "name:zh-Hans": "奉盖洞",
+    "name:zh-Hant": "奉蓋洞",
+    "place": "quarter",
+    "wikidata": "Q12598568"
+  }
+},
+{
+  "type": "node",
+  "id": 538148519,
+  "lat": 33.5160353,
+  "lon": 126.5119880,
+  "tags": {
+    "name": "용두암",
+    "name:de": "Yongduam Rock",
+    "name:en": "Yongduam Rock",
+    "name:ko": "용두암",
+    "name:ko-Latn": "Yongduam",
+    "name:zh": "龙头岩",
+    "natural": "rock",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 569002813,
+  "lat": 33.2724019,
+  "lon": 126.6763893,
+  "tags": {
+    "name": "동백나무군락 (Dongbaengnamugullak)",
+    "name:en": "Dongbaengnamugullak",
+    "name:ko": "동백나무군락 (Dongbaengnamugullak)",
+    "name:ko-Latn": "Dongbaengnamugullak",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 569007779,
+  "lat": 33.2525937,
+  "lon": 126.6234661,
+  "tags": {
+    "name": "쇠소깍",
+    "name:el": "Σοέσοκακ",
+    "name:en": "Soesokkak",
+    "name:ko": "쇠소깍",
+    "name:ko-Latn": "Soesokkak",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 569009766,
+  "lat": 33.4930868,
+  "lon": 126.9660729,
+  "tags": {
+    "ele": "33.050000",
+    "name": "우도등대 (Udodeungdae)",
+    "name:en": "Udodeungdae",
+    "name:ko": "우도등대 (Udodeungdae)",
+    "name:ko-Latn": "Udodeungdae",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 569010277,
+  "lat": 33.4952131,
+  "lon": 126.9522577,
+  "tags": {
+    "ele": "20.070000",
+    "name": "우도해녀항일기념비 (Udohaenyeohangilginyeombi)",
+    "name:en": "Udohaenyeohangilginyeombi",
+    "name:ko": "우도해녀항일기념비 (Udohaenyeohangilginyeombi)",
+    "name:ko-Latn": "Udohaenyeohangilginyeombi",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 1114731291,
+  "lat": 33.4609415,
+  "lon": 126.4389709,
+  "tags": {
+    "information": "guidepost",
+    "name": "올레길 17코스 시작점",
+    "name:en": "Olle Course 17 Start",
+    "name:ko": "올레길 17코스 시작점",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 1658963947,
+  "lat": 33.2415557,
+  "lon": 126.3133432,
+  "tags": {
+    "ele": "395",
+    "name": "산방산",
+    "name:en": "Sanbangsan",
+    "name:ko": "산방산",
+    "natural": "peak",
+    "wikidata": "Q12600001"
+  }
+},
+{
+  "type": "node",
+  "id": 2457564567,
+  "lat": 33.3401707,
+  "lon": 126.4803568,
+  "tags": {
+    "information": "office",
+    "name": "영실관리사무소",
+    "name:en": "Yeongsil Management Office",
+    "name:ko": "영실관리사무소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 2499083607,
+  "lat": 33.2529281,
+  "lon": 126.4175849,
+  "tags": {
+    "name": "천제연폭포",
+    "name:en": "2nd Waterfall",
+    "name:es": "Cascadas Cheonjeyoen",
+    "name:ko": "천제연폭포",
+    "tourism": "attraction",
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 2501640367,
+  "lat": 33.4240410,
+  "lon": 126.9307306,
+  "tags": {
+    "addr:street": "고성리",
+    "name": "섭지코지",
+    "name:en": "Seopjikoji",
+    "name:ko": "섭지코지",
+    "note": "Tourist Attraction beautiful places to visit in Korea by CNN",
+    "phone": "+82 64 782 2810",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 2598237154,
+  "lat": 33.4343066,
+  "lon": 126.6898117,
+  "tags": {
+    "ele": "417.8",
+    "name": "산굼부리 분화구",
+    "name:en": "Sangumburi Crater",
+    "name:ko": "산굼부리 분화구",
+    "name:zh": "山君不离火山",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 2623282013,
+  "lat": 33.4669360,
+  "lon": 126.3380979,
+  "tags": {
+    "information": "guidepost",
+    "name": "올레길 16코스 시작점",
+    "name:en": "Olle Course 16 Start",
+    "name:ko": "올레길 16코스 시작점",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 3735124786,
+  "lat": 33.4520061,
+  "lon": 126.9242014,
+  "tags": {
+    "information": "board",
+    "name": "올레길2 시작점",
+    "name:en": "Olle 2 Start",
+    "name:ko": "올레길2 시작점",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 3735320200,
+  "lat": 33.2435474,
+  "lon": 126.4586964,
+  "tags": {
+    "description": "바다에 밀려 내려온 용암이 굳으면서 절경을 빚은 주상절리와 흐드러진 억새가 일품인 열리 해안길을 지나는 올레길 8코스",
+    "name": "올레길 8코스(월평-대평 올레)시작점",
+    "name:en": "Jeju Olle Trail 8 Course (Wolpyeong - Daepyeong Olle) Start",
+    "name:ko": "올레길 8코스(월평-대평 올레)시작점",
+    "tourism": "information",
+    "website": "https://www.jejuolle.org"
+  }
+},
+{
+  "type": "node",
+  "id": 3736675612,
+  "lat": 33.4186116,
+  "lon": 126.2622273,
+  "tags": {
+    "information": "yes",
+    "name": "올레길 15 시작점",
+    "name:en": "Ollegil 14 Start",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 3737773831,
+  "lat": 33.5575046,
+  "lon": 126.7449990,
+  "tags": {
+    "information": "guidepost",
+    "name": "올레길 20코스 시작점",
+    "name:en": "Olle Course 20 Start",
+    "name:ko": "올레길 20코스 시작점",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 3740369031,
+  "lat": 33.4331962,
+  "lon": 126.6266405,
+  "tags": {
+    "ele": "698",
+    "name": "절물오름",
+    "name:en": "Jeolmul Olum Peak",
+    "name:ko": "절물오름",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 3740369032,
+  "lat": 33.4316222,
+  "lon": 126.6326683,
+  "tags": {
+    "name": "절물오름(족은대나)",
+    "name:en": "Small Jeolmul Olum Peak",
+    "name:ko": "절물오름(족은대나)",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 3740715799,
+  "lat": 33.2634593,
+  "lon": 126.4508381,
+  "tags": {
+    "name": "중문 통나무 팬션 리조트",
+    "name:en": "Jungmun Log Pension&Resort",
+    "name:ko": "중문 통나무 팬션 리조트",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 3741616919,
+  "lat": 33.2318224,
+  "lon": 126.3146766,
+  "tags": {
+    "name": "용머리 해안",
+    "name:en": "Yongmeori Beach",
+    "name:ko": "용머리 해안",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 3752273423,
+  "lat": 33.2415905,
+  "lon": 126.3975687,
+  "tags": {
+    "name": "색달해안갯깍 주상절리대",
+    "name:en": "Saegdalhaeangaeskkag Jusangjeollidae",
+    "name:ko": "색달해안갯깍 주상절리대",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 3752300848,
+  "lat": 33.2451929,
+  "lon": 126.5769691,
+  "tags": {
+    "name": "제주올레",
+    "name:en": "The Castle of Shells",
+    "name:ko": "제주올레",
+    "shop": "gift",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 3753655821,
+  "lat": 33.2368463,
+  "lon": 126.4253691,
+  "tags": {
+    "name": "주상절리",
+    "name:en": "Jusangjeolli",
+    "name:ko": "주상절리",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 3753656449,
+  "lat": 33.4595479,
+  "lon": 126.9397946,
+  "tags": {
+    "name": "성산일출봉 정상전망대",
+    "name:en": "Seongsan Sunrise Peak Observatory",
+    "name:ko": "성산일출봉 정상전망대",
+    "opening_hours": "Mo-Fr 05:00-19:00; Sa-Su 05:00-19:00",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 3756185254,
+  "lat": 33.4475648,
+  "lon": 126.7796798,
+  "tags": {
+    "ele": "224",
+    "name": "아부오름",
+    "name:ko": "아부오름",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 3763564987,
+  "lat": 33.2501491,
+  "lon": 126.4165384,
+  "tags": {
+    "name": "천제연폭포",
+    "name:en": "Cheonjeyeon Falls",
+    "name:es": "Cascadas Cheonjeyoen",
+    "name:ko": "천제연폭포",
+    "name:ko-Hani": "天帝淵瀑布",
+    "name:zh": "天帝渊瀑布",
+    "tourism": "viewpoint",
+    "wikipedia": "en:Cheonjeyeon Waterfalls"
+  }
+},
+{
+  "type": "node",
+  "id": 3763565031,
+  "lat": 33.2538619,
+  "lon": 126.4183171,
+  "tags": {
+    "name": "천제연폭포",
+    "name:en": "Spring & 1st Waterfall",
+    "name:es": "Cascadas Cheonjeyoen",
+    "name:ko": "천제연폭포",
+    "natural": "spring",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 3764593668,
+  "lat": 33.5396831,
+  "lon": 126.6419100,
+  "tags": {
+    "information": "guidepost",
+    "name": "올레길 19코스 시작점",
+    "name:en": "Olle Course 19 Start",
+    "name:ko": "올레길 19코스 시작점",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 3774680569,
+  "lat": 33.2338304,
+  "lon": 126.3117261,
+  "tags": {
+    "addr:city": "서귀포시",
+    "addr:housenumber": "24-9",
+    "addr:postcode": "63528",
+    "addr:province": "제주특별자치도",
+    "addr:street": "사계남로216번길",
+    "addr:subdistrict": "사계리",
+    "addr:town": "안덕면",
+    "name": "산방산랜드",
+    "name:en": "Sanbangsan Land",
+    "name:ko": "산방산랜드",
+    "phone": "+82 064-794-1425",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 3774680783,
+  "lat": 33.2032060,
+  "lon": 126.2919179,
+  "tags": {
+    "name": "송악산 진지동굴",
+    "name:ko": "송악산 진지동굴",
+    "natural": "cave_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 3785615950,
+  "lat": 33.2805380,
+  "lon": 126.3318783,
+  "tags": {
+    "name": "백록담흰사슴테마파크",
+    "name:ko": "백록담흰사슴테마파크",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 3785615951,
+  "lat": 33.2799133,
+  "lon": 126.3307202,
+  "tags": {
+    "name": "영농조합법인백록담흰사슴테마파크",
+    "name:ko": "영농조합법인백록담흰사슴테마파크",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 3785865174,
+  "lat": 33.3918426,
+  "lon": 126.2383923,
+  "tags": {
+    "name": "금능 해수욕장 야영장",
+    "name:ko": "금능 해수욕장 야영장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 3785886947,
+  "lat": 33.4513430,
+  "lon": 126.3046849,
+  "tags": {
+    "name": "곽지과물",
+    "name:ko": "곽지과물해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 3786969144,
+  "lat": 33.4977473,
+  "lon": 126.4537325,
+  "tags": {
+    "caravans": "no",
+    "name": "이호테우 해변야영장",
+    "name:ko": "이호테우 해변야영장",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "node",
+  "id": 3787052685,
+  "lat": 33.4457729,
+  "lon": 126.3074433,
+  "tags": {
+    "name": "곽지패총",
+    "name:ko": "곽지패총",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 3787059763,
+  "lat": 33.4398515,
+  "lon": 126.4351418,
+  "tags": {
+    "leisure": "garden",
+    "name": "유채꽃올레",
+    "name:ko": "유채꽃올레"
+  }
+},
+{
+  "type": "node",
+  "id": 3788525778,
+  "lat": 33.4565859,
+  "lon": 126.7143897,
+  "tags": {
+    "name": "거문오름탐방안내소",
+    "name:en": "Geomunoreum Information Desk",
+    "name:ko": "거문오름탐방안내소",
+    "opening_hours": "We-Mo 09:00-13:00",
+    "phone": "+82 64 710 8980",
+    "tourism": "information",
+    "website": "http://wnhcenter.jeju.go.kr"
+  }
+},
+{
+  "type": "node",
+  "id": 3788662587,
+  "lat": 33.5284464,
+  "lon": 126.7709919,
+  "tags": {
+    "name": "만장굴 제2입구",
+    "name:ko": "만장굴 제2입구",
+    "natural": "cave_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 3788680416,
+  "lat": 33.5183790,
+  "lon": 126.7149499,
+  "tags": {
+    "description": "Ramsar Sites Information Service : https://rsis.ramsar.org/ris/1947",
+    "name": "동백동산",
+    "name:en": "Dongbaek-dongsan",
+    "name:ko": "동백동산",
+    "natural": "blockfield",
+    "wetland": "bog",
+    "wikidata": "Q24000682",
+    "wikipedia": "ko:동백동산"
+  }
+},
+{
+  "type": "node",
+  "id": 3792177072,
+  "lat": 33.2474662,
+  "lon": 126.5094359,
+  "tags": {
+    "information": "office",
+    "name": "올레길 7-1코스 종점",
+    "name:en": "Olle 7-1 End",
+    "name:ko": "올레길 7-1코스 종점",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 4250505002,
+  "lat": 33.2467016,
+  "lon": 126.5546420,
+  "tags": {
+    "addr:housenumber": "667-7",
+    "addr:street": "천지동",
+    "name": "천지연폭포",
+    "name:en": "Cheonjiyeon Waterfall",
+    "name:ko": "천지연폭포",
+    "phone": "+82 64 733 1528",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4296443292,
+  "lat": 33.4463846,
+  "lon": 126.2934318,
+  "tags": {
+    "name": "곽지 해수욕장",
+    "name:en": "jeju gwakji beach",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4403097489,
+  "lat": 33.3799212,
+  "lon": 126.5380110,
+  "tags": {
+    "addr:street": "제주 제주시 1100로 2070-61",
+    "name": "한라산국립공원",
+    "name:en": "Halla mountain National Park",
+    "name:ja": "漢拏山国立公園",
+    "name:ko": "한라산국립공원",
+    "name:zh": "漢拏山國立公園",
+    "tourism": "attraction",
+    "website": "http://www.hallasan.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 4650415673,
+  "lat": 33.2474130,
+  "lon": 126.5586298,
+  "tags": {
+    "addr:city": "서귀포시",
+    "addr:housenumber": "22",
+    "addr:postcode": "63592",
+    "addr:province": "제주특별자치도",
+    "addr:street": "중정로",
+    "addr:subdistrict": "서귀동",
+    "description": "걸어서 여행하는 이들을 위한 길, 제주올레 제주올레는 걸어서 여행하는 이들을 위한 길입니다. 온전히 걷는 사람들만을 위한 길, 걷고 싶은 만큼 걸을 수 있는 긴 길이 이 아름다운 땅, 제주에 꼭 필요하다고 생각했습니다. 그리하여 끊어진 길을 잇고, 잊혀진 길을 찾고, 사라진 길을 불러내어 제주올레가 되었습니다.",
+    "level": "3",
+    "name": "제주올레 여행자센터(Jejuolle tourist center)",
+    "name:ko": "제주올레 여행자센터(Jejuolle tourist center)",
+    "operator": "사단법인 제주올레(Jejuolle Foundation)",
+    "source": "제주올레",
+    "tourism": "information",
+    "website": "https://www.jejuolle.org/"
+  }
+},
+{
+  "type": "node",
+  "id": 4691733115,
+  "lat": 33.3254493,
+  "lon": 126.8407967,
+  "tags": {
+    "check_date": "2026-04-07",
+    "checkpoint": "cycling",
+    "checkpoint:type": "stamp",
+    "name": "표선해변 인증센터",
+    "name:en": "Pyoseon Beach Certification Center",
+    "name:ko": "표선해변 인증센터",
+    "opening_hours": "24/7",
+    "operator": "한국수자원공사",
+    "operator:en": "Korea Water Resources Corporation (K-Water)",
+    "self_service": "yes",
+    "source": "bike.go.kr",
+    "supervised": "no",
+    "tourism": "checkpoint",
+    "website": "https://www.bike.go.kr/content.do?key=2006176999425",
+    "wikimedia_commons": "File:Pyoseon Beach Certification Center.jpg"
+  }
+},
+{
+  "type": "node",
+  "id": 4691930792,
+  "lat": 33.5568596,
+  "lon": 126.7598470,
+  "tags": {
+    "check_date": "2026-04-07",
+    "checkpoint": "cycling",
+    "checkpoint:type": "stamp",
+    "name": "김녕성세기해변 인증센터",
+    "name:en": "Gimnyeong Seongsegi Beach Certification Center",
+    "name:ko": "김녕성세기해변 인증센터",
+    "opening_hours": "24/7",
+    "operator": "한국수자원공사",
+    "operator:en": "Korea Water Resources Corporation (K-Water)",
+    "self_service": "yes",
+    "source": "bike.go.kr",
+    "supervised": "no",
+    "tourism": "checkpoint",
+    "website": "https://www.bike.go.kr/content.do?key=2006176999425",
+    "wikimedia_commons": "File:Gimnyeong Seongsegi Beach Certification Center.jpg"
+  }
+},
+{
+  "type": "node",
+  "id": 4693056093,
+  "lat": 33.5442080,
+  "lon": 126.6724822,
+  "tags": {
+    "check_date": "2026-04-07",
+    "checkpoint": "cycling",
+    "checkpoint:type": "stamp",
+    "name": "함덕서우봉해변 인증센터",
+    "name:en": "Hamdeok Seoubong Beach Certification Center",
+    "name:ko": "함덕서우봉해변 인증센터",
+    "opening_hours": "24/7",
+    "operator": "한국수자원공사",
+    "operator:en": "Korea Water Resources Corporation (K-Water)",
+    "self_service": "yes",
+    "source": "bike.go.kr",
+    "supervised": "no",
+    "tourism": "checkpoint",
+    "website": "https://www.bike.go.kr/content.do?key=2006176999425",
+    "wikimedia_commons": "File:Hamdeok Seoubong Beach Certification Center.jpg"
+  }
+},
+{
+  "type": "node",
+  "id": 4693076589,
+  "lat": 33.5150917,
+  "lon": 126.5111144,
+  "tags": {
+    "check_date": "2026-04-07",
+    "checkpoint": "cycling",
+    "checkpoint:type": "stamp",
+    "name": "용두암 인증센터",
+    "name:en": "Yongduam Certification Center",
+    "name:ko": "용두암 인증센터",
+    "opening_hours": "24/7",
+    "operator": "한국수자원공사",
+    "operator:en": "Korea Water Resources Corporation (K-Water)",
+    "self_service": "yes",
+    "source": "bike.go.kr",
+    "supervised": "no",
+    "tourism": "checkpoint",
+    "website": "https://www.bike.go.kr/content.do?key=2006176999425"
+  }
+},
+{
+  "type": "node",
+  "id": 4693102294,
+  "lat": 33.4686755,
+  "lon": 126.9243208,
+  "tags": {
+    "check_date": "2026-04-07",
+    "checkpoint": "cycling",
+    "checkpoint:type": "stamp",
+    "name": "성산일출봉 인증센터",
+    "name:en": "Seongsan Ilchulbong Certification Center",
+    "name:ko": "성산일출봉 인증센터",
+    "opening_hours": "24/7",
+    "operator": "한국수자원공사",
+    "operator:en": "Korea Water Resources Corporation (K-Water)",
+    "self_service": "yes",
+    "source": "bike.go.kr",
+    "supervised": "no",
+    "tourism": "checkpoint",
+    "website": "https://www.bike.go.kr/content.do?key=2006176999425",
+    "wikimedia_commons": "File:Seongsan Ilchulbong Certification Center.jpg"
+  }
+},
+{
+  "type": "node",
+  "id": 4821608944,
+  "lat": 33.2337566,
+  "lon": 126.4877021,
+  "tags": {
+    "name": "주상절리",
+    "name:ko": "주상절리",
+    "natural": "rock"
+  }
+},
+{
+  "type": "node",
+  "id": 4826762935,
+  "lat": 33.2445787,
+  "lon": 126.5619722,
+  "tags": {
+    "name": "천지연폭포입구 사거리",
+    "name:ko": "천지연폭포입구 사거리",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 4826762936,
+  "lat": 33.4474886,
+  "lon": 126.6717372,
+  "tags": {
+    "addr:housenumber": "1278-1",
+    "addr:street": "번영로",
+    "name": "에코랜드 테마파크",
+    "name:ko": "에코랜드 테마파크",
+    "phone": "+82 64 802 8020",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4826763027,
+  "lat": 33.5632425,
+  "lon": 126.7804979,
+  "tags": {
+    "addr:street": "김녕리",
+    "name": "김녕해수욕장",
+    "name:ko": "김녕해수욕장",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 4826763030,
+  "lat": 33.2450195,
+  "lon": 126.5761191,
+  "tags": {
+    "name": "소정방폭포",
+    "name:ko": "소정방폭포",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4826763642,
+  "lat": 33.2908264,
+  "lon": 126.3699237,
+  "tags": {
+    "addr:city": "서귀포시",
+    "addr:housenumber": "166",
+    "addr:postcode": "63526",
+    "addr:province": "제주특별자치도",
+    "addr:street": "병악로",
+    "addr:subdistrict": "상창리",
+    "addr:town": "안덕면",
+    "name": "카멜리아힐병",
+    "name:ko": "카멜리아힐병",
+    "phone": "+82 64 792 0088",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4832613088,
+  "lat": 33.2390690,
+  "lon": 126.5448411,
+  "tags": {
+    "name": "외돌개",
+    "name:ko": "외돌개",
+    "natural": "rock"
+  }
+},
+{
+  "type": "node",
+  "id": 4888690450,
+  "lat": 33.5282540,
+  "lon": 126.7701281,
+  "tags": {
+    "access": "customers",
+    "addr:housenumber": "3341-3",
+    "addr:street": "김녕리",
+    "fee": "yes",
+    "name": "만장굴",
+    "name:en": "Manjanggul Lava Tube Entrance",
+    "name:ko": "만장굴",
+    "name:ko-Latn": "Manjanggul",
+    "name:zh": "万丈窟。",
+    "natural": "cave_entrance",
+    "phone": "+82 64 710 7903",
+    "tourism": "attraction",
+    "wheelchair": "no",
+    "wikidata": "Q6750353"
+  }
+},
+{
+  "type": "node",
+  "id": 4952239423,
+  "lat": 33.3256395,
+  "lon": 126.8399219,
+  "tags": {
+    "name": "표선야영장",
+    "name:en": "Pyoseon Camping Site",
+    "name:ko": "표선야영장",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "node",
+  "id": 5507591794,
+  "lat": 33.4599065,
+  "lon": 126.8325016,
+  "tags": {
+    "ele": "248",
+    "name": "용눈이오름",
+    "name:en": "Yongnuni-Oreum",
+    "name:ko": "용눈이오름",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 5573053150,
+  "lat": 33.4777119,
+  "lon": 126.8215284,
+  "tags": {
+    "name": "다랑쉬오름",
+    "name:el": "Ντάρανγκσουιορουμ",
+    "name:en": "Darangswi-Oreum",
+    "name:ko": "다랑쉬오름",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 5573053151,
+  "lat": 33.4746453,
+  "lon": 126.8314944,
+  "tags": {
+    "ele": "186.1",
+    "name": "아끈다랑쉬",
+    "name:en": "Akkeun-Darangswi",
+    "name:ko": "아끈다랑쉬",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 5619661179,
+  "lat": 33.9877134,
+  "lon": 126.3210321,
+  "tags": {
+    "name": "추포도",
+    "name:en": "Chupodo Island",
+    "place": "island",
+    "wikidata": "Q27284434"
+  }
+},
+{
+  "type": "node",
+  "id": 5655320217,
+  "lat": 33.1990813,
+  "lon": 126.2897901,
+  "tags": {
+    "ele": "104",
+    "name": "송악산",
+    "name:en": "Song-aksan",
+    "name:ko": "송악산",
+    "natural": "peak",
+    "wikidata": "Q27296163"
+  }
+},
+{
+  "type": "node",
+  "id": 5659901381,
+  "lat": 33.3403985,
+  "lon": 126.6460220,
+  "tags": {
+    "ele": "523.6",
+    "name": "사려니",
+    "name:en": "Saryeoni",
+    "name:ko": "사려니",
+    "natural": "peak",
+    "wikidata": "Q27296072"
+  }
+},
+{
+  "type": "node",
+  "id": 5712863794,
+  "lat": 33.3662548,
+  "lon": 126.3576883,
+  "tags": {
+    "ele": "519",
+    "height": "519.3",
+    "name": "새별오름",
+    "name:en": "Saebyeol-Oreum",
+    "name:ko": "새별오름",
+    "natural": "peak",
+    "wikidata": "Q27296142"
+  }
+},
+{
+  "type": "node",
+  "id": 5712863816,
+  "lat": 33.3371728,
+  "lon": 126.7001642,
+  "tags": {
+    "ele": "233",
+    "name": "거문오름",
+    "name:en": "Geomun-Oreum",
+    "name:ko": "거문오름",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 5811987853,
+  "lat": 33.2504070,
+  "lon": 126.4162178,
+  "tags": {
+    "name": "천제연폭포",
+    "name:en": "3rd Waterfall",
+    "name:es": "Cascadas Cheonjeyoen",
+    "name:ko": "천제연폭포",
+    "tourism": "attraction",
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 6731890112,
+  "lat": 33.4229864,
+  "lon": 126.6261274,
+  "tags": {
+    "name": "사려니숲길입구",
+    "name:en": "Saryoni Forest Path Entrance",
+    "name:ko": "사려니숲길입구",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 6731890115,
+  "lat": 33.3952015,
+  "lon": 126.6850434,
+  "tags": {
+    "name": "사려니숲길입구",
+    "name:en": "Saryeoni Forest Path Entrance",
+    "name:ko": "사려니숲길입구",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 6791676885,
+  "lat": 33.2066340,
+  "lon": 126.2894038,
+  "tags": {
+    "name": "송악산 인증셴터",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 7036109099,
+  "lat": 33.3609370,
+  "lon": 126.5356792,
+  "tags": {
+    "name": "한라산동능정상",
+    "name:en": "HanrasanDongneung",
+    "name:ko": "동능",
+    "natural": "peak",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 7260086586,
+  "lat": 33.3276629,
+  "lon": 126.8370802,
+  "tags": {
+    "name": "표선해수욕장",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 7260086686,
+  "lat": 33.3284502,
+  "lon": 126.8368780,
+  "tags": {
+    "name": "표선해수욕장",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 7260086687,
+  "lat": 33.3283931,
+  "lon": 126.8368780,
+  "tags": {
+    "name": "표선해수욕장",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 7860900735,
+  "lat": 33.5589619,
+  "lon": 126.7534884,
+  "tags": {
+    "historic": "stone",
+    "name": "김녕 옛등대",
+    "name:en": "Gimnyeong Old Lighthouse",
+    "name:fr": "Ancien phare de Gimnyeong"
+  }
+},
+{
+  "type": "node",
+  "id": 8334051398,
+  "lat": 33.3614310,
+  "lon": 126.5294190,
+  "tags": {
+    "ele": "1947",
+    "name": "한라산",
+    "name:el": "Βουνό Χάλασαν",
+    "name:en": "Hallasan",
+    "name:ja": "漢拏山",
+    "name:ko": "한라산",
+    "name:ko-Hani": "漢拏山",
+    "name:ko-Kana": "ハルラサン",
+    "name:ko-Latn": "Hallasan",
+    "natural": "volcano",
+    "prominence": "1947",
+    "source:prominence": "Highest peak of Jeju island",
+    "volcano:status": "dormant",
+    "volcano:type": "shield",
+    "wikidata": "Q494645",
+    "wikipedia": "ko:한라산"
+  }
+},
+{
+  "type": "node",
+  "id": 8863043617,
+  "lat": 33.2066907,
+  "lon": 126.2894737,
+  "tags": {
+    "check_date": "2026-04-07",
+    "checkpoint": "cycling",
+    "checkpoint:type": "stamp",
+    "name": "송악산 인증센터",
+    "name:en": "Songaksan Certification Center",
+    "name:ko": "송악산 인증센터",
+    "opening_hours": "24/7",
+    "operator": "한국수자원공사",
+    "operator:en": "Korea Water Resources Corporation (K-Water)",
+    "self_service": "yes",
+    "source": "bike.go.kr",
+    "supervised": "no",
+    "tourism": "checkpoint",
+    "website": "https://www.bike.go.kr/content.do?key=2006176999425",
+    "wikimedia_commons": "File:Songaksan Certification Center.jpg"
+  }
+},
+{
+  "type": "node",
+  "id": 8864759319,
+  "lat": 33.2522998,
+  "lon": 126.6232268,
+  "tags": {
+    "check_date": "2026-04-07",
+    "checkpoint": "cycling",
+    "checkpoint:type": "stamp",
+    "name": "쇠소깍 인증센터",
+    "name:en": "Soesokkak Certification Center",
+    "name:ko": "쇠소깍 인증센터",
+    "opening_hours": "24/7",
+    "operator": "한국수자원공사",
+    "operator:en": "Korea Water Resources Corporation (K-Water)",
+    "self_service": "yes",
+    "source": "bike.go.kr",
+    "supervised": "no",
+    "tourism": "checkpoint",
+    "website": "https://www.bike.go.kr/content.do?key=2006176999425",
+    "wikimedia_commons": "File:Soesokkak Certification Center.jpg"
+  }
+},
+{
+  "type": "node",
+  "id": 9583245850,
+  "lat": 33.1141693,
+  "lon": 126.2688734,
+  "tags": {
+    "information": "map",
+    "map_type": "yes",
+    "name": "마라도전도",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 10207232209,
+  "lat": 33.3406167,
+  "lon": 126.6394806,
+  "tags": {
+    "ele": "471.6",
+    "name": "사려니남서쪽",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 10216545359,
+  "lat": 33.4547869,
+  "lon": 126.7182215,
+  "tags": {
+    "ele": "458",
+    "name": "거문오름",
+    "name:ko": "거문오름",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 10648582444,
+  "lat": 33.2434514,
+  "lon": 126.3040980,
+  "tags": {
+    "name": "산방산에머물다",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "node",
+  "id": 10819353649,
+  "lat": 33.5553037,
+  "lon": 126.7488631,
+  "tags": {
+    "addr:city": "제주시",
+    "addr:housenumber": "5-5",
+    "addr:postcode": "63357",
+    "addr:province": "제주특별자치도",
+    "addr:street": "김녕로11길",
+    "addr:subdistrict": "김녕리",
+    "addr:town": "구좌읍",
+    "guest_house": "pension",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "김녕별장",
+    "phone": "+82507-1344-5329",
+    "tourism": "guest_house",
+    "website": "https://www.instagram.com/gimnyeong_house/"
+  }
+},
+{
+  "type": "node",
+  "id": 10906823586,
+  "lat": 33.4674552,
+  "lon": 126.7092891,
+  "tags": {
+    "name": "거문오름호스텔",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "node",
+  "id": 11124187422,
+  "lat": 33.3609147,
+  "lon": 126.5356606,
+  "tags": {
+    "historic": "memorial",
+    "name": "백록담정상석"
+  }
+},
+{
+  "type": "node",
+  "id": 11124238297,
+  "lat": 33.3608555,
+  "lon": 126.5356426,
+  "tags": {
+    "name": "백록담인증지(zpt인증지)",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 11124267815,
+  "lat": 33.3849039,
+  "lon": 126.6192531,
+  "tags": {
+    "name": "성판악인증(zpt인증지)",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 11124267816,
+  "lat": 33.3847817,
+  "lon": 126.6192104,
+  "tags": {
+    "name": "유네스코성판악스탬프",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 11477683644,
+  "lat": 33.3849664,
+  "lon": 126.6191353,
+  "tags": {
+    "information": "office",
+    "name": "성판악탐방안내소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 11477711214,
+  "lat": 33.3847644,
+  "lon": 126.6196162,
+  "tags": {
+    "name": "성판악지구약수터",
+    "name:en": "Seongpanak District Medicinal Water Site",
+    "natural": "spring"
+  }
+},
+{
+  "type": "node",
+  "id": 11982649588,
+  "lat": 33.3243622,
+  "lon": 126.8424412,
+  "tags": {
+    "information": "board",
+    "name": "제주민속촌 안내도",
+    "operator": "제주민속촌",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 11992805114,
+  "lat": 33.9637744,
+  "lon": 126.2977007,
+  "tags": {
+    "addr:city": "제주시",
+    "addr:housenumber": "23",
+    "addr:postcode": "63000",
+    "addr:province": "제주특별자치도",
+    "addr:street": "대서2길",
+    "addr:subdistrict": "대서리",
+    "addr:town": "추자면",
+    "name": "추자올레게스트하우스",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "node",
+  "id": 12084662291,
+  "lat": 33.2333044,
+  "lon": 126.3130673,
+  "tags": {
+    "addr:city": "서귀포시",
+    "addr:housenumber": "24-34",
+    "addr:postcode": "63528",
+    "addr:province": "제주특별자치도",
+    "addr:street": "사계남로216번길",
+    "addr:subdistrict": "사계리",
+    "addr:town": "안덕면",
+    "name": "용머리해안 기후변화홍보관",
+    "name:en": "Yongmuri Shore Climate Change Promotion Center",
+    "name:ko": "용머리해안 기후변화홍보관",
+    "tourism": "gallery",
+    "website": "www.jeju-accec.com"
+  }
+},
+{
+  "type": "node",
+  "id": 12101689679,
+  "lat": 33.4943166,
+  "lon": 126.9488333,
+  "tags": {
+    "addr:city": "제주시",
+    "addr:housenumber": "102",
+    "addr:postcode": "63365",
+    "addr:province": "제주특별자치도",
+    "addr:street": "우도해안길",
+    "addr:subdistrict": "연평리",
+    "addr:town": "우도면",
+    "contact:instagram": "udomorning",
+    "internet_access": "yes",
+    "name": "우도모닝펜션",
+    "phone": "+82 10 2691 3950",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 12102782033,
+  "lat": 33.5008853,
+  "lon": 126.9534353,
+  "tags": {
+    "addr:city": "제주시",
+    "addr:housenumber": "71",
+    "addr:postcode": "63365",
+    "addr:province": "제주특별자치도",
+    "addr:street": "천진동길",
+    "addr:subdistrict": "연평리",
+    "addr:town": "우도면",
+    "name": "우도화이트하우스민박",
+    "phone": "+82 10 9544 6433",
+    "tourism": "chalet",
+    "website": "http://xn--hq1b35z04cba39go80cokes7b.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 12102782042,
+  "lat": 33.4940857,
+  "lon": 126.9485966,
+  "tags": {
+    "addr:city": "제주시",
+    "addr:housenumber": "102",
+    "addr:postcode": "63365",
+    "addr:province": "제주특별자치도",
+    "addr:street": "우도해안길",
+    "addr:subdistrict": "연평리",
+    "addr:town": "우도면",
+    "mobile": "+82 10 9759 0921",
+    "name": "우도해별빌리지펜션",
+    "phone": "+82 64 782 1230",
+    "tourism": "chalet",
+    "website": "https://ssvill.modoo.at/"
+  }
+},
+{
+  "type": "node",
+  "id": 12102782043,
+  "lat": 33.4929628,
+  "lon": 126.9525750,
+  "tags": {
+    "addr:city": "제주시",
+    "addr:housenumber": "56",
+    "addr:postcode": "63365",
+    "addr:province": "제주특별자치도",
+    "addr:street": "우도해안길",
+    "addr:subdistrict": "연평리",
+    "addr:town": "우도면",
+    "name": "우도별장펜션풀하우스",
+    "phone": "+82 507 1396 9654",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 12102782044,
+  "lat": 33.4994745,
+  "lon": 126.9676390,
+  "tags": {
+    "addr:city": "제주시",
+    "addr:housenumber": "156-35",
+    "addr:postcode": "63365",
+    "addr:province": "제주특별자치도",
+    "addr:street": "영일길",
+    "addr:subdistrict": "연평리",
+    "addr:town": "우도면",
+    "name": "우도해바라기펜션",
+    "phone": "+82 50 4359 7857",
+    "tourism": "chalet",
+    "website": "https://udojeonghun.modoo.at/"
+  }
+},
+{
+  "type": "node",
+  "id": 12102782045,
+  "lat": 33.5085991,
+  "lon": 126.9640441,
+  "tags": {
+    "addr:city": "제주시",
+    "addr:housenumber": "96-36",
+    "addr:postcode": "63365",
+    "addr:province": "제주특별자치도",
+    "addr:street": "우도비양길",
+    "addr:subdistrict": "연평리",
+    "addr:town": "우도면",
+    "internet_access": "yes",
+    "name": "우도사랑채펜션",
+    "phone": "+82 10 8517 4570",
+    "tourism": "chalet",
+    "website": "https://page.yapen.co.kr/27153"
+  }
+},
+{
+  "type": "node",
+  "id": 12102782046,
+  "lat": 33.5067015,
+  "lon": 126.9670080,
+  "tags": {
+    "addr:city": "제주시",
+    "addr:housenumber": "998",
+    "addr:postcode": "63365",
+    "addr:province": "제주특별자치도",
+    "addr:street": "우도해안길",
+    "addr:subdistrict": "연평리",
+    "addr:town": "우도면",
+    "internet_access": "yes",
+    "name": "우도특별시 펜션",
+    "phone": "+82 10 2222 4147",
+    "tourism": "chalet",
+    "website": "https://udotbs.modoo.at"
+  }
+},
+{
+  "type": "node",
+  "id": 12190653939,
+  "lat": 33.2413950,
+  "lon": 126.3134557,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/JJ-003 SOTA",
+    "ele": "373",
+    "name": "산방산",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 13821056867,
+  "lat": 33.4620183,
+  "lon": 126.9340743,
+  "tags": {
+    "name": "성산일출봉 펜션",
+    "name:en": "Seongsan Ilchulbong Pension",
+    "name:ko": "성산일출봉 펜션",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "node",
+  "id": 13958428037,
+  "lat": 33.5159003,
+  "lon": 126.5302253,
+  "tags": {
+    "information": "board",
+    "name": "제주올레 18코스 공식안내소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14168646732,
+  "lat": 33.4928219,
+  "lon": 126.4230685,
+  "tags": {
+    "brand": "신라스테이",
+    "brand:en": "Shilla Stay",
+    "brand:ja": "新羅ステイ",
+    "brand:ko": "신라스테이",
+    "brand:wikidata": "Q135398940",
+    "name": "신라스테이 플러스 이호테우",
+    "name:en": "Shilla Stay Plus Ihotewoo",
+    "name:ja": "新羅ステイ",
+    "name:ko": "신라스테이 플러스 이호테우",
+    "phone": "+82-64-740-9000",
+    "tourism": "hotel",
+    "website": "https://www.shillastay.com/ihotewoo/index.do"
+  }
+},
+{
+  "type": "node",
+  "id": 14230077827,
+  "lat": 33.4853196,
+  "lon": 126.4145255,
+  "tags": {
+    "name": "메이플스테이애월",
+    "name:ko": "메이플스테이애월",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "way",
+  "id": 22782699,
+  "center": {
+    "lat": 33.2350452,
+    "lon": 126.5621096
+  },
+  "tags": {
+    "name": "새섬",
+    "name:el": "Σέσομ",
+    "name:en": "Saeseom Island",
+    "name:ko": "새섬",
+    "name:ko-Hani": "鳥島",
+    "name:zh": "鳥島",
+    "name:zh-Hans": "鸟岛",
+    "name:zh-Hant": "鳥島",
+    "natural": "coastline",
+    "place": "islet",
+    "source": "Bing (adjusted)",
+    "wikidata": "Q27270533"
+  }
+},
+{
+  "type": "way",
+  "id": 22782834,
+  "center": {
+    "lat": 34.0081711,
+    "lon": 126.3414055
+  },
+  "tags": {
+    "name": "횡간도",
+    "name:en": "Hoenggando Island",
+    "name:ja": "横干島",
+    "name:ko": "횡간도",
+    "name:ko-Hani": "橫干島",
+    "name:ko-Kana": "フェンガンド",
+    "name:zh": "橫干島",
+    "name:zh-Hans": "横干岛",
+    "name:zh-Hant": "橫干島",
+    "natural": "coastline",
+    "place": "island",
+    "wikidata": "Q27283688"
+  }
+},
+{
+  "type": "way",
+  "id": 22783685,
+  "center": {
+    "lat": 33.1700275,
+    "lon": 126.2715902
+  },
+  "tags": {
+    "name": "가파도",
+    "name:el": "Γκάπαντο",
+    "name:en": "Gapa Island",
+    "name:ja": "加波島",
+    "name:ko": "가파도",
+    "name:ko-Hani": "加波島",
+    "name:zh": "加波島",
+    "name:zh-Hans": "加波岛",
+    "name:zh-Hant": "加波島",
+    "natural": "coastline",
+    "place": "island",
+    "source": "PGS;bing",
+    "wikidata": "Q10855076"
+  }
+},
+{
+  "type": "way",
+  "id": 22784610,
+  "center": {
+    "lat": 33.3111752,
+    "lon": 126.1485306
+  },
+  "tags": {
+    "name": "차귀도",
+    "name:el": "Τσάγκουιντο",
+    "name:en": "Chagwido",
+    "name:ko": "차귀도",
+    "natural": "coastline",
+    "place": "islet",
+    "source": "PGS;bing",
+    "wikidata": "Q11273167"
+  }
+},
+{
+  "type": "way",
+  "id": 22784774,
+  "center": {
+    "lat": 33.4083185,
+    "lon": 126.2272330
+  },
+  "tags": {
+    "name": "비양도",
+    "name:el": "Μπίγιανγκντο",
+    "name:en": "Biyangdo",
+    "name:ja": "飛揚島",
+    "name:ko": "비양도",
+    "name:ko-Hani": "飛揚島",
+    "name:zh": "飛揚島",
+    "name:zh-Hans": "飞扬岛",
+    "name:zh-Hant": "飛揚島",
+    "natural": "coastline",
+    "place": "island",
+    "source": "PGS",
+    "wikidata": "Q12599451"
+  }
+},
+{
+  "type": "way",
+  "id": 22787430,
+  "center": {
+    "lat": 33.9434902,
+    "lon": 126.3229133
+  },
+  "tags": {
+    "name": "하추자도",
+    "name:el": "Χάτσουτζαντο",
+    "name:en": "Thornton Island",
+    "name:ja": "下楸子島",
+    "name:ko-Hani": "下楸子島",
+    "name:zh": "下楸子島",
+    "name:zh-Hans": "下楸子岛",
+    "name:zh-Hant": "下楸子島",
+    "natural": "coastline",
+    "place": "island",
+    "wikidata": "Q16191996"
+  }
+},
+{
+  "type": "way",
+  "id": 103409077,
+  "center": {
+    "lat": 33.2180816,
+    "lon": 126.5160393
+  },
+  "tags": {
+    "name": "범섬",
+    "name:el": "Μπόμσομ",
+    "name:en": "Beomseom",
+    "name:ko": "범섬",
+    "name:ko-Hani": "虎島",
+    "name:zh": "虎島",
+    "name:zh-Hans": "虎岛",
+    "name:zh-Hant": "虎島",
+    "natural": "coastline",
+    "place": "islet",
+    "source": "PGS",
+    "wikidata": "Q27283675"
+  }
+},
+{
+  "type": "way",
+  "id": 199548046,
+  "center": {
+    "lat": 33.3620958,
+    "lon": 126.5332779
+  },
+  "tags": {
+    "name": "백록담",
+    "name:el": "Μπένγκνοκταμ",
+    "name:en": "Baengnokdam",
+    "name:ko": "백록담",
+    "name:zh": "白鹿潭",
+    "natural": "water",
+    "water": "lake",
+    "wikidata": "Q18657526",
+    "wikipedia": "ko:백록담"
+  }
+},
+{
+  "type": "way",
+  "id": 200720586,
+  "center": {
+    "lat": 33.5432311,
+    "lon": 126.6698583
+  },
+  "tags": {
+    "access": "yes",
+    "name": "함덕해수욕장",
+    "name:en": "Hamdeok Beach",
+    "name:ko": "함덕해수욕장",
+    "name:ko-Hani": "咸德海水浴場",
+    "name:ko-Latn": "Hamdeokhaesuyokjang",
+    "name:zh": "咸德海水浴场",
+    "natural": "beach",
+    "surface": "sand",
+    "wikipedia": "ko:함덕해수욕장"
+  }
+},
+{
+  "type": "way",
+  "id": 242454273,
+  "center": {
+    "lat": 33.2448506,
+    "lon": 126.4103336
+  },
+  "tags": {
+    "addr:city": "서귀포시",
+    "addr:housenumber": "29-51",
+    "addr:postcode": "63535",
+    "addr:province": "제주특별자치도",
+    "addr:street": "중문관광로72번길",
+    "addr:subdistrict": "색달동",
+    "name": "중문색달해수욕장",
+    "name:en": "Jungmun Saekdal Beach",
+    "name:ko": "중문색달해수욕장",
+    "name:ko-Latn": "Jungmunhaesuyokjang",
+    "natural": "beach",
+    "phone": "+82 064-760-4993",
+    "website": "https://www.visitjeju.net/ko/tourView.jto?menuCd=DOM_000001718001000000&areaId=CONT_000000000500604"
+  }
+},
+{
+  "type": "way",
+  "id": 242463823,
+  "center": {
+    "lat": 33.2495825,
+    "lon": 126.4051814
+  },
+  "tags": {
+    "golf": "yes",
+    "leisure": "golf_course",
+    "name": "중문골프클럽 (Joong-Moon Country Club)",
+    "name:en": "Joong-Moon Country Club",
+    "name:ja": "中文ゴルフクラブ",
+    "name:ko": "중문골프클럽",
+    "name:ko-Latn": "Joong-Moon Country Club",
+    "name:zh": "济州乡村俱乐部",
+    "sport": "golf"
+  }
+},
+{
+  "type": "way",
+  "id": 242815597,
+  "center": {
+    "lat": 33.5050744,
+    "lon": 126.9415002
+  },
+  "tags": {
+    "name": "우도홍조단괴해변",
+    "name:ko": "우도홍조단괴해변",
+    "name:ko-Latn": "Udohongjodangoehaebyeon",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 246702019,
+  "center": {
+    "lat": 33.3928494,
+    "lon": 126.4952088
+  },
+  "tags": {
+    "building": "government",
+    "name": "어리목탐방안내소",
+    "name:en": "Visitor Center",
+    "name:ko": "어리목탐방안내소",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 246702024,
+  "center": {
+    "lat": 33.3926858,
+    "lon": 126.4945288
+  },
+  "tags": {
+    "building": "yes",
+    "information": "office",
+    "name": "한라산국립공원사무소",
+    "name:en": "Park Office",
+    "name:ko": "한라산국립공원사무소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 249482991,
+  "center": {
+    "lat": 33.2347606,
+    "lon": 126.4331385
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "중문단지축구장",
+    "name:en": "Jungmun Complex Soccer field",
+    "name:ko": "중문단지축구장",
+    "phone": "+82 064-738-3644",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 253976811,
+  "center": {
+    "lat": 33.5362699,
+    "lon": 126.7724909
+  },
+  "tags": {
+    "addr:city": "제주시",
+    "addr:housenumber": "122",
+    "addr:postcode": "63348",
+    "addr:province": "제주특별자치도",
+    "addr:street": "만장굴길",
+    "addr:subdistrict": "김녕리",
+    "addr:town": "구좌읍",
+    "name": "김녕미로공원",
+    "name:en": "Kimnyoung Maze Park",
+    "name:en1": "Gimnyeong Maze Park",
+    "name:en2": "Kimnyeong Maze Park",
+    "name:ko": "김녕미로공원",
+    "name:ko-Latn": "Gimnyeongmirogongwon",
+    "name:zh": "金宁迷宫公园",
+    "tourism": "theme_park",
+    "website": "www.jejumaze.com",
+    "wikidata": "Q123750949",
+    "wikipedia:en": "Kimnyoung Maze Park"
+  }
+},
+{
+  "type": "way",
+  "id": 277802141,
+  "center": {
+    "lat": 33.4631187,
+    "lon": 126.3325114
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "애월체육관",
+    "name:en": "Aewol Sports Center",
+    "name:ko": "애월체육관",
+    "source:building": "bing"
+  }
+},
+{
+  "type": "way",
+  "id": 281553020,
+  "center": {
+    "lat": 33.2650630,
+    "lon": 126.3825082
+  },
+  "tags": {
+    "building": "yes",
+    "name": "중문에스피 리조트",
+    "name:ko": "중문에스피 리조트",
+    "source:building": "bing",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 286211236,
+  "center": {
+    "lat": 33.4440960,
+    "lon": 126.5457988
+  },
+  "tags": {
+    "leisure": "golf_course",
+    "name": "한라산CC",
+    "name:ko": "한라산CC",
+    "source:building": "bing"
+  }
+},
+{
+  "type": "way",
+  "id": 288304790,
+  "center": {
+    "lat": 33.4512178,
+    "lon": 126.3051439
+  },
+  "tags": {
+    "name": "곽지해수욕장야영장",
+    "name:ko": "곽지해수욕장야영장",
+    "natural": "beach",
+    "source:natural": "bing"
+  }
+},
+{
+  "type": "way",
+  "id": 288933009,
+  "center": {
+    "lat": 33.5289803,
+    "lon": 126.7713155
+  },
+  "tags": {
+    "addr:city": "제주시",
+    "addr:housenumber": "182",
+    "addr:postcode": "63348",
+    "addr:province": "제주특별자치도",
+    "addr:street": "만장굴길",
+    "addr:subdistrict": "월정리",
+    "addr:town": "구좌읍",
+    "name": "만장굴",
+    "name:en": "Manjanggul Cave Park",
+    "name:ko": "만장굴",
+    "opening_hours": "09:00-18:00",
+    "phone": "+82 64 710 7903",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 289861442,
+  "center": {
+    "lat": 33.4976683,
+    "lon": 126.4518711
+  },
+  "tags": {
+    "name": "이호테우해변",
+    "name:ja": "イホ海水浴場",
+    "name:ko": "이호테우해변",
+    "name:zh": "二胡夏都沙滩",
+    "natural": "beach",
+    "source:natural": "bing",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 335845433,
+  "center": {
+    "lat": 33.5560608,
+    "lon": 126.7968492
+  },
+  "tags": {
+    "name": "월정리 해수욕장",
+    "name:en": "Woljeong-Ri Beach",
+    "name:ja": "月井里海水浴場",
+    "name:ko": "월정리 해수욕장",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 368960896,
+  "center": {
+    "lat": 33.4387966,
+    "lon": 126.5462965
+  },
+  "tags": {
+    "leisure": "golf_course",
+    "name": "한라산CC",
+    "name:en": "Hallasan CC",
+    "name:ja": "漢拏山ゴルフクラブ",
+    "name:ko": "한라산CC"
+  }
+},
+{
+  "type": "way",
+  "id": 368966190,
+  "center": {
+    "lat": 33.4607422,
+    "lon": 126.6715323
+  },
+  "tags": {
+    "leisure": "golf_course",
+    "name": "에코랜드 CC",
+    "name:en": "Ecoland CC",
+    "name:ko": "에코랜드 CC",
+    "sport": "golf"
+  }
+},
+{
+  "type": "way",
+  "id": 369457648,
+  "center": {
+    "lat": 33.2367777,
+    "lon": 126.4254456
+  },
+  "tags": {
+    "area": "yes",
+    "name": "주상절리",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "way",
+  "id": 369457727,
+  "center": {
+    "lat": 33.2368456,
+    "lon": 126.4253805
+  },
+  "tags": {
+    "area": "yes",
+    "name": "주상절리",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "way",
+  "id": 369457840,
+  "center": {
+    "lat": 33.2369016,
+    "lon": 126.4254451
+  },
+  "tags": {
+    "area": "yes",
+    "name": "주상절리",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "way",
+  "id": 369457843,
+  "center": {
+    "lat": 33.2368440,
+    "lon": 126.4255493
+  },
+  "tags": {
+    "area": "yes",
+    "name": "주상절리",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "way",
+  "id": 369737080,
+  "center": {
+    "lat": 33.1996212,
+    "lon": 126.2893816
+  },
+  "tags": {
+    "name": "송악산",
+    "name:en": "Song-aksan",
+    "name:ko": "송악산",
+    "natural": "wood"
+  }
+},
+{
+  "type": "way",
+  "id": 369960737,
+  "center": {
+    "lat": 33.4320935,
+    "lon": 126.6937895
+  },
+  "tags": {
+    "name": "산굼부리",
+    "name:en": "Sangumburi",
+    "name:ko": "산굼부리",
+    "natural": "wood"
+  }
+},
+{
+  "type": "way",
+  "id": 370108844,
+  "center": {
+    "lat": 33.5424033,
+    "lon": 126.6668995
+  },
+  "tags": {
+    "alt_name": "Golden Tulip",
+    "building": "hotel",
+    "internet_access": "wlan",
+    "internet_access:fee": "yes",
+    "layer": "1",
+    "name": "더 아트스테이 제주함덕호텔",
+    "name:en": "The Artstay Jeju Hamdeok",
+    "name:ko": "더 아트스테이 제주함덕호텔",
+    "rooms": "293",
+    "smoking": "outside",
+    "stars": "4",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 370264619,
+  "center": {
+    "lat": 33.3225823,
+    "lon": 126.8412104
+  },
+  "tags": {
+    "museum": "history",
+    "name": "제주민속촌",
+    "name:en": "Jeju Folk Village",
+    "name:ko": "제주민속촌",
+    "tourism": "museum",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 370342656,
+  "center": {
+    "lat": 33.4827625,
+    "lon": 126.8072698
+  },
+  "tags": {
+    "name": "비자림",
+    "name:en": "Bija Forest",
+    "name:ko": "비자림",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 372067002,
+  "center": {
+    "lat": 33.3891072,
+    "lon": 126.2402402
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "한림공원(Hallim Park)",
+    "name:en": "Hallim Park",
+    "name:ko": "한림공원(Hallim Park)",
+    "name:zh": "翰林公园",
+    "wikidata": "Q27340793"
+  }
+},
+{
+  "type": "way",
+  "id": 372147153,
+  "center": {
+    "lat": 33.4474814,
+    "lon": 126.6721611
+  },
+  "tags": {
+    "name": "에코랜드 테마파크",
+    "name:en": "Ecoland Theme Park",
+    "name:ko": "에코랜드 테마파크",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 372363221,
+  "center": {
+    "lat": 33.5161667,
+    "lon": 126.5044316
+  },
+  "tags": {
+    "building": "commercial",
+    "leisure": "sauna",
+    "name": "용두암 해수랜드",
+    "name:en": "Yongdoam Spa;Yongduam Haesu Spa Land Jjimjilbang",
+    "name:ko": "용두암 해수랜드"
+  }
+},
+{
+  "type": "way",
+  "id": 372521662,
+  "center": {
+    "lat": 33.4914371,
+    "lon": 126.8110836
+  },
+  "tags": {
+    "name": "비자림 청소년 수련원",
+    "name:en": "Bijarim Youth Training Center",
+    "name:ko": "비자림 청소년 수련원",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 373413305,
+  "center": {
+    "lat": 33.5576295,
+    "lon": 126.7592206
+  },
+  "tags": {
+    "name": "김녕해변",
+    "name:en": "Kymnyoung Beach",
+    "name:ja": "金寧海岸",
+    "name:ko": "김녕해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 374038641,
+  "center": {
+    "lat": 33.2378946,
+    "lon": 126.4256371
+  },
+  "tags": {
+    "addr:city": "서귀포시",
+    "addr:housenumber": "36-30",
+    "addr:postcode": "63547",
+    "addr:province": "제주특별자치도",
+    "addr:street": "이어도로",
+    "addr:subdistrict": "중문동",
+    "building": "yes",
+    "information": "office",
+    "name": "주상절리관광안내소",
+    "name:en": "Jusangjeolli Tourist Information Center",
+    "name:ko": "주상절리관광안내소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 374199017,
+  "center": {
+    "lat": 33.2368186,
+    "lon": 126.3082031
+  },
+  "tags": {
+    "building": "yes",
+    "name": "산방산 해오름 휴양펜션",
+    "name:ko": "산방산 해오름 휴양펜션",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "way",
+  "id": 374199038,
+  "center": {
+    "lat": 33.2324876,
+    "lon": 126.3082893
+  },
+  "tags": {
+    "addr:city": "서귀포시",
+    "addr:housenumber": "217",
+    "addr:postcode": "63528",
+    "addr:province": "제주특별자치도",
+    "addr:street": "사계남로",
+    "addr:subdistrict": "사계리",
+    "addr:town": "안덕면",
+    "building": "yes",
+    "internet_access": "wlan",
+    "name": "산방산게스트하우스",
+    "name:en": "Sanbangsan Guest House",
+    "name:ko": "산방산게스트하우스",
+    "phone": "+82 064-792-2533",
+    "rooms": "29",
+    "tourism": "guest_house",
+    "website": "www.sanbangsanhouse.com"
+  }
+},
+{
+  "type": "way",
+  "id": 374211321,
+  "center": {
+    "lat": 33.2280857,
+    "lon": 126.3053891
+  },
+  "tags": {
+    "addr:city": "서귀포시",
+    "addr:housenumber": "13",
+    "addr:postcode": "63528",
+    "addr:province": "제주특별자치도",
+    "addr:street": "형제해안로",
+    "addr:subdistrict": "사계리",
+    "addr:town": "안덕면",
+    "name": "제주잠수함관광 마라도잠수함",
+    "name:en": "Jeju Submarine",
+    "name:ko": "제주잠수함관광 마라도잠수함",
+    "phone": "+82 064-794-0200",
+    "tourism": "yes",
+    "website": "www.jejusubmarine.com"
+  }
+},
+{
+  "type": "way",
+  "id": 375021121,
+  "center": {
+    "lat": 33.2486898,
+    "lon": 126.2994369
+  },
+  "tags": {
+    "building": "yes",
+    "name": "산방산온천게스트하우스",
+    "name:ko": "산방산온천게스트하우스",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "way",
+  "id": 375021132,
+  "center": {
+    "lat": 33.2490304,
+    "lon": 126.2993190
+  },
+  "tags": {
+    "building": "yes",
+    "name": "펜션올레하우스",
+    "name:ko": "펜션올레하우스",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "way",
+  "id": 375025765,
+  "center": {
+    "lat": 33.2370172,
+    "lon": 126.3352267
+  },
+  "tags": {
+    "addr:city": "서귀포시",
+    "addr:housenumber": "16",
+    "addr:postcode": "63530",
+    "addr:province": "제주특별자치도",
+    "addr:street": "화순해안로106번길",
+    "addr:subdistrict": "화순리",
+    "addr:town": "안덕면",
+    "leisure": "marina",
+    "name": "산방산유람선",
+    "name:en": "Sanbangsan Cruise",
+    "name:ko": "산방산유람선"
+  }
+},
+{
+  "type": "way",
+  "id": 375030190,
+  "center": {
+    "lat": 33.2496542,
+    "lon": 126.3209751
+  },
+  "tags": {
+    "building": "yes",
+    "name": "에코 게스트하우스",
+    "name:ko": "에코 게스트하우스",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "way",
+  "id": 375030191,
+  "center": {
+    "lat": 33.2497676,
+    "lon": 126.3208414
+  },
+  "tags": {
+    "building": "yes",
+    "name": "에코 게스트하우스",
+    "name:ko": "에코 게스트하우스",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "way",
+  "id": 375036950,
+  "center": {
+    "lat": 33.3093701,
+    "lon": 126.6353917
+  },
+  "tags": {
+    "name": "휴애리자연생활공원",
+    "name:en": "Hueree Nature Experience Park",
+    "name:ko": "휴애리자연생활공원",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 375049062,
+  "center": {
+    "lat": 33.2458708,
+    "lon": 126.5648815
+  },
+  "tags": {
+    "building": "retail",
+    "fee": "yes",
+    "name": "이중섭미술관",
+    "name:en": "Lee Jung Seop Art Gallery",
+    "name:ko": "이중섭미술관",
+    "tourism": "museum",
+    "wikidata": "Q18016002",
+    "wikipedia": "ko:이중섭미술관"
+  }
+},
+{
+  "type": "way",
+  "id": 375050869,
+  "center": {
+    "lat": 33.2451367,
+    "lon": 126.5644829
+  },
+  "tags": {
+    "name": "이중섭미술관 창작스튜디오&공예공방",
+    "name:ko": "이중섭미술관 창작스튜디오&공예공방",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "way",
+  "id": 375055073,
+  "center": {
+    "lat": 33.2914759,
+    "lon": 126.4210307
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "제주 녹차미로공원",
+    "name:ko": "제주 녹차미로공원"
+  }
+},
+{
+  "type": "way",
+  "id": 375056041,
+  "center": {
+    "lat": 33.2743692,
+    "lon": 126.7042960
+  },
+  "tags": {
+    "building": "yes",
+    "name": "코코몽에코파크",
+    "name:ko": "코코몽에코파크",
+    "phone": "+82 64 1661 4284",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 375056043,
+  "center": {
+    "lat": 33.2745769,
+    "lon": 126.7062451
+  },
+  "tags": {
+    "building": "yes",
+    "name": "제주코코몽에코파크",
+    "name:ko": "제주코코몽에코파크",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 375056563,
+  "center": {
+    "lat": 33.3278038,
+    "lon": 126.8386479
+  },
+  "tags": {
+    "name": "표선해비치해변",
+    "name:en": "Pyoseon Beach",
+    "name:ko": "표선해비치해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 375165594,
+  "center": {
+    "lat": 33.2896472,
+    "lon": 126.3699002
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "카멜리아힐-동백수목원",
+    "name:en": "Camellia Hill Arboretum"
+  }
+},
+{
+  "type": "way",
+  "id": 375168060,
+  "center": {
+    "lat": 33.3060597,
+    "lon": 126.2898403
+  },
+  "tags": {
+    "name": "오설록티뮤지엄",
+    "name:ko": "오설록티뮤지엄",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 375195353,
+  "center": {
+    "lat": 33.3850788,
+    "lon": 126.2271075
+  },
+  "tags": {
+    "leisure": "garden",
+    "name": "금능석물원",
+    "name:ko": "금능석물원"
+  }
+},
+{
+  "type": "way",
+  "id": 375195356,
+  "center": {
+    "lat": 33.3856700,
+    "lon": 126.2270172
+  },
+  "tags": {
+    "leisure": "garden",
+    "name": "금능식물원",
+    "name:ko": "금능식물원"
+  }
+},
+{
+  "type": "way",
+  "id": 375201001,
+  "center": {
+    "lat": 33.3884694,
+    "lon": 126.2333872
+  },
+  "tags": {
+    "building": "yes",
+    "name": "금능마린 게스트하우스",
+    "name:ko": "금능마린 게스트하우스",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "way",
+  "id": 375201002,
+  "center": {
+    "lat": 33.3886751,
+    "lon": 126.2333838
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "금능레저스포츠",
+    "name:ko": "금능레저스포츠"
+  }
+},
+{
+  "type": "way",
+  "id": 375201010,
+  "center": {
+    "lat": 33.3935171,
+    "lon": 126.2407869
+  },
+  "tags": {
+    "building": "yes",
+    "name": "협재빌리지",
+    "name:ko": "협재빌리지",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "way",
+  "id": 375204198,
+  "center": {
+    "lat": 33.4496615,
+    "lon": 126.3063943
+  },
+  "tags": {
+    "building": "yes",
+    "name": "자주올레펜션",
+    "name:ko": "자주올레펜션",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "way",
+  "id": 375480941,
+  "center": {
+    "lat": 33.4366274,
+    "lon": 126.6275858
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "제주절물자연휴양림",
+    "name:en": "Jeju Jeolmul Natural Recreation Forest",
+    "name:ko": "제주절물자연휴양림"
+  }
+},
+{
+  "type": "way",
+  "id": 375490037,
+  "center": {
+    "lat": 33.4497470,
+    "lon": 126.6592125
+  },
+  "tags": {
+    "name": "제주돌문화공원",
+    "name:en": "Jeju Stone Park",
+    "name:ko": "제주돌문화공원",
+    "opening_hours": "09:00 ~ 18:00, Open All Year Round",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 375498040,
+  "center": {
+    "lat": 33.3869529,
+    "lon": 126.8015185
+  },
+  "tags": {
+    "historic": "yes",
+    "name": "성읍민속마을",
+    "name:en": "Seongeup Folk Village",
+    "name:ko": "성읍민속마을",
+    "place": "village",
+    "tourism": "attraction",
+    "wikidata": "Q12602071"
+  }
+},
+{
+  "type": "way",
+  "id": 375886795,
+  "center": {
+    "lat": 33.5078362,
+    "lon": 126.9535890
+  },
+  "tags": {
+    "building": "yes",
+    "name": "우도박물관",
+    "name:ja": "牛島博物館",
+    "name:ko": "우도박물관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 375887193,
+  "center": {
+    "lat": 33.4957277,
+    "lon": 126.9629791
+  },
+  "tags": {
+    "name": "우도저수지",
+    "name:ko": "우도저수지",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 469048656,
+  "center": {
+    "lat": 33.5176832,
+    "lon": 126.5856044
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "동백공원",
+    "name:ko": "동백공원"
+  }
+},
+{
+  "type": "way",
+  "id": 470923495,
+  "center": {
+    "lat": 33.2474081,
+    "lon": 126.5586394
+  },
+  "tags": {
+    "addr:city": "서귀포시",
+    "addr:housenumber": "22",
+    "addr:postcode": "63592",
+    "addr:province": "제주특별자치도",
+    "addr:street": "중정로",
+    "addr:subdistrict": "서귀동",
+    "building": "yes",
+    "information": "office",
+    "name": "제주올레 여행자센터",
+    "name:en": "Jejuolle tourist center",
+    "name:ko": "제주올레 여행자센터(Jejuolle tourist center)",
+    "operator": "사단법인 제주올레",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 548729179,
+  "center": {
+    "lat": 33.1151048,
+    "lon": 126.2664082
+  },
+  "tags": {
+    "addr:city": "서귀포시",
+    "addr:housenumber": "101",
+    "addr:postcode": "63515",
+    "addr:province": "제주특별자치도",
+    "addr:street": "마라로",
+    "addr:subdistrict": "가파리",
+    "addr:town": "대정읍",
+    "building": "yes",
+    "name": "마라도최남단민박",
+    "name:en": "Marathon southernmost homestay",
+    "name:ja": "馬羅島最南端民泊",
+    "name:ko": "마라도최남단민박",
+    "phone": "+82 64-794-5507",
+    "tourism": "guest_house",
+    "website": "http://cafe.daum.net/maradodo"
+  }
+},
+{
+  "type": "way",
+  "id": 548729190,
+  "center": {
+    "lat": 33.1166995,
+    "lon": 126.2658742
+  },
+  "tags": {
+    "addr:city": "서귀포시",
+    "addr:housenumber": "83",
+    "addr:postcode": "63515",
+    "addr:province": "제주특별자치도",
+    "addr:street": "마라로",
+    "addr:subdistrict": "가파리",
+    "addr:town": "대정읍",
+    "building": "yes",
+    "name": "캠프마라도",
+    "name:ja": "キャンプ馬羅島",
+    "name:ko": "캠프마라도",
+    "phone": "+82 10-2000-3833",
+    "rooms": "4",
+    "tourism": "guest_house",
+    "website": "https://www.facebook.com/campmarado/"
+  }
+},
+{
+  "type": "way",
+  "id": 548729216,
+  "center": {
+    "lat": 33.1174876,
+    "lon": 126.2660888
+  },
+  "tags": {
+    "addr:city": "서귀포시",
+    "addr:housenumber": "73",
+    "addr:postcode": "63515",
+    "addr:province": "제주특별자치도",
+    "addr:street": "마라로",
+    "addr:subdistrict": "가파리",
+    "addr:town": "대정읍",
+    "building": "yes",
+    "guest_house": "guest_house",
+    "name": "마라도게스트하우스",
+    "name:ja": "馬羅島ゲストハウス",
+    "name:ko": "마라도게스트하우스",
+    "phone": "+82 50-7974-0834",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "way",
+  "id": 548729217,
+  "center": {
+    "lat": 33.1176829,
+    "lon": 126.2660883
+  },
+  "tags": {
+    "addr:city": "서귀포시",
+    "addr:housenumber": "69",
+    "addr:postcode": "63515",
+    "addr:province": "제주특별자치도",
+    "addr:street": "마라로",
+    "addr:subdistrict": "가파리",
+    "addr:town": "대정읍",
+    "building": "yes",
+    "name": "마라도팬션",
+    "name:en": "Mara island pension",
+    "name:ja": "馬羅島ペンション",
+    "name:ko": "마라도팬션",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "way",
+  "id": 548729234,
+  "center": {
+    "lat": 33.1184116,
+    "lon": 126.2674271
+  },
+  "tags": {
+    "name": "마라도",
+    "name:el": "Μάραντο",
+    "name:en": "Mara Island",
+    "name:hy": "Մարադո",
+    "name:ja": "馬羅島",
+    "name:ko": "마라도",
+    "name:ko-Hani": "馬羅島",
+    "name:nn": "Maraøya",
+    "name:ru": "Марадо",
+    "name:zh": "馬羅島",
+    "name:zh-Hans": "马罗岛",
+    "name:zh-Hant": "馬羅島",
+    "natural": "coastline",
+    "place": "islet",
+    "wikidata": "Q495231",
+    "wikipedia": "ko:마라도"
+  }
+},
+{
+  "type": "way",
+  "id": 548729251,
+  "center": {
+    "lat": 33.1143987,
+    "lon": 126.2687739
+  },
+  "tags": {
+    "addr:city": "서귀포시",
+    "addr:housenumber": "131",
+    "addr:postcode": "63515",
+    "addr:province": "제주특별자치도",
+    "addr:street": "마라로",
+    "addr:subdistrict": "가파리",
+    "addr:town": "대정읍",
+    "name": "마라도관광객쉼터",
+    "name:ko": "마라도관광객쉼터",
+    "tourism": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 592735488,
+  "center": {
+    "lat": 33.5250276,
+    "lon": 126.8604063
+  },
+  "tags": {
+    "name": "세화해변",
+    "name:en": "Sehwa Beach",
+    "name:ko": "세화해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 596713081,
+  "center": {
+    "lat": 33.5383398,
+    "lon": 126.6681662
+  },
+  "tags": {
+    "addr:city": "제주시",
+    "addr:housenumber": "33-1",
+    "addr:postcode": "63333",
+    "addr:province": "제주특별자치도",
+    "addr:street": "함덕20길",
+    "addr:subdistrict": "함덕리",
+    "addr:town": "조천읍",
+    "building": "yes",
+    "name": "함덕 하늘정원게스트하우스",
+    "name:ko": "함덕 하늘정원게스트하우스",
+    "phone": "+82 64 783 7173",
+    "tourism": "guest_house",
+    "website": "http://cafe.naver.com/skyparkguesthouse"
+  }
+},
+{
+  "type": "way",
+  "id": 645842845,
+  "center": {
+    "lat": 33.3038507,
+    "lon": 126.3924434
+  },
+  "tags": {
+    "name": "본태박물관",
+    "name:en": "Bonte Museum",
+    "name:ko": "본태박물관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 676468349,
+  "center": {
+    "lat": 33.3955999,
+    "lon": 126.2421340
+  },
+  "tags": {
+    "addr:city": "제주시",
+    "addr:housenumber": "1",
+    "addr:postcode": "63011",
+    "addr:province": "제주특별자치도",
+    "addr:street": "협재1길",
+    "addr:subdistrict": "협재리",
+    "addr:town": "한림읍",
+    "building": "yes",
+    "internet_access": "wlan",
+    "name": "협재 제주도게스트하우스",
+    "name:en": "Hyeopjae Jeju Guesthouse",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 894574228,
+  "center": {
+    "lat": 33.9766436,
+    "lon": 126.3121682
+  },
+  "tags": {
+    "name": "예도",
+    "place": "islet",
+    "wikidata": "Q27283903"
+  }
+},
+{
+  "type": "way",
+  "id": 1124380212,
+  "center": {
+    "lat": 33.4412379,
+    "lon": 126.3281812
+  },
+  "tags": {
+    "addr:city": "제주시",
+    "addr:housenumber": "18",
+    "addr:postcode": "63035",
+    "addr:province": "제주특별자치도",
+    "addr:street": "납읍동1길",
+    "addr:subdistrict": "납읍리",
+    "addr:town": "애월읍",
+    "building": "yes",
+    "name": "바람스테이, 애월의 작은 영화관",
+    "phone": "0507-1348-5276",
+    "tourism": "guest_house",
+    "website": "https://www.airbnb.com/h/private-cinema-room-aewol-jeju"
+  }
+},
+{
+  "type": "way",
+  "id": 1170051744,
+  "center": {
+    "lat": 33.5021296,
+    "lon": 126.9465811
+  },
+  "tags": {
+    "garden:type": "botanical",
+    "leisure": "garden",
+    "name": "우도정원"
+  }
+},
+{
+  "type": "way",
+  "id": 1297415385,
+  "center": {
+    "lat": 33.9497524,
+    "lon": 126.3292634
+  },
+  "tags": {
+    "addr:city": "제주시",
+    "addr:housenumber": "657",
+    "addr:postcode": "63001",
+    "addr:province": "제주특별자치도",
+    "addr:street": "추자로",
+    "addr:subdistrict": "예초리",
+    "addr:town": "추자면",
+    "building": "yes",
+    "guest_house": "bed_and_breakfast",
+    "internet_access": "yes",
+    "internet_access:fee": "customers",
+    "name": "에코하우스",
+    "name:en": "Eco house",
+    "phone": "+82 10 2715 5979",
+    "rooms": "10",
+    "tourism": "guest_house",
+    "website": "https://www.chujadoecohouse.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1437044348,
+  "center": {
+    "lat": 33.2386663,
+    "lon": 126.3022311
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "산방산 코아루 아이비타운",
+    "name:en": "Sanbangsan Koaroo IVY town",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "way",
+  "id": 1562131471,
+  "center": {
+    "lat": 33.4847846,
+    "lon": 126.4138262
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "애월국민체육센터",
+    "name:ko": "애월국민체육센터"
+  }
+},
+{
+  "type": "relation",
+  "id": 5260535,
+  "center": {
+    "lat": 33.3059435,
+    "lon": 126.2893783
+  },
+  "tags": {
+    "alt_name": "오설록 차박물관",
+    "alt_name:en": "Oseollok Cha Museum",
+    "alt_name:ko": "오설록 차박물관",
+    "alt_name:ko-Latn": "Oseollok Chabangmulgwan",
+    "building": "yes",
+    "dog": "no",
+    "fee": "no",
+    "fixme": "Summer season open 9am-7pm",
+    "internet_access": "wlan",
+    "name": "오설록티뮤지엄",
+    "name:en": "Osulloc Tea Museum",
+    "name:ko": "오설록티뮤지엄",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "opening_hours:url": "https://www.osulloc.com/kr/en/museum",
+    "phone": "+82 64 794 5312 3",
+    "smoking": "no",
+    "tourism": "museum",
+    "type": "multipolygon",
+    "website": "https://www.osulloc.com/kr/ko/museum"
+  }
+},
+{
+  "type": "relation",
+  "id": 7091338,
+  "center": {
+    "lat": 33.9596644,
+    "lon": 126.2926208
+  },
+  "tags": {
+    "name": "상추자도",
+    "name:el": "Σάνγκτσουτζαντο",
+    "name:en": "Sangchujado",
+    "name:ja": "上楸子島",
+    "name:ko-Hani": "上楸子島",
+    "name:zh": "上楸子島",
+    "name:zh-Hans": "上楸子岛",
+    "name:zh-Hant": "上楸子島",
+    "place": "island",
+    "type": "multipolygon",
+    "wikidata": "Q16167912"
+  }
+},
+{
+  "type": "relation",
+  "id": 9740744,
+  "center": {
+    "lat": 33.3803457,
+    "lon": 126.5537562
+  },
+  "tags": {
+    "name": "제주도",
+    "name:cs": "Čedžu",
+    "name:el": "Νησί Τζέτζου (Τζέτζουντο)",
+    "name:en": "Jeju Island",
+    "name:he": "צ'ג'ו",
+    "name:ja": "済州島",
+    "name:jje": "제주섬",
+    "name:ko": "제주도",
+    "name:ko-Hani": "濟州島",
+    "name:old": "Quelpaert",
+    "name:pl": "Czedżu",
+    "name:ru": "Чеджудо",
+    "name:zh-Hans": "济州岛",
+    "name:zh-Hant": "濟州島",
+    "place": "island",
+    "type": "multipolygon",
+    "wikidata": "Q29151",
+    "wikipedia": "ko:제주도"
+  }
+},
+{
+  "type": "relation",
+  "id": 9742044,
+  "center": {
+    "lat": 33.5072761,
+    "lon": 126.9561913
+  },
+  "tags": {
+    "name": "우도",
+    "name:el": "Ούντο",
+    "name:en": "Udo Island",
+    "name:ja": "牛島",
+    "name:ko": "우도",
+    "name:ko-Hani": "牛島",
+    "name:zh": "牛島",
+    "name:zh-Hans": "牛岛",
+    "name:zh-Hant": "牛島",
+    "place": "island",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q496912"
+  }
+},
+{
+  "type": "relation",
+  "id": 18160770,
+  "center": {
+    "lat": 33.3762221,
+    "lon": 126.5419327
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "한라산국립공원",
+    "name:en": "Hallasan National Park",
+    "operator": "제주특별자치도청",
+    "operator:en": "Jeju Special Self-Governing Provincial Government",
+    "operator:ko": "제주특별자치도청",
+    "operator:type": "government",
+    "operator:website": "https://www.jeju.go.kr/",
+    "operator:wikidata": "Q12616502",
+    "operator:wikipedia": "ko:제주특별자치도청",
+    "type": "multipolygon",
+    "wikidata": "Q5642786",
+    "wikipedia": "ko:한라산국립공원"
+  }
+},
+{
+  "type": "relation",
+  "id": 21419570,
+  "center": {
+    "lat": 33.9876427,
+    "lon": 126.2496352
+  },
+  "tags": {
+    "name": "직구도",
+    "name:ja": "直亀島",
+    "name:ko": "직구도",
+    "name:ko-Hani": "直龜島",
+    "name:ko-Kana": "チックド",
+    "place": "islet",
+    "type": "multipolygon",
+    "wikidata": "Q16190117",
+    "wikipedia": "ko:직구도"
+  }
+}
+
+  ]
+}

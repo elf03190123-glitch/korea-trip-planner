@@ -152,7 +152,7 @@ footer.src{font-size:12px;color:var(--muted);line-height:1.5}
   <div class="brand"><h1>국내여행 플래너</h1><p>조건을 고르면 관광지·식당·숙소를 이어 일정을 짜 드립니다.</p></div>
   <div class="row2">
     <div class="fld"><label for="origin">출발지</label><select id="origin"></select></div>
-    <div class="fld"><label for="region">여행 지역</label><select id="region"><option value="11">서울</option><option value="47">경상북도</option><option value="48">부산·경상남도</option><option value="46">전라남도·광주</option><option value="41">경기도</option><option value="51">강원도</option><option value="44">충청남도</option><option value="43">충청북도</option><option value="52">전라북도</option><option value="27">대구·울산</option><option value="30">대전·세종</option><option value="28">인천</option><option value="50" disabled>제주 (준비 중)</option></select></div>
+    <div class="fld"><label for="region">여행 지역</label><select id="region"><option value="11">서울</option><option value="47">경상북도</option><option value="48">부산·경상남도</option><option value="46">전라남도·광주</option><option value="41">경기도</option><option value="51">강원도</option><option value="44">충청남도</option><option value="43">충청북도</option><option value="52">전라북도</option><option value="27">대구·울산</option><option value="30">대전·세종</option><option value="28">인천</option><option value="50">제주</option></select></div>
   </div>
   <div class="fld"><span class="lb">가고 싶은 시·군 <span style="font-weight:400">(비우면 자동 추천)</span></span><div class="chips" id="sggs"></div></div>
   <div class="row2">
@@ -234,7 +234,7 @@ let PLAN=null,MAP=null,LAYER=null;
 const R2=Math.PI/180;
 function km(a,b){const dl=(b[0]-a[0])*R2,dn=(b[1]-a[1])*R2,x=Math.sin(dl/2)**2+Math.cos(a[0]*R2)*Math.cos(b[0]*R2)*Math.sin(dn/2)**2;return 12742*Math.asin(Math.sqrt(x))}
 const ll=p=>[p[4],p[5]];
-function localMin(a,b,mode){const d=km(a,b);if(d<0.6)return 5;const metro=["11","28","41"].includes(S.region);return r5(mode==="car"?d*1.35/42*60+6:d*1.35/(metro&&d>15?40:metro&&d>6?30:24)*60+12)}  // 서울·인천 긴 구간은 지하철 속도
+function localMin(a,b,mode){const d=km(a,b);if(d<0.6)return 5;const metro=["11","28","41"].includes(S.region),jeju=S.region==="50";return r5(mode==="car"?d*1.35/42*60+6:d*1.35/(metro&&d>15?40:metro&&d>6?30:jeju&&d>15?32:24)*60+12)}  // 서울·인천 긴 구간은 지하철 속도
 const r5=m=>Math.max(5,Math.round(m/5)*5);
 const hm=m=>{m=((m%1440)+1440)%1440;return String(Math.floor(m/60)).padStart(2,"0")+":"+String(m%60).padStart(2,"0")};
 const toMin=s=>{const [h,m]=String(s||"08:00").split(":").map(Number);return h*60+(m||0)};
@@ -365,7 +365,8 @@ function schedule(plan){const mode=S.mode==="car"?"car":"pt",nDays=plan.days.len
     else{t=9*60+30;cur=day.start}
     let lunch=false,lastLL=cur;const dropped=[];const end=di===nDays-1?Math.max(toMin("15:00"),Math.min(toMin("17:00"),24*60-plan.back.min-60)):toMin("18:00");
     for(let i=0;i<day.sights.length;i++){const p=day.sights[i];
-      if(!lunch&&t>=11*60+30){const nx=ll(p);const m=pickMeal(lastLL,"food",usedMeals,8,nx)||pickMeal(lastLL,"food",usedMeals,20,nx);if(m){const mv=localMin(lastLL,ll(m),mode);t+=mv;items.push({kind:"meal",t,p:m,label:"점심",mv,dwell:60});t+=60;lastLL=ll(m)}else{items.push({kind:"move",t,txt:"점심 — 근처 식당 정보가 없어 지도에서 찾아보세요",links:[["카카오맵 주변 맛집",`https://map.kakao.com/link/search/${encodeURIComponent(D[S.region].sgg[day.b].n+" 맛집")}`]]});t+=60}lunch=true}
+      if(!lunch&&t>=15*60)lunch=true;  // 3시가 넘으면 점심은 건너뛴다
+      if(!lunch&&(t>=11*60+30||(t>=10*60+50&&localMin(lastLL,ll(p),mode)>=80))){const nx=ll(p);const m=pickMeal(lastLL,"food",usedMeals,8,nx)||pickMeal(lastLL,"food",usedMeals,20,nx);if(m){const mv=localMin(lastLL,ll(m),mode);t+=mv;items.push({kind:"meal",t,p:m,label:"점심",mv,dwell:60});t+=60;lastLL=ll(m)}else{items.push({kind:"move",t,txt:"점심 — 근처 식당 정보가 없어 지도에서 찾아보세요",links:[["카카오맵 주변 맛집",`https://map.kakao.com/link/search/${encodeURIComponent(D[S.region].sgg[day.b].n+" 맛집")}`]]});t+=60}lunch=true}
       const mv=localMin(lastLL,ll(p),mode);if(t+mv+dw(p)>end+20&&i>0){dropped.push(p);continue}t+=mv;items.push({kind:"sight",t,p,mv,dwell:dw(p),label:lb(p)});t+=dw(p);lastLL=ll(p);
       if(S.styles.includes("cafe")&&!day.sights.some(x=>x[1]==="cafe")&&lunch&&t>=13*60&&t<16*60+30&&!items.some(x=>x.kind==="cafe")){const c=pickMeal(lastLL,"cafe",usedMeals,6,day.sights[i+1]?ll(day.sights[i+1]):day.end);if(c){const m2=localMin(lastLL,ll(c),mode);t+=m2;items.push({kind:"cafe",t,p:c,label:"카페",mv:m2,dwell:45});t+=45;lastLL=ll(c)}}}
     if(isFoodMode()&&!day.sights.length)items.push({kind:"note",t,txt:`근처에 고른 스타일(${S.styles.map(x=>({food:"맛집",cafe:"카페",market:"전통시장"})[x]).join("·")})의 장소가 더 없어 이날은 식사 위주로 잡았습니다. 기간을 줄이거나 다른 스타일을 더해 보세요.`});
