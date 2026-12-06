@@ -1,0 +1,5 @@
+.env
+__pycache__/
+data/tourapi/raw/
+CLAUDE.md
+README.md

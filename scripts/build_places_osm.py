@@ -1,0 +1,213 @@
+"""OpenStreetMap 원자료(data/osm/<날짜>-<시도>/) → 앱 데이터(docs/data/<시도>.json).
+
+사용: python scripts/build_places_osm.py 20261206-47
+원자료 받는 법: README 「데이터 갱신」 참고(Overpass API 쿼리 4개: pois, sigungu, transit, nature).
+TourAPI 인증키가 생기면 같은 형식으로 TourAPI 빌더를 추가해 장소를 보강·교체한다.
+"""
+import json, os, sys, re, math
+from shapely.geometry import shape, Point, Polygon, MultiPolygon, LineString
+from shapely.ops import polygonize, unary_union
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+TAG = sys.argv[1] if len(sys.argv) > 1 else "20261206-47"
+SRC = os.path.join(ROOT, "data", "osm", TAG)
+AREA = TAG.split("-")[1]
+AREA_NAME = {"47": "경상북도", "46": "전라남도", "41": "경기도"}[AREA]
+load = lambda n: json.load(open(os.path.join(SRC, n), encoding="utf8"))["elements"]
+EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
+
+# ---------- 시군구 경계 ----------
+sgg = []
+for rel in load("sigungu.json"):
+    lines = []
+    for m in rel.get("members", []):
+        if m.get("type") == "way" and m.get("role") in ("outer", "") and m.get("geometry"):
+            lines.append(LineString([(p["lon"], p["lat"]) for p in m["geometry"]]))
+    polys = list(polygonize(unary_union(lines)))
+    if not polys:
+        continue
+    geom = unary_union(polys)
+    c = geom.representative_point()
+    sgg.append({"name": rel["tags"]["name"], "geom": geom, "c": [round(c.y, 4), round(c.x, 4)]})
+sgg.sort(key=lambda s: s["name"])
+print("시군", len(sgg))
+
+
+def sgg_of(lat, lng):
+    p = Point(lng, lat)
+    for i, s in enumerate(sgg):
+        if s["geom"].contains(p):
+            return i
+    best = min(range(len(sgg)), key=lambda i: s_dist(sgg[i]["geom"], p))
+    return best if s_dist(sgg[best]["geom"], p) < 0.03 else -1
+
+
+def s_dist(g, p):
+    return g.distance(p)
+
+
+# ---------- 장소 ----------
+TEMPLE_MINOR = re.compile(r"(암|굴|선원|포교당|법당)$")
+
+
+def classify(t):
+    """returns (cat, sub, dwellMin) or None. cat: sight/culture/food/cafe/stay/shop"""
+    tour, am, hist, nat, leis, shop = (t.get(k, "") for k in ("tourism", "amenity", "historic", "natural", "leisure", "shop"))
+    if tour in ("hotel",):
+        return ("stay", "hotel", 0)
+    if tour == "resort" or leis == "resort":
+        return ("stay", "resort", 0)
+    if tour in ("guest_house", "hostel", "chalet", "apartment"):
+        return ("stay", "guest", 0)
+    if tour == "motel":
+        return None
+    if am == "restaurant":
+        return ("food", "restaurant", 60)
+    if am == "cafe":
+        return ("cafe", "cafe", 45)
+    if am == "marketplace":
+        return ("shop", "market", 60)
+    if shop in ("mall", "department_store"):
+        return ("shop", "mall", 60)
+    if tour in ("museum",):
+        return ("culture", "museum", 75)
+    if tour == "gallery":
+        return ("culture", "gallery", 60)
+    if tour in ("theme_park",):
+        return ("sight", "theme", 180)
+    if tour in ("zoo", "aquarium"):
+        return ("sight", "theme", 120)
+    if tour == "viewpoint":
+        return ("sight", "view", 40)
+    if nat == "beach":
+        return ("sight", "beach", 60)
+    if nat == "waterfall":
+        return ("sight", "nature", 50)
+    if nat == "peak":
+        return ("sight", "nature", 120)
+    if leis in ("park", "nature_reserve"):
+        return ("sight", "nature", 60)
+    if am == "place_of_worship":
+        return ("sight", "temple", 70)
+    if hist:
+        return ("sight", "history", 60)
+    if tour == "attraction":
+        return ("sight", "attraction", 60)
+    return None
+
+
+def score(t, cat, sub, name):
+    s = 1.0
+    if t.get("wikidata"):
+        s += 4
+    if t.get("wikipedia"):
+        s += 2
+    if t.get("heritage"):
+        s += 2
+    if t.get("website") or t.get("contact:website"):
+        s += 0.5
+    if t.get("name:en"):
+        s += 1
+    if sub == "temple" and TEMPLE_MINOR.search(name):
+        s -= 1.5
+    if sub == "history" and t.get("historic") in ("memorial",):
+        s -= 0.8
+    if sub == "history" and t.get("historic") == "tomb" and not re.search(r"릉|총|고분", name):
+        s -= 1.5
+    if cat == "food" and t.get("cuisine"):
+        s += 0.5
+    if cat == "stay" and t.get("stars"):
+        try:
+            s += float(t["stars"]) / 2
+        except ValueError:
+            pass
+    return round(s, 2)
+
+
+places, seen = [], set()
+for fn in ("pois.json", "nature.json"):
+    for e in load(fn):
+        t = e.get("tags", {})
+        name = (t.get("name") or "").strip()
+        if not name:
+            continue
+        c = e.get("center") or e
+        if "lat" not in c:
+            continue
+        k = classify(t)
+        if not k:
+            continue
+        cat, sub, dwell = k
+        if cat == "stay" and re.search(r"출장|뷔페|예식|웨딩|컨벤션|연수원|사우나|찜질", name):
+            continue
+        if cat == "sight" and sub == "temple" and t.get("religion") not in (None, "buddhist"):
+            continue
+        key = (name, round(c["lat"], 3), round(c["lon"], 3))
+        if key in seen:
+            continue
+        seen.add(key)
+        si = sgg_of(c["lat"], c["lon"])
+        if si < 0:
+            continue
+        web = t.get("website") or t.get("contact:website") or ""
+        if web and not web.startswith("http"):
+            web = "http://" + web
+        extra = {}
+        if t.get("cuisine"):
+            extra["cu"] = t["cuisine"].split(";")[0]
+        if t.get("name:en"):
+            extra["en"] = t["name:en"]
+        if web and not EMAIL_RE.search(web):
+            extra["w"] = web
+        if t.get("wikipedia"):
+            extra["wp"] = t["wikipedia"]
+        if t.get("opening_hours"):
+            extra["oh"] = t["opening_hours"][:60]
+        places.append([f"{e['type'][0]}{e['id']}", cat, sub, name, round(c["lat"], 5), round(c["lon"], 5), si, score(t, cat, sub, name), dwell, extra])
+
+# ---------- 큐레이션 보강 (data/curated/<시도>.json) ----------
+cur_fn = os.path.join(ROOT, "data", "curated", f"{AREA}.json")
+CHAIN = re.compile(r"스타벅스|이디야|투썸|메가(MGC)?커피|빽다방|컴포즈|파스쿠찌|할리스|엔제리너스|탐앤탐스|커피빈|맥도날드|롯데리아|버거킹|KFC|맘스터치|서브웨이|파리바게뜨|뚜레쥬르|배스킨|던킨|김밥천국|교촌|BBQ|BHC")
+for p in places:
+    if p[1] in ("food", "cafe") and CHAIN.search(p[3]):
+        p[7] = round(p[7] - 2.5, 2)
+        p[9]["ch"] = 1
+if os.path.exists(cur_fn):
+    cur = json.load(open(cur_fn, encoding="utf8"))
+    for nm, bonus in cur.get("boost", {}).items():
+        for p in places:
+            if nm in p[3] and p[1] in ("sight", "culture", "shop"):
+                p[7] = round(p[7] + bonus, 2)
+    for i, (nm, cat, sub, la, ln, sc, dwell, _note) in enumerate(cur.get("add", [])):
+        si = sgg_of(la, ln)
+        if si >= 0:
+            places.append([f"c{AREA}-{i}", cat, sub, nm, la, ln, si, sc, dwell, {"cur": 1}])
+print("장소", len(places))
+from collections import Counter
+print(Counter((p[1], p[2]) for p in places))
+
+# ---------- 교통 거점 ----------
+STATIONS = {  # 역: 정차 열차 등급 (k=KTX/SRT, e=KTX-이음, i=ITX·무궁화)
+    "김천(구미)": "k", "동대구": "k", "서대구": "k", "경주": "k", "포항": "k", "안동": "e", "영주": "e", "영천": "e", "의성": "e",
+    "문경": "e", "영덕": "i", "울진": "i", "후포": "i", "구미": "i", "경산": "i", "점촌": "i", "상주": "i", "예천": "i", "봉화": "i", "청도": "i",
+}
+st, tm = [], []
+for e in load("transit.json"):
+    t = e.get("tags", {})
+    c = e.get("center") or e
+    nm = t.get("name") or ""
+    if t.get("railway") == "station" and nm in STATIONS and t.get("operator") == "한국철도공사" and not any(s[0] == nm for s in st):
+        st.append([nm, STATIONS[nm], round(c["lat"], 4), round(c["lon"], 4)])
+    if t.get("amenity") == "bus_station" and "터미널" in nm and "예정" not in nm and "시내" not in nm and not any(x[0] == nm.replace(" ", "") for x in tm):
+        tm.append([nm.replace(" ", ""), round(c["lat"], 4), round(c["lon"], 4), 1 if "고속" in nm else 0])
+print("역", len(st), "터미널", len(tm))
+
+out = {"area": AREA, "name": AREA_NAME, "source": "OpenStreetMap", "built": TAG.split("-")[0],
+       "sgg": [{"n": s["name"], "c": s["c"]} for s in sgg], "stations": st, "terminals": tm,
+       "places": places}
+dst = os.path.join(ROOT, "docs", "data", f"{AREA}.json")
+os.makedirs(os.path.dirname(dst), exist_ok=True)
+txt = json.dumps(out, ensure_ascii=False, separators=(",", ":"))
+assert not EMAIL_RE.search(txt), "메일 주소 형식 문자열이 있습니다"
+open(dst, "w", encoding="utf8").write(txt)
+print(dst, len(txt) // 1024, "KB")

@@ -1,0 +1,2364 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-06T11:28:33Z",
+    "timestamp_areas_base": "2026-12-06T09:20:05Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 359905119,
+  "lat": 36.8837336,
+  "lon": 129.4164422,
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "name": "덕신 해수욕장",
+    "name:en": "DukSin Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359905452,
+  "lat": 36.8426824,
+  "lon": 129.4343808,
+  "tags": {
+    "name": "망양 해수욕장",
+    "name:en": "MangYang Beach",
+    "name:ko": "망양 해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359906695,
+  "lat": 36.7527981,
+  "lon": 129.4679578,
+  "tags": {
+    "name": "구산 해수욕장",
+    "name:en": "Gusan Beach",
+    "name:ko": "구산 해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359907379,
+  "lat": 36.6759646,
+  "lon": 129.4441484,
+  "tags": {
+    "name": "후포 해수욕장",
+    "name:en": "HuPo Beach",
+    "name:ko": "후포 해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359908360,
+  "lat": 36.5689705,
+  "lon": 129.4225791,
+  "tags": {
+    "name": "덕천 해수욕장",
+    "name:en": "DukChun Beach",
+    "name:fr": "Plage DukChun",
+    "name:ko": "덕천 해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368631065,
+  "lat": 36.9019410,
+  "lon": 128.4890450,
+  "tags": {
+    "leisure": "nature_reserve",
+    "name": "소백산 국립공원",
+    "name:el": "Εθνικό Πάρκο Σόμπεκσαν",
+    "name:en": "Sobaeksan National Park",
+    "name:ko": "소백산 국립공원",
+    "name:ko-Latn": "Sobaeksan Gungnipgongwon",
+    "wikidata": "Q579632",
+    "wikipedia": "en:Sobaeksan National Park"
+  }
+},
+{
+  "type": "node",
+  "id": 368868702,
+  "lat": 36.3593565,
+  "lon": 129.3905104,
+  "tags": {
+    "amenity": "marketplace",
+    "landuse": "retail",
+    "name": "동광어시장",
+    "name:en": "Donggwang Fish Market",
+    "name:ko": "동광어시장",
+    "name:ko-Latn": "Donggwangeosijang"
+  }
+},
+{
+  "type": "node",
+  "id": 368950820,
+  "lat": 36.0355571,
+  "lon": 129.3799037,
+  "tags": {
+    "name": "송도해수욕장",
+    "name:el": "Παραλία Σόνγκντο",
+    "name:en": "Songdo Beach",
+    "name:ko": "송도해수욕장",
+    "name:ko-Latn": "Songdohaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368950850,
+  "lat": 36.9688104,
+  "lon": 129.4126815,
+  "tags": {
+    "name": "망양해수욕장",
+    "name:en": "Mangyang Beach",
+    "name:ko-Latn": "Mangyanghaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368950912,
+  "lat": 35.9920614,
+  "lon": 129.4427782,
+  "tags": {
+    "name": "도구해수욕장",
+    "name:el": "Παραλία Ντόγκου",
+    "name:en": "Dogu Beach",
+    "name:ko": "도구해수욕장",
+    "name:ko-Latn": "Doguhaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368950945,
+  "lat": 36.3565581,
+  "lon": 129.3884080,
+  "tags": {
+    "name": "강구오포3리해수욕장",
+    "name:en": "Gangguopo 3 Ri Beach",
+    "name:ko": "강구오포3리해수욕장",
+    "name:ko-Latn": "Gangguopo 3 Rihaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 454930139,
+  "lat": 37.1266178,
+  "lon": 129.3712855,
+  "tags": {
+    "name": "나곡해수욕장 (Nagok Beach)",
+    "name:en": "Nagok Beach",
+    "name:ko": "나곡해수욕장",
+    "name:ko-Latn": "Nagokhaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 455022765,
+  "lat": 37.0704188,
+  "lon": 129.4161635,
+  "tags": {
+    "name": "후정해수욕장 (Hujeong Beach)",
+    "name:en": "Hujeong Beach",
+    "name:ko": "후정해수욕장",
+    "name:ko-Latn": "Hujeonghaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 455033473,
+  "lat": 37.1038320,
+  "lon": 129.3765569,
+  "tags": {
+    "name": "부구해수욕장 (Bugu Beach)",
+    "name:en": "Bugu Beach",
+    "name:ko": "부구해수욕장",
+    "name:ko-Latn": "Buguhaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 1459592100,
+  "lat": 35.8017722,
+  "lon": 129.3452135,
+  "tags": {
+    "ele": "745",
+    "name": "토함산",
+    "name:en": "Tohamsan",
+    "name:ja": "吐含山",
+    "name:zh": "吐含山",
+    "natural": "peak",
+    "wikidata": "Q491669",
+    "wikipedia": "ko:토함산"
+  }
+},
+{
+  "type": "node",
+  "id": 1859787926,
+  "lat": 36.1841310,
+  "lon": 127.9788841,
+  "tags": {
+    "ele": "624.8",
+    "name": "장군봉",
+    "name:en": "janggunbong",
+    "name:ko": "장군봉",
+    "name:ko-Latn": "janggunbong",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27322148"
+  }
+},
+{
+  "type": "node",
+  "id": 1862839230,
+  "lat": 36.6692579,
+  "lon": 127.9294814,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/GB-059",
+    "ele": "930.7",
+    "name": "대야산",
+    "name:en": "daeyasan",
+    "name:ko": "대야산",
+    "name:ko-Latn": "daeyasan",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q5208296"
+  }
+},
+{
+  "type": "node",
+  "id": 1862839256,
+  "lat": 36.6336621,
+  "lon": 127.9365714,
+  "tags": {
+    "ele": "953.6",
+    "name": "조항산",
+    "name:en": "johangsan",
+    "name:ko": "조항산",
+    "name:ko-Latn": "johangsan",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27287924"
+  }
+},
+{
+  "type": "node",
+  "id": 1863254711,
+  "lat": 36.7171700,
+  "lon": 127.9905390,
+  "tags": {
+    "ele": "879",
+    "name": "구왕봉",
+    "name:en": "guwangbong",
+    "name:ko": "구왕봉",
+    "name:ko-Latn": "guwangbong",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27278271"
+  }
+},
+{
+  "type": "node",
+  "id": 1863254729,
+  "lat": 36.7146410,
+  "lon": 128.0050650,
+  "tags": {
+    "ele": "996.4",
+    "name": "희양산",
+    "name:en": "huiyangsan",
+    "name:ko": "희양산",
+    "name:ko-Latn": "huiyangsan",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q5701198"
+  }
+},
+{
+  "type": "node",
+  "id": 1863254768,
+  "lat": 36.7022590,
+  "lon": 127.9551620,
+  "tags": {
+    "ele": "915.3",
+    "name": "장성봉",
+    "name:en": "jangseongbong",
+    "name:ko": "장성봉",
+    "name:ko-Latn": "jangseongbong",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27288998"
+  }
+},
+{
+  "type": "node",
+  "id": 1863255434,
+  "lat": 36.7074323,
+  "lon": 128.0713611,
+  "tags": {
+    "ele": "1064",
+    "name": "백화산",
+    "name:en": "baekhwasan",
+    "name:ko": "백화산",
+    "name:ko-Latn": "baekhwasan",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27290878"
+  }
+},
+{
+  "type": "node",
+  "id": 1865098593,
+  "lat": 36.7884750,
+  "lon": 128.1012870,
+  "tags": {
+    "ele": "1106.0",
+    "name": "주흘산(주흘영봉)",
+    "name:en": "juheulsan",
+    "name:ko": "주흘산(주흘영봉)",
+    "name:ko-Latn": "juheulsan",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q6305114"
+  }
+},
+{
+  "type": "node",
+  "id": 1869868301,
+  "lat": 36.9342380,
+  "lon": 128.4607080,
+  "tags": {
+    "ele": "1383",
+    "name": "연화봉",
+    "name:en": "Yeonhwabong",
+    "name:ko": "연화봉",
+    "name:ko-Latn": "Yeonhwabong",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27337718"
+  }
+},
+{
+  "type": "node",
+  "id": 1869868386,
+  "lat": 37.0228789,
+  "lon": 128.7821645,
+  "tags": {
+    "ele": "1242",
+    "name": "옥돌봉",
+    "name:en": "Okdolbong",
+    "name:ko": "옥돌봉",
+    "name:ko-Latn": "Okdolbong",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27304117"
+  }
+},
+{
+  "type": "node",
+  "id": 2415516960,
+  "lat": 36.7325020,
+  "lon": 129.4760692,
+  "tags": {
+    "name": "Jiksan-Beach",
+    "name:ko": "Jiksan-Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 3878806510,
+  "lat": 37.0765793,
+  "lon": 129.2305194,
+  "tags": {
+    "ele": "999.7",
+    "name": "응봉산",
+    "name:en": "Mt. Eungbong",
+    "name:ko": "응봉산",
+    "natural": "peak",
+    "wikidata": "Q5409714"
+  }
+},
+{
+  "type": "node",
+  "id": 3985387307,
+  "lat": 36.0701832,
+  "lon": 129.3987933,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "환호아주종합시장",
+    "name:ko": "환호아주종합시장"
+  }
+},
+{
+  "type": "node",
+  "id": 4574303730,
+  "lat": 36.0308811,
+  "lon": 129.3650260,
+  "tags": {
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스 죽도점(폐점)",
+    "parking": "multi-storey",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4624035107,
+  "lat": 37.5037530,
+  "lon": 130.8048936,
+  "tags": {
+    "harbour": "yes",
+    "name": "학포항",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 4627426087,
+  "lat": 37.5194200,
+  "lon": 130.8573500,
+  "tags": {
+    "ele": "538",
+    "name": "알봉",
+    "name:ko": "알봉",
+    "natural": "peak",
+    "wikidata": "Q27290216"
+  }
+},
+{
+  "type": "node",
+  "id": 4631252901,
+  "lat": 36.1305276,
+  "lon": 128.3300414,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "구미새마을중앙시장",
+    "name:ko": "구미새마을중앙시장"
+  }
+},
+{
+  "type": "node",
+  "id": 4633872421,
+  "lat": 36.1551183,
+  "lon": 128.2812931,
+  "tags": {
+    "name": "모다아울렛 김천구미점",
+    "name:ko": "모다아울렛 김천구미점",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 4634086280,
+  "lat": 36.0874749,
+  "lon": 128.1135227,
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "김천축산농협 전자경매가축시장",
+    "name:ko": "김천축산농협 전자경매가축시장"
+  }
+},
+{
+  "type": "node",
+  "id": 4636455363,
+  "lat": 35.9660599,
+  "lon": 129.4176498,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "오천공설시장"
+  }
+},
+{
+  "type": "node",
+  "id": 4636734111,
+  "lat": 36.1211679,
+  "lon": 128.1280028,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "감호시장",
+    "name:ko": "감호시장"
+  }
+},
+{
+  "type": "node",
+  "id": 4636798679,
+  "lat": 35.9477606,
+  "lon": 128.8362812,
+  "tags": {
+    "name": "와촌 농협 농기계 자재백화점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4661165674,
+  "lat": 36.8903023,
+  "lon": 128.7354329,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "봉화상설시장"
+  }
+},
+{
+  "type": "node",
+  "id": 4665255057,
+  "lat": 36.8898331,
+  "lon": 128.7395508,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "봉화구시장"
+  }
+},
+{
+  "type": "node",
+  "id": 4666485629,
+  "lat": 35.8486137,
+  "lon": 129.1042595,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "건천시장"
+  }
+},
+{
+  "type": "node",
+  "id": 4707110850,
+  "lat": 37.0250300,
+  "lon": 129.1063500,
+  "tags": {
+    "ele": "1076.6",
+    "name": "오미산",
+    "name:ko": "오미산",
+    "natural": "peak",
+    "wikidata": "Q27308212"
+  }
+},
+{
+  "type": "node",
+  "id": 4746839132,
+  "lat": 37.4930468,
+  "lon": 130.9103179,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "어판장"
+  }
+},
+{
+  "type": "node",
+  "id": 5144855767,
+  "lat": 36.9918453,
+  "lon": 129.4023242,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "울진시장",
+    "opening_hours": "2일, 7일"
+  }
+},
+{
+  "type": "node",
+  "id": 5416389829,
+  "lat": 36.7354378,
+  "lon": 128.1075451,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "문경전통시장",
+    "name:ko": "문경전통시장"
+  }
+},
+{
+  "type": "node",
+  "id": 5789346660,
+  "lat": 36.0128248,
+  "lon": 129.3487654,
+  "tags": {
+    "addr:city": "포항시",
+    "addr:district": "남구",
+    "addr:housenumber": "77",
+    "addr:postcode": "37761",
+    "addr:province": "경상북도",
+    "addr:street": "중흥로",
+    "addr:subdistrict": "상도동",
+    "air_conditioning": "yes",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "brand:wikipedia": "ko:홈플러스",
+    "description": "포항점",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스 포항점(폐점)",
+    "opening_hours": "Mo-Su 10:00-23:00",
+    "phone": "+82 54 279 2080",
+    "second_hand": "no",
+    "shop": "department_store",
+    "stroller": "yes",
+    "website": "https://front.homeplus.co.kr/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5865661244,
+  "lat": 35.9368171,
+  "lon": 128.7408461,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/GB-113",
+    "ele": "820",
+    "name": "환성산",
+    "name:ko": "환성산",
+    "natural": "peak",
+    "wikidata": "Q27295467"
+  }
+},
+{
+  "type": "node",
+  "id": 6283519022,
+  "lat": 36.0778368,
+  "lon": 129.1108011,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/GB-122",
+    "ele": "806",
+    "name": "운주산",
+    "name:ko": "운주산",
+    "natural": "peak",
+    "wikidata": "Q27266956"
+  }
+},
+{
+  "type": "node",
+  "id": 6298930001,
+  "lat": 35.8356198,
+  "lon": 128.9706738,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/GB-188",
+    "ele": "675",
+    "name": "구룡산",
+    "name:ko": "구룡산",
+    "natural": "peak",
+    "wikidata": "Q27278269"
+  }
+},
+{
+  "type": "node",
+  "id": 6298944848,
+  "lat": 35.8459087,
+  "lon": 129.0132471,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/GB-189",
+    "ele": "685",
+    "name": "사룡산",
+    "name:ja": "四龍山",
+    "name:ko": "사룡산",
+    "natural": "peak",
+    "wikidata": "Q27290098"
+  }
+},
+{
+  "type": "node",
+  "id": 6307259573,
+  "lat": 35.9900239,
+  "lon": 128.5194503,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/GB-295",
+    "ele": "522",
+    "name": "건령산",
+    "name:ko": "건령산",
+    "natural": "peak",
+    "wikidata": "Q27280360"
+  }
+},
+{
+  "type": "node",
+  "id": 6315399984,
+  "lat": 35.8581675,
+  "lon": 128.1215213,
+  "tags": {
+    "ele": "693",
+    "name": "아박산",
+    "natural": "peak",
+    "wikidata": "Q27325045"
+  }
+},
+{
+  "type": "node",
+  "id": 6317564485,
+  "lat": 35.7898243,
+  "lon": 128.3303148,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/GB-277",
+    "ele": "551",
+    "name": "의봉산",
+    "name:ko": "의봉산",
+    "natural": "peak",
+    "wikidata": "Q27290106"
+  }
+},
+{
+  "type": "node",
+  "id": 6317612907,
+  "lat": 35.7382906,
+  "lon": 128.1933331,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/GB-147",
+    "ele": "743",
+    "name": "미숭산",
+    "name:ko": "미숭산",
+    "natural": "peak",
+    "wikidata": "Q27275609"
+  }
+},
+{
+  "type": "node",
+  "id": 6329884392,
+  "lat": 36.4884367,
+  "lon": 128.3606885,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/GB-253",
+    "ele": "579",
+    "name": "비봉산",
+    "name:ko": "비봉산",
+    "natural": "peak",
+    "wikidata": "Q27322307"
+  }
+},
+{
+  "type": "node",
+  "id": 6363663791,
+  "lat": 35.9513917,
+  "lon": 128.3687813,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/GB-393",
+    "ele": "347",
+    "name": "도고산",
+    "name:ko": "도고산",
+    "natural": "peak",
+    "wikidata": "Q27325225"
+  }
+},
+{
+  "type": "node",
+  "id": 6392077595,
+  "lat": 37.4980056,
+  "lon": 130.8670471,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/GB-039",
+    "ele": "986",
+    "name": "성인봉",
+    "name:en": "Seonginbong (Mt.)",
+    "name:ko": "성인봉",
+    "name:ko-Hani": "聖人峰",
+    "natural": "peak",
+    "wikidata": "Q7451593"
+  }
+},
+{
+  "type": "node",
+  "id": 6428083399,
+  "lat": 36.0375097,
+  "lon": 128.5831738,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/GB-068",
+    "ele": "902",
+    "name": "가산",
+    "natural": "peak",
+    "wikidata": "Q97239894"
+  }
+},
+{
+  "type": "node",
+  "id": 6441731956,
+  "lat": 36.3604753,
+  "lon": 128.2541696,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/GB-338",
+    "ele": "448",
+    "name": "삼봉산",
+    "natural": "peak",
+    "wikidata": "Q27322316"
+  }
+},
+{
+  "type": "node",
+  "id": 6556320779,
+  "lat": 36.1339498,
+  "lon": 128.2465224,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/GB-307",
+    "ele": "511",
+    "name": "효자봉",
+    "natural": "peak",
+    "wikidata": "Q27290919"
+  }
+},
+{
+  "type": "node",
+  "id": 6876941764,
+  "lat": 35.6984853,
+  "lon": 128.7666467,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/GB-171",
+    "ele": "697",
+    "name": "용각산",
+    "name:ko": "용각산",
+    "natural": "peak",
+    "wikidata": "Q27295798"
+  }
+},
+{
+  "type": "node",
+  "id": 6934964485,
+  "lat": 35.8440901,
+  "lon": 129.2063144,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "중앙야시장",
+    "name:en": "Jungang Night Market",
+    "opening_hours": "24/7",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 7384107647,
+  "lat": 36.0096217,
+  "lon": 129.2524263,
+  "tags": {
+    "ele": "163",
+    "name": "설창산",
+    "natural": "peak",
+    "wikidata": "Q27314393"
+  }
+},
+{
+  "type": "node",
+  "id": 7576914558,
+  "lat": 36.2633293,
+  "lon": 129.2584667,
+  "tags": {
+    "ele": "932.3",
+    "name": "향로봉",
+    "natural": "peak",
+    "wikidata": "Q27283814"
+  }
+},
+{
+  "type": "node",
+  "id": 7622123899,
+  "lat": 36.0923769,
+  "lon": 128.4317277,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "롯데슈퍼"
+  }
+},
+{
+  "type": "node",
+  "id": 7648002782,
+  "lat": 35.6011830,
+  "lon": 128.5674842,
+  "tags": {
+    "ele": "514",
+    "name": "묘봉산",
+    "natural": "peak",
+    "wikidata": "Q27275733"
+  }
+},
+{
+  "type": "node",
+  "id": 7648015785,
+  "lat": 35.7191330,
+  "lon": 128.6710221,
+  "tags": {
+    "ele": "473.5",
+    "name": "봉화산",
+    "name:ko": "봉화산",
+    "natural": "peak",
+    "wikidata": "Q27324949"
+  }
+},
+{
+  "type": "node",
+  "id": 7679207644,
+  "lat": 35.7868521,
+  "lon": 128.7482080,
+  "tags": {
+    "ele": "487",
+    "name": "백자산",
+    "natural": "peak",
+    "wikidata": "Q27295447"
+  }
+},
+{
+  "type": "node",
+  "id": 7972716193,
+  "lat": 35.7269218,
+  "lon": 128.7733468,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/GB-141",
+    "ele": "756",
+    "name": "선의산",
+    "name:ko": "선의산",
+    "natural": "peak",
+    "wikidata": "Q27267442"
+  }
+},
+{
+  "type": "node",
+  "id": 7972716255,
+  "lat": 35.9893647,
+  "lon": 128.6030470,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/GB-202",
+    "ele": "660",
+    "name": "도덕산",
+    "name:ko": "도덕산",
+    "natural": "peak",
+    "wikidata": "Q27267242"
+  }
+},
+{
+  "type": "node",
+  "id": 7972716271,
+  "lat": 35.7134916,
+  "lon": 128.8657601,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/GB-172",
+    "ele": "695",
+    "name": "학일산",
+    "natural": "peak",
+    "wikidata": "Q27284493"
+  }
+},
+{
+  "type": "node",
+  "id": 7972724198,
+  "lat": 36.2352212,
+  "lon": 129.2441887,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/GB-094",
+    "ele": "833",
+    "name": "매봉",
+    "name:en": "Maebong",
+    "natural": "peak",
+    "wikidata": "Q27314367"
+  }
+},
+{
+  "type": "node",
+  "id": 7972724222,
+  "lat": 35.6418030,
+  "lon": 128.2260286,
+  "tags": {
+    "ele": "408",
+    "name": "시리봉",
+    "natural": "peak",
+    "wikidata": "Q27331299"
+  }
+},
+{
+  "type": "node",
+  "id": 7972724266,
+  "lat": 36.8984115,
+  "lon": 129.1922195,
+  "tags": {
+    "ele": "1067",
+    "name": "통고산",
+    "natural": "peak",
+    "wikidata": "Q27290892"
+  }
+},
+{
+  "type": "node",
+  "id": 7972724269,
+  "lat": 35.6666691,
+  "lon": 128.3486233,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/GB-409",
+    "ele": "300",
+    "name": "청룡산",
+    "name:ko": "청룡산",
+    "natural": "peak",
+    "wikidata": "Q27325096"
+  }
+},
+{
+  "type": "node",
+  "id": 8179276768,
+  "lat": 37.0434378,
+  "lon": 128.9623856,
+  "tags": {
+    "ele": "1277",
+    "name": "청옥산",
+    "natural": "peak",
+    "wikidata": "Q27303414"
+  }
+},
+{
+  "type": "node",
+  "id": 8235412464,
+  "lat": 35.9286788,
+  "lon": 129.3503173,
+  "tags": {
+    "ele": "480",
+    "name": "운제산",
+    "name:ja": "雲梯山",
+    "name:zh": "雲梯山",
+    "natural": "peak",
+    "wikidata": "Q27266955"
+  }
+},
+{
+  "type": "node",
+  "id": 8291983758,
+  "lat": 35.9913066,
+  "lon": 129.5573174,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "구룡포 수협 수산물 판매장"
+  }
+},
+{
+  "type": "node",
+  "id": 8340159280,
+  "lat": 36.1648279,
+  "lon": 128.9770500,
+  "tags": {
+    "ele": "1126",
+    "name": "보현산",
+    "natural": "peak",
+    "wikidata": "Q4938274"
+  }
+},
+{
+  "type": "node",
+  "id": 10245843548,
+  "lat": 37.5153257,
+  "lon": 130.8272552,
+  "tags": {
+    "ele": "610.5",
+    "name": "초봉",
+    "natural": "peak",
+    "wikidata": "Q27303442"
+  }
+},
+{
+  "type": "node",
+  "id": 10857624547,
+  "lat": 35.8532921,
+  "lon": 129.2075459,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "북부시장 - 욜로몰"
+  }
+},
+{
+  "type": "node",
+  "id": 11384967804,
+  "lat": 37.0438604,
+  "lon": 129.4133914,
+  "tags": {
+    "name": "봉평해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 12339425618,
+  "lat": 36.1168159,
+  "lon": 128.1247781,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "황금시장"
+  }
+},
+{
+  "type": "node",
+  "id": 12796985998,
+  "lat": 35.7848067,
+  "lon": 129.3288250,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Bulguksa Market entrance gate"
+  }
+},
+{
+  "type": "node",
+  "id": 12996575981,
+  "lat": 36.1027510,
+  "lon": 128.3637965,
+  "tags": {
+    "branch": "구미점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ja": "ホームプラス",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 14356156908,
+  "lat": 36.5402594,
+  "lon": 128.5162663,
+  "tags": {
+    "amenity": "marketplace",
+    "check_date": "2026-11-07",
+    "name": "Gifts & Souvenirs"
+  }
+},
+{
+  "type": "way",
+  "id": 42435919,
+  "center": {
+    "lat": 35.8375259,
+    "lon": 129.2130480
+  },
+  "tags": {
+    "archaeological_site": "tumulus",
+    "barrier": "wall",
+    "fee": "no",
+    "historic": "archaeological_site",
+    "historic:civilization": "korean",
+    "historic:period": "silla",
+    "leisure": "park",
+    "name": "경주역사유적지구 대릉원지구",
+    "name:en": "Daereungwon",
+    "name:ja": "慶州歴史地域 大陵原地区",
+    "name:ko": "경주역사유적지구 대릉원지구",
+    "name:ko-Latn": "Daereungwon",
+    "opening_hours": "Mo-Su 08:00-22:00",
+    "tourism": "attraction",
+    "wikidata": "Q17278215",
+    "wikipedia": "en:Daereungwon"
+  }
+},
+{
+  "type": "way",
+  "id": 77121464,
+  "center": {
+    "lat": 36.5654494,
+    "lon": 128.7281519
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "area": "yes",
+    "name": "Andong Gu Market",
+    "name:ko": "Andong Gu Market"
+  }
+},
+{
+  "type": "way",
+  "id": 172241993,
+  "center": {
+    "lat": 36.0350252,
+    "lon": 129.3678237
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "죽도시장 (Jukdo Market)",
+    "name:en": "Jukdo Market",
+    "name:ko": "죽도시장"
+  }
+},
+{
+  "type": "way",
+  "id": 467806716,
+  "center": {
+    "lat": 37.4597431,
+    "lon": 130.8652989
+  },
+  "tags": {
+    "name": "통구미몽돌해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 469319182,
+  "center": {
+    "lat": 36.6069246,
+    "lon": 128.2766654
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "용궁시장",
+    "name:ko": "용궁시장",
+    "name:zh": "龙宫市场"
+  }
+},
+{
+  "type": "way",
+  "id": 469632111,
+  "center": {
+    "lat": 35.8182901,
+    "lon": 128.7530744
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "사동종합시장상가"
+  }
+},
+{
+  "type": "way",
+  "id": 471677236,
+  "center": {
+    "lat": 36.0496671,
+    "lon": 129.3695191
+  },
+  "tags": {
+    "brand": "롯데백화점",
+    "brand:en": "Lotte Department Store",
+    "brand:ko": "롯데백화점",
+    "brand:wikidata": "Q489905",
+    "brand:wikipedia": "ko:롯데백화점",
+    "building": "yes",
+    "name": "롯데백화점",
+    "name:en": "Lotte Department Store",
+    "name:ja": "ロッテ百貨店",
+    "name:ko": "롯데백화점",
+    "reg_name": "롯데백화점 포항점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 471702155,
+  "center": {
+    "lat": 36.0565293,
+    "lon": 129.3791916
+  },
+  "tags": {
+    "name": "영일대 해수욕장",
+    "name:el": "Παραλία Γιόνγιλτε",
+    "name:en": "Yeongildae Beach",
+    "name:ko": "영일대 해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 472310889,
+  "center": {
+    "lat": 36.8898319,
+    "lon": 128.7395591
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "봉화구시장"
+  }
+},
+{
+  "type": "way",
+  "id": 473323509,
+  "center": {
+    "lat": 36.1559679,
+    "lon": 129.3988268
+  },
+  "tags": {
+    "name": "오도리해변",
+    "name:en": "Odori Beach",
+    "name:ko": "오도리해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 475018217,
+  "center": {
+    "lat": 36.0322522,
+    "lon": 128.3657144
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "약목 시장",
+    "name:ko": "약목 시장"
+  }
+},
+{
+  "type": "way",
+  "id": 477075258,
+  "center": {
+    "lat": 35.8451779,
+    "lon": 129.2162968
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "성동시장",
+    "name:en": "Seongdong Market"
+  }
+},
+{
+  "type": "way",
+  "id": 477075259,
+  "center": {
+    "lat": 35.8441076,
+    "lon": 129.2062469
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "중앙시장",
+    "name:en": "Jungang Market"
+  }
+},
+{
+  "type": "way",
+  "id": 477256796,
+  "center": {
+    "lat": 35.8232029,
+    "lon": 129.2084064
+  },
+  "tags": {
+    "access": "customers",
+    "archaeological_site": "tumulus",
+    "historic": "archaeological_site",
+    "historic:civilization": "silla",
+    "leisure": "park",
+    "name": "경주 오릉",
+    "name:en": "Five Royal Tombs in Gyeonju",
+    "name:ko": "경주 오릉",
+    "tourism": "attraction",
+    "wikidata": "Q16094174",
+    "wikipedia": "ko:경주 오릉"
+  }
+},
+{
+  "type": "way",
+  "id": 477417220,
+  "center": {
+    "lat": 35.8347571,
+    "lon": 129.2264156
+  },
+  "tags": {
+    "alt_name": "안압지",
+    "fee": "yes",
+    "historic": "archaeological_site",
+    "leisure": "park",
+    "name": "경주 동궁과 월지",
+    "name:en": "Donggung Palace and Wolji Pond",
+    "name:ja": "慶州東宮と月地",
+    "name:ko": "경주 동궁과 월지",
+    "name:ko-Latn": "경주 동궁과 월지",
+    "note": "Tourist Attraction. beautiful places to visit in Korea by CNN",
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "phone": "+82 54-750-8655",
+    "tourism": "attraction",
+    "website": "http://gjfmc.or.kr/gjsiseol/facility/facilityTab1.do?menuNo=221&classId=TOUR&itemId=T0000006",
+    "wheelchair": "limited",
+    "wikidata": "Q496454",
+    "wikipedia": "en:Donggung Palace and Wolji Pond"
+  }
+},
+{
+  "type": "way",
+  "id": 481209651,
+  "center": {
+    "lat": 36.1197324,
+    "lon": 128.3485806
+  },
+  "tags": {
+    "building": "yes",
+    "name": "동아백화점 구미점",
+    "name:ko": "동아백화점 구미점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 496462790,
+  "center": {
+    "lat": 36.2858498,
+    "lon": 128.0934558
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "옥산오일장"
+  }
+},
+{
+  "type": "way",
+  "id": 498006436,
+  "center": {
+    "lat": 36.2529159,
+    "lon": 128.6844373
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "금성전통시장",
+    "name:ko": "금성전통시장"
+  }
+},
+{
+  "type": "way",
+  "id": 528419908,
+  "center": {
+    "lat": 36.9917257,
+    "lon": 129.4022859
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "울진바지게시장"
+  }
+},
+{
+  "type": "way",
+  "id": 535912229,
+  "center": {
+    "lat": 35.7757683,
+    "lon": 129.3009455
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "불국동 공설시장"
+  }
+},
+{
+  "type": "way",
+  "id": 549437552,
+  "center": {
+    "lat": 36.5594031,
+    "lon": 128.7502559
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "용상시장",
+    "name:ko": "용상시장"
+  }
+},
+{
+  "type": "way",
+  "id": 552031139,
+  "center": {
+    "lat": 36.5641351,
+    "lon": 128.7239704
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "안동중앙 신시장",
+    "name:ko": "안동중앙 신시장"
+  }
+},
+{
+  "type": "way",
+  "id": 556611985,
+  "center": {
+    "lat": 36.0831959,
+    "lon": 129.3371565
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "commercial",
+    "name": "청과2동"
+  }
+},
+{
+  "type": "way",
+  "id": 556611986,
+  "center": {
+    "lat": 36.0831323,
+    "lon": 129.3363922
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "commercial",
+    "name": "포항축산농협"
+  }
+},
+{
+  "type": "way",
+  "id": 564995117,
+  "center": {
+    "lat": 35.7402807,
+    "lon": 129.4838229
+  },
+  "tags": {
+    "name": "봉길대왕암해변",
+    "name:en": "Bonggil Daewangam Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 564995118,
+  "center": {
+    "lat": 35.7833851,
+    "lon": 129.4914843
+  },
+  "tags": {
+    "name": "나정고운모래해변",
+    "name:en": "Najeong Sandy Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 564995119,
+  "center": {
+    "lat": 35.7875020,
+    "lon": 129.4918446
+  },
+  "tags": {
+    "name": "전촌솔밭해변",
+    "name:en": "Jeonchon Pine Grove Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 565300937,
+  "center": {
+    "lat": 35.7031298,
+    "lon": 129.4736901
+  },
+  "tags": {
+    "name": "나아해변",
+    "name:en": "Na-a Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 568437409,
+  "center": {
+    "lat": 35.6608759,
+    "lon": 129.4524173
+  },
+  "tags": {
+    "name": "관성솔밭해변",
+    "name:en": "Gwanseong Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 569372453,
+  "center": {
+    "lat": 35.8211732,
+    "lon": 129.5104255
+  },
+  "tags": {
+    "name": "오류고아라해변",
+    "name:en": "Oryu Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 569519001,
+  "center": {
+    "lat": 35.8752650,
+    "lon": 129.5185768
+  },
+  "tags": {
+    "name": "양포해변",
+    "name:en": "Yangpo Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 569519013,
+  "center": {
+    "lat": 35.9972122,
+    "lon": 129.5666920
+  },
+  "tags": {
+    "name": "구룡포해변",
+    "name:el": "Παραλία Γκούριονγκπο",
+    "name:en": "Guryongpo Beach",
+    "name:ja": "九龍浦海岸",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 569519014,
+  "center": {
+    "lat": 36.0028445,
+    "lon": 129.5714036
+  },
+  "tags": {
+    "name": "삼정해변",
+    "name:en": "Samjeong Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 569519016,
+  "center": {
+    "lat": 36.0386241,
+    "lon": 129.3800822
+  },
+  "tags": {
+    "name": "송도해변",
+    "name:en": "Songdo Beach",
+    "name:ko": "송도해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 569519017,
+  "center": {
+    "lat": 36.1314263,
+    "lon": 129.4012676
+  },
+  "tags": {
+    "name": "칠포해변",
+    "name:en": "Chilpo Beach",
+    "name:ko": "칠포해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 569671273,
+  "center": {
+    "lat": 36.1999220,
+    "lon": 129.3732496
+  },
+  "tags": {
+    "name": "월포해변",
+    "name:en": "Wolpo Beach",
+    "name:ko": "월포해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 569671274,
+  "center": {
+    "lat": 36.2279115,
+    "lon": 129.3819138
+  },
+  "tags": {
+    "name": "조사리해변",
+    "name:en": "Josari Beach",
+    "name:ko": "조사리해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 569671275,
+  "center": {
+    "lat": 36.2498789,
+    "lon": 129.3755365
+  },
+  "tags": {
+    "name": "화진해변",
+    "name:en": "Hwajin Beach",
+    "name:ko": "화진해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 569671276,
+  "center": {
+    "lat": 36.2836229,
+    "lon": 129.3763822
+  },
+  "tags": {
+    "name": "장사해변",
+    "name:en": "Jangsa Beach",
+    "name:ko": "장사해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 569671277,
+  "center": {
+    "lat": 36.3281489,
+    "lon": 129.3800925
+  },
+  "tags": {
+    "name": "남호해변",
+    "name:en": "Namho Beach",
+    "name:ko": "남호해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 637152581,
+  "center": {
+    "lat": 36.4066699,
+    "lon": 129.3697848
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "영덕시장",
+    "name:ko": "영덕시장"
+  }
+},
+{
+  "type": "way",
+  "id": 645499310,
+  "center": {
+    "lat": 35.8219239,
+    "lon": 128.7360511
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "경산공설시장"
+  }
+},
+{
+  "type": "way",
+  "id": 645600242,
+  "center": {
+    "lat": 35.8218045,
+    "lon": 128.7314880
+  },
+  "tags": {
+    "building": "yes",
+    "name": "NC백화점 경산점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 684974563,
+  "center": {
+    "lat": 35.9094125,
+    "lon": 128.8143755
+  },
+  "tags": {
+    "addr:city": "경산시",
+    "addr:housenumber": "38",
+    "addr:postcode": "38436",
+    "addr:province": "경상북도",
+    "addr:street": "하양로",
+    "addr:town": "하양읍",
+    "building": "yes",
+    "name": "포인트마트하양점",
+    "payment:american_express": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 853678581,
+  "center": {
+    "lat": 37.2430290,
+    "lon": 131.8667476
+  },
+  "tags": {
+    "leisure": "nature_reserve",
+    "name": "독도 천연보호구역",
+    "name:ko": "독도 천연보호구역",
+    "name:ko-Hani": "獨島天然保護區域",
+    "name:zh": "獨島自然保護區",
+    "wikidata": "Q21709690"
+  }
+},
+{
+  "type": "way",
+  "id": 892679514,
+  "center": {
+    "lat": 35.7901655,
+    "lon": 129.4415299
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "어일시장"
+  }
+},
+{
+  "type": "way",
+  "id": 899700387,
+  "center": {
+    "lat": 36.8133600,
+    "lon": 128.6221637
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "영주 종합시장",
+    "organic": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 967057225,
+  "center": {
+    "lat": 36.1395232,
+    "lon": 128.3164675
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "도량번개시장"
+  }
+},
+{
+  "type": "way",
+  "id": 998904397,
+  "center": {
+    "lat": 36.0308458,
+    "lon": 129.3650751
+  },
+  "tags": {
+    "addr:city": "포항시",
+    "addr:district": "북구",
+    "addr:housenumber": "328",
+    "addr:postcode": "37773",
+    "addr:province": "경상북도",
+    "addr:street": "중흥로",
+    "addr:subdistrict": "죽도동",
+    "air_conditioning": "yes",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "brand:wikipedia": "ko:홈플러스",
+    "building": "yes",
+    "building:levels": "4",
+    "description": "죽도점",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "opening_hours": "Mo-Su 10:00-23:00",
+    "phone": "+82 54 288 8000",
+    "second_hand": "no",
+    "shop": "department_store",
+    "stroller": "yes",
+    "website": "https://front.homeplus.co.kr/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1024096218,
+  "center": {
+    "lat": 35.9149136,
+    "lon": 128.2855318
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "성주전통시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1026689613,
+  "center": {
+    "lat": 37.4924033,
+    "lon": 130.9107911
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "울릉어판장"
+  }
+},
+{
+  "type": "way",
+  "id": 1053589128,
+  "center": {
+    "lat": 36.0996462,
+    "lon": 128.3849730
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "부광시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1071163055,
+  "center": {
+    "lat": 36.6645854,
+    "lon": 129.1159296
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "영양공설시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1078239443,
+  "center": {
+    "lat": 36.1103058,
+    "lon": 128.3671356
+  },
+  "tags": {
+    "addr:city": "구미시",
+    "addr:housenumber": "48",
+    "addr:province": "경상북도",
+    "addr:street": "수출대로",
+    "building": "yes",
+    "name": "코오롱패션아울렛",
+    "operator": "코오롱",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 1167341435,
+  "center": {
+    "lat": 35.8394926,
+    "lon": 129.2064804
+  },
+  "tags": {
+    "building": "yes",
+    "name": "농협하나로마트 경주점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 1236304606,
+  "center": {
+    "lat": 36.9695597,
+    "lon": 129.4123565
+  },
+  "tags": {
+    "name": "망양정해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1245034287,
+  "center": {
+    "lat": 36.7972795,
+    "lon": 129.4515578
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "척산공설시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1248869518,
+  "center": {
+    "lat": 36.7522682,
+    "lon": 129.4688127
+  },
+  "tags": {
+    "name": "구산해수욕장",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 1250884141,
+  "center": {
+    "lat": 36.7265815,
+    "lon": 129.4423808
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "평해시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1256140393,
+  "center": {
+    "lat": 36.6778238,
+    "lon": 129.4438220
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "후포공설시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1262656200,
+  "center": {
+    "lat": 36.5973052,
+    "lon": 129.4116113
+  },
+  "tags": {
+    "name": "고래불해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1265051901,
+  "center": {
+    "lat": 36.3458836,
+    "lon": 128.6989947
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "의성전통시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1289773472,
+  "center": {
+    "lat": 36.4367101,
+    "lon": 129.4330049
+  },
+  "tags": {
+    "name": "대탄해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1289777093,
+  "center": {
+    "lat": 36.4411976,
+    "lon": 129.4329638
+  },
+  "tags": {
+    "name": "오보해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1289777095,
+  "center": {
+    "lat": 36.4815509,
+    "lon": 129.4332878
+  },
+  "tags": {
+    "name": "경정해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1289777096,
+  "center": {
+    "lat": 36.5654541,
+    "lon": 129.4263861
+  },
+  "tags": {
+    "name": "대진해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1289777097,
+  "center": {
+    "lat": 36.5707481,
+    "lon": 129.4209542
+  },
+  "tags": {
+    "name": "덕천해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1289777101,
+  "center": {
+    "lat": 36.5903664,
+    "lon": 129.4106956
+  },
+  "tags": {
+    "name": "영리해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1289777102,
+  "center": {
+    "lat": 36.6757991,
+    "lon": 129.4444600
+  },
+  "tags": {
+    "name": "후포해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1289777103,
+  "center": {
+    "lat": 36.8424395,
+    "lon": 129.4352389
+  },
+  "tags": {
+    "name": "기성망양해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1289777104,
+  "center": {
+    "lat": 36.8844911,
+    "lon": 129.4167648
+  },
+  "tags": {
+    "name": "덕신해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1290733212,
+  "center": {
+    "lat": 36.9740554,
+    "lon": 129.4101141
+  },
+  "tags": {
+    "name": "염전해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1290733227,
+  "center": {
+    "lat": 37.0435765,
+    "lon": 129.4136994
+  },
+  "tags": {
+    "name": "봉평해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1290733234,
+  "center": {
+    "lat": 37.1036264,
+    "lon": 129.3769874
+  },
+  "tags": {
+    "name": "부구해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1290733237,
+  "center": {
+    "lat": 37.1263317,
+    "lon": 129.3715967
+  },
+  "tags": {
+    "name": "나곡해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1294893278,
+  "center": {
+    "lat": 36.3594700,
+    "lon": 129.3837447
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "강구풍물지하어시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1295990002,
+  "center": {
+    "lat": 36.3584351,
+    "lon": 129.3790858
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "강구시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1296030804,
+  "center": {
+    "lat": 36.3565641,
+    "lon": 129.3889337
+  },
+  "tags": {
+    "name": "오포3리해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1313408955,
+  "center": {
+    "lat": 36.6542805,
+    "lon": 128.4505846
+  },
+  "tags": {
+    "addr:city": "예천군",
+    "addr:province": "경상북도",
+    "addr:street": "시장로",
+    "addr:town": "예천읍",
+    "amenity": "marketplace",
+    "building": "commercial",
+    "name": "남본시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1313408956,
+  "center": {
+    "lat": 36.6541371,
+    "lon": 128.4507562
+  },
+  "tags": {
+    "addr:street": "시장로",
+    "amenity": "marketplace",
+    "name": "남본시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1315316887,
+  "center": {
+    "lat": 36.1967805,
+    "lon": 129.3400809
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "청하공진시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1325597613,
+  "center": {
+    "lat": 36.0854130,
+    "lon": 129.4183336
+  },
+  "tags": {
+    "name": "죽천해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1331764443,
+  "center": {
+    "lat": 35.8734582,
+    "lon": 129.2246305
+  },
+  "tags": {
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "yes",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 1341165030,
+  "center": {
+    "lat": 35.9920823,
+    "lon": 129.4435863
+  },
+  "tags": {
+    "name": "도구해수욕장",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 1344472504,
+  "center": {
+    "lat": 36.0281972,
+    "lon": 129.3763159
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "송림종합시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1382591830,
+  "center": {
+    "lat": 36.1233387,
+    "lon": 128.3616569
+  },
+  "tags": {
+    "addr:city": "구미시",
+    "addr:province": "경상북도",
+    "addr:subdistrict": "신평동",
+    "amenity": "marketplace",
+    "name": "신평시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1497931856,
+  "center": {
+    "lat": 35.8912140,
+    "lon": 129.5261425
+  },
+  "tags": {
+    "name": "신창해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1500640493,
+  "center": {
+    "lat": 35.8040773,
+    "lon": 129.5018972
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "감포공설시장"
+  }
+}
+
+  ]
+}

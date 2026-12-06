@@ -1,0 +1,6344 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-06T11:35:36Z",
+    "timestamp_areas_base": "2026-12-06T09:20:05Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 368601305,
+  "lat": 37.4862010,
+  "lon": 130.9049970,
+  "tags": {
+    "name": "독도게스트하우스",
+    "name:en": "Dokdo Guest House",
+    "name:ko": "독도게스트하우스",
+    "name:ko-Latn": "Dokdogeseuteuhauseu",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "node",
+  "id": 368632141,
+  "lat": 36.7615520,
+  "lon": 128.0770020,
+  "tags": {
+    "information": "office",
+    "name": "문경새재도립공원",
+    "name:en": "Mungyeongsaejae Provincial Park",
+    "name:ko": "문경새재도립공원",
+    "name:ko-Latn": "Mungyeongsaejaedoripgongwon",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 368633443,
+  "lat": 36.9253745,
+  "lon": 128.5802080,
+  "tags": {
+    "name": "소수서원관광안내소",
+    "name:en": "Sosuseowon Tourist Information Center",
+    "name:ko": "소수서원관광안내소",
+    "name:ko-Latn": "Sosuseowongwangwangannaeso",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 368699600,
+  "lat": 36.7878747,
+  "lon": 128.8943172,
+  "tags": {
+    "name": "청량산참마트민박",
+    "name:ko": "대진마트",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 368732411,
+  "lat": 36.3649352,
+  "lon": 129.1755921,
+  "tags": {
+    "name": "주왕산주산지민박",
+    "name:en": "Juwangsanjusanji Homestay",
+    "name:ko": "주왕산주산지민박",
+    "name:ko-Latn": "Juwangsanjusanjiminbak",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368734334,
+  "lat": 36.7630580,
+  "lon": 128.0760290,
+  "tags": {
+    "name": "문경새재박물관",
+    "name:en": "Mungyeongsaejae Museum",
+    "name:ko": "문경새재박물관",
+    "name:ko-Latn": "Mungyeongsaejaebangmulgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368735384,
+  "lat": 36.7615520,
+  "lon": 128.0769790,
+  "tags": {
+    "name": "문경새재박물관",
+    "name:en": "Mungyeongsaejae Museum",
+    "name:ko": "문경새재박물관",
+    "name:ko-Latn": "Mungyeongsaejaebangmulgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368737205,
+  "lat": 36.3908071,
+  "lon": 129.1420979,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "주왕산정류장",
+    "name:en": "Juwangsan Terminal",
+    "name:ko": "주왕산정류장",
+    "name:ko-Latn": "Juwangsanjeongnyujang",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 368869585,
+  "lat": 36.3582210,
+  "lon": 129.0616690,
+  "tags": {
+    "name": "주왕산자생식물원",
+    "name:en": "Juwangsanjasaeng Florist",
+    "name:ko": "주왕산자생식물원",
+    "name:ko-Latn": "Juwangsanjasaengsingmulwon",
+    "shop": "florist"
+  }
+},
+{
+  "type": "node",
+  "id": 368880584,
+  "lat": 36.3561284,
+  "lon": 129.1592117,
+  "tags": {
+    "amenity": "post_office",
+    "name": "주왕산우체국",
+    "name:en": "Juwangsan Post Office",
+    "name:ko": "주왕산우체국",
+    "name:ko-Latn": "Juwangsanucheguk"
+  }
+},
+{
+  "type": "node",
+  "id": 368882856,
+  "lat": 36.7599040,
+  "lon": 128.0749050,
+  "tags": {
+    "name": "문경새재유스호스텔",
+    "name:en": "Mungyeongsaejae Youth Hostel",
+    "name:ko": "문경새재유스호스텔",
+    "name:ko-Latn": "Mungyeongsaejaeyuseuhoseutel",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "node",
+  "id": 368916271,
+  "lat": 35.9819100,
+  "lon": 129.5416600,
+  "tags": {
+    "amenity": "fuel",
+    "name": "구룡포주유소",
+    "name:en": "Guryongpo Gas Station",
+    "name:ko": "구룡포주유소",
+    "name:ko-Latn": "Guryongpojuyuso"
+  }
+},
+{
+  "type": "node",
+  "id": 368954535,
+  "lat": 36.4358464,
+  "lon": 129.0629632,
+  "tags": {
+    "name": "주왕산온천관광호텔",
+    "name:en": "Juwangsan Hot Spring Tourist Hotel",
+    "name:ko": "주왕산온천관광호텔",
+    "name:ko-Latn": "Juwangsanoncheongwangwanghotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368965757,
+  "lat": 36.0198430,
+  "lon": 129.3610670,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "구룡포자연산횟집",
+    "name:en": "Guryongpojayeonsan Fish Restaurant",
+    "name:ko": "구룡포자연산횟집",
+    "name:ko-Latn": "Guryongpojayeonsanhoetjip"
+  }
+},
+{
+  "type": "node",
+  "id": 368965894,
+  "lat": 36.0224130,
+  "lon": 129.3554420,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "독도횟집",
+    "name:en": "Dokdo Fish Restaurant",
+    "name:ko": "독도횟집",
+    "name:ko-Latn": "Dokdohoetjip"
+  }
+},
+{
+  "type": "node",
+  "id": 368966012,
+  "lat": 36.0174700,
+  "lon": 129.3597610,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "독도횟집",
+    "name:en": "Dokdo Fish Restaurant",
+    "name:ko": "독도횟집",
+    "name:ko-Latn": "Dokdohoetjip"
+  }
+},
+{
+  "type": "node",
+  "id": 368966163,
+  "lat": 36.0229790,
+  "lon": 129.3555510,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "구룡포횟집",
+    "name:en": "Guryongpo Fish Restaurant",
+    "name:ko": "구룡포횟집",
+    "name:ko-Latn": "Guryongpohoetjip"
+  }
+},
+{
+  "type": "node",
+  "id": 368966194,
+  "lat": 36.0106030,
+  "lon": 129.3595990,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "구룡포횟집",
+    "name:en": "Guryongpo Fish Restaurant",
+    "name:ko": "구룡포횟집",
+    "name:ko-Latn": "Guryongpohoetjip"
+  }
+},
+{
+  "type": "node",
+  "id": 368966521,
+  "lat": 35.8304300,
+  "lon": 128.7308490,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "독도횟집",
+    "name:en": "Dokdo Fish Restaurant",
+    "name:ko": "독도횟집",
+    "name:ko-Latn": "Dokdohoetjip"
+  }
+},
+{
+  "type": "node",
+  "id": 368972122,
+  "lat": 36.6585850,
+  "lon": 128.4577180,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "독도횟집",
+    "name:en": "Dokdo Fish Restaurant",
+    "name:ko": "독도횟집",
+    "name:ko-Latn": "Dokdohoetjip"
+  }
+},
+{
+  "type": "node",
+  "id": 368972384,
+  "lat": 36.2774550,
+  "lon": 128.8955230,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "구룡포횟집",
+    "name:en": "Guryongpo Fish Restaurant",
+    "name:ko": "구룡포횟집",
+    "name:ko-Latn": "Guryongpohoetjip"
+  }
+},
+{
+  "type": "node",
+  "id": 368972437,
+  "lat": 36.3464350,
+  "lon": 128.6967210,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "독도횟집",
+    "name:en": "Dokdo Fish Restaurant",
+    "name:ko": "독도횟집",
+    "name:ko-Latn": "Dokdohoetjip"
+  }
+},
+{
+  "type": "node",
+  "id": 368972477,
+  "lat": 35.9209850,
+  "lon": 128.2878080,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "독도횟집",
+    "name:en": "Dokdo Fish Restaurant",
+    "name:ko": "독도횟집",
+    "name:ko-Latn": "Dokdohoetjip"
+  }
+},
+{
+  "type": "node",
+  "id": 368974465,
+  "lat": 36.7797780,
+  "lon": 128.9289710,
+  "tags": {
+    "highway": "services",
+    "name": "청량산휴게소",
+    "name:en": "Cheongnyangsan Service Station",
+    "name:ko": "청량산휴게소",
+    "name:ko-Latn": "Cheongnyangsanhyugeso"
+  }
+},
+{
+  "type": "node",
+  "id": 368974474,
+  "lat": 36.6195750,
+  "lon": 128.3673780,
+  "tags": {
+    "highway": "services",
+    "name": "회룡포휴게소",
+    "name:en": "Hoeryongpo Service Station",
+    "name:ko": "회룡포휴게소",
+    "name:ko-Latn": "Hoeryongpohyugeso"
+  }
+},
+{
+  "type": "node",
+  "id": 368974840,
+  "lat": 36.7318750,
+  "lon": 128.0864560,
+  "tags": {
+    "highway": "services",
+    "name": "문경새재휴게소",
+    "name:en": "Mungyeongsaejae Service Station",
+    "name:ko": "문경새재휴게소",
+    "name:ko-Latn": "Mungyeongsaejaehyugeso"
+  }
+},
+{
+  "type": "node",
+  "id": 368975133,
+  "lat": 36.7707480,
+  "lon": 128.0738520,
+  "tags": {
+    "highway": "services",
+    "name": "문경새재2관문휴게소",
+    "name:en": "Mungyeongsaejae 2 Gwanmun Service Station",
+    "name:ko": "문경새재2관문휴게소",
+    "name:ko-Latn": "Mungyeongsaejae 2 Gwanmunhyugeso"
+  }
+},
+{
+  "type": "node",
+  "id": 414668534,
+  "lat": 36.3831001,
+  "lon": 129.1291968,
+  "tags": {
+    "junction": "yes",
+    "name": "주왕산삼거리",
+    "name:en": "Juwangsansamgeori",
+    "name:ko": "주왕산삼거리",
+    "name:ko-Latn": "Juwangsansamgeori"
+  }
+},
+{
+  "type": "node",
+  "id": 415148119,
+  "lat": 35.9913746,
+  "lon": 129.5608582,
+  "tags": {
+    "name": "구룡포읍",
+    "name:el": "Γκούριονγκπο-ουπ",
+    "name:en": "Guryongpo-eup",
+    "name:ja": "九龍浦邑",
+    "name:ko": "구룡포읍",
+    "name:ko-Hani": "九龍浦邑",
+    "name:ko-Latn": "Guryongpo-eup",
+    "name:ru": "Курёнпхо",
+    "name:zh": "九龍浦邑",
+    "name:zh-Hans": "九龙浦邑",
+    "name:zh-Hant": "九龍浦邑",
+    "place": "town",
+    "wikidata": "Q12585395"
+  }
+},
+{
+  "type": "node",
+  "id": 415148120,
+  "lat": 35.9996000,
+  "lon": 129.5511000,
+  "tags": {
+    "name": "구룡포리",
+    "name:el": "Γκούριονγκπο-ρι",
+    "name:en": "Guryongpo-ri",
+    "name:ja": "九龍浦里",
+    "name:ko": "구룡포리",
+    "name:ko-Latn": "Guryongpo-ri",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 415148519,
+  "lat": 35.8206400,
+  "lon": 128.8251913,
+  "tags": {
+    "name": "교촌리",
+    "name:el": "Γκιότσον-ρι",
+    "name:en": "Gyochon-ri",
+    "name:ja": "校村里",
+    "name:ko": "교촌리",
+    "name:ko-Latn": "Gyochon-ri",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 415148612,
+  "lat": 35.9687979,
+  "lon": 128.9249663,
+  "tags": {
+    "name": "교촌동",
+    "name:el": "Γκιότσον-ντονγκ",
+    "name:en": "Gyochon-dong",
+    "name:ko": "교촌동",
+    "name:ko-Hani": "校村洞",
+    "name:ko-Latn": "Gyochon-dong",
+    "name:zh": "校村洞",
+    "name:zh-Hant": "校村洞",
+    "place": "quarter"
+  }
+},
+{
+  "type": "node",
+  "id": 415150762,
+  "lat": 35.6295200,
+  "lon": 128.7071500,
+  "tags": {
+    "name": "교촌리",
+    "name:el": "Γκιότσον-ρι",
+    "name:en": "Gyochon-ri",
+    "name:ja": "校村里",
+    "name:ko": "교촌리",
+    "name:ko-Latn": "Gyochon-ri",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 415156725,
+  "lat": 36.8884400,
+  "lon": 128.5335800,
+  "tags": {
+    "name": "교촌리",
+    "name:el": "Γκιότσον-ρι",
+    "name:en": "Gyochon-ri",
+    "name:ko": "교촌리",
+    "name:ko-Latn": "Gyochon-ri",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 415158327,
+  "lat": 36.5840200,
+  "lon": 128.7515800,
+  "tags": {
+    "name": "안막동",
+    "name:el": "Άνμακ-ντονγκ",
+    "name:en": "Anmak-dong",
+    "name:ko": "안막동",
+    "name:ko-Latn": "Anmak-dong",
+    "place": "quarter",
+    "wikidata": "Q42116"
+  }
+},
+{
+  "type": "node",
+  "id": 415158408,
+  "lat": 36.5389969,
+  "lon": 128.5180957,
+  "tags": {
+    "heritage": "1",
+    "heritage:operator": "unesco",
+    "heritage:website": "https://whc.unesco.org/en/list/1324",
+    "name": "하회리",
+    "name:el": "Χάχοε-ρι",
+    "name:en": "Hahoe-ri",
+    "name:ko": "하회리",
+    "name:ko-Latn": "Hahoe-ri",
+    "name:ru": "Хахве",
+    "place": "village",
+    "ref:whc": "1324",
+    "whc:criteria": "(iii)(iv)",
+    "whc:inscription_date": "2010",
+    "wikidata": "Q45865",
+    "wikipedia": "en:Hahoe Folk Village"
+  }
+},
+{
+  "type": "node",
+  "id": 415158837,
+  "lat": 36.5727800,
+  "lon": 128.1571500,
+  "tags": {
+    "name": "교촌리",
+    "name:el": "Γκιότσον-ρι",
+    "name:en": "Gyochon-ri",
+    "name:ja": "校村里",
+    "name:ko": "교촌리",
+    "name:ko-Latn": "Gyochon-ri",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 415158874,
+  "lat": 36.7374119,
+  "lon": 128.1140125,
+  "tags": {
+    "name": "교촌리",
+    "name:el": "Γκιότσον-ρι",
+    "name:en": "Gyochon-ri",
+    "name:ko": "교촌리",
+    "name:ko-Latn": "Gyochon-ri",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 415160277,
+  "lat": 36.3566800,
+  "lon": 129.1505700,
+  "tags": {
+    "name": "주왕산면",
+    "name:el": "Τζούουανγκσαν-μιον",
+    "name:en": "Juwangsan-myeon",
+    "name:ja": "周王山面",
+    "name:ko": "주왕산면",
+    "name:ko-Hani": "周王山面",
+    "name:ko-Latn": "Juwangsan-myeon",
+    "name:zh": "周王山面",
+    "name:zh-Hans": "周王山面",
+    "name:zh-Hant": "周王山面",
+    "place": "town",
+    "wikidata": "Q12598693",
+    "wikipedia": "ko:주왕산면"
+  }
+},
+{
+  "type": "node",
+  "id": 415160593,
+  "lat": 36.3754900,
+  "lon": 128.4800800,
+  "tags": {
+    "name": "교촌리",
+    "name:el": "Γκιότσον-ρι",
+    "name:en": "Gyochon-ri",
+    "name:ko": "교촌리",
+    "name:ko-Latn": "Gyochon-ri",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 436311565,
+  "lat": 36.6980067,
+  "lon": 128.1111653,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "문경새재IC",
+    "name:en": "Mungyeongsaejae IC",
+    "name:ko": "문경새재IC",
+    "ref": "19"
+  }
+},
+{
+  "type": "node",
+  "id": 436911707,
+  "lat": 36.0535869,
+  "lon": 129.3758269,
+  "tags": {
+    "junction": "yes",
+    "name": "영일대사거리",
+    "name:ko": "영일대사거리"
+  }
+},
+{
+  "type": "node",
+  "id": 437273052,
+  "lat": 35.9858373,
+  "lon": 129.5479614,
+  "tags": {
+    "junction": "yes",
+    "name": "구룡포교차로",
+    "name:ko": "구룡포교차로"
+  }
+},
+{
+  "type": "node",
+  "id": 908177232,
+  "lat": 36.5402395,
+  "lon": 128.5208221,
+  "tags": {
+    "bus": "yes",
+    "description": "Bus stop for leaving Hahoe (when arriving, one must leave at the previous stop, pay for the entrance and take a shuttle bus)",
+    "highway": "bus_stop",
+    "name": "하회마을",
+    "name:en": "Hahoe Village",
+    "name:ko": "하회마을",
+    "public_transport": "platform",
+    "route_ref": "46"
+  }
+},
+{
+  "type": "node",
+  "id": 3756798918,
+  "lat": 35.8388987,
+  "lon": 129.2098001,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "황리단길",
+    "public_transport": "platform",
+    "ref": "01076"
+  }
+},
+{
+  "type": "node",
+  "id": 3774238673,
+  "lat": 35.9884445,
+  "lon": 129.2556336,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "양동마을입구",
+    "public_transport": "platform",
+    "ref": "05221,328015"
+  }
+},
+{
+  "type": "node",
+  "id": 4401101890,
+  "lat": 35.8405032,
+  "lon": 129.2132378,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "천마총후문.황리단길",
+    "public_transport": "platform",
+    "ref": "01315"
+  }
+},
+{
+  "type": "node",
+  "id": 5159044450,
+  "lat": 35.9871878,
+  "lon": 129.5555541,
+  "tags": {
+    "harbour": "yes",
+    "landuse": "harbour",
+    "name": "구룡포항",
+    "name:ko": "구룡포항"
+  }
+},
+{
+  "type": "node",
+  "id": 5388533525,
+  "lat": 35.9957664,
+  "lon": 129.2540725,
+  "tags": {
+    "name": "양동마을",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5389019143,
+  "lat": 36.7943426,
+  "lon": 128.9085400,
+  "tags": {
+    "ele": "869",
+    "name": "청량산 장인봉",
+    "name:en": "Cheongryangsan Janginbong",
+    "name:ko": "청량산 장인봉",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 5416389860,
+  "lat": 36.7542184,
+  "lon": 128.0765120,
+  "tags": {
+    "name": "문경새재 생태박물관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 5558489429,
+  "lat": 35.8401000,
+  "lon": 129.2069907,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "서라벌네거리.황리단길",
+    "name:en": "Bus stop 10, 11, 41, 50, 51, 70, 600, 700",
+    "name:fr": "Arrêt de bus 10, 11, 41, 50, 51, 70, 600, 700",
+    "public_transport": "platform",
+    "ref": "01189",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 5570689923,
+  "lat": 35.8296451,
+  "lon": 129.2149218,
+  "tags": {
+    "name": "경주교촌마을",
+    "name:en": "Kyochon Traditional Village",
+    "name:ko": "경주교촌마을",
+    "name:ko-Latn": "Gyeongju Gyochon-maul",
+    "name:zh": "崔父子宅",
+    "tourism": "attraction",
+    "website": "https://gyeongju.go.kr/gyochon/index.do"
+  }
+},
+{
+  "type": "node",
+  "id": 5640814261,
+  "lat": 37.2399463,
+  "lon": 131.8684555,
+  "tags": {
+    "historic": "monument",
+    "inscription": "독도 獨島 DOKDO KOREA",
+    "name": "독도영토표석",
+    "name:en": "Dokdo Territorial Monumental Stone;Dokdo Stone Monument",
+    "name:ko": "독도영토표석"
+  }
+},
+{
+  "type": "node",
+  "id": 5640826876,
+  "lat": 37.2407992,
+  "lon": 131.8645881,
+  "tags": {
+    "name": "독도 맥문동군락",
+    "name:en": "Dokdo Maekmundong Colony",
+    "name:ko": "독도 맥문동군락",
+    "natural": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5750034489,
+  "lat": 36.3893554,
+  "lon": 129.1623858,
+  "tags": {
+    "ele": "721",
+    "name": "주왕산 주봉",
+    "name:en": "Joowangsan Joobong",
+    "name:ko": "주왕산 주봉",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 5789575053,
+  "lat": 36.0546137,
+  "lon": 129.3765326,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "영일대해수욕장",
+    "name:ko": "영일대해수욕장",
+    "public_transport": "platform",
+    "ref": "309022"
+  }
+},
+{
+  "type": "node",
+  "id": 5808995927,
+  "lat": 37.2396047,
+  "lon": 131.8682638,
+  "tags": {
+    "addr:city": "울릉군",
+    "addr:postcode": "40240",
+    "addr:subdistrict": "독도리",
+    "addr:town": "울릉읍",
+    "name": "독도몽돌해안",
+    "name:en": "DokdoMongdol Beach;Dokdo Mongdol Beach",
+    "name:ko": "독도몽돌해안",
+    "natural": "shingle",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 6144018982,
+  "lat": 37.2406758,
+  "lon": 131.8654062,
+  "tags": {
+    "description": "Administrative District of Republic of Korea. Dokdo-ri, Ulleung-eup, Ulleung-gun, Gyeongsangbuk-do, Republic of Korea",
+    "int_name": "Dokdo-ri",
+    "name": "독도리",
+    "name:el": "Ντόκτο-ρι",
+    "name:en": "Dokdo-ri",
+    "name:ja": "独島里",
+    "name:ko": "독도리",
+    "name:ko-Hani": "獨島里",
+    "name:ko-Latn": "Dokdo-ri",
+    "name:ru": "Лианкур",
+    "name:zh": "独岛里",
+    "name:zh-Hans": "独岛里",
+    "name:zh-Hant": "獨島里",
+    "place": "village",
+    "wikidata": "Q20317",
+    "wikipedia": "ko:독도"
+  }
+},
+{
+  "type": "node",
+  "id": 6236225673,
+  "lat": 36.7048054,
+  "lon": 128.1114460,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "문경새재IC",
+    "name:en": "Mungyeongsaejae IC",
+    "name:ko": "문경새재IC",
+    "ref": "19"
+  }
+},
+{
+  "type": "node",
+  "id": 7047555796,
+  "lat": 36.7715890,
+  "lon": 128.0740837,
+  "tags": {
+    "addr:city": "문경시",
+    "addr:housenumber": "932",
+    "addr:postcode": "36919",
+    "addr:province": "경상북도",
+    "addr:street": "새재로",
+    "addr:town": "문경읍",
+    "name": "문경새재 오픈세트장",
+    "operator": "문경관광진흥공단",
+    "tourism": "attraction",
+    "website": "https://www.gbmg.go.kr/tour/contents.do?mId=0101040100"
+  }
+},
+{
+  "type": "node",
+  "id": 7793007343,
+  "lat": 36.3569354,
+  "lon": 129.1596827,
+  "tags": {
+    "amenity": "police",
+    "name": "청송경찰서 주왕산파출소",
+    "name:ko": "청송경찰서 주왕산파출소"
+  }
+},
+{
+  "type": "node",
+  "id": 7793640223,
+  "lat": 35.9879744,
+  "lon": 129.5522301,
+  "tags": {
+    "amenity": "police",
+    "name": "포항남부경찰서 구룡포파출소",
+    "name:ko": "포항남부경찰서 구룡포파출소"
+  }
+},
+{
+  "type": "node",
+  "id": 7834447481,
+  "lat": 36.3569059,
+  "lon": 129.1593565,
+  "tags": {
+    "addr:city": "청송군",
+    "addr:housenumber": "1",
+    "addr:postcode": "37438",
+    "addr:province": "경상북도",
+    "addr:street": "이전앞길",
+    "addr:town": "주왕산면",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "주왕산면사무소",
+    "name:ko": "주왕산면사무소",
+    "office": "government",
+    "website": "https://www.cs.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 8291983757,
+  "lat": 35.9913196,
+  "lon": 129.5574878,
+  "tags": {
+    "amenity": "bank",
+    "name": "구룡포수협"
+  }
+},
+{
+  "type": "node",
+  "id": 8291983758,
+  "lat": 35.9913066,
+  "lon": 129.5573174,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "구룡포 수협 수산물 판매장"
+  }
+},
+{
+  "type": "node",
+  "id": 8291983759,
+  "lat": 35.9915195,
+  "lon": 129.5573139,
+  "tags": {
+    "man_made": "works",
+    "name": "구룡포 수협 냉동공장"
+  }
+},
+{
+  "type": "node",
+  "id": 8291983773,
+  "lat": 35.9868477,
+  "lon": 129.5578383,
+  "tags": {
+    "barrier": "yes",
+    "name": "구룡포 방파제"
+  }
+},
+{
+  "type": "node",
+  "id": 8382098194,
+  "lat": 36.0257039,
+  "lon": 129.3508306,
+  "tags": {
+    "amenity": "fast_food",
+    "brand": "교촌치킨",
+    "brand:en": "KyoChon Chicken",
+    "brand:wikidata": "Q6451885",
+    "brand:wikipedia": "ko:교촌 (브랜드)",
+    "cuisine": "chicken",
+    "level": "1",
+    "name": "교촌치킨 양학대이점",
+    "name:en": "KyoChon Chicken",
+    "name:ko": "교촌치킨 양학대이점",
+    "operator": "교촌에프앤비주식회사",
+    "operator:en": "KyoChon FnB Co., LTD",
+    "payment:american_express": "yes",
+    "payment:cash": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:maestro": "no",
+    "payment:mastercard": "yes",
+    "payment:telephone_cards": "no",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "website": "http://www.kyochon.com"
+  }
+},
+{
+  "type": "node",
+  "id": 8446078041,
+  "lat": 35.8415728,
+  "lon": 129.2098496,
+  "tags": {
+    "man_made": "surveillance",
+    "name": "봉황대(노서동 노서리 고분 앞)",
+    "surveillance": "outdoor",
+    "surveillance:type": "camera",
+    "surveillance:zone": "traffic"
+  }
+},
+{
+  "type": "node",
+  "id": 8730115474,
+  "lat": 36.0559656,
+  "lon": 129.3775343,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "영일대해수욕장",
+    "name:ko": "영일대해수욕장",
+    "public_transport": "platform",
+    "ref": "399107"
+  }
+},
+{
+  "type": "node",
+  "id": 8730115475,
+  "lat": 36.0560327,
+  "lon": 129.3778122,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "영일대해수욕장",
+    "name:ko": "영일대해수욕장",
+    "public_transport": "platform",
+    "ref": "399106"
+  }
+},
+{
+  "type": "node",
+  "id": 8816921661,
+  "lat": 36.7585227,
+  "lon": 128.0775651,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "문경새재도립공원 (하초 방면)",
+    "name:en": "Mungyeongsaejae Provincial Park (to Hacho)",
+    "name:ko": "문경새재도립공원 (하초 방면)",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 8841921542,
+  "lat": 37.5376756,
+  "lon": 130.9076836,
+  "tags": {
+    "historic": "monument",
+    "inscription": "Proper name : https://www.dokdomemorial.or.kr/",
+    "name": "독도의용수비대기념관",
+    "name:en": "Dokdo Volunteer Forces Memorial Hall"
+  }
+},
+{
+  "type": "node",
+  "id": 9295726257,
+  "lat": 36.7325700,
+  "lon": 128.6206990,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "영주무섬마을",
+    "operator": "영주시",
+    "public_transport": "platform",
+    "ref": "356000116"
+  }
+},
+{
+  "type": "node",
+  "id": 9295726359,
+  "lat": 36.9246750,
+  "lon": 128.5782720,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "소수서원",
+    "operator": "영주시",
+    "public_transport": "platform",
+    "ref": "356000395"
+  }
+},
+{
+  "type": "node",
+  "id": 9295726360,
+  "lat": 36.9247030,
+  "lon": 128.5781420,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "소수서원",
+    "operator": "영주시",
+    "public_transport": "platform",
+    "ref": "356000427"
+  }
+},
+{
+  "type": "node",
+  "id": 9295726389,
+  "lat": 36.9270540,
+  "lon": 128.5796760,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "선비촌",
+    "operator": "영주시",
+    "public_transport": "platform",
+    "ref": "356000426"
+  }
+},
+{
+  "type": "node",
+  "id": 9295726390,
+  "lat": 36.9269650,
+  "lon": 128.5797570,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "선비촌",
+    "operator": "영주시",
+    "public_transport": "platform",
+    "ref": "356000396"
+  }
+},
+{
+  "type": "node",
+  "id": 9295726724,
+  "lat": 36.8818220,
+  "lon": 128.5250550,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "교촌1리.향교앞",
+    "operator": "영주시",
+    "public_transport": "platform",
+    "ref": "356000365"
+  }
+},
+{
+  "type": "node",
+  "id": 9295726725,
+  "lat": 36.8818020,
+  "lon": 128.5249230,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "교촌1리.향교앞",
+    "operator": "영주시",
+    "public_transport": "platform",
+    "ref": "356000384"
+  }
+},
+{
+  "type": "node",
+  "id": 9496933529,
+  "lat": 37.5230355,
+  "lon": 130.8151923,
+  "tags": {
+    "name": "한국해양과학기술원 울릉도독도해양연구기지",
+    "office": "research"
+  }
+},
+{
+  "type": "node",
+  "id": 9510688670,
+  "lat": 36.0531318,
+  "lon": 129.3748442,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "영일대해수욕장",
+    "name:ko": "영일대해수욕장",
+    "public_transport": "platform",
+    "ref": "309013"
+  }
+},
+{
+  "type": "node",
+  "id": 9544729167,
+  "lat": 36.0129464,
+  "lon": 129.3365796,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "영일대입구",
+    "name:ko": "영일대입구",
+    "public_transport": "platform",
+    "ref": "300021"
+  }
+},
+{
+  "type": "node",
+  "id": 9544729168,
+  "lat": 36.0130645,
+  "lon": 129.3341098,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "영일대",
+    "name:ko": "영일대",
+    "public_transport": "platform",
+    "ref": "300022"
+  }
+},
+{
+  "type": "node",
+  "id": 10217136524,
+  "lat": 36.7043110,
+  "lon": 128.1137911,
+  "tags": {
+    "barrier": "toll_booth",
+    "name": "문경새재요금소",
+    "name:en": "Mungyeongsaejae TG",
+    "name:ko": "문경새재요금소"
+  }
+},
+{
+  "type": "node",
+  "id": 10217136525,
+  "lat": 36.7043407,
+  "lon": 128.1139212,
+  "tags": {
+    "barrier": "toll_booth",
+    "name": "문경새재요금소",
+    "name:en": "Mungyeongsaejae TG",
+    "name:ko": "문경새재요금소"
+  }
+},
+{
+  "type": "node",
+  "id": 12040274694,
+  "lat": 36.6429816,
+  "lon": 128.1299964,
+  "tags": {
+    "leisure": "pitch",
+    "name": "문경새재정",
+    "sport": "archery"
+  }
+},
+{
+  "type": "node",
+  "id": 12052318635,
+  "lat": 35.8300436,
+  "lon": 129.2176241,
+  "tags": {
+    "information": "office",
+    "name": "교촌홍보관",
+    "name:ko": "교촌홍보관",
+    "opening_hours": "Mo-Su 09:00-12:00,13:00-18:00",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 12097158677,
+  "lat": 35.9886936,
+  "lon": 129.2558425,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "양동마을입구",
+    "public_transport": "platform",
+    "ref": "05223,328014"
+  }
+},
+{
+  "type": "node",
+  "id": 12097158678,
+  "lat": 35.9891448,
+  "lon": 129.2555221,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "양동마을입구",
+    "public_transport": "platform",
+    "ref": "05222"
+  }
+},
+{
+  "type": "node",
+  "id": 12098825351,
+  "lat": 35.9860223,
+  "lon": 129.5485378,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "구룡포행정복지센터",
+    "public_transport": "platform",
+    "ref": "285016"
+  }
+},
+{
+  "type": "node",
+  "id": 12098825352,
+  "lat": 35.9858962,
+  "lon": 129.5488526,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "구룡포행정복지센터",
+    "public_transport": "platform",
+    "ref": "285068"
+  }
+},
+{
+  "type": "node",
+  "id": 12098825353,
+  "lat": 35.9884582,
+  "lon": 129.5523799,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "구룡포시장",
+    "public_transport": "platform",
+    "ref": "285067"
+  }
+},
+{
+  "type": "node",
+  "id": 12098825354,
+  "lat": 35.9885174,
+  "lon": 129.5528882,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "구룡포시장",
+    "public_transport": "platform",
+    "ref": "285057"
+  }
+},
+{
+  "type": "node",
+  "id": 12098825355,
+  "lat": 35.9902881,
+  "lon": 129.5554413,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "구룡포환승센터",
+    "public_transport": "platform",
+    "ref": "285058"
+  }
+},
+{
+  "type": "node",
+  "id": 12098825356,
+  "lat": 35.9910247,
+  "lon": 129.5561282,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "구룡포환승센터",
+    "public_transport": "platform",
+    "ref": "285061"
+  }
+},
+{
+  "type": "node",
+  "id": 12098825357,
+  "lat": 35.9913362,
+  "lon": 129.5578869,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "구룡포수협",
+    "public_transport": "platform",
+    "ref": "285065"
+  }
+},
+{
+  "type": "node",
+  "id": 12098825358,
+  "lat": 35.9911586,
+  "lon": 129.5579152,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "구룡포수협",
+    "public_transport": "platform",
+    "ref": "285064"
+  }
+},
+{
+  "type": "node",
+  "id": 12098825359,
+  "lat": 35.9903467,
+  "lon": 129.5604041,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "구룡포일본인가옥거리",
+    "public_transport": "platform",
+    "ref": "285086"
+  }
+},
+{
+  "type": "node",
+  "id": 12098825360,
+  "lat": 35.9902110,
+  "lon": 129.5613471,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "구룡포일본인가옥거리",
+    "public_transport": "platform",
+    "ref": "285066"
+  }
+},
+{
+  "type": "node",
+  "id": 12117635439,
+  "lat": 35.9902899,
+  "lon": 129.5642202,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "구룡포중학교",
+    "public_transport": "platform",
+    "ref": "285094"
+  }
+},
+{
+  "type": "node",
+  "id": 12117635440,
+  "lat": 35.9901879,
+  "lon": 129.5642772,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "구룡포중학교",
+    "public_transport": "platform",
+    "ref": "285093"
+  }
+},
+{
+  "type": "node",
+  "id": 12117635441,
+  "lat": 35.9923688,
+  "lon": 129.5661554,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "구룡포6리",
+    "public_transport": "platform",
+    "ref": "285088"
+  }
+},
+{
+  "type": "node",
+  "id": 12117635442,
+  "lat": 35.9924564,
+  "lon": 129.5661771,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "구룡포6리",
+    "public_transport": "platform",
+    "ref": "285089"
+  }
+},
+{
+  "type": "node",
+  "id": 12117635443,
+  "lat": 35.9973059,
+  "lon": 129.5655781,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "구룡포해수욕장",
+    "public_transport": "platform",
+    "ref": "285013"
+  }
+},
+{
+  "type": "node",
+  "id": 12117635444,
+  "lat": 35.9976315,
+  "lon": 129.5652895,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "구룡포해수욕장",
+    "public_transport": "platform",
+    "ref": "285014"
+  }
+},
+{
+  "type": "node",
+  "id": 12146020778,
+  "lat": 36.0777081,
+  "lon": 129.5623304,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "구룡포농협호미곶지점",
+    "public_transport": "platform",
+    "ref": "291045"
+  }
+},
+{
+  "type": "node",
+  "id": 12146020779,
+  "lat": 36.0776534,
+  "lon": 129.5621763,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "구룡포농협호미곶지점",
+    "public_transport": "platform",
+    "ref": "291052"
+  }
+},
+{
+  "type": "node",
+  "id": 12146020780,
+  "lat": 36.0791292,
+  "lon": 129.5593019,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "구룡포수협호미곶지점",
+    "public_transport": "platform",
+    "ref": "291015"
+  }
+},
+{
+  "type": "node",
+  "id": 12146020781,
+  "lat": 36.0791763,
+  "lon": 129.5594233,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "구룡포수협호미곶지점",
+    "public_transport": "platform",
+    "ref": "291016"
+  }
+},
+{
+  "type": "node",
+  "id": 12183819237,
+  "lat": 35.9852645,
+  "lon": 129.5501280,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "구룡포예술회관",
+    "public_transport": "platform",
+    "ref": "299253"
+  }
+},
+{
+  "type": "node",
+  "id": 12183819238,
+  "lat": 35.9851886,
+  "lon": 129.5501067,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "구룡포예술회관",
+    "public_transport": "platform",
+    "ref": "299254"
+  }
+},
+{
+  "type": "node",
+  "id": 12198094804,
+  "lat": 36.3581931,
+  "lon": 129.1618055,
+  "tags": {
+    "amenity": "public_bath",
+    "name": "주왕산목욕탕"
+  }
+},
+{
+  "type": "node",
+  "id": 12198095091,
+  "lat": 36.3568269,
+  "lon": 129.1591095,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "주왕산면사무소",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12198095092,
+  "lat": 36.3567994,
+  "lon": 129.1592313,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "주왕산면사무소",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12203446586,
+  "lat": 35.8398120,
+  "lon": 129.2113362,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "천마총후문.황리단길",
+    "public_transport": "platform",
+    "ref": "01313",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12290911898,
+  "lat": 35.8403245,
+  "lon": 129.2071965,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "서라벌네거리.황리단길",
+    "public_transport": "platform",
+    "ref": "01190",
+    "route_ref": "10, 11, 41, 50, 51, 70, 600, 700",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12306444962,
+  "lat": 36.4357899,
+  "lon": 129.0631077,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "주왕산온천관광호텔",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12306444963,
+  "lat": 36.4356622,
+  "lon": 129.0631587,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "주왕산온천관광호텔",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12306641590,
+  "lat": 36.3908261,
+  "lon": 129.1417926,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "주왕산국립공원",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12533523956,
+  "lat": 35.9982993,
+  "lon": 129.5693449,
+  "tags": {
+    "name": "구룡포 주상절리",
+    "name:en": "Guryongpo Samjeong-ri Pillar-shaped joint",
+    "name:zh": "九龙浦柱状节理",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 12533523968,
+  "lat": 35.9984393,
+  "lon": 129.5663078,
+  "tags": {
+    "amenity": "townhall",
+    "name": "구룡포7리마을회관"
+  }
+},
+{
+  "type": "node",
+  "id": 12564354482,
+  "lat": 35.8135853,
+  "lon": 128.7577183,
+  "tags": {
+    "amenity": "fast_food",
+    "branch": "사동점",
+    "brand": "교촌치킨",
+    "brand:en": "KyoChon",
+    "brand:ko": "교촌치킨",
+    "brand:ko-Latn": "Gyochonchikin",
+    "brand:wikidata": "Q6451885",
+    "cuisine": "chicken",
+    "name": "교촌치킨",
+    "name:en": "KyoChon",
+    "name:ko": "교촌치킨",
+    "name:ko-Latn": "Gyochonchikin",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12735942788,
+  "lat": 36.7848870,
+  "lon": 128.9148680,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "청량산도립공원",
+    "public_transport": "platform",
+    "ref": "3710307",
+    "source": "봉화군"
+  }
+},
+{
+  "type": "node",
+  "id": 12735942789,
+  "lat": 36.7864970,
+  "lon": 128.8934940,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "청량산도립공원",
+    "public_transport": "platform",
+    "ref": "3710635",
+    "source": "봉화군"
+  }
+},
+{
+  "type": "node",
+  "id": 12735942790,
+  "lat": 36.7866030,
+  "lon": 128.8934490,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "청량산도립공원",
+    "public_transport": "platform",
+    "ref": "3710447",
+    "source": "봉화군"
+  }
+},
+{
+  "type": "node",
+  "id": 12836922830,
+  "lat": 35.8413989,
+  "lon": 128.7650039,
+  "tags": {
+    "amenity": "fast_food",
+    "brand": "교촌치킨",
+    "brand:en": "KyoChon",
+    "brand:ko": "교촌치킨",
+    "brand:ko-Latn": "Gyochonchikin",
+    "brand:wikidata": "Q6451885",
+    "cuisine": "chicken",
+    "name": "교촌치킨",
+    "name:en": "KyoChon",
+    "name:ko": "교촌치킨",
+    "name:ko-Latn": "Gyochonchikin",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12908974229,
+  "lat": 35.8436334,
+  "lon": 129.2870220,
+  "tags": {
+    "name": "보문관광단지",
+    "place": "locality",
+    "wikidata": "Q4940911",
+    "wikipedia": "ko:보문관광단지"
+  }
+},
+{
+  "type": "node",
+  "id": 13023059576,
+  "lat": 37.2383730,
+  "lon": 131.8697585,
+  "tags": {
+    "historic": "memorial",
+    "name": "독도비석",
+    "name:en": "Dokdo small monument"
+  }
+},
+{
+  "type": "node",
+  "id": 13055631361,
+  "lat": 36.0615134,
+  "lon": 129.3798694,
+  "tags": {
+    "name": "두낫디스터브베이커스 영일대점",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 13159710807,
+  "lat": 35.8390911,
+  "lon": 129.2077764,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "서라벌문화회관.황리단길",
+    "public_transport": "platform",
+    "ref": "01498"
+  }
+},
+{
+  "type": "node",
+  "id": 13159710811,
+  "lat": 35.8357941,
+  "lon": 129.2187324,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "첨성대",
+    "public_transport": "platform",
+    "ref": "01317",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13249754079,
+  "lat": 37.5252939,
+  "lon": 130.8713136,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "나리분지 전망대",
+    "public_transport": "platform",
+    "ref": "3730097"
+  }
+},
+{
+  "type": "node",
+  "id": 13249754080,
+  "lat": 37.5253735,
+  "lon": 130.8712156,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "나리분지 전망대",
+    "public_transport": "platform",
+    "ref": "3730086"
+  }
+},
+{
+  "type": "node",
+  "id": 13249754084,
+  "lat": 37.5374535,
+  "lon": 130.9067642,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "독도의용수비대기념관",
+    "public_transport": "platform",
+    "ref": "3730102"
+  }
+},
+{
+  "type": "node",
+  "id": 13249754085,
+  "lat": 37.5351486,
+  "lon": 130.9068972,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "독도의용수비대기념관",
+    "public_transport": "platform",
+    "ref": "3730043"
+  }
+},
+{
+  "type": "node",
+  "id": 13509391307,
+  "lat": 35.8326624,
+  "lon": 129.2061254,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "황리단길공영주차장",
+    "public_transport": "platform",
+    "ref": "01522"
+  }
+},
+{
+  "type": "node",
+  "id": 13509391308,
+  "lat": 35.8323697,
+  "lon": 129.2061183,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "황리단길공영주차장",
+    "public_transport": "platform",
+    "ref": "01526"
+  }
+},
+{
+  "type": "node",
+  "id": 13509391311,
+  "lat": 35.8301646,
+  "lon": 129.2143307,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "교촌한옥마을",
+    "public_transport": "platform",
+    "ref": "01524"
+  }
+},
+{
+  "type": "node",
+  "id": 13572791126,
+  "lat": 35.9917588,
+  "lon": 129.5626748,
+  "tags": {
+    "amenity": "townhall",
+    "name": "구룡포6리마을회관"
+  }
+},
+{
+  "type": "node",
+  "id": 13572791311,
+  "lat": 35.9903420,
+  "lon": 129.5606094,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "구룡포일본인가옥거리",
+    "public_transport": "platform",
+    "ref": "299456"
+  }
+},
+{
+  "type": "node",
+  "id": 13572893483,
+  "lat": 35.9905475,
+  "lon": 129.5615858,
+  "tags": {
+    "museum": "history",
+    "name": "구룡포근대역사관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 13572899155,
+  "lat": 35.9913070,
+  "lon": 129.5603640,
+  "tags": {
+    "amenity": "townhall",
+    "name": "구룡포5리마을회관"
+  }
+},
+{
+  "type": "node",
+  "id": 13661266808,
+  "lat": 35.9896704,
+  "lon": 129.5521031,
+  "tags": {
+    "amenity": "townhall",
+    "name": "구룡포1리마을회관"
+  }
+},
+{
+  "type": "node",
+  "id": 13666144346,
+  "lat": 35.9926274,
+  "lon": 129.5466321,
+  "tags": {
+    "amenity": "crematorium",
+    "name": "구룡포화장장"
+  }
+},
+{
+  "type": "node",
+  "id": 13666144478,
+  "lat": 35.9886504,
+  "lon": 129.5502195,
+  "tags": {
+    "amenity": "townhall",
+    "name": "구룡포1리마을회관"
+  }
+},
+{
+  "type": "node",
+  "id": 13666257237,
+  "lat": 35.9851404,
+  "lon": 129.5460620,
+  "tags": {
+    "name": "구룡포읍행정복지센터",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 13674506074,
+  "lat": 35.9806958,
+  "lon": 129.5503895,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "구룡포작은도서관",
+    "public_transport": "platform",
+    "ref": "299475"
+  }
+},
+{
+  "type": "node",
+  "id": 13674506075,
+  "lat": 35.9809556,
+  "lon": 129.5502657,
+  "tags": {
+    "amenity": "library",
+    "name": "구룡포작은도서관"
+  }
+},
+{
+  "type": "node",
+  "id": 13769329396,
+  "lat": 36.1329192,
+  "lon": 128.1214882,
+  "tags": {
+    "amenity": "fast_food",
+    "brand": "교촌치킨",
+    "brand:en": "KyoChon",
+    "brand:ko": "교촌치킨",
+    "brand:ko-Latn": "Gyochonchikin",
+    "brand:wikidata": "Q6451885",
+    "cuisine": "chicken",
+    "name": "교촌치킨",
+    "name:en": "KyoChon",
+    "name:ko": "교촌치킨",
+    "name:ko-Latn": "Gyochonchikin",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13937823711,
+  "lat": 36.0558974,
+  "lon": 129.3766612,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "양촌리1972 영일대점"
+  }
+},
+{
+  "type": "node",
+  "id": 14364830218,
+  "lat": 37.5205919,
+  "lon": 130.8686718,
+  "tags": {
+    "addr:city": "울릉궁",
+    "addr:housenumber": "591",
+    "addr:province": "경상북도",
+    "addr:street": "나리길",
+    "addr:town": "북",
+    "amenity": "restaurant",
+    "name": "나리분지 야영장식당",
+    "outdoor_seating": "yes",
+    "phone": "+82 54 791 0773"
+  }
+},
+{
+  "type": "node",
+  "id": 14366109523,
+  "lat": 36.8111111,
+  "lon": 128.0588722,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "문경새재3관문휴게소"
+  }
+},
+{
+  "type": "node",
+  "id": 14408516603,
+  "lat": 36.7874348,
+  "lon": 128.8942791,
+  "tags": {
+    "name": "청량산마트",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "way",
+  "id": 37413312,
+  "center": {
+    "lat": 36.3534539,
+    "lon": 129.2311479
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 158302823,
+  "center": {
+    "lat": 36.9275271,
+    "lon": 128.5820769
+  },
+  "tags": {
+    "name": "영주 선비촌",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 181981602,
+  "center": {
+    "lat": 36.4535092,
+    "lon": 129.1605240
+  },
+  "tags": {
+    "highway": "path",
+    "name": "주왕산길",
+    "name:ko": "주왕산길"
+  }
+},
+{
+  "type": "way",
+  "id": 181981603,
+  "center": {
+    "lat": 36.4043029,
+    "lon": 129.2042583
+  },
+  "tags": {
+    "highway": "path",
+    "name": "주왕산길",
+    "name:ko": "주왕산길"
+  }
+},
+{
+  "type": "way",
+  "id": 287508949,
+  "center": {
+    "lat": 35.8302022,
+    "lon": 129.2162622
+  },
+  "tags": {
+    "highway": "residential",
+    "lane_markings": "no",
+    "name": "교촌안길",
+    "name:en": "Gyochonan-gil",
+    "name:ko": "교촌안길",
+    "surface": "concrete:plates"
+  }
+},
+{
+  "type": "way",
+  "id": 372158928,
+  "center": {
+    "lat": 35.8312703,
+    "lon": 129.2176263
+  },
+  "tags": {
+    "highway": "residential",
+    "lane_markings": "no",
+    "lit": "yes",
+    "name": "교촌안길",
+    "name:en": "Gyochonan-gil",
+    "name:ko": "교촌안길",
+    "sidewalk": "no",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 372398318,
+  "center": {
+    "lat": 35.8299810,
+    "lon": 129.2161354
+  },
+  "tags": {
+    "highway": "path",
+    "name": "교촌안길",
+    "name:en": "Gyochonan-gil",
+    "name:ko": "교촌안길",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 372398319,
+  "center": {
+    "lat": 35.8301566,
+    "lon": 129.2152349
+  },
+  "tags": {
+    "highway": "path",
+    "name": "교촌길",
+    "name:en": "Gyochon-gil",
+    "name:ko": "교촌길",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 372398321,
+  "center": {
+    "lat": 35.8302743,
+    "lon": 129.2163843
+  },
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "name": "교촌안길",
+    "name:en": "Gyochonan-gil",
+    "name:ko": "교촌안길",
+    "sidewalk": "no",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 372398323,
+  "center": {
+    "lat": 35.8305702,
+    "lon": 129.2156488
+  },
+  "tags": {
+    "highway": "path",
+    "name": "교촌안길",
+    "name:en": "Gyochonan-gil",
+    "name:ko": "교촌안길",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 372398324,
+  "center": {
+    "lat": 35.8300544,
+    "lon": 129.2157343
+  },
+  "tags": {
+    "highway": "path",
+    "name": "교촌길",
+    "name:en": "Gyochon-gil",
+    "name:ko": "교촌길"
+  }
+},
+{
+  "type": "way",
+  "id": 372398327,
+  "center": {
+    "lat": 35.8303272,
+    "lon": 129.2148303
+  },
+  "tags": {
+    "highway": "path",
+    "name": "교촌길",
+    "name:en": "Gyochon-gil",
+    "name:ko": "교촌길",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 374018370,
+  "center": {
+    "lat": 35.9968565,
+    "lon": 129.2541777
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "양동마을길",
+    "name:en": "Yangdongmaeul-gil",
+    "name:ko": "양동마을길"
+  }
+},
+{
+  "type": "way",
+  "id": 379686824,
+  "center": {
+    "lat": 37.3470045,
+    "lon": 131.3729423
+  },
+  "tags": {
+    "bicycle": "no",
+    "duration": "01:20",
+    "foot": "yes",
+    "horse": "no",
+    "motor_vehicle": "no",
+    "name": "울릉도(사동항)-독도(동도)",
+    "name:el": "Ούλουνγκντο (Λιμάνι Σάτονγκ) - Ντόκτο(Ντόνγκντο)",
+    "name:en": "Ulleung Island(Sadong port) - Dokdo Island(Dongdo)",
+    "name:ja": "鬱陵島(沙洞港)-独島(東島)",
+    "name:ko": "울릉도(사동항)-독도(동도)",
+    "name:ko-Hani": "鬱陵島(沙洞港)-獨島(東島)",
+    "name:zh": "郁陵岛(沙洞港)-独岛(东岛)",
+    "route": "ferry"
+  }
+},
+{
+  "type": "way",
+  "id": 382132601,
+  "center": {
+    "lat": 35.8347021,
+    "lon": 129.2189849
+  },
+  "tags": {
+    "building": "tower",
+    "building:colour": "tan",
+    "cha:inscription_date": "1962-12-20",
+    "disused": "yes",
+    "height": "9.4",
+    "heritage": "2",
+    "heritage:description": "National Treasure of South Korea",
+    "heritage:operator": "Cultural Heritage Administration",
+    "historic": "technical_monument",
+    "man_made": "observatory",
+    "name": "첨성대",
+    "name:en": "Cheomseongdae",
+    "name:ja": "慶州瞻星台",
+    "name:ko": "첨성대",
+    "name:zh": "瞻星臺",
+    "observatory:type": "astronomical",
+    "ref:cha": "31",
+    "technical_monument": "astronomical_observatory",
+    "website": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?VdkVgwKey=11,00310000,37",
+    "wheelchair": "no",
+    "wikidata": "Q562765",
+    "wikipedia": "ko:첨성대"
+  }
+},
+{
+  "type": "way",
+  "id": 382249600,
+  "center": {
+    "lat": 35.8412776,
+    "lon": 129.2106395
+  },
+  "tags": {
+    "height": "22",
+    "historic": "tomb",
+    "historic:civilization": "korean",
+    "historic:period": "silla",
+    "name": "봉황대",
+    "name:en": "Bonghwangdae",
+    "name:ko": "봉황대",
+    "name:ko-Latn": "Bonghwangdae",
+    "natural": "scrub",
+    "tomb": "tumulus"
+  }
+},
+{
+  "type": "way",
+  "id": 384839907,
+  "center": {
+    "lat": 36.3982538,
+    "lon": 129.0696808
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 390776309,
+  "center": {
+    "lat": 35.9911832,
+    "lon": 129.5530451
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포길65번길",
+    "name:en": "Guryongpo-gil 65beon-gil",
+    "name:ko": "구룡포길65번길"
+  }
+},
+{
+  "type": "way",
+  "id": 390776312,
+  "center": {
+    "lat": 35.9902909,
+    "lon": 129.5509947
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포길57번길",
+    "name:en": "Guryongpo-gil 57beon-gil",
+    "name:ko": "구룡포길57번길",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 390776314,
+  "center": {
+    "lat": 35.9895558,
+    "lon": 129.5506467
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포길39번길",
+    "name:en": "Guryongpo-gil 39beon-gil",
+    "name:ko": "구룡포길39번길",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 390776315,
+  "center": {
+    "lat": 35.9894591,
+    "lon": 129.5508184
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포길45번길"
+  }
+},
+{
+  "type": "way",
+  "id": 395533025,
+  "center": {
+    "lat": 35.9882162,
+    "lon": 129.5511128
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "구룡포길",
+    "name:el": "Γκούριονγκμπο-γκιλ",
+    "name:en": "Guryongpo-gil",
+    "name:ko": "구룡포길",
+    "ref": "929"
+  }
+},
+{
+  "type": "way",
+  "id": 420019167,
+  "center": {
+    "lat": 37.2397032,
+    "lon": 131.8683577
+  },
+  "tags": {
+    "foot": "yes",
+    "highway": "footway",
+    "name": "독도이사부길",
+    "name:el": "Ντόκτοϊσαμπου-γκιλ",
+    "name:ko": "독도이사부길",
+    "name:ko-Latn": "Dokdoisabu-gil",
+    "name:zh": "独岛异斯夫路"
+  }
+},
+{
+  "type": "way",
+  "id": 420019185,
+  "center": {
+    "lat": 37.2393607,
+    "lon": 131.8690502
+  },
+  "tags": {
+    "building": "public",
+    "name": "경북지방경찰청 독도경비대",
+    "name:en": "Gyeongbuk Provincial Police Agency Dokdo Security Police",
+    "name:ko": "경북지방경찰청 독도경비대"
+  }
+},
+{
+  "type": "way",
+  "id": 420019191,
+  "center": {
+    "lat": 37.2394174,
+    "lon": 131.8693500
+  },
+  "tags": {
+    "addr:city": "울릉군",
+    "addr:housenumber": "55",
+    "addr:postcode": "40240",
+    "addr:province": "경상북도",
+    "addr:street": "독도이사부길",
+    "addr:subdistrict": "독도리",
+    "addr:town": "울릉읍",
+    "amenity": "police",
+    "building": "public",
+    "name": "독도경비대",
+    "name:en": "Dokdo Coast Guard of Gyeongbuk Provincial Police Agency",
+    "name:ja": "慶北地方警察庁 独島警備隊",
+    "name:ko": "경북지방경찰청 독도경비대",
+    "name:ko-Hani": "慶北地方警察廳 獨島警備隊",
+    "operator": "대한민국 경북지방경찰청",
+    "phone": "+82 054-791-1991",
+    "ref": "독도경비대",
+    "website": "http://www.gbpolice.go.kr/dokdo",
+    "wikidata": "Q11673367",
+    "wikipedia": "ko:울릉경찰서"
+  }
+},
+{
+  "type": "way",
+  "id": 456788680,
+  "center": {
+    "lat": 37.2406759,
+    "lon": 131.8656491
+  },
+  "tags": {
+    "addr:city": "울릉군",
+    "addr:housenumber": "3",
+    "addr:postcode": "40240",
+    "addr:province": "경상북도",
+    "addr:street": "독도안용복길",
+    "addr:subdistrict": "독도리",
+    "addr:town": "울릉읍",
+    "building": "house",
+    "building:levels": "4",
+    "name": "독도 주민숙소",
+    "name:en": "Dokdo Residential House",
+    "name:ko": "독도 주민숙소"
+  }
+},
+{
+  "type": "way",
+  "id": 456788695,
+  "center": {
+    "lat": 37.2392063,
+    "lon": 131.8694297
+  },
+  "tags": {
+    "highway": "steps",
+    "name": "독도이사부길",
+    "name:el": "Ντόκτοϊσαμπου-γκιλ",
+    "name:ko": "독도이사부길",
+    "name:ko-Latn": "Dokdoisabu-gil",
+    "name:zh": "独岛异斯夫路"
+  }
+},
+{
+  "type": "way",
+  "id": 467376969,
+  "center": {
+    "lat": 37.5206055,
+    "lon": 130.8697510
+  },
+  "tags": {
+    "landuse": "farmland",
+    "name": "나리분지"
+  }
+},
+{
+  "type": "way",
+  "id": 467676882,
+  "center": {
+    "lat": 37.4799234,
+    "lon": 130.9040775
+  },
+  "tags": {
+    "addr:housenumber": "93",
+    "addr:street": "약수터길",
+    "building": "yes",
+    "name": "독도 일출 전망대",
+    "name:en": "Dokdo Observatory",
+    "name:ja": "獨島展望台",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "way",
+  "id": 467677016,
+  "center": {
+    "lat": 37.4814680,
+    "lon": 130.9021530
+  },
+  "tags": {
+    "aerialway": "cable_car",
+    "name": "독도전망대케이블카",
+    "name:en": "Dokdo Observatory Cable car",
+    "name:ja": "獨島展望台 ケーブルカー"
+  }
+},
+{
+  "type": "way",
+  "id": 467795616,
+  "center": {
+    "lat": 37.5228549,
+    "lon": 130.8149359
+  },
+  "tags": {
+    "building": "yes",
+    "name": "울릉도독도 해양과학기지",
+    "office": "research"
+  }
+},
+{
+  "type": "way",
+  "id": 469319216,
+  "center": {
+    "lat": 36.5771603,
+    "lon": 128.3250708
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "회룡포자연체험학습공원"
+  }
+},
+{
+  "type": "way",
+  "id": 471677195,
+  "center": {
+    "lat": 36.0530384,
+    "lon": 129.3766475
+  },
+  "tags": {
+    "amenity": "parking",
+    "name": "영일대해수욕장 공영주차장",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 471702155,
+  "center": {
+    "lat": 36.0565293,
+    "lon": 129.3791916
+  },
+  "tags": {
+    "name": "영일대 해수욕장",
+    "name:el": "Παραλία Γιόνγιλτε",
+    "name:en": "Yeongildae Beach",
+    "name:ko": "영일대 해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 471893643,
+  "center": {
+    "lat": 36.8870315,
+    "lon": 128.7360453
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "교촌길",
+    "name:en": "Gyochon-gil",
+    "name:ko": "교촌길"
+  }
+},
+{
+  "type": "way",
+  "id": 471893644,
+  "center": {
+    "lat": 36.8859999,
+    "lon": 128.7359884
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "교촌1길",
+    "name:en": "Gyochon 1-gil",
+    "name:ko": "교촌1길"
+  }
+},
+{
+  "type": "way",
+  "id": 471893645,
+  "center": {
+    "lat": 36.8855322,
+    "lon": 128.7340722
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "교촌길",
+    "name:en": "Gyochon-gil",
+    "name:ko": "교촌길"
+  }
+},
+{
+  "type": "way",
+  "id": 471961378,
+  "center": {
+    "lat": 36.8852506,
+    "lon": 128.7342079
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "교촌1길",
+    "name:en": "Gyochon 1-gil",
+    "name:ko": "교촌1길"
+  }
+},
+{
+  "type": "way",
+  "id": 471961381,
+  "center": {
+    "lat": 36.8876846,
+    "lon": 128.7377053
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "교촌길",
+    "name:en": "Gyochon-gil",
+    "name:ko": "교촌길"
+  }
+},
+{
+  "type": "way",
+  "id": 472130318,
+  "center": {
+    "lat": 36.0606748,
+    "lon": 129.3790312
+  },
+  "tags": {
+    "amenity": "bank",
+    "building": "yes",
+    "name": "포항농협 영일대지점",
+    "name:ko": "포항농협 영일대지점"
+  }
+},
+{
+  "type": "way",
+  "id": 472354894,
+  "center": {
+    "lat": 36.8853908,
+    "lon": 128.7353219
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "교촌1길",
+    "name:en": "Gyochon 1-gil",
+    "name:ko": "교촌1길"
+  }
+},
+{
+  "type": "way",
+  "id": 476699312,
+  "center": {
+    "lat": 36.0155088,
+    "lon": 129.3352014
+  },
+  "tags": {
+    "name": "영일대 호수",
+    "name:el": "Λίμνη Γιόνγιλτε",
+    "name:ko": "영일대 호수",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 476699316,
+  "center": {
+    "lat": 36.0142000,
+    "lon": 129.3344173
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "name": "영일대힐튼호텔 주차장1",
+    "name:ko": "영일대힐튼호텔 주차장1",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 476699317,
+  "center": {
+    "lat": 36.0148699,
+    "lon": 129.3355210
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no",
+    "name": "영일대힐튼호텔 주차장2",
+    "name:ko": "영일대힐튼호텔 주차장2",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 476699320,
+  "center": {
+    "lat": 36.0147608,
+    "lon": 129.3345428
+  },
+  "tags": {
+    "building": "hotel",
+    "name": "영일대호텔",
+    "name:ko": "영일대호텔"
+  }
+},
+{
+  "type": "way",
+  "id": 476934134,
+  "center": {
+    "lat": 36.1282162,
+    "lon": 128.3283719
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "chicken",
+    "name": "교촌치킨",
+    "name:ko": "교촌치킨"
+  }
+},
+{
+  "type": "way",
+  "id": 477417220,
+  "center": {
+    "lat": 35.8347571,
+    "lon": 129.2264156
+  },
+  "tags": {
+    "alt_name": "안압지",
+    "fee": "yes",
+    "historic": "archaeological_site",
+    "leisure": "park",
+    "name": "경주 동궁과 월지",
+    "name:en": "Donggung Palace and Wolji Pond",
+    "name:ja": "慶州東宮と月地",
+    "name:ko": "경주 동궁과 월지",
+    "name:ko-Latn": "경주 동궁과 월지",
+    "note": "Tourist Attraction. beautiful places to visit in Korea by CNN",
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "phone": "+82 54-750-8655",
+    "tourism": "attraction",
+    "website": "http://gjfmc.or.kr/gjsiseol/facility/facilityTab1.do?menuNo=221&classId=TOUR&itemId=T0000006",
+    "wheelchair": "limited",
+    "wikidata": "Q496454",
+    "wikipedia": "en:Donggung Palace and Wolji Pond"
+  }
+},
+{
+  "type": "way",
+  "id": 479670200,
+  "center": {
+    "lat": 36.1290638,
+    "lon": 128.3257578
+  },
+  "tags": {
+    "amenity": "pub",
+    "building": "yes",
+    "name": "독도장군",
+    "name:ko": "독도장군",
+    "outdoor_seating": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 498223961,
+  "center": {
+    "lat": 36.7781213,
+    "lon": 128.9348840
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "청량산길",
+    "name:en": "Cheongnyangsan-gil",
+    "name:ko": "청량산길",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 500147713,
+  "center": {
+    "lat": 36.7307543,
+    "lon": 128.6233592
+  },
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "무섬마을 전통한옥수련관",
+    "name:ko": "무섬마을 전통한옥수련관"
+  }
+},
+{
+  "type": "way",
+  "id": 510021205,
+  "center": {
+    "lat": 37.5288226,
+    "lon": 130.9378838
+  },
+  "tags": {
+    "description": "This islet name is Jukdo not Dokdo. Dokdo Islet has towards the southeast from here in about 90 km.",
+    "name": "죽도",
+    "name:en": "Jukdo Island",
+    "name:ja": "竹島",
+    "name:ko": "죽도",
+    "name:ko-Latn": "Jukdo",
+    "natural": "coastline",
+    "place": "island",
+    "wikidata": "Q494602"
+  }
+},
+{
+  "type": "way",
+  "id": 520742491,
+  "center": {
+    "lat": 36.9268737,
+    "lon": 128.5815106
+  },
+  "tags": {
+    "building": "yes",
+    "information": "office",
+    "layer": "1",
+    "name": "선비촌관광안내소",
+    "name:en": "Seonbichon Tourist Information Center",
+    "name:ko": "선비촌관광안내소",
+    "name:ko-Latn": "Seonbichongwangwangannaeso",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 532466580,
+  "center": {
+    "lat": 35.9902628,
+    "lon": 129.5546954
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "구룡포길",
+    "name:en": "Guryongpo-gil",
+    "name:ko": "구룡포길",
+    "ref": "929"
+  }
+},
+{
+  "type": "way",
+  "id": 541695869,
+  "center": {
+    "lat": 36.0615672,
+    "lon": 129.3830426
+  },
+  "tags": {
+    "building": "yes",
+    "layer": "1",
+    "name": "영일대",
+    "name:ko": "영일대",
+    "name:zh": "迎日臺"
+  }
+},
+{
+  "type": "way",
+  "id": 553901571,
+  "center": {
+    "lat": 35.9905298,
+    "lon": 129.5521694
+  },
+  "tags": {
+    "addr:housenumber": "61",
+    "addr:postcode": "37932",
+    "addr:street": "구룡포길",
+    "amenity": "school",
+    "isced:level": "1",
+    "name": "구룡포초등학교",
+    "name:en": "Guryongpo Elementary School",
+    "name:ko": "구룡포초등학교",
+    "wikidata": "Q19939406"
+  }
+},
+{
+  "type": "way",
+  "id": 557116334,
+  "center": {
+    "lat": 35.8311313,
+    "lon": 129.2143407
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "교촌길",
+    "name:en": "Gyochon-gil",
+    "name:ko": "교촌길",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 569519003,
+  "center": {
+    "lat": 35.9493834,
+    "lon": 129.5369179
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "구룡포초등학교 구남분교장-폐교",
+    "name:en": "Guryongpo Elementary School Gunam Branch-Closed"
+  }
+},
+{
+  "type": "way",
+  "id": 569519005,
+  "center": {
+    "lat": 35.9912802,
+    "lon": 129.5660066
+  },
+  "tags": {
+    "addr:housenumber": "341",
+    "addr:postcode": "37931",
+    "addr:street": "호미로",
+    "amenity": "school",
+    "fax": "+82 54 276 3642",
+    "fee": "no",
+    "isced:level": "2;3",
+    "level": "4",
+    "name": "구룡포중학교 포항과학기술고등학교",
+    "name:en": "Guryeongpo Middle School & Pohang Technical Science High School",
+    "name:ko": "구룡포중학교 포항과학기술고등학교",
+    "phone": "+82 54 276 5046",
+    "religion": "none",
+    "website": "http://school.gyo6.net/psths",
+    "wheelchair": "yes",
+    "wikidata": "Q12585393",
+    "wikipedia": "ko:포항과학기술고등학교"
+  }
+},
+{
+  "type": "way",
+  "id": 569519012,
+  "center": {
+    "lat": 35.9764833,
+    "lon": 129.5402936
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "구룡포축구장",
+    "name:en": "Guryongpo Soccer Field",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 569519013,
+  "center": {
+    "lat": 35.9972122,
+    "lon": 129.5666920
+  },
+  "tags": {
+    "name": "구룡포해변",
+    "name:el": "Παραλία Γκούριονγκπο",
+    "name:en": "Guryongpo Beach",
+    "name:ja": "九龍浦海岸",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 574671229,
+  "center": {
+    "lat": 36.7884169,
+    "lon": 128.8952721
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "청량산길",
+    "name:en": "Cheongnyangsan-gil",
+    "name:ko": "청량산길",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 574671230,
+  "center": {
+    "lat": 36.7883084,
+    "lon": 128.8958569
+  },
+  "tags": {
+    "bridge": "yes",
+    "bridge:structure": "beam",
+    "highway": "tertiary",
+    "layer": "1",
+    "name": "청량산길",
+    "name:en": "Cheongnyangsan-gil",
+    "name:ko": "청량산길",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 588784418,
+  "center": {
+    "lat": 36.3809671,
+    "lon": 129.1200966
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914"
+  }
+},
+{
+  "type": "way",
+  "id": 588784420,
+  "center": {
+    "lat": 36.3799819,
+    "lon": 129.1069665
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914"
+  }
+},
+{
+  "type": "way",
+  "id": 588784422,
+  "center": {
+    "lat": 36.3856252,
+    "lon": 129.0908456
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914"
+  }
+},
+{
+  "type": "way",
+  "id": 590894256,
+  "center": {
+    "lat": 37.2407285,
+    "lon": 131.8712376
+  },
+  "tags": {
+    "leisure": "marina",
+    "name": "독도 구나루터",
+    "name:en": "Dokdo Old Ferry",
+    "name:ko": "독도 구나루터",
+    "seamark:harbour:category": "marina",
+    "seamark:type": "harbour"
+  }
+},
+{
+  "type": "way",
+  "id": 596805749,
+  "center": {
+    "lat": 36.0574192,
+    "lon": 129.3734099
+  },
+  "tags": {
+    "addr:city": "포항시",
+    "addr:district": "북구",
+    "addr:housenumber": "53",
+    "addr:postcode": "37713",
+    "addr:province": "경상북도",
+    "addr:street": "학전로",
+    "addr:subdistrict": "학산동",
+    "landuse": "residential",
+    "name": "영일대우방아이유쉘",
+    "name:ko": "영일대우방아이유쉘",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 614036009,
+  "center": {
+    "lat": 37.2393202,
+    "lon": 131.8695492
+  },
+  "tags": {
+    "highway": "steps",
+    "name": "독도이사부길",
+    "name:el": "Ντόκτοϊσαμπου-γκιλ",
+    "name:en": "Dokdoisabu-gil",
+    "name:ko": "독도이사부길",
+    "name:zh": "独岛异斯夫路"
+  }
+},
+{
+  "type": "way",
+  "id": 614036012,
+  "center": {
+    "lat": 37.2395581,
+    "lon": 131.8695733
+  },
+  "tags": {
+    "highway": "steps",
+    "name": "독도이사부길",
+    "name:el": "Ντόκτοϊσαμπου-γκιλ",
+    "name:ko": "독도이사부길",
+    "name:ko-Latn": "Dokdoisabu-gil",
+    "name:zh": "独岛异斯夫路"
+  }
+},
+{
+  "type": "way",
+  "id": 614038781,
+  "center": {
+    "lat": 37.2401206,
+    "lon": 131.8704662
+  },
+  "tags": {
+    "highway": "steps",
+    "name": "독도이사부길",
+    "name:el": "Ντόκτοϊσαμπου-γκιλ",
+    "name:ko": "독도이사부길",
+    "name:ko-Latn": "Dokdoisabu-gil",
+    "name:zh": "独岛异斯夫路"
+  }
+},
+{
+  "type": "way",
+  "id": 614047759,
+  "center": {
+    "lat": 37.2416106,
+    "lon": 131.8649117
+  },
+  "tags": {
+    "highway": "steps",
+    "name": "독도안용복길",
+    "name:el": "Ντόκτοανιονγκμποκ-γκιλ",
+    "name:ko": "독도안용복길",
+    "name:ko-Latn": "Dokdoanyongbok-gil",
+    "name:zh": "独岛安龙福路",
+    "surface": "ground"
+  }
+},
+{
+  "type": "way",
+  "id": 614055774,
+  "center": {
+    "lat": 37.2393661,
+    "lon": 131.8697016
+  },
+  "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "name": "독도이사부길",
+    "name:el": "Ντόκτοϊσαμπου-γκιλ",
+    "name:en": "Dokdoisabu-gil",
+    "name:ko": "독도이사부길",
+    "name:zh": "独岛异斯夫路"
+  }
+},
+{
+  "type": "way",
+  "id": 614056544,
+  "center": {
+    "lat": 37.2389973,
+    "lon": 131.8692361
+  },
+  "tags": {
+    "addr:city": "울릉군",
+    "name": "독도태양광발전소",
+    "name:en": "Dokdo Solar photovoltaic power station",
+    "name:ja": "独島太陽光発電所",
+    "name:ko": "독도태양광발전소",
+    "operator": "한국전기공사협회",
+    "plant:method": "photovoltaic",
+    "plant:output:electricity": "yes",
+    "plant:source": "solar",
+    "power": "plant"
+  }
+},
+{
+  "type": "way",
+  "id": 614057529,
+  "center": {
+    "lat": 37.2392958,
+    "lon": 131.8692586
+  },
+  "tags": {
+    "highway": "footway",
+    "name": "독도이사부길",
+    "name:el": "Ντόκτοϊσαμπου-γκιλ",
+    "name:ko": "독도이사부길",
+    "name:ko-Latn": "Dokdoisabu-gil",
+    "name:zh": "独岛异斯夫路"
+  }
+},
+{
+  "type": "way",
+  "id": 614758633,
+  "center": {
+    "lat": 37.2392170,
+    "lon": 131.8685888
+  },
+  "tags": {
+    "highway": "steps",
+    "name": "독도이사부길",
+    "name:el": "Ντόκτοϊσαμπου-γκιλ",
+    "name:ko": "독도이사부길",
+    "name:ko-Latn": "Dokdoisabu-gil",
+    "name:zh": "独岛异斯夫路"
+  }
+},
+{
+  "type": "way",
+  "id": 614758638,
+  "center": {
+    "lat": 37.2387583,
+    "lon": 131.8688120
+  },
+  "tags": {
+    "highway": "steps",
+    "name": "독도이사부길",
+    "name:el": "Ντόκτοϊσαμπου-γκιλ",
+    "name:ko": "독도이사부길",
+    "name:ko-Latn": "Dokdoisabu-gil",
+    "name:zh": "独岛异斯夫路"
+  }
+},
+{
+  "type": "way",
+  "id": 614758641,
+  "center": {
+    "lat": 37.2387033,
+    "lon": 131.8692529
+  },
+  "tags": {
+    "highway": "steps",
+    "name": "독도이사부길",
+    "name:el": "Ντόκτοϊσαμπου-γκιλ",
+    "name:ko": "독도이사부길",
+    "name:ko-Latn": "Dokdoisabu-gil",
+    "name:zh": "独岛异斯夫路"
+  }
+},
+{
+  "type": "way",
+  "id": 671200361,
+  "center": {
+    "lat": 36.3641113,
+    "lon": 129.1513153
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914"
+  }
+},
+{
+  "type": "way",
+  "id": 671200374,
+  "center": {
+    "lat": 36.3758590,
+    "lon": 129.1359700
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 671200387,
+  "center": {
+    "lat": 36.3936789,
+    "lon": 129.0722597
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 671200398,
+  "center": {
+    "lat": 36.3902929,
+    "lon": 129.0802693
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:ko": "주왕산로",
+    "name:ko-Latn": "Juwangsan-ro",
+    "ref": "914",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 710478783,
+  "center": {
+    "lat": 37.2394984,
+    "lon": 131.8691761
+  },
+  "tags": {
+    "aeroway": "helipad",
+    "icao": "RKDD",
+    "layer": "1",
+    "name": "독도 헬기착륙장",
+    "name:en": "Dokdo Helipad",
+    "name:ja": "独島ヘリポート",
+    "name:ko": "독도 헬기착륙장",
+    "wikidata": "Q12593140"
+  }
+},
+{
+  "type": "way",
+  "id": 712570831,
+  "center": {
+    "lat": 35.8302596,
+    "lon": 129.2173832
+  },
+  "tags": {
+    "highway": "service",
+    "name": "교촌안길",
+    "name:en": "Gyochonan-gil",
+    "name:ko": "교촌안길",
+    "service": "alley",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 755560841,
+  "center": {
+    "lat": 35.8216125,
+    "lon": 128.8250483
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "교촌길",
+    "name:en": "Gyochon-gil"
+  }
+},
+{
+  "type": "way",
+  "id": 786428630,
+  "center": {
+    "lat": 35.9685111,
+    "lon": 128.9288322
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "교촌길",
+    "name:en": "Gyochon-gil",
+    "name:ko": "교촌길"
+  }
+},
+{
+  "type": "way",
+  "id": 787488900,
+  "center": {
+    "lat": 36.9251270,
+    "lon": 128.5801211
+  },
+  "tags": {
+    "archaeological_site": "temple",
+    "area": "yes",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/1498/",
+    "historic": "heritage",
+    "name": "소수서원",
+    "name:en": "Sosu Seowon",
+    "ref:whc": "1498-001",
+    "whc:criteria": "(iii)",
+    "whc:inscription_date": "2019",
+    "wikipedia": "ko:소수서원"
+  }
+},
+{
+  "type": "way",
+  "id": 853678581,
+  "center": {
+    "lat": 37.2430290,
+    "lon": 131.8667476
+  },
+  "tags": {
+    "leisure": "nature_reserve",
+    "name": "독도 천연보호구역",
+    "name:ko": "독도 천연보호구역",
+    "name:ko-Hani": "獨島天然保護區域",
+    "name:zh": "獨島自然保護區",
+    "wikidata": "Q21709690"
+  }
+},
+{
+  "type": "way",
+  "id": 853678583,
+  "center": {
+    "lat": 37.2407520,
+    "lon": 131.8657492
+  },
+  "tags": {
+    "foot": "yes",
+    "highway": "service",
+    "lanes": "1",
+    "motor_vehicle": "yes",
+    "name": "독도안용복길",
+    "name:el": "Ντόκτοανιονγκμποκ-γκιλ",
+    "name:ko": "독도안용복길",
+    "name:ko-Latn": "Dokdoanyongbok-gil",
+    "oneway": "no",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 853678584,
+  "center": {
+    "lat": 37.2392661,
+    "lon": 131.8674511
+  },
+  "tags": {
+    "area": "yes",
+    "man_made": "pier",
+    "name": "독도항",
+    "name:el": "Λιμάνι Ντόκτο",
+    "name:en": "Dokdo Harbour",
+    "name:ja": "竹島港",
+    "name:ko": "독도항",
+    "name:ko-Hani": "獨島港",
+    "name:zh": "獨島港",
+    "name:zh-Hant": "獨島港",
+    "operator": "대한민국"
+  }
+},
+{
+  "type": "way",
+  "id": 853678588,
+  "center": {
+    "lat": 37.2393064,
+    "lon": 131.8697926
+  },
+  "tags": {
+    "addr:city": "울릉군",
+    "addr:housenumber": "63",
+    "addr:postcode": "40240",
+    "addr:street": "독도이사부길",
+    "building": "yes",
+    "man_made": "lighthouse",
+    "name": "독도등대",
+    "name:en": "Dokdo Lighthouse",
+    "name:ja": "独島灯台",
+    "name:ko": "독도등대"
+  }
+},
+{
+  "type": "way",
+  "id": 853678589,
+  "center": {
+    "lat": 37.2396229,
+    "lon": 131.8700801
+  },
+  "tags": {
+    "addr:city": "울릉군",
+    "addr:housenumber": "63",
+    "addr:postcode": "40240",
+    "addr:province": "경상북도",
+    "addr:street": "독도이사부길",
+    "addr:subdistrict": "독도리",
+    "addr:town": "울릉읍",
+    "building": "yes",
+    "height": "15",
+    "man_made": "lighthouse",
+    "name": "독도항로표지관리소",
+    "name:en": "Dokdo Lighthouse",
+    "name:ja": "独島灯台",
+    "name:ko": "독도항로표지관리소",
+    "operator": "대한민국 포항지방해양수산청"
+  }
+},
+{
+  "type": "way",
+  "id": 891871364,
+  "center": {
+    "lat": 36.0092399,
+    "lon": 129.5768768
+  },
+  "tags": {
+    "leisure": "resort",
+    "name": "포스코 구룡포 수련원"
+  }
+},
+{
+  "type": "way",
+  "id": 892118435,
+  "center": {
+    "lat": 35.9926574,
+    "lon": 129.5616471
+  },
+  "tags": {
+    "name": "구룡포 과메기문화관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 892118437,
+  "center": {
+    "lat": 35.9917417,
+    "lon": 129.5611849
+  },
+  "tags": {
+    "addr:city": "포항시",
+    "addr:district": "남구",
+    "addr:housenumber": "30",
+    "addr:province": "경상북도",
+    "addr:street": "용주로7번길",
+    "amenity": "arts_centre",
+    "building": "yes",
+    "name": "구룡포생활문화센터(아라예술촌)",
+    "opening_hours": "Tu-Sa 10:00-21:00 / Su 10:00-18:00",
+    "website": "https://phcf.or.kr"
+  }
+},
+{
+  "type": "way",
+  "id": 892118444,
+  "center": {
+    "lat": 35.9935438,
+    "lon": 129.5578760
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포길111번길",
+    "name:en": "Guryongpo-gil 111beon-gil",
+    "name:ko": "구룡포길111번길"
+  }
+},
+{
+  "type": "way",
+  "id": 892118445,
+  "center": {
+    "lat": 35.9898216,
+    "lon": 129.5555294
+  },
+  "tags": {
+    "building": "commercial",
+    "name": "구룡포 대게 유통센타"
+  }
+},
+{
+  "type": "way",
+  "id": 892118446,
+  "center": {
+    "lat": 35.9893182,
+    "lon": 129.5555771
+  },
+  "tags": {
+    "building": "commercial",
+    "name": "구룡포 수산협동조합 위판장",
+    "name:ko": "구룡포 수협"
+  }
+},
+{
+  "type": "way",
+  "id": 892118447,
+  "center": {
+    "lat": 35.9895801,
+    "lon": 129.5557970
+  },
+  "tags": {
+    "building": "commercial",
+    "name": "구룡포 수산물 판매장"
+  }
+},
+{
+  "type": "way",
+  "id": 892118449,
+  "center": {
+    "lat": 35.9864653,
+    "lon": 129.5516626
+  },
+  "tags": {
+    "building": "yes",
+    "man_made": "works",
+    "name": "구룡포항 과메기 가공 공장"
+  }
+},
+{
+  "type": "way",
+  "id": 892118454,
+  "center": {
+    "lat": 35.9891284,
+    "lon": 129.5541597
+  },
+  "tags": {
+    "amenity": "police",
+    "building": "yes",
+    "name": "포항해양경찰서 구룡포파출소"
+  }
+},
+{
+  "type": "way",
+  "id": 892118463,
+  "center": {
+    "lat": 35.9943606,
+    "lon": 129.5472410
+  },
+  "tags": {
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "구룡포 어린이집",
+    "operator": "공립"
+  }
+},
+{
+  "type": "way",
+  "id": 892118469,
+  "center": {
+    "lat": 35.9912828,
+    "lon": 129.5523605
+  },
+  "tags": {
+    "building": "yes",
+    "healthcare": "yes",
+    "name": "구룡포읍 보건지소"
+  }
+},
+{
+  "type": "way",
+  "id": 892118470,
+  "center": {
+    "lat": 35.9912106,
+    "lon": 129.5525870
+  },
+  "tags": {
+    "building": "public",
+    "name": "구룡포 읍민복지회관"
+  }
+},
+{
+  "type": "way",
+  "id": 892118478,
+  "center": {
+    "lat": 35.9931640,
+    "lon": 129.5563700
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포길101번길",
+    "name:en": "Guryongpo-gil 101beon-gil",
+    "name:ko": "구룡포길101번길"
+  }
+},
+{
+  "type": "way",
+  "id": 892118485,
+  "center": {
+    "lat": 35.9907928,
+    "lon": 129.5618443
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포길153번길",
+    "name:en": "Guryongpo-gil 153beon-gil",
+    "name:ko": "구룡포길153번길"
+  }
+},
+{
+  "type": "way",
+  "id": 892118486,
+  "center": {
+    "lat": 35.9905254,
+    "lon": 129.5615878
+  },
+  "tags": {
+    "building": "yes",
+    "name": "구룡포 근대 역사관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 892118487,
+  "center": {
+    "lat": 35.9899147,
+    "lon": 129.5662352
+  },
+  "tags": {
+    "name": "구룡포리 어촌계 공동작업장"
+  }
+},
+{
+  "type": "way",
+  "id": 892267632,
+  "center": {
+    "lat": 36.0616095,
+    "lon": 129.3829839
+  },
+  "tags": {
+    "area": "yes",
+    "name": "영일대전망대",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 912631930,
+  "center": {
+    "lat": 35.8300117,
+    "lon": 129.2149684
+  },
+  "tags": {
+    "highway": "path",
+    "name": "교촌길",
+    "name:en": "Gyochon-gil",
+    "name:ko": "교촌길",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 912631931,
+  "center": {
+    "lat": 35.8297854,
+    "lon": 129.2147613
+  },
+  "tags": {
+    "highway": "path",
+    "name": "교촌길",
+    "name:en": "Gyochon-gil",
+    "name:ko": "교촌길",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 912631932,
+  "center": {
+    "lat": 35.8302805,
+    "lon": 129.2159741
+  },
+  "tags": {
+    "highway": "path",
+    "name": "교촌길",
+    "name:en": "Gyochon-gil",
+    "name:ko": "교촌길",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 912631933,
+  "center": {
+    "lat": 35.8305606,
+    "lon": 129.2168294
+  },
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "name": "교촌안길",
+    "name:en": "Gyochonan-gil",
+    "name:ko": "교촌안길",
+    "sidewalk": "no",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 913707825,
+  "center": {
+    "lat": 36.0018190,
+    "lon": 129.2573252
+  },
+  "tags": {
+    "highway": "service",
+    "name": "양동마을길",
+    "name:en": "Yangdongmaeul-gil",
+    "name:ja": "良洞マウルキル",
+    "name:ko": "양동마을길",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 952507563,
+  "center": {
+    "lat": 36.7710248,
+    "lon": 128.0736622
+  },
+  "tags": {
+    "bicycle": "no",
+    "highway": "path",
+    "name": "문경새재 오픈세트장",
+    "name:ko": "문경새재 오픈세트장",
+    "surface": "ground"
+  }
+},
+{
+  "type": "way",
+  "id": 952507564,
+  "center": {
+    "lat": 36.7713353,
+    "lon": 128.0741315
+  },
+  "tags": {
+    "bicycle": "no",
+    "highway": "path",
+    "name": "문경새재 오픈세트장",
+    "name:ko": "문경새재 오픈세트장",
+    "surface": "ground"
+  }
+},
+{
+  "type": "way",
+  "id": 952507565,
+  "center": {
+    "lat": 36.7718286,
+    "lon": 128.0745890
+  },
+  "tags": {
+    "bicycle": "no",
+    "highway": "path",
+    "name": "문경새재 오픈세트장",
+    "name:ko": "문경새재 오픈세트장",
+    "surface": "ground"
+  }
+},
+{
+  "type": "way",
+  "id": 952507566,
+  "center": {
+    "lat": 36.7729331,
+    "lon": 128.0748164
+  },
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "highway": "path",
+    "layer": "1",
+    "name": "문경새재 오픈세트장",
+    "name:ko": "문경새재 오픈세트장",
+    "surface": "ground"
+  }
+},
+{
+  "type": "way",
+  "id": 952507567,
+  "center": {
+    "lat": 36.7730543,
+    "lon": 128.0748846
+  },
+  "tags": {
+    "bicycle": "no",
+    "highway": "path",
+    "name": "문경새재 오픈세트장",
+    "name:ko": "문경새재 오픈세트장",
+    "surface": "ground"
+  }
+},
+{
+  "type": "way",
+  "id": 952507568,
+  "center": {
+    "lat": 36.7707588,
+    "lon": 128.0749158
+  },
+  "tags": {
+    "bicycle": "no",
+    "highway": "path",
+    "name": "문경새재 오픈세트장",
+    "name:ko": "문경새재 오픈세트장",
+    "surface": "ground"
+  }
+},
+{
+  "type": "way",
+  "id": 952507569,
+  "center": {
+    "lat": 36.7708004,
+    "lon": 128.0745682
+  },
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "highway": "path",
+    "layer": "1",
+    "name": "문경새재 오픈세트장",
+    "name:ko": "문경새재 오픈세트장",
+    "surface": "ground"
+  }
+},
+{
+  "type": "way",
+  "id": 1013424268,
+  "center": {
+    "lat": 35.9911083,
+    "lon": 129.5595556
+  },
+  "tags": {
+    "highway": "living_street",
+    "name": "구룡포길",
+    "name:el": "Γκούριονγκμπο-γκιλ",
+    "name:en": "Guryongpo-gil",
+    "name:ko": "구룡포길",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1026689583,
+  "center": {
+    "lat": 37.4833557,
+    "lon": 130.9008362
+  },
+  "tags": {
+    "addr:city": "Ulleung-gun",
+    "addr:province": "Gyeongsangbuk-do",
+    "addr:street": "90-17, Yaksuteo-gil",
+    "building": "yes",
+    "fee": "no",
+    "name": "독도박물관",
+    "name:en": "Dokdo Museum",
+    "name:ja": "独島博物館",
+    "name:ko": "독도박물관",
+    "name:ko-Hani": "獨島博物館",
+    "name:zh-Hans": "独岛博物馆",
+    "name:zh-Hant": "獨島博物館",
+    "tourism": "museum",
+    "wikidata": "Q491869",
+    "wikipedia": "ko:독도박물관"
+  }
+},
+{
+  "type": "way",
+  "id": 1030234341,
+  "center": {
+    "lat": 37.5230115,
+    "lon": 130.8151572
+  },
+  "tags": {
+    "amenity": "research_institute",
+    "name": "한국해양과학기술원 울릉도독도해양연구기지"
+  }
+},
+{
+  "type": "way",
+  "id": 1049475236,
+  "center": {
+    "lat": 37.2393646,
+    "lon": 131.8675760
+  },
+  "tags": {
+    "foot": "yes",
+    "highway": "service",
+    "lanes": "1",
+    "motor_vehicle": "no",
+    "name": "독도이사부길",
+    "name:el": "Ντόκτοϊσαμπου-γκιλ",
+    "name:ko": "독도이사부길",
+    "name:ko-Latn": "Dokdoisabu-gil",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1049475237,
+  "center": {
+    "lat": 37.2390955,
+    "lon": 131.8674637
+  },
+  "tags": {
+    "foot": "yes",
+    "highway": "footway",
+    "name": "독도이사부길",
+    "name:el": "Ντόκτοϊσαμπου-γκιλ",
+    "name:ko": "독도이사부길",
+    "name:ko-Latn": "Dokdoisabu-gil",
+    "name:zh": "独岛异斯夫路",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1049475238,
+  "center": {
+    "lat": 37.2392879,
+    "lon": 131.8680533
+  },
+  "tags": {
+    "foot": "yes",
+    "highway": "footway",
+    "name": "독도이사부길",
+    "name:el": "Ντόκτοϊσαμπου-γκιλ",
+    "name:ko": "독도이사부길",
+    "name:ko-Latn": "Dokdoisabu-gil",
+    "name:zh": "独岛异斯夫路"
+  }
+},
+{
+  "type": "way",
+  "id": 1068248548,
+  "center": {
+    "lat": 35.9723162,
+    "lon": 129.5483521
+  },
+  "tags": {
+    "construction": "yes",
+    "landuse": "residential",
+    "name": "구룡포 푸르지오"
+  }
+},
+{
+  "type": "way",
+  "id": 1109899567,
+  "center": {
+    "lat": 36.1214390,
+    "lon": 128.1716562
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "독도횟집"
+  }
+},
+{
+  "type": "way",
+  "id": 1112471854,
+  "center": {
+    "lat": 36.7886154,
+    "lon": 128.8949505
+  },
+  "tags": {
+    "building": "yes",
+    "information": "office",
+    "name": "청량산도립공원 관리사무소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 1112471856,
+  "center": {
+    "lat": 36.7880836,
+    "lon": 128.8938888
+  },
+  "tags": {
+    "building": "yes",
+    "name": "청량산박물관",
+    "name:ko": "청량산박물관",
+    "name:ko-Latn": "Cheongnyangsanbangmulgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1112680182,
+  "center": {
+    "lat": 36.7854929,
+    "lon": 128.9085488
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "청량산길",
+    "name:en": "Cheongnyangsan-gil",
+    "name:ko": "청량산길",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1112680183,
+  "center": {
+    "lat": 36.7849511,
+    "lon": 128.9146243
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "청량산길",
+    "name:en": "Cheongnyangsan-gil",
+    "name:ko": "청량산길",
+    "oneway": "yes",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1112683755,
+  "center": {
+    "lat": 36.7879810,
+    "lon": 128.8972111
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "청량산길",
+    "name:en": "Cheongnyangsan-gil",
+    "name:ko": "청량산길",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1112683756,
+  "center": {
+    "lat": 36.7877137,
+    "lon": 128.8980868
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "layer": "1",
+    "name": "청량산길",
+    "name:en": "Cheongnyangsan-gil",
+    "name:ko": "청량산길"
+  }
+},
+{
+  "type": "way",
+  "id": 1112683757,
+  "center": {
+    "lat": 36.7869030,
+    "lon": 128.9006084
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "청량산길",
+    "name:en": "Cheongnyangsan-gil",
+    "name:ko": "청량산길",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1112683758,
+  "center": {
+    "lat": 36.7861094,
+    "lon": 128.9031677
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "layer": "1",
+    "name": "청량산길",
+    "name:en": "Cheongnyangsan-gil",
+    "name:ko": "청량산길",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1112683763,
+  "center": {
+    "lat": 36.7851272,
+    "lon": 128.9140616
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "청량산길",
+    "name:en": "Cheongnyangsan-gil",
+    "name:ko": "청량산길",
+    "oneway": "yes",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1112683764,
+  "center": {
+    "lat": 36.7850961,
+    "lon": 128.9143601
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "layer": "1",
+    "name": "청량산길",
+    "name:en": "Cheongnyangsan-gil",
+    "name:ko": "청량산길",
+    "oneway": "yes",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1112683765,
+  "center": {
+    "lat": 36.7846547,
+    "lon": 128.9152074
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "청량산길",
+    "name:en": "Cheongnyangsan-gil",
+    "name:ko": "청량산길",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1112683766,
+  "center": {
+    "lat": 36.7845065,
+    "lon": 128.9156779
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "layer": "1",
+    "name": "청량산길",
+    "name:en": "Cheongnyangsan-gil",
+    "name:ko": "청량산길",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1112683767,
+  "center": {
+    "lat": 36.7827205,
+    "lon": 128.9212494
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "청량산길",
+    "name:en": "Cheongnyangsan-gil",
+    "name:ko": "청량산길",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1112683768,
+  "center": {
+    "lat": 36.7802648,
+    "lon": 128.9278992
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "layer": "1",
+    "name": "청량산길",
+    "name:en": "Cheongnyangsan-gil",
+    "name:ko": "청량산길",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1112719404,
+  "center": {
+    "lat": 36.7777378,
+    "lon": 128.9224275
+  },
+  "tags": {
+    "barrier": "city_wall",
+    "name": "청량산성"
+  }
+},
+{
+  "type": "way",
+  "id": 1112731765,
+  "center": {
+    "lat": 36.7776448,
+    "lon": 128.9457569
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "청량산길",
+    "name:en": "Cheongnyangsan-gil",
+    "name:ko": "청량산길",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1125786598,
+  "center": {
+    "lat": 35.9909557,
+    "lon": 129.5548893
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "구룡포길",
+    "name:el": "Γκούριονγκμπο-γκιλ",
+    "name:en": "Guryongpo-gil",
+    "name:ko": "구룡포길"
+  }
+},
+{
+  "type": "way",
+  "id": 1184946142,
+  "center": {
+    "lat": 36.7539277,
+    "lon": 128.0763911
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "문경새재자연생태공원",
+    "name:ko": "문경새재자연생태공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1186703717,
+  "center": {
+    "lat": 36.1378149,
+    "lon": 128.0936527
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "building",
+    "name": "봉황대",
+    "name:ko": "봉황대",
+    "wikidata": "Q11173713",
+    "wikipedia": "ko:봉황대"
+  }
+},
+{
+  "type": "way",
+  "id": 1190966987,
+  "center": {
+    "lat": 35.9936202,
+    "lon": 129.5597865
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포새로74번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1190966988,
+  "center": {
+    "lat": 35.9937915,
+    "lon": 129.5598569
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포새로66번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1190966989,
+  "center": {
+    "lat": 35.9944872,
+    "lon": 129.5603115
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포새로60번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1190966990,
+  "center": {
+    "lat": 35.9954716,
+    "lon": 129.5627070
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "구룡포지구로"
+  }
+},
+{
+  "type": "way",
+  "id": 1190966993,
+  "center": {
+    "lat": 35.9964816,
+    "lon": 129.5618142
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포새로"
+  }
+},
+{
+  "type": "way",
+  "id": 1218652759,
+  "center": {
+    "lat": 36.3910654,
+    "lon": 129.1421631
+  },
+  "tags": {
+    "building": "yes",
+    "name": "주왕산탐방안내소"
+  }
+},
+{
+  "type": "way",
+  "id": 1218652763,
+  "center": {
+    "lat": 36.3904646,
+    "lon": 129.1425258
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "주왕산대구식당"
+  }
+},
+{
+  "type": "way",
+  "id": 1227518989,
+  "center": {
+    "lat": 36.3884537,
+    "lon": 129.1355504
+  },
+  "tags": {
+    "building": "yes",
+    "name": "주왕산장",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "way",
+  "id": 1227971864,
+  "center": {
+    "lat": 36.3908463,
+    "lon": 129.1417387
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "주왕산버스터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1232855627,
+  "center": {
+    "lat": 36.3821691,
+    "lon": 129.1314992
+  },
+  "tags": {
+    "building": "yes",
+    "name": "주왕산파크모텔",
+    "name:en": "Park Motel",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "way",
+  "id": 1232855644,
+  "center": {
+    "lat": 36.3869590,
+    "lon": 129.1356389
+  },
+  "tags": {
+    "building": "yes",
+    "name": "주왕산모텔",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "way",
+  "id": 1281873883,
+  "center": {
+    "lat": 35.9974430,
+    "lon": 129.5637644
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포지구로14번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1281873884,
+  "center": {
+    "lat": 35.9975893,
+    "lon": 129.5644566
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포지구로4번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1281873885,
+  "center": {
+    "lat": 35.9974116,
+    "lon": 129.5636855
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포새로23번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1281873887,
+  "center": {
+    "lat": 35.9959344,
+    "lon": 129.5628370
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포새로45번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1300377931,
+  "center": {
+    "lat": 36.4136142,
+    "lon": 129.2795945
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1300403703,
+  "center": {
+    "lat": 36.4070229,
+    "lon": 129.2709233
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1300403710,
+  "center": {
+    "lat": 36.4004956,
+    "lon": 129.2625393
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1300426044,
+  "center": {
+    "lat": 36.3927694,
+    "lon": 129.2572290
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1300426051,
+  "center": {
+    "lat": 36.3849155,
+    "lon": 129.2556056
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1300650051,
+  "center": {
+    "lat": 36.3784635,
+    "lon": 129.2534713
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1300650052,
+  "center": {
+    "lat": 36.3753257,
+    "lon": 129.2521778
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1303137530,
+  "center": {
+    "lat": 36.3711247,
+    "lon": 129.2499264
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1303405264,
+  "center": {
+    "lat": 36.3457514,
+    "lon": 129.1874457
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1318007517,
+  "center": {
+    "lat": 36.3569364,
+    "lon": 129.1597293
+  },
+  "tags": {
+    "amenity": "police",
+    "building": "yes",
+    "name": "주왕산파출소"
+  }
+},
+{
+  "type": "way",
+  "id": 1318007519,
+  "center": {
+    "lat": 36.3569200,
+    "lon": 129.1594190
+  },
+  "tags": {
+    "building": "yes",
+    "name": "주왕산면사무소",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 1318007522,
+  "center": {
+    "lat": 36.3561372,
+    "lon": 129.1592219
+  },
+  "tags": {
+    "amenity": "post_office",
+    "building": "yes",
+    "name": "주왕산우체국"
+  }
+},
+{
+  "type": "way",
+  "id": 1319242318,
+  "center": {
+    "lat": 36.3667993,
+    "lon": 129.2475773
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1320348967,
+  "center": {
+    "lat": 36.4180592,
+    "lon": 129.2885139
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1329829953,
+  "center": {
+    "lat": 36.3939031,
+    "lon": 129.1420265
+  },
+  "tags": {
+    "building": "yes",
+    "name": "주왕산 국립공원 사무소",
+    "name:ko": "주왕산 국립공원",
+    "office": "quango"
+  }
+},
+{
+  "type": "way",
+  "id": 1330089330,
+  "center": {
+    "lat": 36.3877543,
+    "lon": 129.0866233
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:ko": "주왕산로",
+    "name:ko-Latn": "Juwangsan-ro",
+    "ref": "914"
+  }
+},
+{
+  "type": "way",
+  "id": 1330109128,
+  "center": {
+    "lat": 36.3820573,
+    "lon": 129.0994088
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914"
+  }
+},
+{
+  "type": "way",
+  "id": 1330112240,
+  "center": {
+    "lat": 36.3830831,
+    "lon": 129.1290869
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1330112241,
+  "center": {
+    "lat": 36.3830598,
+    "lon": 129.1289364
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1330112243,
+  "center": {
+    "lat": 36.3584907,
+    "lon": 129.1629769
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914"
+  }
+},
+{
+  "type": "way",
+  "id": 1330113210,
+  "center": {
+    "lat": 36.4006113,
+    "lon": 129.0677275
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914"
+  }
+},
+{
+  "type": "way",
+  "id": 1330372595,
+  "center": {
+    "lat": 36.3595342,
+    "lon": 129.1602412
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914"
+  }
+},
+{
+  "type": "way",
+  "id": 1330886620,
+  "center": {
+    "lat": 36.3575989,
+    "lon": 129.1658825
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914"
+  }
+},
+{
+  "type": "way",
+  "id": 1330886621,
+  "center": {
+    "lat": 36.3372693,
+    "lon": 129.2116805
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914"
+  }
+},
+{
+  "type": "way",
+  "id": 1330892059,
+  "center": {
+    "lat": 36.3575341,
+    "lon": 129.1661949
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914"
+  }
+},
+{
+  "type": "way",
+  "id": 1331961677,
+  "center": {
+    "lat": 36.3830889,
+    "lon": 129.1293763
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "주왕산로",
+    "name:en": "Juwangsan-ro",
+    "name:ko": "주왕산로",
+    "ref": "914",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1333473242,
+  "center": {
+    "lat": 35.9944098,
+    "lon": 129.2538766
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "양동마을길",
+    "name:en": "Yangdongmaeul-gil",
+    "name:ko": "양동마을길"
+  }
+},
+{
+  "type": "way",
+  "id": 1348175510,
+  "center": {
+    "lat": 36.9243666,
+    "lon": 128.5787249
+  },
+  "tags": {
+    "building": "yes",
+    "information": "office",
+    "name": "소수서원관광안내소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 1354539400,
+  "center": {
+    "lat": 35.9943120,
+    "lon": 129.5638249
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포지구로14번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1354539401,
+  "center": {
+    "lat": 35.9960741,
+    "lon": 129.5644895
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포지구로4번길",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1354539423,
+  "center": {
+    "lat": 35.9978010,
+    "lon": 129.5614801
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포새로24번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1354539433,
+  "center": {
+    "lat": 35.9932101,
+    "lon": 129.5626391
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포새로73번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1354786115,
+  "center": {
+    "lat": 35.9965788,
+    "lon": 129.5622498
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포새로33번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1354786116,
+  "center": {
+    "lat": 35.9968504,
+    "lon": 129.5610902
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포새로34번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1354786117,
+  "center": {
+    "lat": 35.9946721,
+    "lon": 129.5629789
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포새로65번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1358611309,
+  "center": {
+    "lat": 35.9830449,
+    "lon": 129.5502142
+  },
+  "tags": {
+    "addr:city": "포항시",
+    "addr:district": "남구",
+    "addr:housenumber": "17",
+    "addr:postcode": "37935",
+    "addr:province": "경상북도",
+    "addr:street": "병포길52번길",
+    "addr:subdistrict": "병포리",
+    "addr:town": "구룡포읍",
+    "amenity": "library",
+    "building": "yes",
+    "name": "포항시립구룡포도서관",
+    "name:ko": "포항시립구룡포도서관"
+  }
+},
+{
+  "type": "way",
+  "id": 1358611314,
+  "center": {
+    "lat": 35.9851418,
+    "lon": 129.5460720
+  },
+  "tags": {
+    "addr:city": "포항시",
+    "addr:district": "남구",
+    "addr:housenumber": "133",
+    "addr:postcode": "37936",
+    "addr:province": "경상북도",
+    "addr:street": "호미로",
+    "addr:subdistrict": "후동리",
+    "addr:town": "구룡포읍",
+    "building": "public",
+    "name": "구룡포읍 행정복지센터",
+    "name:ko": "구룡포읍 행정복지센터"
+  }
+},
+{
+  "type": "way",
+  "id": 1358611323,
+  "center": {
+    "lat": 35.9871565,
+    "lon": 129.5519875
+  },
+  "tags": {
+    "amenity": "parking",
+    "building": "yes",
+    "name": "구룡포항 공영주차장",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "way",
+  "id": 1422724260,
+  "center": {
+    "lat": 35.8222936,
+    "lon": 128.8272741
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "교촌길",
+    "name:en": "Gyochon-gil",
+    "name:ko": "교촌길",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1431495715,
+  "center": {
+    "lat": 36.0046672,
+    "lon": 129.2609234
+  },
+  "tags": {
+    "highway": "service",
+    "name": "양동마을길",
+    "name:en": "Yangdongmaeul-gil",
+    "name:ko": "양동마을길",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1472938467,
+  "center": {
+    "lat": 35.8330880,
+    "lon": 129.2141950
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "교촌길",
+    "name:en": "Gyochon-gil",
+    "name:ko": "교촌길",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1479639538,
+  "center": {
+    "lat": 35.9911204,
+    "lon": 129.5670196
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포리해녀길"
+  }
+},
+{
+  "type": "way",
+  "id": 1479639578,
+  "center": {
+    "lat": 35.9876208,
+    "lon": 129.5595281
+  },
+  "tags": {
+    "area": "yes",
+    "man_made": "breakwater",
+    "name": "구룡포북방파제"
+  }
+},
+{
+  "type": "way",
+  "id": 1479655848,
+  "center": {
+    "lat": 35.9926147,
+    "lon": 129.5596077
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포길117번길",
+    "name:en": "Guryongpo-gil 117beon-gil",
+    "name:ko": "구룡포길117번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1479655861,
+  "center": {
+    "lat": 35.9901601,
+    "lon": 129.5554909
+  },
+  "tags": {
+    "depot": "bus",
+    "industrial": "depot",
+    "landuse": "industrial",
+    "name": "구룡포환승센터 회차지"
+  }
+},
+{
+  "type": "way",
+  "id": 1479655872,
+  "center": {
+    "lat": 35.9957615,
+    "lon": 129.5604248
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포길117번길",
+    "name:en": "Guryongpo-gil 117beon-gil",
+    "name:ko": "구룡포길117번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1482375089,
+  "center": {
+    "lat": 36.8364760,
+    "lon": 128.5337245
+  },
+  "tags": {
+    "name": "봉황대",
+    "natural": "bare_rock"
+  }
+},
+{
+  "type": "way",
+  "id": 1490524794,
+  "center": {
+    "lat": 35.9876578,
+    "lon": 129.5510355
+  },
+  "tags": {
+    "bridge": "yes",
+    "bridge:name": "구룡포교",
+    "highway": "unclassified",
+    "layer": "1",
+    "name": "구룡포교"
+  }
+},
+{
+  "type": "way",
+  "id": 1490524797,
+  "center": {
+    "lat": 35.9897556,
+    "lon": 129.5520239
+  },
+  "tags": {
+    "highway": "footway",
+    "name": "구룡포길57번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1490974480,
+  "center": {
+    "lat": 35.9946277,
+    "lon": 129.5562280
+  },
+  "tags": {
+    "highway": "footway",
+    "name": "구룡포길101번길",
+    "name:en": "Guryongpo-gil 101beon-gil",
+    "name:ko": "구룡포길101번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1491139298,
+  "center": {
+    "lat": 35.9913261,
+    "lon": 129.5485254
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포길39번길",
+    "name:en": "Guryongpo-gil 39beon-gil",
+    "name:ko": "구룡포길39번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1491139303,
+  "center": {
+    "lat": 35.9945806,
+    "lon": 129.5474749
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "구룡포길57번길",
+    "name:en": "Guryongpo-gil 57beon-gil",
+    "name:ko": "구룡포길57번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1491153007,
+  "center": {
+    "lat": 35.9855483,
+    "lon": 129.5383622
+  },
+  "tags": {
+    "man_made": "wastewater_plant",
+    "name": "구룡포맑은물재생센터"
+  }
+},
+{
+  "type": "way",
+  "id": 1492205501,
+  "center": {
+    "lat": 35.9809690,
+    "lon": 129.5502653
+  },
+  "tags": {
+    "amenity": "library",
+    "building": "yes",
+    "name": "구룡포작은도서관"
+  }
+},
+{
+  "type": "way",
+  "id": 1492245508,
+  "center": {
+    "lat": 35.9731663,
+    "lon": 129.5495495
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "구룡포당사포어린이공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1492245523,
+  "center": {
+    "lat": 35.9700578,
+    "lon": 129.5512159
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "구룡포솔머리어린이공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1541548085,
+  "center": {
+    "lat": 36.7380125,
+    "lon": 128.1604918
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "resort",
+    "name": "문경새재리조트"
+  }
+},
+{
+  "type": "way",
+  "id": 1565776269,
+  "center": {
+    "lat": 36.0932444,
+    "lon": 128.5348793
+  },
+  "tags": {
+    "building": "warehouse",
+    "name": "교촌치킨",
+    "name:en": "KyoChon",
+    "name:ko": "교촌치킨",
+    "name:ko-Latn": "Gyochonchikin"
+  }
+},
+{
+  "type": "way",
+  "id": 1580008809,
+  "center": {
+    "lat": 36.7853890,
+    "lon": 128.9065193
+  },
+  "tags": {
+    "building": "yes",
+    "name": "청량산하늘아래펜션",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "way",
+  "id": 1580008810,
+  "center": {
+    "lat": 36.7854075,
+    "lon": 128.9063216
+  },
+  "tags": {
+    "building": "yes",
+    "name": "청량산폭포수퍼",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "way",
+  "id": 1583534254,
+  "center": {
+    "lat": 35.9917394,
+    "lon": 129.5565627
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "구룡포길",
+    "name:el": "Γκούριονγκμπο-γκιλ",
+    "name:en": "Guryongpo-gil",
+    "name:ko": "구룡포길",
+    "oneway": "yes",
+    "ref": "925"
+  }
+},
+{
+  "type": "way",
+  "id": 1583560747,
+  "center": {
+    "lat": 36.7802387,
+    "lon": 128.9277589
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "청량산길",
+    "name:en": "Cheongnyangsan-gil",
+    "name:ko": "청량산길",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1583560748,
+  "center": {
+    "lat": 36.7802425,
+    "lon": 128.9276697
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "layer": "1",
+    "name": "청량산길",
+    "name:en": "Cheongnyangsan-gil",
+    "name:ko": "청량산길",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1583560749,
+  "center": {
+    "lat": 36.7804885,
+    "lon": 128.9272186
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "청량산길",
+    "name:en": "Cheongnyangsan-gil",
+    "name:ko": "청량산길",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1583560750,
+  "center": {
+    "lat": 36.7807495,
+    "lon": 128.9267683
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "layer": "1",
+    "name": "청량산길",
+    "name:en": "Cheongnyangsan-gil",
+    "name:ko": "청량산길",
+    "ref": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1583563414,
+  "center": {
+    "lat": 36.7880164,
+    "lon": 128.9059512
+  },
+  "tags": {
+    "building": "yes",
+    "name": "카페청량산두들마을",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "way",
+  "id": 1583563416,
+  "center": {
+    "lat": 36.7881838,
+    "lon": 128.9059247
+  },
+  "tags": {
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "카페청량산두들마을"
+  }
+},
+{
+  "type": "relation",
+  "id": 6646538,
+  "center": {
+    "lat": 37.2428651,
+    "lon": 131.8670578
+  },
+  "tags": {
+    "alt_name:en": "Dokdo;Takeshima",
+    "alt_name:ja": "独島",
+    "alt_name:ko-Kana": "トクト",
+    "check_date": "2026-12-05",
+    "country": "KR",
+    "layer": "1",
+    "name": "독도",
+    "name:en": "Liancourt Rocks",
+    "name:fr": "Rochers Liancourt",
+    "name:ja": "竹島",
+    "name:ja-Hira": "たけしま",
+    "name:ja-Latn": "Takeshima",
+    "name:ko": "독도",
+    "name:ko-Hani": "獨島",
+    "name:ko-Latn": "Dokdo",
+    "name:ru": "Лианкур",
+    "name:th": "กองหินลีย็องกูร์",
+    "name:zh": "独岛",
+    "name:zh-Hans": "独岛",
+    "name:zh-Hant": "獨島",
+    "place": "archipelago",
+    "type": "multipolygon",
+    "website": "https://dokdo.mofa.go.kr/kor/",
+    "website:menu": "https://dokdo.mofa.go.kr/eng/",
+    "wikidata": "Q20317",
+    "wikipedia": "ko:독도"
+  }
+},
+{
+  "type": "relation",
+  "id": 7982492,
+  "center": {
+    "lat": 36.7585212,
+    "lon": 128.9092495
+  },
+  "tags": {
+    "name": "청량산",
+    "natural": "wood",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 8845252,
+  "center": {
+    "lat": 35.9828487,
+    "lon": 129.5442984
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "구룡포읍",
+    "name:el": "Γκούριονγκπο-ουπ",
+    "name:en": "Guryongpo-eup",
+    "name:ja": "九龍浦邑",
+    "name:ko": "구룡포읍",
+    "name:ko-Hani": "九龍浦邑",
+    "name:zh": "九龍浦邑",
+    "name:zh-Hans": "九龙浦邑",
+    "name:zh-Hant": "九龍浦邑",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9771266,
+  "center": {
+    "lat": 36.3643874,
+    "lon": 129.1510477
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "주왕산면",
+    "name:en": "Juwangsan-myeon",
+    "name:ko": "주왕산면",
+    "name:ko-Hani": "周王山面",
+    "name:zh": "周王山面",
+    "name:zh-Hant": "周王山面",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 12858457,
+  "center": {
+    "lat": 37.5377656,
+    "lon": 130.9075127
+  },
+  "tags": {
+    "name": "독도의용수비대기념관",
+    "type": "site"
+  }
+},
+{
+  "type": "relation",
+  "id": 12907714,
+  "center": {
+    "lat": 37.5011617,
+    "lon": 130.8561758
+  },
+  "tags": {
+    "alt_name:cs": "Dagelet",
+    "name": "울릉도",
+    "name:cs": "Ullung-do",
+    "name:de": "Ulleungdo",
+    "name:el": "Ούλουνγκντο",
+    "name:en": "Ulleungdo Island",
+    "name:ja": "鬱陵島",
+    "name:ja-Hira": "うるるんど",
+    "name:ko": "울릉도",
+    "name:ko-Hani": "鬱陵島",
+    "name:ko-Latn": "Ulleungdo",
+    "name:ru": "Уллындо",
+    "name:zh": "鬱陵島",
+    "name:zh-Hans": "郁陵岛",
+    "name:zh-Hant": "鬱陵島",
+    "place": "island",
+    "type": "multipolygon",
+    "wikidata": "Q41172",
+    "wikipedia": "ko:울릉도"
+  }
+},
+{
+  "type": "relation",
+  "id": 13117408,
+  "center": {
+    "lat": 35.8225316,
+    "lon": 129.2794843
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "경주국립공원",
+    "name:el": "Εθνικό Πάρκο Γκιόνγκτζου",
+    "name:en": "Gyeongju National Park",
+    "name:ja": "慶州 国立公園",
+    "name:ko": "경주국립공원",
+    "name:ko-Hani": "慶州國立公園",
+    "name:ko-Latn": "Gyeongju Gungnipgongwon",
+    "name:zh": "慶州國立公園",
+    "name:zh-Hans": "庆州国立公园",
+    "name:zh-Hant": "慶州國立公園",
+    "operator": "국립공원공단",
+    "operator:en": "Korea National Park Service",
+    "operator:ko": "국립공원공단",
+    "operator:type": "public",
+    "operator:website": "https://www.knps.or.kr/",
+    "operator:wikidata": "Q12585691",
+    "operator:wikipedia": "ko:국립공원공단",
+    "type": "multipolygon",
+    "wikidata": "Q491567"
+  }
+},
+{
+  "type": "relation",
+  "id": 17332251,
+  "center": {
+    "lat": 36.3976000,
+    "lon": 129.1636499
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "주왕산국립공원",
+    "name:el": "Εθνικό Πάρκο Τζούουανγκσαν",
+    "name:en": "Juwangsan National Park",
+    "name:ko": "주왕산국립공원",
+    "name:ko-Hani": "周王山國立公園",
+    "name:ko-Latn": "Juwangsan Gungnipgongwon",
+    "name:zh": "周王山國立公園",
+    "name:zh-Hans": "周王山國立公園",
+    "name:zh-Hant": "周王山國立公園",
+    "operator": "국립공원공단",
+    "operator:en": "Korea National Park Service",
+    "operator:ko": "국립공원공단",
+    "operator:type": "public",
+    "operator:website": "https://www.knps.or.kr/",
+    "operator:wikidata": "Q12585691",
+    "operator:wikipedia": "ko:국립공원공단",
+    "type": "multipolygon",
+    "wikidata": "Q494689",
+    "wikipedia": "en:Juwangsan National Park"
+  }
+},
+{
+  "type": "relation",
+  "id": 17335350,
+  "center": {
+    "lat": 37.1467142,
+    "lon": 128.9290288
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "태백산국립공원",
+    "name:el": "Εθνικό Πάρκο Τέμπεκσαν",
+    "name:en": "Taebaeksan National Park",
+    "name:ko": "태백산국립공원",
+    "name:ko-Hani": "太白山國立公園",
+    "name:ko-Latn": "Taebaeksan Gungnipgongwon",
+    "name:zh": "太白山國立公園",
+    "name:zh-Hans": "太白山國立公園",
+    "name:zh-Hant": "太白山國立公園",
+    "operator": "국립공원공단",
+    "operator:en": "Korea National Park Service",
+    "operator:ko": "국립공원공단",
+    "operator:type": "public",
+    "operator:website": "https://www.knps.or.kr/",
+    "operator:wikidata": "Q12585691",
+    "operator:wikipedia": "ko:국립공원공단",
+    "source": "Korea National Park Service",
+    "type": "multipolygon",
+    "wikidata": "Q27306451"
+  }
+},
+{
+  "type": "relation",
+  "id": 17336303,
+  "center": {
+    "lat": 36.9588648,
+    "lon": 128.5357593
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "소백산국립공원",
+    "name:en": "Sobaeksan National Park",
+    "name:ja": "小白山国立公園",
+    "name:ko": "소백산국립공원",
+    "name:zh-Hans": "小白山国立公园",
+    "name:zh-Hant": "小白山國立公園",
+    "operator": "국립공원공단",
+    "operator:en": "Korea National Park Service",
+    "operator:ko": "국립공원공단",
+    "operator:type": "public",
+    "operator:website": "https://www.knps.or.kr/",
+    "operator:wikidata": "Q12585691",
+    "operator:wikipedia": "ko:국립공원공단",
+    "type": "multipolygon",
+    "wikidata": "Q579632"
+  }
+},
+{
+  "type": "relation",
+  "id": 17336304,
+  "center": {
+    "lat": 36.8880634,
+    "lon": 128.1848278
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "월악산국립공원",
+    "name:en": "Woraksan National Park",
+    "name:ja": "月岳山国立公園",
+    "name:ko": "월악산국립공원",
+    "name:ko-Hani": "月岳山國立公園",
+    "name:zh-Hans": "月岳山国立公园",
+    "name:zh-Hant": "月岳山國立公園",
+    "operator": "국립공원공단",
+    "operator:en": "Korea National Park Service",
+    "operator:ko": "국립공원공단",
+    "operator:type": "public",
+    "operator:website": "https://www.knps.or.kr/",
+    "operator:wikidata": "Q12585691",
+    "operator:wikipedia": "ko:국립공원공단",
+    "source": "Korea National Park Service",
+    "type": "multipolygon",
+    "wikidata": "Q8034123"
+  }
+},
+{
+  "type": "relation",
+  "id": 17336362,
+  "center": {
+    "lat": 36.6209810,
+    "lon": 127.8784670
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "속리산국립공원",
+    "name:en": "Songnisan National Park",
+    "name:ja": "俗離山国立公園",
+    "name:ko": "속리산국립공원",
+    "name:ko-Hani": "俗離山國立公園",
+    "name:zh-Hans": "俗离山国立公园",
+    "name:zh-Hant": "俗離山國立公園",
+    "operator": "국립공원공단",
+    "operator:en": "Korea National Park Service",
+    "operator:ko": "국립공원공단",
+    "operator:type": "public",
+    "operator:website": "https://www.knps.or.kr/",
+    "operator:wikidata": "Q12585691",
+    "operator:wikipedia": "ko:국립공원공단",
+    "type": "multipolygon",
+    "wikidata": "Q2889792",
+    "wikipedia": "en:Songnisan National Park"
+  }
+},
+{
+  "type": "relation",
+  "id": 17336365,
+  "center": {
+    "lat": 35.8016893,
+    "lon": 128.1096706
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "가야산국립공원",
+    "name:en": "Gayasan National Park",
+    "name:ja": "伽倻山国立公園",
+    "name:ko": "가야산국립공원",
+    "name:ko-Hani": "伽倻山國立公園",
+    "name:ko-Latn": "Gayasan Gungnipgongwon",
+    "name:zh": "伽倻山國立公園",
+    "name:zh-Hans": "伽倻山国立公园",
+    "name:zh-Hant": "伽倻山國立公園",
+    "operator": "국립공원공단",
+    "operator:en": "Korea National Park Service",
+    "operator:ko": "국립공원공단",
+    "operator:type": "public",
+    "operator:website": "https://www.knps.or.kr/",
+    "operator:wikidata": "Q12585691",
+    "operator:wikipedia": "ko:국립공원공단",
+    "type": "multipolygon",
+    "website": "http://gaya.knps.or.kr",
+    "wikidata": "Q490975"
+  }
+},
+{
+  "type": "relation",
+  "id": 17919432,
+  "center": {
+    "lat": 36.0276536,
+    "lon": 129.4544884
+  },
+  "tags": {
+    "colour": "#47c83e",
+    "from": "양덕차고지",
+    "name": "포항 버스 900 (양덕-구룡포(공항)-양덕)",
+    "operator": "코리아와이드포항",
+    "ref": "900",
+    "route": "bus",
+    "to": "구룡포일본인가옥거리",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 17942140,
+  "center": {
+    "lat": 35.9892605,
+    "lon": 129.5441449
+  },
+  "tags": {
+    "from": "구룡포환승센터",
+    "name": "포항 버스 구룡포 (구룡포-후동-눌태1리-구룡포)",
+    "operator": "코리아와이드포항마을버스",
+    "ref": "구룡포",
+    "route": "bus",
+    "to": "눌태1리마을회관",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 17946808,
+  "center": {
+    "lat": 36.0119269,
+    "lon": 129.5649633
+  },
+  "tags": {
+    "from": "구룡포환승센터",
+    "name": "포항 버스 구룡포 (구룡포-강사3리-구룡포)",
+    "operator": "코리아와이드포항마을버스",
+    "ref": "구룡포",
+    "route": "bus",
+    "to": "해봉사",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 17954258,
+  "center": {
+    "lat": 36.0276536,
+    "lon": 129.4544884
+  },
+  "tags": {
+    "colour": "#47c83e",
+    "from": "양덕차고지",
+    "name": "포항 버스 900 (양덕-구룡포-양덕)",
+    "operator": "포항버스",
+    "ref": "900",
+    "route": "bus",
+    "to": "양덕차고지",
+    "type": "route",
+    "via": "구룡포일본인가옥거리"
+  }
+},
+{
+  "type": "relation",
+  "id": 18070561,
+  "center": {
+    "lat": 36.0096988,
+    "lon": 129.5556372
+  },
+  "tags": {
+    "from": "해봉사",
+    "name": "포항 버스 구룡포 (강사3리-후동-눌태-구룡포)",
+    "operator": "코리아와이드포항마을버스",
+    "ref": "구룡포",
+    "route": "bus",
+    "to": "구룡포환승센터",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 18078514,
+  "center": {
+    "lat": 35.9345293,
+    "lon": 129.5355416
+  },
+  "tags": {
+    "from": "구룡포환승센터",
+    "name": "포항 버스 구룡포 (구룡포-구평3리-양포)",
+    "operator": "코리아와이드포항마을버스",
+    "ref": "구룡포",
+    "route": "bus",
+    "to": "양포삼거리",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 18078526,
+  "center": {
+    "lat": 35.9345293,
+    "lon": 129.5355416
+  },
+  "tags": {
+    "from": "구룡포환승센터",
+    "name": "포항 버스 구룡포 (구룡포-병포-구평3-영암-양포)",
+    "operator": "코리아와이드포항마을버스",
+    "ref": "구룡포",
+    "route": "bus",
+    "to": "양포삼거리",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 18078656,
+  "center": {
+    "lat": 35.9345293,
+    "lon": 129.5355416
+  },
+  "tags": {
+    "from": "구룡포환승센터",
+    "name": "포항 버스 구룡포 (구룡포-병포-영암-양포)",
+    "operator": "코리아와이드포항마을버스",
+    "ref": "구룡포",
+    "route": "bus",
+    "to": "양포삼거리",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 18078657,
+  "center": {
+    "lat": 35.9338626,
+    "lon": 129.5245537
+  },
+  "tags": {
+    "from": "구룡포환승센터",
+    "name": "포항 버스 구룡포 (구룡포-병포리-장기-양포)",
+    "operator": "코리아와이드포항마을버스",
+    "ref": "구룡포",
+    "route": "bus",
+    "to": "양포삼거리",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 18081622,
+  "center": {
+    "lat": 35.9345293,
+    "lon": 129.5355416
+  },
+  "tags": {
+    "from": "구룡포환승센터",
+    "name": "포항 버스 구룡포 (구룡포-양포)",
+    "operator": "코리아와이드포항마을버스",
+    "ref": "구룡포",
+    "route": "bus",
+    "to": "양포삼거리",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 18081626,
+  "center": {
+    "lat": 35.9345293,
+    "lon": 129.5355416
+  },
+  "tags": {
+    "from": "구룡포환승센터",
+    "name": "포항 버스 구룡포 (구룡포-영암-양포)",
+    "operator": "코리아와이드포항마을버스",
+    "ref": "구룡포",
+    "route": "bus",
+    "to": "양포삼거리",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 18081704,
+  "center": {
+    "lat": 35.9338626,
+    "lon": 129.5245537
+  },
+  "tags": {
+    "from": "구룡포환승센터",
+    "name": "포항 버스 구룡포 (구룡포-장기-양포)",
+    "operator": "코리아와이드포항마을버스",
+    "ref": "구룡포",
+    "route": "bus",
+    "to": "양포삼거리",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 18081710,
+  "center": {
+    "lat": 35.9341611,
+    "lon": 129.5352138
+  },
+  "tags": {
+    "from": "양포삼거리",
+    "name": "포항 버스 구룡포 (양포-모포-구룡포)",
+    "operator": "코리아와이드포항마을버스",
+    "ref": "구룡포",
+    "route": "bus",
+    "to": "구룡포환승센터",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 18081719,
+  "center": {
+    "lat": 35.9341611,
+    "lon": 129.5352138
+  },
+  "tags": {
+    "from": "양포삼거리",
+    "name": "포항 버스 구룡포 (양포-병포리-구룡포)",
+    "operator": "코리아와이드포항마을버스",
+    "ref": "구룡포",
+    "route": "bus",
+    "to": "구룡포환승센터",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 18081726,
+  "center": {
+    "lat": 35.9341611,
+    "lon": 129.5352138
+  },
+  "tags": {
+    "from": "양포삼거리",
+    "name": "포항 버스 구룡포 (양포-영암-구룡포)",
+    "operator": "코리아와이드포항마을버스",
+    "ref": "구룡포",
+    "route": "bus",
+    "to": "구룡포환승센터",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 18085405,
+  "center": {
+    "lat": 35.9341611,
+    "lon": 129.5352138
+  },
+  "tags": {
+    "from": "양포삼거리",
+    "name": "포항 버스 구룡포 (양포-영암-구평3리-병포리)",
+    "operator": "코리아와이드포항마을버스",
+    "ref": "구룡포",
+    "route": "bus",
+    "to": "구룡포환승센터",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 18085406,
+  "center": {
+    "lat": 35.9341611,
+    "lon": 129.5352138
+  },
+  "tags": {
+    "from": "양포삼거리",
+    "name": "포항 버스 구룡포 (양포-영암-모포-구룡포)",
+    "operator": "코리아와이드포항마을버스",
+    "ref": "구룡포",
+    "route": "bus",
+    "to": "구룡포환승센터",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 18085413,
+  "center": {
+    "lat": 35.9335173,
+    "lon": 129.5242103
+  },
+  "tags": {
+    "from": "양포삼거리",
+    "name": "포항 버스 구룡포 (양포-장기-모포-구룡포)",
+    "operator": "코리아와이드포항마을버스",
+    "ref": "구룡포",
+    "route": "bus",
+    "to": "구룡포환승센터",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 18085414,
+  "center": {
+    "lat": 35.9335173,
+    "lon": 129.5242103
+  },
+  "tags": {
+    "from": "양포삼거리",
+    "name": "포항 버스 구룡포 (양포-장기-병포-구룡포)",
+    "operator": "코리아와이드포항마을버스",
+    "ref": "구룡포",
+    "route": "bus",
+    "to": "구룡포환승센터",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 18282605,
+  "center": {
+    "lat": 35.9271857,
+    "lon": 129.2178573
+  },
+  "tags": {
+    "from": "옥산1리.독락당",
+    "name": "경주 버스 203 (옥산서원-양동마을-터미널)",
+    "operator": "새천년미소",
+    "ref": "203",
+    "route": "bus",
+    "to": "터미널 종점(하차전용)",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 18282633,
+  "center": {
+    "lat": 35.9284046,
+    "lon": 129.2178573
+  },
+  "tags": {
+    "from": "시외버스터미널",
+    "name": "경주 버스 203 (터미널-양동마을-옥산서원)",
+    "operator": "새천년미소",
+    "ref": "203",
+    "route": "bus",
+    "to": "옥산1리.독락당",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 19626459,
+  "center": {
+    "lat": 36.0224599,
+    "lon": 129.2319187
+  },
+  "tags": {
+    "from": "안강LH아파트/안강서부터미널(하)",
+    "name": "경주 버스 252 (안강-양동마을-달성-안강)",
+    "operator": "새천년미소",
+    "ref": "252",
+    "route": "bus",
+    "to": "안계1리.사골마을",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 19626504,
+  "center": {
+    "lat": 36.0083061,
+    "lon": 129.2319187
+  },
+  "tags": {
+    "from": "안강LH아파트/안강서부터미널(하)",
+    "name": "경주 버스 252 (안강-달성-양동마을-대동-안강)",
+    "operator": "새천년미소",
+    "ref": "252",
+    "route": "bus",
+    "to": "안계1리.사골마을",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 19626526,
+  "center": {
+    "lat": 36.0224599,
+    "lon": 129.2319187
+  },
+  "tags": {
+    "from": "안강LH아파트/안강서부터미널(하)",
+    "name": "경주 버스 252 (안강터미널-양동마을-달성-안강터미널)",
+    "operator": "새천년미소",
+    "ref": "252",
+    "route": "bus",
+    "to": "안계1리.사골마을",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 19626584,
+  "center": {
+    "lat": 36.0225230,
+    "lon": 129.2319187
+  },
+  "tags": {
+    "from": "안강LH아파트/안강서부터미널(하)",
+    "name": "경주 버스 252 (안강터미널-달성-양동마을-안강터미널)",
+    "operator": "새천년미소",
+    "ref": "252",
+    "route": "bus",
+    "to": "안계1리.사골마을",
+    "type": "route"
+  }
+}
+
+  ]
+}
