@@ -12,10 +12,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TAG = sys.argv[1] if len(sys.argv) > 1 else "20261206-47"
 SRC = os.path.join(ROOT, "data", "osm", TAG)
 AREA = TAG.split("-")[1]
-AREA_NAME = {"47": "경상북도", "46": "전라남도·광주", "41": "경기도", "11": "서울"}[AREA]
+AREA_NAME = {"47": "경상북도", "46": "전라남도·광주", "41": "경기도", "11": "서울", "48": "부산·경상남도"}[AREA]
 load = lambda n: json.load(open(os.path.join(SRC, n), encoding="utf8"))["elements"]
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 
+BUSAN = {"중구", "서구", "동구", "영도구", "부산진구", "동래구", "남구", "북구", "해운대구", "사하구", "금정구", "강서구", "연제구", "수영구", "사상구", "기장군"}
 # ---------- 시군구 경계 ----------
 sgg = []
 for rel in load("sigungu.json"):
@@ -31,6 +32,8 @@ for rel in load("sigungu.json"):
     nm = rel["tags"]["name"]
     if AREA == "46" and nm in ("동구", "서구", "남구", "북구", "광산구"):
         nm = "광주 " + nm  # OSM은 전남·광주를 「전남광주통합특별시」 하나로 묶음
+    if AREA == "48" and nm in BUSAN:
+        nm = "부산 " + nm  # 부산광역시와 경상남도를 한 지역으로 묶어 보여 줌
     sgg.append({"name": nm, "geom": geom, "c": [round(c.y, 4), round(c.x, 4)]})
 sgg.sort(key=lambda s: s["name"])
 print("시군", len(sgg))
@@ -266,7 +269,8 @@ from collections import Counter
 print(Counter((p[1], p[2]) for p in places))
 
 # ---------- 교통 거점 ----------
-STATIONS_BY_AREA = {"11": {"서울": "k", "용산": "k", "수서": "k", "청량리": "e", "영등포": "i", "상봉": "e"}, "41": {
+STATIONS_BY_AREA = {"48": {"부산": "k", "구포": "k", "부전": "e", "센텀": "e", "신해운대": "e", "기장": "e", "사상": "i",
+    "밀양": "k", "진영": "k", "창원중앙": "k", "창원": "k", "마산": "k", "진주": "k", "물금": "k", "삼랑진": "i", "하동": "i", "북천": "i", "함안": "i"}, "11": {"서울": "k", "용산": "k", "수서": "k", "청량리": "e", "영등포": "i", "상봉": "e"}, "41": {
     "광명": "k", "수원": "k", "행신": "k", "평택지제": "k", "동탄": "k", "양평": "e", "용문": "e",
     "평택": "i", "오산": "i", "가평": "i", "청평": "i", "지평": "i", "연천": "i", "안성": "i",
 }, "46": {
