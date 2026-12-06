@@ -1,0 +1,5770 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-06T13:13:20Z",
+    "timestamp_areas_base": "2026-12-06T09:20:05Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 288169256,
+  "lat": 37.5522060,
+  "lon": 126.9879609,
+  "tags": {
+    "ele": "267",
+    "name": "남산",
+    "name:en": "Namsan Mountain",
+    "name:ja": "南山",
+    "name:ko": "남산",
+    "name:ru": "Намсан",
+    "name:zh": "南山",
+    "name:zh-Hans": "南山",
+    "name:zh-Hant": "南山",
+    "natural": "peak",
+    "source:ele": "Sign at Geographic Centre of Seoul, according to wikipedia it's either 262 or 265 m",
+    "wikidata": "Q484448",
+    "wikipedia": "ko:남산 (서울)"
+  }
+},
+{
+  "type": "node",
+  "id": 368733743,
+  "lat": 37.5330137,
+  "lon": 126.8603627,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "화곡 동 남부 시장",
+    "name:en": "Hwagok-dong Nambu Market",
+    "name:ko": "화곡 동 남부 시장",
+    "name:ko-Latn": "Chogamaeulminsokchon"
+  }
+},
+{
+  "type": "node",
+  "id": 368867450,
+  "lat": 37.5724765,
+  "lon": 126.9876566,
+  "tags": {
+    "amenity": "marketplace",
+    "level": "-1",
+    "name": "낙원상가",
+    "name:en": "Nakwon Arcade",
+    "name:ja": "楽園商街",
+    "name:ko": "낙원상가",
+    "name:ko-Latn": "Nakwonsangga",
+    "roof": "-1"
+  }
+},
+{
+  "type": "node",
+  "id": 414686077,
+  "lat": 37.5941409,
+  "lon": 126.9187803,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "응암시장",
+    "name:en": "Eungam Market",
+    "name:ko": "응암시장",
+    "name:ko-Latn": "Eungamsijang"
+  }
+},
+{
+  "type": "node",
+  "id": 414686132,
+  "lat": 37.6089900,
+  "lon": 126.9268100,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "대조.불광시장",
+    "name:en": "Daejo . Bulgwang Market",
+    "name:ko": "대조.불광시장",
+    "name:ko-Latn": "Daejo . Bulgwangsijang"
+  }
+},
+{
+  "type": "node",
+  "id": 1921545449,
+  "lat": 37.5642248,
+  "lon": 126.8500339,
+  "tags": {
+    "branch": "가양점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "check_date": "2023-12-29",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ja": "ホームプラス",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 1959913369,
+  "lat": 37.5469254,
+  "lon": 127.0489043,
+  "tags": {
+    "branch": "뚝섬점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ja": "ホームプラス トゥクソム店",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 2101146135,
+  "lat": 37.5026316,
+  "lon": 127.0501325,
+  "tags": {
+    "branch": "365대치점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "brand:wikipedia": "ko:홈플러스",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 2466549510,
+  "lat": 37.5805689,
+  "lon": 127.0820761,
+  "tags": {
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 2471012414,
+  "lat": 37.6085071,
+  "lon": 127.0872047,
+  "tags": {
+    "ele": "160",
+    "name": "봉화산",
+    "name:en": "MT. Bonghwa",
+    "name:ja": "熢火山",
+    "name:ko": "봉화산",
+    "natural": "peak",
+    "wikidata": "Q27308629"
+  }
+},
+{
+  "type": "node",
+  "id": 2602481973,
+  "lat": 37.5315724,
+  "lon": 126.8474368,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "까치산 시장"
+  }
+},
+{
+  "type": "node",
+  "id": 2668196921,
+  "lat": 37.4689286,
+  "lon": 127.0612184,
+  "tags": {
+    "ele": "306",
+    "name": "구룡산",
+    "name:en": "Guryongsan Mountain",
+    "name:ja": "九龍山",
+    "name:ko": "구룡산",
+    "name:ko-Hani": "九龍山",
+    "name:zh": "九龍山",
+    "name:zh-Hans": "九龙山",
+    "name:zh-Hant": "九龍山",
+    "natural": "peak",
+    "wikidata": "Q27300956"
+  }
+},
+{
+  "type": "node",
+  "id": 2668200158,
+  "lat": 37.4748215,
+  "lon": 127.0790068,
+  "tags": {
+    "ele": "293",
+    "name": "대모산",
+    "name:en": "Daemosan Mountain",
+    "name:ja": "大母山",
+    "name:ko": "대모산",
+    "name:ko-Hani": "大母山",
+    "name:zh": "大母山",
+    "name:zh-Hant": "大母山",
+    "natural": "peak",
+    "wikidata": "Q12591497",
+    "wikipedia": "ko:대모산"
+  }
+},
+{
+  "type": "node",
+  "id": 2668258478,
+  "lat": 37.5916113,
+  "lon": 126.9278193,
+  "tags": {
+    "ele": "215",
+    "name": "백련산",
+    "name:ja": "白蓮山",
+    "name:ko": "백련산",
+    "natural": "peak",
+    "wikidata": "Q4841277"
+  }
+},
+{
+  "type": "node",
+  "id": 2668271331,
+  "lat": 37.5930264,
+  "lon": 126.9737648,
+  "tags": {
+    "ele": "342",
+    "name": "북악산(백악산)",
+    "name:en": "Bugaksan",
+    "name:ja": "北岳山(白岳山)",
+    "name:ko": "북악산(백악산)",
+    "natural": "peak",
+    "wikidata": "Q625677",
+    "wikipedia": "en:Bugaksan"
+  }
+},
+{
+  "type": "node",
+  "id": 2668320332,
+  "lat": 37.5769300,
+  "lon": 126.9457832,
+  "tags": {
+    "alt_name": "무악산",
+    "alt_name:en": "Muaksan",
+    "alt_name:ko": "무악산",
+    "ele": "295.9",
+    "name": "안산",
+    "name:en": "Ansan Mountain",
+    "name:ja": "鞍山",
+    "name:ko": "안산",
+    "natural": "peak",
+    "wikidata": "Q27288900"
+  }
+},
+{
+  "type": "node",
+  "id": 2668324234,
+  "lat": 37.5442413,
+  "lon": 126.8786168,
+  "tags": {
+    "ele": "78",
+    "name": "용왕산",
+    "name:ko": "용왕산",
+    "natural": "peak",
+    "wikidata": "Q12608731"
+  }
+},
+{
+  "type": "node",
+  "id": 2668326235,
+  "lat": 37.4704800,
+  "lon": 127.0091300,
+  "tags": {
+    "ele": "293",
+    "name": "우면산",
+    "name:en": "Umyeonsan",
+    "name:ja": "牛眠山",
+    "name:ko": "우면산",
+    "natural": "peak",
+    "wikidata": "Q27300886"
+  }
+},
+{
+  "type": "node",
+  "id": 2668327734,
+  "lat": 37.5476323,
+  "lon": 127.0298604,
+  "tags": {
+    "ele": "95",
+    "name": "응봉산",
+    "name:en": "Eungbong mountain",
+    "name:ja": "鷹峰山",
+    "name:ko": "응봉산",
+    "name:ko-Hani": "鷹峰山",
+    "name:ko-Kana": "ウンボンサン",
+    "name:ko-Latn": "Eungbongsan",
+    "natural": "peak",
+    "wikidata": "Q8017617",
+    "wikipedia": "ko:응봉산 (서울)"
+  }
+},
+{
+  "type": "node",
+  "id": 2668331568,
+  "lat": 37.6019840,
+  "lon": 127.0508026,
+  "tags": {
+    "ele": "140",
+    "name": "천장산",
+    "name:en": "Cheonjangsan",
+    "name:ko": "천장산",
+    "natural": "peak",
+    "wikidata": "Q16168779"
+  }
+},
+{
+  "type": "node",
+  "id": 3280289288,
+  "lat": 37.5636351,
+  "lon": 126.8102337,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Gonghang Market",
+    "name:ja": "空港市場"
+  }
+},
+{
+  "type": "node",
+  "id": 3280292546,
+  "lat": 37.5723326,
+  "lon": 126.8119986,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Bangshin Market"
+  }
+},
+{
+  "type": "node",
+  "id": 3390505498,
+  "lat": 37.5546221,
+  "lon": 126.9706869,
+  "tags": {
+    "branch": "서울역점",
+    "branch:en": "Seoul Station",
+    "branch:ja": "ソウル駅店",
+    "branch:ko": "서울역점",
+    "branch:zh": "首尔站店",
+    "level": "3-4",
+    "name": "롯데아울렛",
+    "name:en": "Lotte Outlets",
+    "name:ja": "ロッテアウトレット",
+    "name:ko": "롯데아울렛",
+    "name:zh": "乐天奥特莱斯",
+    "name:zh-Hans": "乐天奥特莱斯",
+    "name:zh-Hant": "樂天 Outlets",
+    "opening_hours": "11:00-21:00",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 3414261497,
+  "lat": 37.5158129,
+  "lon": 126.9069081,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "영등포구",
+    "addr:housename": "Lotte Department Store",
+    "branch": "영등포점",
+    "brand": "롯데백화점",
+    "brand:en": "Lotte Department Store",
+    "brand:ko": "롯데백화점",
+    "brand:wikidata": "Q489905",
+    "brand:wikipedia": "ko:롯데백화점",
+    "name": "롯데백화점",
+    "name:en": "Lotte Department Store",
+    "name:ja": "ロッテ百貨店",
+    "name:ko": "롯데백화점",
+    "name:zh": "樂天百貨",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 3422723891,
+  "lat": 37.5795918,
+  "lon": 126.8902513,
+  "tags": {
+    "building": "yes",
+    "level": "-1",
+    "name": "누리꿈몰",
+    "name:en": "Nuritkum Mall",
+    "name:ja": "ヌリックムモール",
+    "name:ko": "누리꿈몰",
+    "shop": "mall",
+    "source": "survey",
+    "website": "http://nuritkummall.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 3511747897,
+  "lat": 37.5176671,
+  "lon": 126.9051026,
+  "tags": {
+    "name": "신세계A관",
+    "name:en": "Shinsegae A",
+    "name:ja": "新世界百貨店 A館",
+    "opening_hours": "Su-Th 11:00-20:00; Fr-Sa 11:00-20:30",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 3511804095,
+  "lat": 37.5171700,
+  "lon": 126.9054140,
+  "tags": {
+    "check_date": "2024-10-29",
+    "name": "신세계B관",
+    "name:en": "Shinsegae B",
+    "name:ja": "新世界百貨店 B館",
+    "opening_hours": "Su-Th 11:00-20:30; Fr-Sa 11:00-20:30",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 3547160822,
+  "lat": 37.5689992,
+  "lon": 127.0088692,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "중구",
+    "addr:housenumber": "275",
+    "addr:street": "을지로",
+    "name": "두타",
+    "name:en": "doota",
+    "name:ja": "ドゥータ",
+    "name:ko": "두타",
+    "opening_hours": "Mo-Sa 10:30-05:00;Su 10:30-00:00",
+    "shop": "department_store",
+    "website": "http://www.doota-mall.com/index.do"
+  }
+},
+{
+  "type": "node",
+  "id": 3834145347,
+  "lat": 37.5130293,
+  "lon": 127.0582200,
+  "tags": {
+    "brand": "Lotte Duty Free",
+    "brand:wikidata": "Q12594196",
+    "brand:wikipedia": "ja:ロッテ免税店",
+    "check_date": "2026-11-29",
+    "duty_free": "yes",
+    "name": "Lotte Duty Free",
+    "name:en": "Lotte Duty Free",
+    "name:ja": "ロッテ免税",
+    "name:ko": "롯데면세점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 3975205975,
+  "lat": 37.5156678,
+  "lon": 127.0744930,
+  "tags": {
+    "name": "잠실종합운동장 스포츠상가",
+    "name:en": "Jamsil Sports Complex Sports Items Market",
+    "name:ja": "蚕室総合運動場 スポーツ商街",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 4059615689,
+  "lat": 37.5824530,
+  "lon": 126.9135411,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "서대문구",
+    "addr:housenumber": "112",
+    "addr:postcode": "03667",
+    "addr:street": "응암로",
+    "addr:subdistrict": "북가좌동",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "operator": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4186810289,
+  "lat": 37.5678064,
+  "lon": 126.8982637,
+  "tags": {
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ja": "ホームプラス",
+    "name:ko": "홈플러스",
+    "opening_hours": "Mo-Su 10:00-24:00",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "shop": "department_store",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4196342490,
+  "lat": 37.5571726,
+  "lon": 126.9058228,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "망원시장",
+    "name:en": "Mangwon market",
+    "name:ja": "望遠市場"
+  }
+},
+{
+  "type": "node",
+  "id": 4289910189,
+  "lat": 37.5635799,
+  "lon": 126.9817124,
+  "tags": {
+    "name": "롯데영플라자",
+    "name:en": "LOTTE Young Plaza",
+    "name:ja": "ロッテヤングプラザ",
+    "name:ko": "롯데영플라자",
+    "name:zh": "樂天百貨青春廣場",
+    "shop": "department_store",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4392549193,
+  "lat": 37.4796265,
+  "lon": 126.8846365,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "금천구",
+    "addr:housenumber": "278",
+    "addr:postcode": "08511",
+    "addr:street": "벚꽃로",
+    "addr:subdistrict": "가산동",
+    "internet_access": "wlan",
+    "name": "롯데팩토리아울렛 가산점",
+    "name:en": "Lotte Factory Outlet",
+    "name:ja": "ロッテアウトレット",
+    "phone": "+82 226232500",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4416271207,
+  "lat": 37.5695060,
+  "lon": 126.9761270,
+  "tags": {
+    "name": "동화면세점",
+    "name:en": "Donghwa Duty Free",
+    "name:ja": "東和免税店",
+    "name:ko": "동화면세점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4416275596,
+  "lat": 37.5197933,
+  "lon": 127.0228975,
+  "tags": {
+    "name": "Line Friends cafe & Store",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4416275597,
+  "lat": 37.5344480,
+  "lon": 126.9961900,
+  "tags": {
+    "name": "라인프렌즈 스토어 이태원",
+    "name:en": "Line Friends Store Itaewon",
+    "name:ja": "LINEフレンズストア梨泰院",
+    "name:ko": "라인프렌즈 스토어 이태원",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4422083112,
+  "lat": 37.5806543,
+  "lon": 127.0474490,
+  "tags": {
+    "branch": "청량리점",
+    "brand": "롯데백화점",
+    "brand:ko": "롯데백화점",
+    "brand:wikidata": "Q489905",
+    "name": "롯데백화점",
+    "name:en": "Lotte Department Store",
+    "name:ja": "ロッテ百貨店",
+    "name:kn": "ಲೋಟ್ ಮಾರ್ಟ್",
+    "name:ko": "롯데백화점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4581738308,
+  "lat": 37.5705123,
+  "lon": 126.9140239,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "모래내시장",
+    "name:en": "Moraenae market",
+    "name:ja": "モレネ市場"
+  }
+},
+{
+  "type": "node",
+  "id": 4600992239,
+  "lat": 37.5431044,
+  "lon": 126.8551098,
+  "tags": {
+    "alt_name": "매봉산",
+    "ele": "117",
+    "name": "봉제산",
+    "natural": "peak",
+    "wikidata": "Q27340605"
+  }
+},
+{
+  "type": "node",
+  "id": 4605214497,
+  "lat": 37.5041465,
+  "lon": 126.8380123,
+  "tags": {
+    "alt_name": "청룡산",
+    "ele": "108",
+    "name": "매봉산",
+    "name:zh": "梅峰山",
+    "natural": "peak",
+    "wikidata": "Q16219867"
+  }
+},
+{
+  "type": "node",
+  "id": 4635982950,
+  "lat": 37.5204973,
+  "lon": 126.8757042,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "양천구",
+    "addr:postcode": "158070",
+    "amenity": "marketplace",
+    "building": "market",
+    "name": "오목교시장"
+  }
+},
+{
+  "type": "node",
+  "id": 4637952696,
+  "lat": 37.5075934,
+  "lon": 127.0917335,
+  "tags": {
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4646474319,
+  "lat": 37.6362454,
+  "lon": 127.0303610,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "강북북부시장"
+  }
+},
+{
+  "type": "node",
+  "id": 4646646955,
+  "lat": 37.5458064,
+  "lon": 127.1421000,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강동구",
+    "addr:housenumber": "1571",
+    "addr:postcode": "05314",
+    "addr:street": "양재대로",
+    "addr:subdistrict": "천호동",
+    "branch": "강동점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ja": "ホームプラス 江東店",
+    "name:ko": "홈플러스",
+    "opening_hours": "Mo-Su,PH 10:00-24:00",
+    "phone": "+82-2-3400-8000",
+    "shop": "department_store",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4660093740,
+  "lat": 37.4748158,
+  "lon": 126.9656123,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "관악구",
+    "addr:housenumber": "16 농",
+    "addr:street": "인헌6길",
+    "amenity": "marketplace",
+    "name": "인헌시장",
+    "name:en": "Inheon Marketplace",
+    "phone": "+82 02 872 3223"
+  }
+},
+{
+  "type": "node",
+  "id": 4663760243,
+  "lat": 37.5353359,
+  "lon": 127.0100043,
+  "tags": {
+    "name": "에피세리",
+    "name:en": "Epicerie",
+    "name:ko": "쌀국수 소이연남",
+    "outdoor_seating": "yes",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 4706548291,
+  "lat": 37.5478837,
+  "lon": 126.8275267,
+  "tags": {
+    "ele": "72",
+    "name": "수명산",
+    "natural": "peak",
+    "wikidata": "Q27340608"
+  }
+},
+{
+  "type": "node",
+  "id": 4711512290,
+  "lat": 37.5687612,
+  "lon": 127.0078142,
+  "tags": {
+    "name": "현대시티아울렛 동대문점",
+    "name:en": "Hyundai City Outlets",
+    "name:ja": "現代シティアウトレット",
+    "name:zh": "現代城市出口商品購物中心",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4819047421,
+  "lat": 37.6550190,
+  "lon": 127.0611778,
+  "tags": {
+    "name": "롯데백화점 노원점",
+    "name:ja": "ロッテ百貨店 盧原店",
+    "name:ko": "롯데백화점 노원점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4893601122,
+  "lat": 37.5299107,
+  "lon": 126.9658517,
+  "tags": {
+    "name": "아이파크 백화점",
+    "name:en": "I'park department",
+    "name:ja": "アイパーク百貨店",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4909158622,
+  "lat": 37.4865928,
+  "lon": 126.8446547,
+  "tags": {
+    "ele": "125",
+    "name": "개웅산",
+    "natural": "peak",
+    "wikidata": "Q16179418"
+  }
+},
+{
+  "type": "node",
+  "id": 4918116221,
+  "lat": 37.5780180,
+  "lon": 127.0565433,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "동대문구",
+    "amenity": "marketplace",
+    "name": "전농로타리시장",
+    "name:en": "Jeonnong Rotary Market"
+  }
+},
+{
+  "type": "node",
+  "id": 4933675496,
+  "lat": 37.5322893,
+  "lon": 127.0284126,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "신사시장"
+  }
+},
+{
+  "type": "node",
+  "id": 5515194633,
+  "lat": 37.6256059,
+  "lon": 126.9562534,
+  "tags": {
+    "ele": "560.3",
+    "name": "비봉",
+    "name:en": "Bibong peak",
+    "name:ja": "碑峰",
+    "natural": "peak",
+    "wikidata": "Q27308631"
+  }
+},
+{
+  "type": "node",
+  "id": 5515194663,
+  "lat": 37.6656503,
+  "lon": 127.0244470,
+  "tags": {
+    "ele": "121.3",
+    "index_no": "3605",
+    "name": "시루봉",
+    "natural": "peak",
+    "wikidata": "Q27308614"
+  }
+},
+{
+  "type": "node",
+  "id": 5585753322,
+  "lat": 37.5653809,
+  "lon": 127.0003818,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "중부시장 신중부시장(건어물)",
+    "name:en": "Jungbu market, Shinjungbu Market",
+    "name:ja": "中部市場 新中部市場(乾物)",
+    "name:ko": "중부시장"
+  }
+},
+{
+  "type": "node",
+  "id": 5614711178,
+  "lat": 37.5057653,
+  "lon": 127.0046194,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "서초구",
+    "addr:housenumber": "지하200",
+    "addr:postcode": "06545",
+    "addr:street": "신반포로",
+    "addr:subdistrict": "잠원동",
+    "alt_name:en": "GoToMall;underground mall",
+    "level": "-1",
+    "name": "강남터미널지하쇼핑몰 (고투몰)",
+    "name:en": "GoTo Mall (Gangnam Terminal Underground Mall)",
+    "name:ja": "ゴートゥーモール (江南ターミナル地下ショッピングモール)",
+    "name:ko": "강남터미널지하쇼핑몰 (고투몰)",
+    "note:website": "Only HTTP website no HTTPS as of 2025-01-06",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "shop": "mall",
+    "website": "http://gotomall.kr"
+  }
+},
+{
+  "type": "node",
+  "id": 5670990221,
+  "lat": 37.5410915,
+  "lon": 127.1259357,
+  "tags": {
+    "name": "2001아울렛",
+    "name:ja": "2001アウトレット",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 5694115664,
+  "lat": 37.5731525,
+  "lon": 127.0177346,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "황학동벼룩시장",
+    "name:en": "Hwanghakdong flea market",
+    "name:ja": "黄鶴洞蚤の市",
+    "name:zh": "黄鹤洞跳蚤市场",
+    "opening_hours": "(sunrise+05:00)-sunset"
+  }
+},
+{
+  "type": "node",
+  "id": 5752905460,
+  "lat": 37.4838964,
+  "lon": 126.9542312,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "중앙시장",
+    "name:en": "Jungang Market",
+    "name:ko": "중앙시장"
+  }
+},
+{
+  "type": "node",
+  "id": 5785433612,
+  "lat": 37.5138594,
+  "lon": 127.1053952,
+  "tags": {
+    "brand": "Muji",
+    "brand:en": "Muji",
+    "brand:ja": "無印良品",
+    "brand:wikidata": "Q708789",
+    "brand:wikipedia": "en:Muji",
+    "level": "1",
+    "name": "무인양품",
+    "name:en": "Muji",
+    "name:ja": "無印良品",
+    "name:ko": "무인양품",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 5920996813,
+  "lat": 37.5701354,
+  "lon": 126.9847325,
+  "tags": {
+    "name": "종각지하쇼핑센터",
+    "name:en": "Jonggak underground shopping center",
+    "name:ja": "鐘閣地下ショッピングセンター",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "shop": "mall",
+    "website": "https://korean.visitseoul.net/shopping/%EC%A2%85%EA%B0%81%EC%A7%80%ED%95%98%EC%87%BC%ED%95%91%EC%84%BC%ED%84%B0_/488"
+  }
+},
+{
+  "type": "node",
+  "id": 5965511185,
+  "lat": 37.6050893,
+  "lon": 127.0764780,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "중랑구",
+    "addr:street": "동일로143길",
+    "addr:subdistrict": "묵동",
+    "amenity": "marketplace",
+    "name": "장미제일시장",
+    "name:en": "Local street market"
+  }
+},
+{
+  "type": "node",
+  "id": 6125916886,
+  "lat": 37.5704331,
+  "lon": 126.9747845,
+  "tags": {
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "name": "Home plus express",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 6348740585,
+  "lat": 37.4772749,
+  "lon": 127.1242637,
+  "tags": {
+    "check_date": "2026-09-13",
+    "name": "현대시티몰 가든파이브점",
+    "name:ja": "現代百貨店 ガーデンファイブ店",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 6482121989,
+  "lat": 37.5715763,
+  "lon": 127.0135267,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "창신동 문구･완구 종합시장",
+    "name:en": "Changsin-Dong Stationary&Toy market",
+    "name:ja": "昌信洞 文具・おもちゃ市場",
+    "name:ko": "창신동 문구･완구 종합시장"
+  }
+},
+{
+  "type": "node",
+  "id": 6505641385,
+  "lat": 37.5849993,
+  "lon": 126.9578822,
+  "tags": {
+    "ele": "338.2",
+    "name": "인왕산",
+    "name:en": "Inwangsan (Mt.)",
+    "name:ja": "仁王山",
+    "name:ko": "인왕산",
+    "natural": "peak",
+    "wikidata": "Q625942",
+    "wikipedia": "ko:인왕산"
+  }
+},
+{
+  "type": "node",
+  "id": 6524105372,
+  "lat": 37.4774960,
+  "lon": 127.1258367,
+  "tags": {
+    "check_date": "2026-05-24",
+    "name": "NC백화점",
+    "name:en": "NC Department Store",
+    "name:ja": "NC百貨店",
+    "operator": "이랜드그룹 (E-Land Group)",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 6586943204,
+  "lat": 37.5568592,
+  "lon": 126.9232400,
+  "tags": {
+    "check_date": "2025-01-16",
+    "name": "EXIT",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 6641803387,
+  "lat": 37.5641993,
+  "lon": 126.9867579,
+  "tags": {
+    "level": "-1",
+    "name": "1898광장",
+    "name:en": "1898 square",
+    "name:ja": "1898広場",
+    "name:ko": "1898광장",
+    "shop": "mall",
+    "wikipedia": "ko:1898광장"
+  }
+},
+{
+  "type": "node",
+  "id": 6665972902,
+  "lat": 37.5636467,
+  "lon": 126.9820198,
+  "tags": {
+    "level": "-1",
+    "name": "명동지하상가",
+    "name:en": "Myeongdong Underground Shopping Center",
+    "name:ja": "明洞地下商街",
+    "name:ko": "명동지하상가",
+    "shop": "mall",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6673823065,
+  "lat": 37.5639481,
+  "lon": 126.9805925,
+  "tags": {
+    "name": "소공 지하쇼핑센터",
+    "name:en": "Sogong Underground Shopping Center",
+    "name:ja": "小公 地下ショッピングセンター",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 6800391710,
+  "lat": 37.5580779,
+  "lon": 126.9055432,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "월드컵시장",
+    "name:en": "Wolrd cup market",
+    "name:ja": "ワールドカップ市場"
+  }
+},
+{
+  "type": "node",
+  "id": 7031598588,
+  "lat": 37.5030092,
+  "lon": 127.0275480,
+  "tags": {
+    "name": "Gangnam underground shopping",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 7054152072,
+  "lat": 37.4992807,
+  "lon": 126.9311526,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:country": "KR",
+    "addr:district": "동작구",
+    "addr:subdistrict": "상도동",
+    "amenity": "marketplace",
+    "name": "성대전통시장",
+    "name:en": "SeongDae Traditional Market",
+    "name:ko": "성대전통시장",
+    "website": "https://www.seongdaetm.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 7121551310,
+  "lat": 37.5806272,
+  "lon": 127.0431555,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "청량리통닭골목",
+    "name:en": "Lebensmittel Markt",
+    "name:ko": "청량리통닭골목"
+  }
+},
+{
+  "type": "node",
+  "id": 7208699085,
+  "lat": 37.5015104,
+  "lon": 127.0252977,
+  "tags": {
+    "name": "Folder Store",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 7208741387,
+  "lat": 37.4992170,
+  "lon": 127.0265362,
+  "tags": {
+    "name": "The Body Shop",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 7297927658,
+  "lat": 37.5612433,
+  "lon": 126.9818170,
+  "tags": {
+    "name": "회현 지하상가 2번 출입구",
+    "operator": "seoul metropolitan goverment",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 7297927659,
+  "lat": 37.5615277,
+  "lon": 126.9815991,
+  "tags": {
+    "name": "회현 지하상가1번 출입구",
+    "operator": "seoul metropolitan goverment",
+    "shop": "mall",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7297927665,
+  "lat": 37.5611376,
+  "lon": 126.9812159,
+  "tags": {
+    "name": "회현 지하상가 12번 출입구",
+    "operator": "seoul metropolitan goverment",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 7297927670,
+  "lat": 37.5610028,
+  "lon": 126.9814331,
+  "tags": {
+    "name": "회현 지하상가 11번 출입구",
+    "operator": "seoul metropolitan goverment",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 7518281760,
+  "lat": 37.5089717,
+  "lon": 127.0850067,
+  "tags": {
+    "alt_name": "새마을전통시장",
+    "amenity": "marketplace",
+    "covered": "arcade",
+    "name": "새마을시장",
+    "name:en": "Sae Village Market",
+    "name:ko": "새마을시장"
+  }
+},
+{
+  "type": "node",
+  "id": 7529107334,
+  "lat": 37.5129378,
+  "lon": 127.1015293,
+  "tags": {
+    "check_date": "2023-11-29",
+    "name": "롯데에비뉴엘 월드타워점",
+    "name:en": "Lotte Avenuel World Tower",
+    "name:ja": "ロッテアベニュエル ワールドタワー店",
+    "name:ko": "롯데에비뉴엘 월드타워점",
+    "opening_hours": "Mo-Su,PH 09:30-20:00",
+    "shop": "department_store",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7570474153,
+  "lat": 37.4478141,
+  "lon": 126.9309757,
+  "tags": {
+    "ele": "409",
+    "name": "장군봉",
+    "name:ko": "장군봉",
+    "natural": "peak",
+    "wikidata": "Q27301243"
+  }
+},
+{
+  "type": "node",
+  "id": 7625713713,
+  "lat": 37.5783959,
+  "lon": 127.0368516,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "서울약령시장",
+    "name:ko": "서울약령시장"
+  }
+},
+{
+  "type": "node",
+  "id": 8138596517,
+  "lat": 37.5513257,
+  "lon": 127.0897542,
+  "tags": {
+    "name": "Himart",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 8355681117,
+  "lat": 37.6413338,
+  "lon": 127.0253787,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "강북종합시장",
+    "name:en": "Gangbuk General Market"
+  }
+},
+{
+  "type": "node",
+  "id": 8386237137,
+  "lat": 37.5778055,
+  "lon": 127.0684719,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "전곡시장",
+    "name:en": "Jeonggok market",
+    "name:ja": "典谷市場",
+    "name:ko": "전곡시장"
+  }
+},
+{
+  "type": "node",
+  "id": 8487402017,
+  "lat": 37.4910351,
+  "lon": 126.9243042,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:country": "KR",
+    "addr:district": "동작구",
+    "addr:subdistrict": "신대방동",
+    "name": "다이소",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 8559861582,
+  "lat": 37.5316341,
+  "lon": 126.9856842,
+  "tags": {
+    "ele": "65.5",
+    "name": "둔지산",
+    "name:ko": "둔지산",
+    "natural": "peak",
+    "wikidata": "Q113550673",
+    "wikipedia": "ko:둔지산"
+  }
+},
+{
+  "type": "node",
+  "id": 9173218711,
+  "lat": 37.6556352,
+  "lon": 127.0151136,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "백운시장",
+    "name:en": "Baekun Market",
+    "name:ja": "白雲市場"
+  }
+},
+{
+  "type": "node",
+  "id": 9401105051,
+  "lat": 37.4843207,
+  "lon": 127.0379958,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "양재시장"
+  }
+},
+{
+  "type": "node",
+  "id": 9910869010,
+  "lat": 37.5436666,
+  "lon": 127.0699182,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "한아름시장"
+  }
+},
+{
+  "type": "node",
+  "id": 10063505306,
+  "lat": 37.5135775,
+  "lon": 127.1041813,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "송파구",
+    "addr:housenumber": "300",
+    "addr:postcode": "05551",
+    "addr:street": "올림픽로",
+    "addr:subdistrict": "신천동",
+    "name": "지존스토어",
+    "opening_hours": "Mo-Su 10:30-22:00",
+    "operator": "Zizone Store",
+    "phone": "+82 2 3213 4757",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 10177874269,
+  "lat": 37.4903324,
+  "lon": 126.9249341,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "관악구",
+    "addr:street": "봉천로",
+    "branch": "관악점",
+    "brand": "롯데백화점",
+    "brand:en": "Lotte Department Store",
+    "brand:ko": "롯데백화점",
+    "brand:wikidata": "Q489905",
+    "name": "롯데백화점",
+    "name:en": "Lotte Department Store",
+    "name:ja": "ロッテ百貨店 冠岳店",
+    "name:ko": "롯데백화점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 10252999064,
+  "lat": 37.5513528,
+  "lon": 126.9285778,
+  "tags": {
+    "ele": "101.9",
+    "name": "와우산",
+    "name:en": "Wausan Mountain",
+    "name:ja": "臥牛山",
+    "name:ko": "와우산",
+    "name:zh": "卧牛山",
+    "natural": "peak",
+    "wikidata": "Q16184916",
+    "wikipedia": "ko:와우산"
+  }
+},
+{
+  "type": "node",
+  "id": 10598879947,
+  "lat": 37.5342903,
+  "lon": 126.8477427,
+  "tags": {
+    "name": "휴대폰할인매장",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 11012784166,
+  "lat": 37.5743532,
+  "lon": 126.9836293,
+  "tags": {
+    "name": "안녕인사동",
+    "name:en": "Anyounginsadong",
+    "name:ja": "アンニョン仁寺洞",
+    "name:zh-Hant": "安寧仁寺洞",
+    "shop": "mall",
+    "website": "http://www.안녕인사동.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 11910362364,
+  "lat": 37.5351108,
+  "lon": 127.0095755,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "용산구",
+    "addr:floor": "2",
+    "addr:housenumber": "50",
+    "addr:postcode": "04419",
+    "addr:street": "한남대로20길",
+    "name": "헤스",
+    "name:en": "HATH",
+    "opening_hours": "24/7",
+    "operator": "HATH COMPANY",
+    "phone": "+82 2 790 8277",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 11932200271,
+  "lat": 37.5611721,
+  "lon": 126.8102808,
+  "tags": {
+    "name": "Daiso",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 13032613803,
+  "lat": 37.5390003,
+  "lon": 127.0714210,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "광진구",
+    "addr:housenumber": "92",
+    "addr:postcode": "05065",
+    "addr:street": "능동로",
+    "addr:subdistrict": "자양동",
+    "brand": "롯데백화점",
+    "brand:en": "Lotte Department Store",
+    "brand:ko": "롯데백화점",
+    "brand:wikidata": "Q489905",
+    "brand:wikipedia": "ko:롯데백화점",
+    "name": "롯데백화점",
+    "name:en": "Lotte Department Store",
+    "name:ja": "ロッテ百貨店",
+    "name:ko": "롯데백화점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 13040382044,
+  "lat": 37.5632384,
+  "lon": 126.8031098,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강서구",
+    "addr:housenumber": "38",
+    "addr:postcode": "07505",
+    "addr:street": "하늘길",
+    "addr:subdistrict": "방화동",
+    "branch": "김포공항점",
+    "brand": "롯데백화점",
+    "brand:en": "Lotte Department Store",
+    "brand:ko": "롯데백화점",
+    "brand:wikidata": "Q489905",
+    "brand:wikipedia": "ko:롯데백화점",
+    "check_date": "2024-03-03",
+    "name": "롯데백화점",
+    "name:en": "Lotte Department Store",
+    "name:ja": "ロッテ百貨店",
+    "name:ko": "롯데백화점",
+    "name:zh": "乐天百货",
+    "opening_hours": "Mo-Su 10:30-20:00",
+    "phone": "+82 02-6116-2500",
+    "shop": "department_store",
+    "website": "https://www.lotteshopping.com/branchShopGuide/floorGuideSub"
+  }
+},
+{
+  "type": "node",
+  "id": 13044088257,
+  "lat": 37.5657950,
+  "lon": 126.8003207,
+  "tags": {
+    "brand": "Lotte Duty Free",
+    "brand:wikidata": "Q12594196",
+    "duty_free": "yes",
+    "level": "3",
+    "name": "Lotte Duty Free",
+    "name:en": "Lotte Duty Free",
+    "name:ja": "ロッテ免税",
+    "name:ko": "롯데면세점",
+    "shop": "department_store",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 13438315405,
+  "lat": 37.5252799,
+  "lon": 126.9257610,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "영등포구",
+    "addr:housenumber": "10",
+    "addr:postcode": "07326",
+    "addr:street": "국제금융로",
+    "addr:subdistrict": "여의도동",
+    "landuse": "commercial",
+    "name": "IFC 서울",
+    "name:en": "IFC Seoul",
+    "name:ja": "IFCソウル",
+    "name:ko": "IFC 서울",
+    "official_name": "서울국제금융센터",
+    "official_name:en": "International Finance Centre Seoul",
+    "official_name:ko": "서울국제금융센터",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 14364234301,
+  "lat": 37.5714211,
+  "lon": 127.0140859,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Dongdaemun Market Toys Section"
+  }
+},
+{
+  "type": "way",
+  "id": 26281660,
+  "center": {
+    "lat": 37.5113152,
+    "lon": 127.0982456
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "송파구",
+    "addr:housenumber": "240",
+    "addr:postcode": "05554",
+    "addr:street": "올림픽로",
+    "addr:subdistrict": "잠실동",
+    "building": "yes",
+    "level": "5",
+    "name": "롯데월드",
+    "name:en": "Lotte World",
+    "name:ja": "ロッテワールド",
+    "name:ko": "롯데월드",
+    "name:zh": "乐天世界",
+    "shop": "mall",
+    "wikidata": "Q494668",
+    "wikipedia": "ko:롯데월드",
+    "wikipedia:en": "Lotte World",
+    "wikipedia:ja": "ロッテワールド"
+  }
+},
+{
+  "type": "way",
+  "id": 31856777,
+  "center": {
+    "lat": 37.5570668,
+    "lon": 126.9058022
+  },
+  "tags": {
+    "alt_name:en": "Mangwon Si-Jang",
+    "amenity": "marketplace",
+    "covered": "arcade",
+    "name": "망원시장",
+    "name:en": "Mangwon Market",
+    "name:ja": "望遠市場",
+    "name:ko": "망원시장",
+    "name:ko-Latn": "Mangwonsijang",
+    "opening_hours": "Mo-Su 09:00-21:00"
+  }
+},
+{
+  "type": "way",
+  "id": 38170215,
+  "center": {
+    "lat": 37.6097170,
+    "lon": 126.9288724
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "은평구",
+    "addr:housenumber": "20",
+    "addr:postcode": "03397",
+    "addr:street": "불광로",
+    "addr:subdistrict": "대조동",
+    "building": "yes",
+    "height": "78",
+    "level": "16",
+    "name": "NC백화점 불광점",
+    "name:en": "NC Department Store",
+    "name:ja": "NC百貨店 仏光店",
+    "shop": "department_store",
+    "start_date": "2005"
+  }
+},
+{
+  "type": "way",
+  "id": 38170384,
+  "center": {
+    "lat": 37.5651892,
+    "lon": 126.8984947
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "building:levels": "2",
+    "name": "마포농수산물시장",
+    "name:en": "Mapo Agricultural & Marine Products Market",
+    "name:ja": "麻浦農水産物市場",
+    "name:ko-Latn": "Mapo Nongsusanmulsijang"
+  }
+},
+{
+  "type": "way",
+  "id": 60839164,
+  "center": {
+    "lat": 37.5634010,
+    "lon": 126.9828739
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "중구",
+    "addr:housenumber": "14",
+    "addr:postcode": "04536",
+    "addr:street": "명동길",
+    "addr:subdistrict": "명동2가",
+    "building": "yes",
+    "building:levels": "7",
+    "name": "눈스퀘어",
+    "name:en": "Noonsquare",
+    "name:ja": "ヌーンスクエア",
+    "name:ko": "눈스퀘어",
+    "phone": "+82 1544 1122",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 64933046,
+  "center": {
+    "lat": 37.5349095,
+    "lon": 126.8770548
+  },
+  "tags": {
+    "alt_name:ko": "파리공원",
+    "leisure": "park",
+    "name": "목동 파리공원",
+    "name:en": "Paris Park",
+    "name:fr": "Parc de Paris",
+    "name:ja": "木洞パリ公園",
+    "name:ko": "목동 파리공원",
+    "wikidata": "Q12621454",
+    "wikipedia": "ko:파리공원"
+  }
+},
+{
+  "type": "way",
+  "id": 73533846,
+  "center": {
+    "lat": 37.5099818,
+    "lon": 127.1027285
+  },
+  "tags": {
+    "alt_name": "석촌호수공원",
+    "leisure": "park",
+    "name": "송파나루공원",
+    "name:en": "Songpa Naru Park",
+    "name:ja": "ソンパナル公園",
+    "name:ko": "송파나루공원",
+    "name:zh": "松坡渡口公园",
+    "website": "https://www.songpa.go.kr/user.kdf?a=songpa.culture.park.ParkApp&c=1002&seq=103&mode=View&pflag=2&cate_id=AC0102003000",
+    "wikidata": "Q16172386",
+    "wikipedia": "en:Seokchon Lake Park"
+  }
+},
+{
+  "type": "way",
+  "id": 73581553,
+  "center": {
+    "lat": 37.5102691,
+    "lon": 127.0762025
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "아시아공원",
+    "name:en": "Asia Park",
+    "name:ja": "アジア公園",
+    "name:ko": "아시아공원",
+    "name:zh": "亚洲公园",
+    "operator": "송파구청",
+    "operator:type": "government",
+    "short_name": "아시아공원",
+    "wikidata": "Q20010807",
+    "wikipedia": "en:Asia Park"
+  }
+},
+{
+  "type": "way",
+  "id": 74013224,
+  "center": {
+    "lat": 37.5086698,
+    "lon": 127.0597046
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강남구",
+    "addr:subdistrict": "삼성동",
+    "branch": "무역센터점",
+    "brand": "현대백화점",
+    "brand:en": "Hyundai Department Store",
+    "brand:ko": "현대백화점",
+    "brand:wikidata": "Q624388",
+    "building": "yes",
+    "building:levels": "10",
+    "name": "현대",
+    "name:en": "Hyundai",
+    "name:ja": "現代百貨店 貿易センター店",
+    "name:ko": "현대",
+    "name:zh": "現代百貨店 贸易中心店",
+    "operator": "현대백화점그룹",
+    "operator:en": "Hyundai Department Store Group",
+    "operator:ko": "현대백화점그룹",
+    "operator:wikidata": "Q5962584",
+    "shop": "department_store",
+    "website": "https://www.ehyundai.com"
+  }
+},
+{
+  "type": "way",
+  "id": 78503350,
+  "center": {
+    "lat": 37.5593503,
+    "lon": 126.9774421
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "남대문시장",
+    "name:en": "Namdaemun Market",
+    "name:ja": "南大門市場",
+    "name:ko": "남대문시장",
+    "name:zh": "南大门市场",
+    "tourism": "attraction",
+    "website": "http://www.namdaemunmarket.co.kr/",
+    "wikidata": "Q494687",
+    "wikipedia": "ko:남대문시장",
+    "wikipedia:en": "Namdaemun Market"
+  }
+},
+{
+  "type": "way",
+  "id": 159117108,
+  "center": {
+    "lat": 37.5050071,
+    "lon": 127.0042347
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "서초구",
+    "addr:housenumber": "176",
+    "addr:postcode": "06546",
+    "addr:street": "신반포로",
+    "addr:subdistrict": "반포동",
+    "branch": "강남점",
+    "brand": "Shinsegae",
+    "brand:en": "Shinsegae",
+    "brand:ko": "신세계",
+    "brand:wikidata": "Q490787",
+    "building": "yes",
+    "building:levels": "10",
+    "check_date": "2024-06-15",
+    "name": "신세계백화점",
+    "name:en": "Shinsegae Department Store",
+    "name:ja": "新世界百貨店",
+    "name:ko": "신세계백화점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 169915116,
+  "center": {
+    "lat": 37.4932729,
+    "lon": 127.1111995
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "가락농수산물종합도매시장",
+    "name:en": "Garak Agricultural & Marine Products Market",
+    "name:ja": "可楽農水産物総合卸売市場",
+    "name:ko": "가락농수산물종합도매시장",
+    "name:zh": "可乐农水产品综合批发市场"
+  }
+},
+{
+  "type": "way",
+  "id": 172470015,
+  "center": {
+    "lat": 37.6550438,
+    "lon": 127.0611547
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "11",
+    "height": "68",
+    "level": "12",
+    "name": "롯데백화점",
+    "name:en": "LOTTE department store",
+    "name:ja": "ロッテ百貨店",
+    "operator": "lotte",
+    "shop": "mall",
+    "start_date": "1992",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 174699443,
+  "center": {
+    "lat": 37.5385265,
+    "lon": 127.0729845
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "광진구",
+    "addr:housenumber": "272",
+    "addr:postcode": "05065",
+    "addr:street": "아차산로",
+    "addr:subdistrict": "자양동",
+    "building": "yes",
+    "building:levels": "4",
+    "name": "스타시티몰",
+    "name:en": "Star City Mall",
+    "name:ja": "スターシティーモール",
+    "name:ko": "스타시티몰",
+    "shop": "department_store",
+    "wikidata": "Q7600667"
+  }
+},
+{
+  "type": "way",
+  "id": 174866915,
+  "center": {
+    "lat": 37.5342412,
+    "lon": 127.0794869
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "자양골목시장 (Jayang Market)",
+    "name:en": "Jayang Market",
+    "name:ko": "자양골목시장",
+    "name:ko-Latn": "Jayanggolmoksijang"
+  }
+},
+{
+  "type": "way",
+  "id": 192743564,
+  "center": {
+    "lat": 37.5242866,
+    "lon": 127.0352484
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "도산공원",
+    "name:en": "Dosan Park",
+    "name:ja": "島山 公園",
+    "name:ko": "도산공원",
+    "name:ko-Latn": "Dosangongwon",
+    "opening_hours": "Mo-Fr 10:00-16:00; Sa 10:00-14:00; PH 10:00-14:00",
+    "wikidata": "Q484880"
+  }
+},
+{
+  "type": "way",
+  "id": 202365904,
+  "center": {
+    "lat": 37.5489415,
+    "lon": 127.0820154
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "서울어린이대공원",
+    "name:en": "Seoul Children's Grand Park",
+    "name:ja": "ソウルこども大公園",
+    "name:ko": "서울어린이대공원",
+    "short_name": "어린이대공원",
+    "website": "https://www.sisul.or.kr/open_content/childrenpark/",
+    "wikidata": "Q485465"
+  }
+},
+{
+  "type": "way",
+  "id": 221980510,
+  "center": {
+    "lat": 37.5446720,
+    "lon": 126.9607358
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "효창공원",
+    "name:en": "Hyochang Park",
+    "name:ja": "孝昌公園",
+    "name:ko": "효창공원",
+    "wikidata": "Q5957035",
+    "wikipedia": "en:Hyochang Park"
+  }
+},
+{
+  "type": "way",
+  "id": 223296619,
+  "center": {
+    "lat": 37.5560268,
+    "lon": 126.9652069
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "손기정체육공원",
+    "name:ja": "孫基禎体育公園",
+    "wikidata": "Q16220016",
+    "wikipedia": "ko:손기정",
+    "wikipedia:en": "Sohn Kee-chung Park"
+  }
+},
+{
+  "type": "way",
+  "id": 223434843,
+  "center": {
+    "lat": 37.5802592,
+    "lon": 127.0028420
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "종로구",
+    "addr:housenumber": "104",
+    "addr:postcode": "03087",
+    "addr:street": "대학로",
+    "addr:subdistrict": "동숭동",
+    "leisure": "park",
+    "name": "마로니에공원",
+    "name:en": "Marronnier Park",
+    "name:ja": "マロニエ公園",
+    "name:ko": "마로니에공원",
+    "phone": "+82 02-2148-4158",
+    "wikidata": "Q623956",
+    "wikipedia": "ko:마로니에공원",
+    "wikipedia:en": "Marronnier Park"
+  }
+},
+{
+  "type": "way",
+  "id": 229028027,
+  "center": {
+    "lat": 37.5730106,
+    "lon": 127.0182965
+  },
+  "tags": {
+    "alt_name": "동묘",
+    "check_date": "2026-09-20",
+    "historic": "yes",
+    "historic:civilization": "korean",
+    "historic:period": "joseon",
+    "leisure": "park",
+    "name": "서울 동관왕묘",
+    "name:en": "Dongmyo Shrine",
+    "name:ja": "東廟",
+    "name:ja-Hira": "とんみょ",
+    "name:ko": "서울 동관왕묘",
+    "name:ko-Latn": "Dongmyo",
+    "name:zh": "东庙公园",
+    "official_name": "서울 동관왕묘",
+    "place_of_worship": "shrine",
+    "religion": "confucian",
+    "wikidata": "Q626043",
+    "wikipedia": "en:Dongmyo"
+  }
+},
+{
+  "type": "way",
+  "id": 231826596,
+  "center": {
+    "lat": 37.5802938,
+    "lon": 126.9690830
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "highway": "service",
+    "name": "필운대로6길",
+    "name:en": "Pirundae-ro 6-gil",
+    "name:ko": "필운대로6길"
+  }
+},
+{
+  "type": "way",
+  "id": 233592423,
+  "center": {
+    "lat": 37.5641492,
+    "lon": 126.9815631
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "중구",
+    "addr:housenumber": "73",
+    "addr:postcode": "04533",
+    "addr:street": "남대문로",
+    "addr:subdistrict": "남대문로2가",
+    "building": "yes",
+    "building:levels": "20",
+    "height": "86",
+    "name": "에비뉴엘",
+    "name:en": "Avenuel",
+    "name:ja": "アベニュエル",
+    "name:ko": "에비뉴엘",
+    "name:zh": "樂天百貨公司",
+    "shop": "department_store",
+    "start_date": "1984",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 233592424,
+  "center": {
+    "lat": 37.5649285,
+    "lon": 126.9817315
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "중구",
+    "addr:housenumber": "81",
+    "addr:postcode": "04533",
+    "addr:street": "남대문로",
+    "addr:subdistrict": "소공동",
+    "branch": "본점",
+    "brand": "롯데백화점",
+    "brand:en": "Lotte Department Store",
+    "brand:ko": "롯데백화점",
+    "brand:wikidata": "Q489905",
+    "brand:wikipedia": "ko:롯데백화점",
+    "building": "yes",
+    "building:levels": "35",
+    "check_date": "2026-05-06",
+    "height": "147",
+    "name": "롯데백화점",
+    "name:en": "Lotte Department Store",
+    "name:ja": "ロッテ百貨店本店",
+    "name:ko": "롯데백화점",
+    "name:zh": "樂天百貨公司總店",
+    "opening_hours": "Mo-Th 10:30-20:00; Fr-Su, PH 10:30-20:30; ",
+    "phone": "+82 2 771 2500",
+    "shop": "department_store",
+    "start_date": "1979",
+    "website": "http://store.lotteshopping.com/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 239952169,
+  "center": {
+    "lat": 37.4894080,
+    "lon": 126.9569313
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "level": "24",
+    "name": "동아아파트상가"
+  }
+},
+{
+  "type": "way",
+  "id": 243515059,
+  "center": {
+    "lat": 37.4947360,
+    "lon": 127.0664138
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강남구",
+    "addr:subdistrict": "대치동",
+    "building": "yes",
+    "building:levels": "4",
+    "name": "미도종합상가",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 250175479,
+  "center": {
+    "lat": 37.5023124,
+    "lon": 126.8500619
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "고척근린시장 (Gochuck Neighborhood Market)",
+    "name:en": "Gochuck Neighborhood Market",
+    "name:ko": "고척근린시장"
+  }
+},
+{
+  "type": "way",
+  "id": 252899319,
+  "center": {
+    "lat": 37.5011367,
+    "lon": 126.8827692
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "9",
+    "height": "54",
+    "name": "NC백화점 구로점",
+    "name:en": "NC Department store Guro",
+    "name:ja": "NC百貨店 九老店",
+    "name:ko": "AK플라자구로점",
+    "shop": "department_store",
+    "start_date": "1993"
+  }
+},
+{
+  "type": "way",
+  "id": 253468714,
+  "center": {
+    "lat": 37.5290157,
+    "lon": 126.8760374
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "9",
+    "name": "행복한백화점",
+    "name:en": "Happy Department store",
+    "name:ja": "幸福な百貨店",
+    "opening_hours": "Mo-Fr 10:30-20:00; Sa-Su 10:30-20:00",
+    "shop": "department_store",
+    "website": "https://www.haengbok.com/main/main.do",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 253472727,
+  "center": {
+    "lat": 37.5278634,
+    "lon": 126.8299156
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "서서울호수공원",
+    "name:en": "West Seoul Lake Park",
+    "name:ja": "西ソウル湖水公園",
+    "name:ko": "서서울호수공원",
+    "name:zh": "西首尔湖水公园",
+    "wikidata": "Q7986464",
+    "wikipedia": "en:West Seoul Lake Park"
+  }
+},
+{
+  "type": "way",
+  "id": 254292805,
+  "center": {
+    "lat": 37.5265200,
+    "lon": 126.8752476
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "양천구",
+    "addr:housenumber": "257",
+    "addr:postcode": "07998",
+    "addr:street": "목동동로",
+    "addr:subdistrict": "목동",
+    "branch": "목동점",
+    "brand": "현대백화점",
+    "brand:en": "Hyundai Department Store",
+    "brand:ko": "현대백화점",
+    "brand:wikidata": "Q624388",
+    "building": "yes",
+    "name": "현대",
+    "name:en": "Hyundai",
+    "name:ja": "現代百貨店",
+    "name:ko": "현대",
+    "name:zh": "现代百货",
+    "operator": "현대백화점그룹",
+    "operator:en": "Hyundai Department Store Group",
+    "operator:ko": "현대백화점그룹",
+    "operator:wikidata": "Q5962584",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 256717283,
+  "center": {
+    "lat": 37.5280892,
+    "lon": 126.8424298
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "신월중앙시장"
+  }
+},
+{
+  "type": "way",
+  "id": 258026355,
+  "center": {
+    "lat": 37.6225235,
+    "lon": 127.0760740
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "layer": "1",
+    "name": "공릉동 도깨비시장",
+    "name:en": "Gongneung Market",
+    "name:ja": "孔陵洞 トッケビ市場",
+    "name:ko": "공릉시장",
+    "name:ko-Latn": "Gongneungsijang"
+  }
+},
+{
+  "type": "way",
+  "id": 260251281,
+  "center": {
+    "lat": 37.5181945,
+    "lon": 126.8958463
+  },
+  "tags": {
+    "branch": "영등포점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "yes",
+    "building:levels": "4",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ja": "ホームプラス",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 260251282,
+  "center": {
+    "lat": 37.5168838,
+    "lon": 126.8939567
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "문래근린공원",
+    "name:en": "Mullae Neighborhood Park",
+    "name:ja": "文来近隣公園",
+    "name:ko": "문래근린공원",
+    "wikidata": "Q97229870",
+    "wikipedia:en": "Mullae Park"
+  }
+},
+{
+  "type": "way",
+  "id": 261996465,
+  "center": {
+    "lat": 37.4694712,
+    "lon": 127.0356970
+  },
+  "tags": {
+    "alt_name:ko": "시민의숲",
+    "leisure": "park",
+    "name": "양재시민의숲",
+    "name:en": "Yangjae Citizen's Forest",
+    "name:ja": "良才市民の森",
+    "name:ko": "양재시민의숲",
+    "name:zh": "良才市民之林",
+    "wikidata": "Q15060384"
+  }
+},
+{
+  "type": "way",
+  "id": 268852001,
+  "center": {
+    "lat": 37.5571389,
+    "lon": 127.0077144
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "중구",
+    "addr:housenumber": "249",
+    "addr:postcode": "04605",
+    "addr:street": "동호로",
+    "addr:subdistrict": "장충동2가",
+    "building": "yes",
+    "name": "신라면세점",
+    "name:en": "Shilla Duty free shop",
+    "name:ja": "‎新羅免税店",
+    "name:ko": "신라면세점",
+    "phone": "+82 1688 1110",
+    "shop": "mall",
+    "website": "www.shilladfs.com"
+  }
+},
+{
+  "type": "way",
+  "id": 277523924,
+  "center": {
+    "lat": 37.5151462,
+    "lon": 126.9108901
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "영등포공원",
+    "name:en": "Yeongdeungpo Park",
+    "name:ja": "永登浦公園",
+    "name:ko": "영등포공원",
+    "wikidata": "Q65273774"
+  }
+},
+{
+  "type": "way",
+  "id": 283920718,
+  "center": {
+    "lat": 37.4890652,
+    "lon": 126.9494139
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "level": "5",
+    "name": "상가",
+    "name:en": "Shopping center",
+    "name:ko": "상가"
+  }
+},
+{
+  "type": "way",
+  "id": 285364009,
+  "center": {
+    "lat": 37.5136978,
+    "lon": 126.9487199
+  },
+  "tags": {
+    "ele": "100",
+    "leisure": "park",
+    "name": "사육신공원",
+    "name:en": "Sayuksin Park",
+    "name:ko": "사육신공원",
+    "wikidata": "Q12599807"
+  }
+},
+{
+  "type": "way",
+  "id": 286555214,
+  "center": {
+    "lat": 37.4932402,
+    "lon": 126.9210037
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:country": "KR",
+    "addr:district": "동작구",
+    "addr:subdistrict": "신대방동",
+    "communication:amateur_radio:pota": "KR-0887",
+    "leisure": "park",
+    "name": "보라매공원",
+    "name:en": "Boramae Park",
+    "name:ja": "ボラメ公園",
+    "name:ko": "보라매공원",
+    "name:zh": "波拉美公园",
+    "wikidata": "Q27301216"
+  }
+},
+{
+  "type": "way",
+  "id": 298768421,
+  "center": {
+    "lat": 37.6398174,
+    "lon": 127.0686015
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "노원구",
+    "addr:housenumber": "12",
+    "addr:postcode": "01783",
+    "addr:street": "동일로204가길",
+    "addr:subdistrict": "중계동",
+    "building": "yes",
+    "building:levels": "9",
+    "height": "40",
+    "name": "홈플러스 중계점",
+    "name:en": "Homeplus Junggye",
+    "name:ja": "ホームプラス 中渓店",
+    "name:ko": "홈플러스 중계점",
+    "shop": "mall",
+    "start_date": "1999"
+  }
+},
+{
+  "type": "way",
+  "id": 301284818,
+  "center": {
+    "lat": 37.5609819,
+    "lon": 126.9811883
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "중구",
+    "building": "yes",
+    "building:levels": "4",
+    "height": "25",
+    "name": "신세계백화점 본점 더 리저브",
+    "name:en": "Shinsegae Duty Free Myeongdong",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 303313567,
+  "center": {
+    "lat": 37.5704226,
+    "lon": 126.9614769
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "영천시장",
+    "name:en": "Yeongcheon Traditional Market",
+    "name:ja": "霊泉市場"
+  }
+},
+{
+  "type": "way",
+  "id": 306956698,
+  "center": {
+    "lat": 37.5508871,
+    "lon": 126.9137782
+  },
+  "tags": {
+    "max_level": "1",
+    "min_level": "-3",
+    "name": "메세나폴리스",
+    "name:en": "Mecenatpolis",
+    "name:ja": "メセナポリス",
+    "shop": "mall",
+    "website": "https://www.mecenatpolismall.co.kr/",
+    "wikidata": "Q21057977",
+    "wikipedia": "ko:메세나폴리스"
+  }
+},
+{
+  "type": "way",
+  "id": 307148952,
+  "center": {
+    "lat": 37.5807502,
+    "lon": 126.9700996
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "종로구",
+    "addr:housenumber": "18",
+    "addr:postcode": "03036",
+    "addr:street": "자하문로15길",
+    "addr:subdistrict": "통인동",
+    "amenity": "marketplace",
+    "building": "commercial",
+    "check_date": "2025-01-03",
+    "name": "통인시장",
+    "name:en": "Tongin Market",
+    "name:ja": "通仁市場",
+    "name:ko": "통인시장",
+    "phone": "+82 02-722-0911",
+    "website": "tonginmarket.co.kr",
+    "wikidata": "Q54858471",
+    "wikipedia": "en:Tongin Market"
+  }
+},
+{
+  "type": "way",
+  "id": 313260160,
+  "center": {
+    "lat": 37.4787153,
+    "lon": 126.8865236
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "금천구",
+    "addr:housenumber": "23",
+    "addr:postcode": "08511",
+    "addr:street": "디지털로9길",
+    "addr:subdistrict": "가산동",
+    "building": "yes",
+    "building:levels": "14",
+    "height": "60",
+    "name": "마리오아울렛 2관",
+    "name:ja": "MARIOアウトレット 2館",
+    "shop": "mall",
+    "start_date": "2004",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 314516468,
+  "center": {
+    "lat": 37.5512946,
+    "lon": 126.9636224
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "building:levels": "3",
+    "name": "만리시장",
+    "name:en": "Malli market",
+    "name:ja": "万里市場",
+    "name:ko": "만리시장"
+  }
+},
+{
+  "type": "way",
+  "id": 327035704,
+  "center": {
+    "lat": 37.5656101,
+    "lon": 127.0008511
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "Food market"
+  }
+},
+{
+  "type": "way",
+  "id": 332562900,
+  "center": {
+    "lat": 37.5944874,
+    "lon": 127.0523441
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "동대문구",
+    "addr:housenumber": "23",
+    "addr:postcode": "02447",
+    "addr:street": "경희대로",
+    "addr:subdistrict": "회기동",
+    "building": "yes",
+    "internet_access": "wlan",
+    "name": "경희플라자",
+    "name:en": "Kyunghee Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 340373569,
+  "center": {
+    "lat": 37.5691647,
+    "lon": 127.0149882
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "디오트 패션도매상가"
+  }
+},
+{
+  "type": "way",
+  "id": 343375297,
+  "center": {
+    "lat": 37.5744612,
+    "lon": 126.8405408
+  },
+  "tags": {
+    "fixme": "shape is approximate",
+    "leisure": "park",
+    "name": "궁산 근린공원",
+    "name:en": "Gungsan Park",
+    "name:ja": "宮山近隣公園",
+    "natural": "wood",
+    "wikidata": "Q27340609"
+  }
+},
+{
+  "type": "way",
+  "id": 344446760,
+  "center": {
+    "lat": 37.5202408,
+    "lon": 126.9068699
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "landuse": "commercial",
+    "name": "영등포전통시장",
+    "name:ja": "永登浦伝統市場"
+  }
+},
+{
+  "type": "way",
+  "id": 346902903,
+  "center": {
+    "lat": 37.4655904,
+    "lon": 127.0820738
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:housenumber": "36",
+    "addr:street": "헌인릉길",
+    "area": "yes",
+    "heritage:operator": "khl",
+    "historic": "yes",
+    "historic:civilization": "joseon",
+    "leisure": "park",
+    "name": "서울 헌릉과 인릉",
+    "name:en": "Heonilleung",
+    "name:ja": "獻仁陵",
+    "name:ko": "서울 헌릉과 인릉",
+    "phone": "+82 02-445-0347",
+    "tourism": "attraction",
+    "website": "https://royaltombs.cha.go.kr/html/HtmlPage.do?pg=/new/html/portal_01_09_01.jsp&mn=RT_01_09",
+    "whc:criteria": "(iii),(iv),(vi)",
+    "whc:inscription_date": "2009",
+    "wikidata": "Q7219765",
+    "wikipedia": "en:Heonilleung"
+  }
+},
+{
+  "type": "way",
+  "id": 348649722,
+  "center": {
+    "lat": 37.5679785,
+    "lon": 127.0084821
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "7",
+    "name": "밀리오레",
+    "name:en": "Migliore",
+    "name:ja": "ミリオレ",
+    "name:ko": "밀리오레",
+    "name:ru": "Миглеори",
+    "opening_hours": "Tu-Su 10:30-04:30",
+    "shop": "mall",
+    "website": "https://www.themigliore.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 354882941,
+  "center": {
+    "lat": 37.4714263,
+    "lon": 126.9824629
+  },
+  "tags": {
+    "branch": "남현점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "brand:wikipedia": "ko:홈플러스",
+    "building": "yes",
+    "changing_table": "yes",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ja": "ホームプラス",
+    "name:ko": "홈플러스",
+    "opening_hours": "PH,Mo-Su 10:00-24:00",
+    "shop": "department_store",
+    "toilets": "yes",
+    "toilets:wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 356392577,
+  "center": {
+    "lat": 37.5567645,
+    "lon": 126.9366130
+  },
+  "tags": {
+    "branch": "U Plex",
+    "brand": "현대백화점",
+    "brand:en": "Hyundai Department Store",
+    "brand:ko": "현대백화점",
+    "brand:wikidata": "Q624388",
+    "building": "yes",
+    "building:levels": "12",
+    "height": "60",
+    "level": "13",
+    "name": "현대",
+    "name:en": "Hyundai",
+    "name:ja": "現代百貨店 U-Plex",
+    "name:ko": "현대",
+    "name:zh": "U-Plex 現代百貨",
+    "operator": "현대백화점그룹",
+    "operator:en": "Hyundai Department Store Group",
+    "operator:ko": "현대백화점그룹",
+    "operator:wikidata": "Q5962584",
+    "shop": "department_store",
+    "start_date": "2009"
+  }
+},
+{
+  "type": "way",
+  "id": 357034701,
+  "center": {
+    "lat": 37.5278969,
+    "lon": 127.0417602
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강남구",
+    "addr:subdistrict": "압구정동",
+    "building": "yes",
+    "name": "갤러리아백화점 이스트",
+    "name:en": "Gallaria Department Store EAST",
+    "name:ja": "ギャラリア百貨店 イースト",
+    "name:ko": "갤러리아백화점 이스트",
+    "operator": "한화",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 357034702,
+  "center": {
+    "lat": 37.5284356,
+    "lon": 127.0400099
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강남구",
+    "addr:subdistrict": "압구정동",
+    "building": "yes",
+    "name": "갤러리아백화점 웨스트",
+    "name:en": "Gallaria Department Store WEST",
+    "name:ja": "ギャラリア百貨店 ウエスト",
+    "name:ko": "갤러리아백화점 웨스트",
+    "operator": "한화",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 357362332,
+  "center": {
+    "lat": 37.5225561,
+    "lon": 127.0224119
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강남구",
+    "addr:housenumber": "20",
+    "addr:postcode": "06028",
+    "addr:street": "압구정로12길",
+    "addr:subdistrict": "신사동",
+    "building": "yes",
+    "name": "롯데엘큐브 가로수길점",
+    "name:en": "elCUBE by LOTTE garosugil",
+    "name:ko": "롯데엘큐브 가로수길점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 357630219,
+  "center": {
+    "lat": 37.5137375,
+    "lon": 127.1042070
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "송파구",
+    "addr:housenumber": "300",
+    "addr:postcode": "05551",
+    "addr:street": "올림픽로",
+    "addr:subdistrict": "신천동",
+    "brand:wikidata": "Q12616233",
+    "building": "retail",
+    "building:levels": "10",
+    "ele": "110",
+    "name": "롯데월드몰",
+    "name:en": "Lotte World Mall",
+    "name:ja": "ロッテワールドモール",
+    "name:ko": "롯데월드몰",
+    "shop": "mall",
+    "start_date": "2017"
+  }
+},
+{
+  "type": "way",
+  "id": 357630220,
+  "center": {
+    "lat": 37.5128323,
+    "lon": 127.1020168
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "송파구",
+    "addr:housenumber": "300",
+    "addr:postcode": "05551",
+    "addr:street": "올림픽로",
+    "addr:subdistrict": "신천동",
+    "brand:wikidata": "Q12616233",
+    "building": "yes",
+    "building:levels": "11",
+    "building:material": "glass",
+    "check_date": "2023-11-28",
+    "height": "61",
+    "name": "롯데월드몰",
+    "name:en": "Lotte World Mall",
+    "name:ja": "ロッテワールドモール",
+    "name:ko": "롯데월드몰",
+    "shop": "department_store",
+    "smoking": "outside",
+    "start_date": "2017",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 357631438,
+  "center": {
+    "lat": 37.5162714,
+    "lon": 127.1030139
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "송파구",
+    "addr:subdistrict": "신천동",
+    "branch": "잠실점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "yes",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ja": "ホームプラス 蚕室店",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 358098018,
+  "center": {
+    "lat": 37.5704021,
+    "lon": 127.0077105
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "종로구",
+    "addr:housenumber": "266",
+    "addr:postcode": "03198",
+    "addr:street": "종로",
+    "addr:subdistrict": "종로6가",
+    "amenity": "marketplace",
+    "landuse": "retail",
+    "name": "동대문종합시장",
+    "name:en": "Dongdaemun Shopping Complex",
+    "name:ja": "東大門総合市場",
+    "name:ko": "동대문종합시장",
+    "name:zh": "东大门综合市场",
+    "name:zh-Hans": "东大门综合市场",
+    "name:zh-Hant": "東大門綜合市場",
+    "wikidata": "Q93429567",
+    "wikipedia": "ko:동대문종합시장"
+  }
+},
+{
+  "type": "way",
+  "id": 358283249,
+  "center": {
+    "lat": 37.5699986,
+    "lon": 127.0058020
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "layer": "1",
+    "name": "동대문 생선구이 골목",
+    "name:en": "Dongdaemun Baked Fish Alley",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 358283250,
+  "center": {
+    "lat": 37.5674212,
+    "lon": 127.0080621
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "중구",
+    "addr:housenumber": "253",
+    "addr:postcode": "04564",
+    "addr:street": "장충단로",
+    "addr:subdistrict": "을지로6가",
+    "building": "yes",
+    "building:levels": "11",
+    "height": "63",
+    "name": "헬로apm",
+    "name:en": "Hello apm",
+    "name:ja": "ハローapm",
+    "name:ko": "헬로apm",
+    "shop": "mall",
+    "start_date": "2002"
+  }
+},
+{
+  "type": "way",
+  "id": 358284628,
+  "center": {
+    "lat": 37.5666814,
+    "lon": 127.0075015
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "중구",
+    "addr:housenumber": "247",
+    "addr:postcode": "04564",
+    "addr:street": "장충단로",
+    "addr:subdistrict": "을지로6가",
+    "building": "yes",
+    "building:levels": "15",
+    "check_date": "2025-01-01",
+    "height": "77",
+    "level": "15",
+    "name": "굿모닝시티",
+    "name:en": "Goodmorning City",
+    "name:ja": "グッドモーニングシティ",
+    "name:ko": "굿모닝시티",
+    "name:zh": "早安城市购物中心",
+    "shop": "mall",
+    "start_date": "2008",
+    "website": "https://www.facebook.com/goodmct"
+  }
+},
+{
+  "type": "way",
+  "id": 358288326,
+  "center": {
+    "lat": 37.5657235,
+    "lon": 127.0070918
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "중구",
+    "addr:housenumber": "264",
+    "addr:postcode": "04561",
+    "addr:street": "을지로",
+    "addr:subdistrict": "을지로6가",
+    "air_conditioning": "yes",
+    "building": "yes",
+    "building:levels": "14",
+    "check_date": "2026-08-01",
+    "check_date:internet_access": "2026-08-01",
+    "check_date:opening_hours": "2026-08-01",
+    "height": "68",
+    "internet_access": "no",
+    "name": "던던",
+    "name:en": "Dun Dun Mall",
+    "name:ko": "던던",
+    "opening_hours": "Mo-Su,PH 10:30-21:00",
+    "shop": "mall",
+    "start_date": "2007",
+    "toilets": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 368414453,
+  "center": {
+    "lat": 37.4670718,
+    "lon": 127.0396538
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "본관"
+  }
+},
+{
+  "type": "way",
+  "id": 370019676,
+  "center": {
+    "lat": 37.5656223,
+    "lon": 126.9779906
+  },
+  "tags": {
+    "landuse": "recreation_ground",
+    "leisure": "park",
+    "name": "서울광장",
+    "name:en": "Seoul Plaza",
+    "name:ja": "ソウル広場",
+    "name:ko": "서울광장",
+    "name:zh": "首爾廣場",
+    "wikidata": "Q482760",
+    "wikipedia:en": "Seoul Plaza"
+  }
+},
+{
+  "type": "way",
+  "id": 382947007,
+  "center": {
+    "lat": 37.5672845,
+    "lon": 127.0121589
+  },
+  "tags": {
+    "addr:district": "중구",
+    "addr:housenumber": "22",
+    "addr:postcode": "04566",
+    "addr:street": "마장로",
+    "addr:subdistrict": "신당동",
+    "building": "retail",
+    "building:levels": "5",
+    "name": "DDP 패션몰",
+    "name:en": "DDP fashion mall",
+    "name:ja": "DDP ファッションモール",
+    "name:ko": "DDP 패션몰",
+    "phone": "+82 02 3405 4040",
+    "shop": "mall",
+    "website": "https://www.sisul.or.kr/open_content/ddpfm/"
+  }
+},
+{
+  "type": "way",
+  "id": 384018492,
+  "center": {
+    "lat": 37.4784731,
+    "lon": 126.8850774
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "금천구",
+    "addr:housenumber": "266",
+    "addr:postcode": "08511",
+    "addr:street": "벚꽃로",
+    "addr:subdistrict": "가산동",
+    "building": "yes",
+    "building:levels": "14",
+    "height": "75",
+    "name": "마리오아울렛 3관",
+    "name:ja": "MARIOアウトレット 3館",
+    "shop": "mall",
+    "start_date": "2012",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 385510805,
+  "center": {
+    "lat": 37.4518892,
+    "lon": 126.9008001
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "금천구",
+    "addr:housenumber": "201",
+    "addr:postcode": "08632",
+    "addr:street": "시흥대로",
+    "addr:subdistrict": "시흥동",
+    "branch": "스페셜 시흥점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "brand:wikipedia": "ko:홈플러스",
+    "building": "yes",
+    "end_date": "2025-01-31",
+    "level": "7",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ja": "ホームプラス 始興店",
+    "name:ko": "홈플러스",
+    "operator": "홈플러스",
+    "shop": "department_store",
+    "start_date": "2001-09-14"
+  }
+},
+{
+  "type": "way",
+  "id": 387027610,
+  "center": {
+    "lat": 37.6158185,
+    "lon": 127.0937714
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "중랑구",
+    "addr:housenumber": "201",
+    "addr:postcode": "02024",
+    "addr:street": "신내로",
+    "addr:subdistrict": "신내동",
+    "branch": "신내점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "yes",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "phone": "+82 2-2024-8000",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 392755563,
+  "center": {
+    "lat": 37.5745445,
+    "lon": 127.0387473
+  },
+  "tags": {
+    "branch": "Dongdaemun",
+    "branch:ko": "동대문점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "brand:wikipedia": "ko:홈플러스",
+    "building": "yes",
+    "building:levels": "7",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ja": "ホームプラス",
+    "name:ko": "홈플러스",
+    "opening_hours": "Mo-Su 10:00-00:00",
+    "operator": "Tesco",
+    "shop": "department_store",
+    "source": "mapbox, local knowledge",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 400847801,
+  "center": {
+    "lat": 37.5653012,
+    "lon": 127.0084064
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "12",
+    "height": "55",
+    "name": "에이피엠 플레이스",
+    "name:en": "apm Place",
+    "name:ja": "apm プレイス",
+    "name:ko": "에이피엠 플레이스",
+    "shop": "mall",
+    "start_date": "2006"
+  }
+},
+{
+  "type": "way",
+  "id": 400847802,
+  "center": {
+    "lat": 37.5669003,
+    "lon": 127.0130104
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "중구",
+    "addr:housenumber": "62",
+    "addr:postcode": "04566",
+    "addr:street": "을지로45길",
+    "addr:subdistrict": "신당동",
+    "building": "yes",
+    "building:levels": "15",
+    "height": "55",
+    "name": "누죤",
+    "name:en": "NUZZON",
+    "name:ko": "누죤",
+    "shop": "mall",
+    "start_date": "2000"
+  }
+},
+{
+  "type": "way",
+  "id": 400847804,
+  "center": {
+    "lat": 37.5680924,
+    "lon": 127.0119598
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "2",
+    "name": "벨포스트(BELPOST)",
+    "name:en": "BELPOST",
+    "name:ja": "ベルポスト",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 400847805,
+  "center": {
+    "lat": 37.5686580,
+    "lon": 127.0119064
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "중구",
+    "addr:housenumber": "21",
+    "addr:postcode": "04567",
+    "addr:street": "마장로1길",
+    "addr:subdistrict": "신당동",
+    "building": "yes",
+    "building:levels": "5",
+    "name": "광희패션몰",
+    "name:en": "Kwanghee Fashion Mall (furs)",
+    "name:ja": "光煕ファッションモール",
+    "name:ko": "광희패션몰",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 400847811,
+  "center": {
+    "lat": 37.5694705,
+    "lon": 127.0149654
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "4",
+    "name": "청평화시장",
+    "name:en": "CheongPyeongHwa Market",
+    "name:ja": "青平和市場",
+    "name:zh": "清平和市場",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 400847812,
+  "center": {
+    "lat": 37.5694503,
+    "lon": 127.0132574
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "4",
+    "name": "동평화시장",
+    "name:en": "Dongpyeonghwa Market",
+    "name:ja": "東平和市場",
+    "name:ko": "동평화시장",
+    "name:ko-Latn": "Dongpyeonghwasijang",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 408855833,
+  "center": {
+    "lat": 37.4738035,
+    "lon": 126.9006901
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "남문시장",
+    "name:en": "Nammun Market",
+    "name:ko": "남문시장"
+  }
+},
+{
+  "type": "way",
+  "id": 413354848,
+  "center": {
+    "lat": 37.5087303,
+    "lon": 127.0035036
+  },
+  "tags": {
+    "building": "yes",
+    "name": "반원상가",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 413372929,
+  "center": {
+    "lat": 37.5083361,
+    "lon": 127.0079783
+  },
+  "tags": {
+    "building": "yes",
+    "name": "뉴코아아울렛강남점(1관)",
+    "name:en": "NewCore Outlet Gangnam Store(1st)",
+    "name:ja": "ニューコアアウトレット 江南店(1館)",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 413372930,
+  "center": {
+    "lat": 37.5091949,
+    "lon": 127.0074688
+  },
+  "tags": {
+    "building": "yes",
+    "name": "뉴코아아울렛강남점(2관)",
+    "name:en": "NewCore Outlet Gangnam Store(2nd)",
+    "name:ja": "ニューコアアウトレット 江南店(2館)",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 414371719,
+  "center": {
+    "lat": 37.5103878,
+    "lon": 127.0100863
+  },
+  "tags": {
+    "building": "yes",
+    "name": "파스텔상가",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 415326584,
+  "center": {
+    "lat": 37.6403358,
+    "lon": 127.0213419
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "수유중앙시장",
+    "name:ja": "水踰中央市場"
+  }
+},
+{
+  "type": "way",
+  "id": 415395381,
+  "center": {
+    "lat": 37.6145444,
+    "lon": 127.0304846
+  },
+  "tags": {
+    "branch": "미아점",
+    "brand": "롯데백화점",
+    "brand:ko": "롯데백화점",
+    "brand:wikidata": "Q489905",
+    "building": "yes",
+    "building:levels": "10",
+    "height": "55",
+    "name": "롯데백화점",
+    "name:en": "Lotte Department Store",
+    "name:ja": "ロッテ百貨店",
+    "name:ko": "롯데백화점",
+    "shop": "department_store",
+    "start_date": "2010"
+  }
+},
+{
+  "type": "way",
+  "id": 415395402,
+  "center": {
+    "lat": 37.6084107,
+    "lon": 127.0287433
+  },
+  "tags": {
+    "branch": "미아",
+    "branch:en": "Mia",
+    "brand": "현대백화점",
+    "brand:en": "Hyundai Department Store",
+    "brand:ko": "현대백화점",
+    "brand:wikidata": "Q624388",
+    "building": "yes",
+    "building:levels": "11",
+    "height": "57",
+    "name": "현대",
+    "name:en": "Hyundai",
+    "name:ja": "現代百貨店 弥阿店",
+    "name:ko": "현대",
+    "name:ko-Latn": "Hyundaebaekhwajeom",
+    "operator": "현대백화점그룹",
+    "operator:en": "Hyundai Department Store Group",
+    "operator:ko": "현대백화점그룹",
+    "operator:wikidata": "Q5962584",
+    "shop": "department_store",
+    "start_date": "2001"
+  }
+},
+{
+  "type": "way",
+  "id": 416461502,
+  "center": {
+    "lat": 37.5917575,
+    "lon": 127.0158504
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "roof",
+    "layer": "1",
+    "name": "돈암제일시장"
+  }
+},
+{
+  "type": "way",
+  "id": 416556412,
+  "center": {
+    "lat": 37.5727155,
+    "lon": 127.0254871
+  },
+  "tags": {
+    "alt_name": "Seoul Folk Flea Market",
+    "amenity": "marketplace",
+    "building": "yes",
+    "building:levels": "2",
+    "landuse": "retail",
+    "name": "서울풍물시장",
+    "name:en": "Seoul Fork Flea Market",
+    "name:ja": "ソウル風物市場",
+    "name:ko": "서울풍물시장",
+    "name:ko-Latn": "Seoulpungmulsijang",
+    "name:zh": "首尔传统跳蚤市场",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 417343936,
+  "center": {
+    "lat": 37.5273943,
+    "lon": 127.0275046
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강남구",
+    "addr:housenumber": "165",
+    "addr:postcode": "06001",
+    "addr:street": "압구정로",
+    "addr:subdistrict": "압구정동",
+    "branch": "압구정본점",
+    "brand": "현대백화점",
+    "brand:en": "Hyundai Department Store",
+    "brand:ko": "현대백화점",
+    "brand:wikidata": "Q624388",
+    "brand:wikipedia": "ko:현대백화점",
+    "building": "yes",
+    "building:levels": "5",
+    "name": "현대",
+    "name:en": "Hyundai",
+    "name:ja": "現代百貨店 狎鴎亭本店",
+    "name:ko": "현대",
+    "operator": "현대백화점그룹",
+    "operator:en": "Hyundai Department Store Group",
+    "operator:ko": "현대백화점그룹",
+    "operator:wikidata": "Q5962584",
+    "operator:wikipedia": "ko:현대백화점그룹",
+    "phone": "+82 2-547-2233",
+    "shop": "department_store",
+    "website": "https://www.ehyundai.com/b00121000"
+  }
+},
+{
+  "type": "way",
+  "id": 417446582,
+  "center": {
+    "lat": 37.5155882,
+    "lon": 127.0252063
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강남구",
+    "addr:housenumber": "47",
+    "addr:postcode": "06042",
+    "addr:street": "강남대로140길",
+    "addr:subdistrict": "논현동",
+    "description": "용요봉(龍搖峰) 옛날 이곳을 멀리서 보면 용이 꿈틀거리며 하늘로 올라가는 모습을 닮았다 하여 용요봉이라 부르던 곳이다. 용요봉 정상에서 동쪼으로 내려다 보이는 곳에는 5일장이 서던 들(현 강남우체국, 학동역 자리)이 위치하였고, 용요봉 아래에는 마을 모양이 학처럼 생겼다하여 학동으로 불리전 전형적인 농촌마을이 자리잡고 있었다. 1992년 이곳에 공원을 조성하면서 마을 이름을 따서 학동공원이라 하였다. 정상은 군사시설로 인해 출입금지구역",
+    "ele": "85",
+    "leisure": "park",
+    "name": "학동공원",
+    "name:en": "Hakdong Park",
+    "opening_hours": "24/7",
+    "operator": "강남구청",
+    "wikidata": "Q123039241",
+    "wikipedia:en": "Hakdong Park"
+  }
+},
+{
+  "type": "way",
+  "id": 418249072,
+  "center": {
+    "lat": 37.5091228,
+    "lon": 126.9921864
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "서초구",
+    "addr:housenumber": "40",
+    "addr:postcode": "06500",
+    "addr:street": "신반포로11길",
+    "addr:subdistrict": "반포동",
+    "dog": "leashed",
+    "leisure": "park",
+    "name": "반포한강공원",
+    "name:en": "Banpo Hangang Park",
+    "name:ja": "盤浦漢江公園",
+    "name:ko": "반포한강공원",
+    "operator": "서울특별시 한강사업본부",
+    "website": "https://hangang.seoul.go.kr/archives/46727",
+    "wikidata": "Q12597453",
+    "wikipedia": "ko:반포한강공원"
+  }
+},
+{
+  "type": "way",
+  "id": 419363587,
+  "center": {
+    "lat": 37.5612477,
+    "lon": 127.1304416
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강동구",
+    "addr:housenumber": "875",
+    "addr:postcode": "05239",
+    "addr:street": "올림픽로",
+    "addr:subdistrict": "암사동",
+    "alt_name:ko": "암사동선사유적지",
+    "description": "사적 제267호",
+    "historic": "yes",
+    "leisure": "park",
+    "name": "서울 암사동 유적",
+    "name:en": "Amsa-dong Prehistoric Settlement Site",
+    "name:ja": "ソウル岩寺洞遺跡",
+    "name:ko": "서울 암사동 유적",
+    "opening_hours": "Tu-Su 09:30-18:00",
+    "operator": "문화재청",
+    "phone": "+82 02-3425-6520",
+    "tourism": "attraction",
+    "website": "sunsa.gangdong.go.kr",
+    "wikidata": "Q11250344",
+    "wikipedia": "ko:서울 암사동 유적"
+  }
+},
+{
+  "type": "way",
+  "id": 419545972,
+  "center": {
+    "lat": 37.4715626,
+    "lon": 126.9599195
+  },
+  "tags": {
+    "communication:amateur_radio:pota": "KR-0791",
+    "leisure": "park",
+    "name": "낙성대공원",
+    "name:en": "Nakseongdae Park",
+    "name:ja": "落星垈公園",
+    "name:ko": "낙성대공원",
+    "wikidata": "Q486172",
+    "wikipedia": "en:Nakseongdae"
+  }
+},
+{
+  "type": "way",
+  "id": 425611187,
+  "center": {
+    "lat": 37.4848085,
+    "lon": 127.0178331
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "서초구",
+    "addr:housenumber": "304",
+    "addr:postcode": "06720",
+    "addr:street": "효령로",
+    "addr:subdistrict": "서초동",
+    "alt_name:ko": "국전",
+    "building": "commercial",
+    "building:levels": "24",
+    "building:levels:aboveground": "24",
+    "building:levels:underground": "7",
+    "height": "116",
+    "name": "국제전자센터",
+    "name:en": "International Jeonja Center",
+    "name:ja": "国際電子センター",
+    "name:ko": "국제전자센터",
+    "name:ko-Latn": "Gukjejeonjasenteo",
+    "opening_hours": "10:00-20:00",
+    "phone": "+82 2 3465 0114",
+    "shop": "mall",
+    "smoking": "no",
+    "start_date": "1997",
+    "website": "http://www.kecday.co.kr"
+  }
+},
+{
+  "type": "way",
+  "id": 443692976,
+  "center": {
+    "lat": 37.5086064,
+    "lon": 127.0119543
+  },
+  "tags": {
+    "building": "yes",
+    "name": "뉴타운상가",
+    "name:en": "Newtown Market",
+    "name:ja": "ニュータウン商店街",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 443718139,
+  "center": {
+    "lat": 37.5102091,
+    "lon": 127.0069190
+  },
+  "tags": {
+    "building": "yes",
+    "name": "킴스클럽뉴코아아울렛강남점",
+    "name:en": "Kim’s club NewCore Outlet Gangnam Store",
+    "name:ja": "キムスクラブ ニューコアアウトレット店",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 447919205,
+  "center": {
+    "lat": 37.5655067,
+    "lon": 126.9782013
+  },
+  "tags": {
+    "highway": "footway",
+    "layer": "-2",
+    "name": "시티스타몰",
+    "name:en": "Citistar Mall",
+    "name:ja": "シティスターモール",
+    "name:ko": "시티스타몰",
+    "shop": "mall",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 462890698,
+  "center": {
+    "lat": 37.5867951,
+    "lon": 126.9177141
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "대림시장",
+    "name:ja": "大林市場"
+  }
+},
+{
+  "type": "way",
+  "id": 464989579,
+  "center": {
+    "lat": 37.5387729,
+    "lon": 126.8225900
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "신월자동차매매시장"
+  }
+},
+{
+  "type": "way",
+  "id": 465103502,
+  "center": {
+    "lat": 37.5528405,
+    "lon": 126.8188477
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강서구",
+    "addr:housenumber": "24",
+    "addr:postcode": "07644",
+    "addr:street": "발산로",
+    "addr:subdistrict": "외발산동",
+    "amenity": "marketplace",
+    "building": "yes",
+    "check_date": "2025-04-20",
+    "name": "수협 강서수산물도매시장",
+    "name:en": "SH Fisheries Market",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "shop": "seafood"
+  }
+},
+{
+  "type": "way",
+  "id": 465318366,
+  "center": {
+    "lat": 37.5710655,
+    "lon": 126.8327826
+  },
+  "tags": {
+    "garden:type": "botanical",
+    "leisure": "garden",
+    "name": "서울식물원",
+    "name:en": "Seoul Botanical Garden",
+    "name:ja": "ソウル植物園",
+    "name:ko": "서울식물원",
+    "name:zh": "首尔植物园",
+    "opening_date": "2018-10-01",
+    "wikidata": "Q47524353"
+  }
+},
+{
+  "type": "way",
+  "id": 467053155,
+  "center": {
+    "lat": 37.5250041,
+    "lon": 126.9273101
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "여의도샛강생태공원",
+    "name:en": "Yeouido Saetgang Ecological Park",
+    "name:ja": "セッカン生態公園",
+    "name:ko": "여의도샛강생태공원",
+    "name:zh": "赛江生态公园",
+    "wikidata": "Q16176229",
+    "wikipedia": "ko:여의도샛강생태공원"
+  }
+},
+{
+  "type": "way",
+  "id": 468579571,
+  "center": {
+    "lat": 37.4773345,
+    "lon": 126.8877112
+  },
+  "tags": {
+    "access": "no",
+    "addr:city": "서울특별시",
+    "addr:district": "금천구",
+    "addr:housenumber": "188",
+    "addr:postcode": "08513",
+    "addr:street": "디지털로",
+    "addr:subdistrict": "가산동",
+    "building": "yes",
+    "building:levels": "10",
+    "height": "54",
+    "name": "W몰",
+    "name:en": "W-MALL",
+    "name:ja": "Wモール",
+    "shop": "mall",
+    "start_date": "2007"
+  }
+},
+{
+  "type": "way",
+  "id": 468609671,
+  "center": {
+    "lat": 37.4860841,
+    "lon": 126.9169097
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "landuse": "retail",
+    "name": "신사시장"
+  }
+},
+{
+  "type": "way",
+  "id": 468726458,
+  "center": {
+    "lat": 37.5475828,
+    "lon": 126.8492730
+  },
+  "tags": {
+    "branch": "익스프레스",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "yes",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 469341768,
+  "center": {
+    "lat": 37.5599462,
+    "lon": 126.8405804
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강서구",
+    "addr:housenumber": "17",
+    "addr:postcode": "07584",
+    "addr:street": "강서로56길",
+    "addr:subdistrict": "등촌동",
+    "building": "yes",
+    "building:levels": "9",
+    "check_date": "2025-01-04",
+    "height": "51",
+    "name": "NC백화점 강서점",
+    "name:en": "NC department store",
+    "name:ja": "NC百貨店 江西店",
+    "shop": "department_store",
+    "start_date": "2011"
+  }
+},
+{
+  "type": "way",
+  "id": 469604274,
+  "center": {
+    "lat": 37.5447821,
+    "lon": 126.9537518
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "공덕시장",
+    "name:ko": "공덕시장"
+  }
+},
+{
+  "type": "way",
+  "id": 469683481,
+  "center": {
+    "lat": 37.5247231,
+    "lon": 126.8423700
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "양천구",
+    "addr:street": "중앙로53길",
+    "addr:subdistrict": "신월동",
+    "amenity": "marketplace",
+    "building": "roof",
+    "name": "경창시장"
+  }
+},
+{
+  "type": "way",
+  "id": 470520752,
+  "center": {
+    "lat": 37.5814763,
+    "lon": 126.9050472
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "은평구",
+    "addr:housenumber": "12",
+    "addr:postcode": "03500",
+    "addr:street": "증산로3길",
+    "addr:subdistrict": "증산동",
+    "amenity": "marketplace",
+    "building": "yes",
+    "building:levels": "1",
+    "name": "증산종합시장"
+  }
+},
+{
+  "type": "way",
+  "id": 472095111,
+  "center": {
+    "lat": 37.5351135,
+    "lon": 127.0095697
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "용산구",
+    "addr:housenumber": "57",
+    "addr:postcode": "04419",
+    "addr:street": "한남대로20길",
+    "addr:subdistrict": "한남동",
+    "addr:unit": "2F",
+    "brand": "HATH",
+    "building": "yes",
+    "capacity": "50",
+    "currency:KRW": "yes",
+    "delivery": "no",
+    "name": "헤스",
+    "name:en": "HATH",
+    "opening_hours": "reservation",
+    "operator": "HATH COMPANY",
+    "outdoor_seating": "no",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+82 2 7908277",
+    "shop": "mall",
+    "smoking": "no",
+    "website": "https://hath.kr"
+  }
+},
+{
+  "type": "way",
+  "id": 474183720,
+  "center": {
+    "lat": 37.5666004,
+    "lon": 126.8779936
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "난지한강공원",
+    "name:en": "Nanji Hangang Park",
+    "name:ja": "蘭芝(ナンジ)漢江公園",
+    "name:ko": "난지한강공원",
+    "name:zh": "兰芝汉江公园",
+    "wikidata": "Q11263863",
+    "wikipedia": "en:World Cup Park"
+  }
+},
+{
+  "type": "way",
+  "id": 474196879,
+  "center": {
+    "lat": 37.5682111,
+    "lon": 126.8854556
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "하늘공원",
+    "name:en": "Haneul Park",
+    "name:ja": "ハヌル公園",
+    "name:ko": "하늘공원",
+    "name:zh": "天空公园",
+    "wikidata": "Q11263863",
+    "wikipedia": "en:World Cup Park"
+  }
+},
+{
+  "type": "way",
+  "id": 474276571,
+  "center": {
+    "lat": 37.6412131,
+    "lon": 127.0678583
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "노원구",
+    "addr:housenumber": "34",
+    "addr:postcode": "01783",
+    "addr:street": "동일로204가길",
+    "addr:subdistrict": "중계동",
+    "building": "yes",
+    "name": "2001아울렛 중계점",
+    "name:en": "2001 Outlet Junggye",
+    "name:ja": "2001アウトレット 中渓店",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 474276579,
+  "center": {
+    "lat": 37.6386214,
+    "lon": 127.0648510
+  },
+  "tags": {
+    "building": "yes",
+    "name": "건영백화점",
+    "name:en": "Kunyoung department store",
+    "name:ko": "건영백화점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 474638406,
+  "center": {
+    "lat": 37.4969361,
+    "lon": 127.0532708
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강남구",
+    "addr:subdistrict": "대치동",
+    "branch": "강남점",
+    "brand": "롯데백화점",
+    "brand:en": "Lotte Department Store",
+    "brand:ko": "롯데백화점",
+    "brand:wikidata": "Q489905",
+    "building": "yes",
+    "name": "롯데백화점 강남점",
+    "name:en": "Lotte Department Store",
+    "name:ja": "ロッテ百貨店 江南店",
+    "name:ko": "롯데백화점 강남점",
+    "shop": "department_store",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 485047329,
+  "center": {
+    "lat": 37.6209377,
+    "lon": 127.0411585
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "북서울 꿈의 숲",
+    "name:en": "Dream Forest Park",
+    "name:ja": "北ソウル夢の森",
+    "name:ko": "북서울 꿈의 숲",
+    "wikidata": "Q12599081"
+  }
+},
+{
+  "type": "way",
+  "id": 492705276,
+  "center": {
+    "lat": 37.5292702,
+    "lon": 126.9654196
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "용산구",
+    "addr:housenumber": "55",
+    "addr:postcode": "04377",
+    "addr:street": "한강대로23길",
+    "addr:subdistrict": "한강로3가",
+    "building": "yes",
+    "building:colour": "#9cddd0",
+    "building:levels": "7",
+    "building:material": "glass",
+    "building:min_level": "3",
+    "building:part": "yes",
+    "min_height": "3",
+    "name": "아이파크몰 에어쉽",
+    "name:en": "I'park Mall (airship) h&m",
+    "name:ja": "アイパークモール エアーシップ",
+    "name:ko": "아이파크몰 에어쉽",
+    "roof:colour": "#e1e4e6",
+    "roof:material": "metal",
+    "roof:shape": "round",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 492722395,
+  "center": {
+    "lat": 37.5296480,
+    "lon": 126.9658699
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "용산구",
+    "addr:housenumber": "55",
+    "addr:postcode": "04377",
+    "addr:street": "한강대로23길",
+    "addr:subdistrict": "한강로3가",
+    "building": "yes",
+    "building:levels": "6",
+    "name": "아이파크몰 패션파크",
+    "name:en": "I'park Mall (fashion)",
+    "name:ja": "アイパークモール(ファッション)",
+    "name:ko": "아이파크몰 패션파크",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 492723094,
+  "center": {
+    "lat": 37.5288496,
+    "lon": 126.9646235
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "용산구",
+    "addr:housenumber": "55",
+    "addr:postcode": "04377",
+    "addr:street": "한강대로23길",
+    "addr:subdistrict": "한강로3가",
+    "building": "yes",
+    "building:levels": "7",
+    "layer": "1",
+    "name": "아이파크몰 리빙파크",
+    "name:en": "I'park Mall (living)",
+    "name:ja": "アイパークモール(リビング)",
+    "name:ko": "아이파크몰 리빙파크",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 492727625,
+  "center": {
+    "lat": 37.5292528,
+    "lon": 126.9641782
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "용산구",
+    "addr:housenumber": "55",
+    "addr:postcode": "04377",
+    "addr:street": "한강대로23길",
+    "addr:subdistrict": "한강로3가",
+    "building": "yes",
+    "building:levels": "8",
+    "building:min_level": "3",
+    "building:part": "yes",
+    "layer": "1",
+    "min_height": "3",
+    "name": "아이파크몰 디지털전문점",
+    "name:en": "I'park Mall (digital)",
+    "name:ja": "アイパークモール(デジタル)",
+    "name:ko": "아이파크몰 디지털전문점",
+    "shop": "mall",
+    "website": "https://www.hdc-iparkmall.com/main/index.do"
+  }
+},
+{
+  "type": "way",
+  "id": 492727626,
+  "center": {
+    "lat": 37.5296534,
+    "lon": 126.9637094
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "용산구",
+    "addr:housenumber": "55",
+    "addr:postcode": "04377",
+    "addr:street": "한강대로23길",
+    "addr:subdistrict": "한강로3가",
+    "building": "yes",
+    "building:levels": "7",
+    "building:min_level": "3",
+    "layer": "1",
+    "min_height": "3",
+    "name": "신라면세점 아이파크몰",
+    "name:en": "Shilla I'park duty free",
+    "name:ja": "新羅免税店 アイパークモール",
+    "name:ko": "신라면세점 아이파크몰",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 496108956,
+  "center": {
+    "lat": 37.4686566,
+    "lon": 126.8968704
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "금천구",
+    "addr:housenumber": "391",
+    "addr:postcode": "08584",
+    "addr:street": "시흥대로",
+    "addr:subdistrict": "독산동",
+    "branch": "금천점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "yes",
+    "layer": "1",
+    "level": "6",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ja": "ホームプラス 衿川店",
+    "name:ko": "홈플러스",
+    "opening_hours": "Mo-Su 10:00-24:00",
+    "operator": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 503505188,
+  "center": {
+    "lat": 37.5389047,
+    "lon": 127.1244246
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강동구",
+    "addr:subdistrict": "천호동",
+    "branch": "천호점",
+    "brand": "현대백화점",
+    "brand:en": "Hyundai Department Store",
+    "brand:ko": "현대백화점",
+    "brand:wikidata": "Q624388",
+    "building": "yes",
+    "building:levels": "12",
+    "height": "79",
+    "name": "현대",
+    "name:en": "Hyundai",
+    "name:ja": "現代百貨店 千戸店",
+    "name:ko": "현대",
+    "opening_hours": "Mo-Th 10:30-20:00; Fr-Su 10:30-20:30",
+    "operator": "현대백화점그룹",
+    "operator:en": "Hyundai Department Store Group",
+    "operator:ko": "현대백화점그룹",
+    "operator:wikidata": "Q5962584",
+    "shop": "department_store",
+    "start_date": "1997",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 519038170,
+  "center": {
+    "lat": 37.4541378,
+    "lon": 126.9024342
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "layer": "1",
+    "name": "대명시장"
+  }
+},
+{
+  "type": "way",
+  "id": 525122383,
+  "center": {
+    "lat": 37.5452095,
+    "lon": 126.9849885
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "신흥시장",
+    "name:en": "Sinheung Market",
+    "name:ja": "新興市場",
+    "name:ko": "신흥시장"
+  }
+},
+{
+  "type": "way",
+  "id": 533763905,
+  "center": {
+    "lat": 37.4963874,
+    "lon": 126.8433823
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:country": "KR",
+    "addr:district": "구로구",
+    "addr:subdistrict": "오류동",
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "오류시장",
+    "name:zh": "错误市场"
+  }
+},
+{
+  "type": "way",
+  "id": 566887597,
+  "center": {
+    "lat": 37.5546698,
+    "lon": 127.1559495
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강동구",
+    "addr:subdistrict": "명일동",
+    "building": "yes",
+    "name": "E-mart",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 567074995,
+  "center": {
+    "lat": 37.4745694,
+    "lon": 126.9337271
+  },
+  "tags": {
+    "building": "retail",
+    "name": "신림현대종합상가",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 577594782,
+  "center": {
+    "lat": 37.5635017,
+    "lon": 126.9815119
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "6",
+    "level": "6",
+    "name": "롯데영플라자",
+    "name:en": "LOTTE Young Plaza",
+    "name:ja": "ロッテヤングプラザ",
+    "name:ko": "롯데영플라자",
+    "name:zh": "樂天百貨青春廣場",
+    "shop": "department_store",
+    "website": "https://www.lotteshopping.com/branchShopGuide/floorGuideSub?cstr=0370"
+  }
+},
+{
+  "type": "way",
+  "id": 588443253,
+  "center": {
+    "lat": 37.5585365,
+    "lon": 126.8548717
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강서구",
+    "addr:housenumber": "398",
+    "addr:postcode": "07567",
+    "addr:street": "화곡로",
+    "addr:subdistrict": "등촌동",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "yes",
+    "building:levels": "10",
+    "check_date": "2025-03-08",
+    "height": "49",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ja": "ホームプラス",
+    "name:ko": "홈플러스",
+    "opening_hours": "10:00-24:00; Su[2,4] off",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "shop": "department_store",
+    "start_date": "2005"
+  }
+},
+{
+  "type": "way",
+  "id": 606461832,
+  "center": {
+    "lat": 37.5121483,
+    "lon": 127.0993769
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "송파구",
+    "addr:subdistrict": "잠실동",
+    "brand": "롯데백화점",
+    "brand:en": "Lotte Department Store",
+    "brand:ko": "롯데백화점",
+    "brand:wikidata": "Q489905",
+    "brand:wikipedia": "ko:롯데백화점",
+    "building": "yes",
+    "building:levels": "12",
+    "building:part": "yes",
+    "name": "롯데백화점",
+    "name:en": "Lotte Department Store",
+    "name:ja": "ロッテ百貨店",
+    "name:ko": "롯데백화점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 607083156,
+  "center": {
+    "lat": 37.5702201,
+    "lon": 126.9995065
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "check_date": "2024-12-31",
+    "landuse": "retail",
+    "level": "2",
+    "name": "광장시장",
+    "name:en": "Gwangjang Market",
+    "name:es": "Mercado de Gwangjang",
+    "name:ja": "広蔵市場",
+    "name:ko": "광장시장",
+    "name:ko-Latn": "Gwangjangsijang",
+    "name:ru": "Квант Джан Рынок",
+    "name:zh": "廣藏市場",
+    "wikidata": "Q12585067"
+  }
+},
+{
+  "type": "way",
+  "id": 607913399,
+  "center": {
+    "lat": 37.5904931,
+    "lon": 126.9900320
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "종로구",
+    "addr:housenumber": "192",
+    "addr:postcode": "03063",
+    "addr:street": "와룡공원길",
+    "addr:subdistrict": "명륜3가",
+    "leisure": "park",
+    "name": "와룡공원",
+    "name:en": "Waryong Park",
+    "name:ja": "臥龍公園",
+    "phone": "+82 02-2148-4153",
+    "website": "https://korean.visitkorea.or.kr/kor/bz15/where/where_tour.jsp?cid=1019041&listType=rdesc",
+    "wikidata": "Q97293529",
+    "wikipedia:en": "Waryong Park"
+  }
+},
+{
+  "type": "way",
+  "id": 609356098,
+  "center": {
+    "lat": 37.5807269,
+    "lon": 126.9702298
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "highway": "service",
+    "name": "자하문로15길",
+    "name:en": "Jahamun-ro 15-gil",
+    "name:ja": "紫霞門路 15キル",
+    "name:ko": "자하문로15길"
+  }
+},
+{
+  "type": "way",
+  "id": 626423078,
+  "center": {
+    "lat": 37.5694558,
+    "lon": 127.0110643
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "3",
+    "name": "신평화시장",
+    "name:en": "New PyeongHwa Market",
+    "name:ja": "新平和市場",
+    "name:ko": "신평화시장",
+    "name:zh": "新平和市场",
+    "name:zh-Hans": "新平和市场",
+    "name:zh-Hant": "新平和市場",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 681809125,
+  "center": {
+    "lat": 37.5207523,
+    "lon": 126.9269432
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "영등포구",
+    "addr:housenumber": "33",
+    "addr:postcode": "07331",
+    "addr:street": "국제금융로6길",
+    "addr:subdistrict": "여의도동",
+    "building": "commercial",
+    "building:levels": "14",
+    "height": "40",
+    "name": "여의도백화점",
+    "name:en": "Yeouido department store",
+    "name:ja": "汝矣島百貨店",
+    "opening_hours": "\"여러점포가 운영중\"",
+    "shop": "department_store",
+    "start_date": "1984",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 682334253,
+  "center": {
+    "lat": 37.5259519,
+    "lon": 126.9226400
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "영등포구",
+    "addr:housenumber": "68",
+    "addr:postcode": "07243",
+    "addr:street": "여의공원로",
+    "addr:subdistrict": "여의도동",
+    "leisure": "park",
+    "name": "여의도공원",
+    "name:en": "Yeouido Park",
+    "name:ja": "汝矣島公園",
+    "name:ko": "여의도공원",
+    "name:ko-Latn": "Yeouidogongwon",
+    "tourism": "picnic_site",
+    "wikidata": "Q625037",
+    "wikipedia": "en:Yeouido Park"
+  }
+},
+{
+  "type": "way",
+  "id": 686563817,
+  "center": {
+    "lat": 37.5622965,
+    "lon": 126.9268734
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "retail",
+    "building:levels": "1",
+    "name": "동진시장",
+    "name:en": "Dongjin market"
+  }
+},
+{
+  "type": "way",
+  "id": 690412540,
+  "center": {
+    "lat": 37.5707816,
+    "lon": 126.8938661
+  },
+  "tags": {
+    "amenity": "theatre",
+    "leisure": "park",
+    "name": "문화비축기지",
+    "name:en": "Oil Reservoir Culture Park",
+    "name:ja": "文化備蓄基地",
+    "name:ko": "문화비축기지",
+    "name:zh": "文化储备基地",
+    "old_name": "마포 석유비축기지",
+    "old_name:en": "Mapo Oil Depot",
+    "old_name:ko": "마포 석유비축기지",
+    "tourism": "museum",
+    "wikidata": "Q65248886"
+  }
+},
+{
+  "type": "way",
+  "id": 695573540,
+  "center": {
+    "lat": 37.4980454,
+    "lon": 127.1503909
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "마천시장"
+  }
+},
+{
+  "type": "way",
+  "id": 754311132,
+  "center": {
+    "lat": 37.5701120,
+    "lon": 127.0133218
+  },
+  "tags": {
+    "building": "yes",
+    "level": "4",
+    "name": "동대문상가 - C동",
+    "name:en": "Dongdaemun market - C",
+    "name:ja": "東大門商街 - C棟",
+    "name:zh": "东大门鞋市场-C栋",
+    "shop": "mall",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 754311133,
+  "center": {
+    "lat": 37.5701134,
+    "lon": 127.0148310
+  },
+  "tags": {
+    "building": "yes",
+    "level": "4",
+    "name": "동대문상가 - D동",
+    "name:en": "Dongdaemun market - D",
+    "name:ja": "東大門商街 - D棟",
+    "name:zh": "东大门鞋市场-D栋",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 760131034,
+  "center": {
+    "lat": 37.5701548,
+    "lon": 127.0113647
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "동문시장"
+  }
+},
+{
+  "type": "way",
+  "id": 769022381,
+  "center": {
+    "lat": 37.5613130,
+    "lon": 126.9985624
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "중구",
+    "addr:housenumber": "11",
+    "addr:postcode": "04619",
+    "addr:street": "서애로1길",
+    "addr:subdistrict": "충무로5가",
+    "building": "yes",
+    "name": "헤센스마트쇼핑몰",
+    "name:en": "Hessen Smart Mall",
+    "name:ko": "헤센스마트쇼핑몰",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 769855369,
+  "center": {
+    "lat": 37.4664494,
+    "lon": 127.0407249
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "분화매장 가동"
+  }
+},
+{
+  "type": "way",
+  "id": 769855370,
+  "center": {
+    "lat": 37.4657275,
+    "lon": 127.0404103
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "분화매장 나동"
+  }
+},
+{
+  "type": "way",
+  "id": 769855371,
+  "center": {
+    "lat": 37.4663836,
+    "lon": 127.0406294
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "화훼공판장",
+    "operator": "한국농수산식품유통공사"
+  }
+},
+{
+  "type": "way",
+  "id": 769857232,
+  "center": {
+    "lat": 37.4587108,
+    "lon": 127.0366140
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "양곡도매시장"
+  }
+},
+{
+  "type": "way",
+  "id": 775687309,
+  "center": {
+    "lat": 37.4954839,
+    "lon": 127.0638067
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강남구",
+    "addr:housenumber": "212",
+    "addr:postcode": "06284",
+    "addr:street": "삼성로",
+    "addr:subdistrict": "대치동",
+    "building": "yes",
+    "building:levels": "3",
+    "name": "은마종합상가",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 775687310,
+  "center": {
+    "lat": 37.4959685,
+    "lon": 127.0640545
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강남구",
+    "addr:housenumber": "212",
+    "addr:postcode": "06284",
+    "addr:street": "삼성로",
+    "addr:subdistrict": "대치동",
+    "building": "yes",
+    "building:levels": "3",
+    "name": "은마종합상가",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 777927262,
+  "center": {
+    "lat": 37.5503700,
+    "lon": 126.9466037
+  },
+  "tags": {
+    "building": "yes",
+    "name": "상가",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 781964195,
+  "center": {
+    "lat": 37.5603455,
+    "lon": 126.9808295
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "19",
+    "height": "90",
+    "name": "신세계백화점 본점 디 에스테이트",
+    "name:en": "Shinsegae Department Store Main Store",
+    "shop": "department_store",
+    "start_date": "1975"
+  }
+},
+{
+  "type": "way",
+  "id": 784514944,
+  "center": {
+    "lat": 37.5688674,
+    "lon": 127.0105185
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "7",
+    "layer": "1",
+    "name": "MAXTYLE",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 795977926,
+  "center": {
+    "lat": 37.5872696,
+    "lon": 126.9174023
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "대림시장골목",
+    "name:ja": "大林市場通り"
+  }
+},
+{
+  "type": "way",
+  "id": 800424841,
+  "center": {
+    "lat": 37.5941084,
+    "lon": 126.9187699
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "응암시장",
+    "name:ja": "鷹岩市場"
+  }
+},
+{
+  "type": "way",
+  "id": 801725164,
+  "center": {
+    "lat": 37.5179396,
+    "lon": 127.0833936
+  },
+  "tags": {
+    "access": "yes",
+    "dog": "no",
+    "name": "한강백사장",
+    "name:ko": "한강백사장",
+    "natural": "beach",
+    "operator": "서울특별시 한강사업본부",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 814589171,
+  "center": {
+    "lat": 37.5273328,
+    "lon": 127.1352214
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강동구",
+    "addr:subdistrict": "성내동",
+    "amenity": "marketplace",
+    "name": "둔촌역 전통시장"
+  }
+},
+{
+  "type": "way",
+  "id": 837300606,
+  "center": {
+    "lat": 37.5793513,
+    "lon": 127.0388193
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "경동시장",
+    "name:en": "Gyeongdong Market",
+    "name:ja": "京東市場",
+    "name:ko": "경동시장",
+    "wikidata": "Q713285"
+  }
+},
+{
+  "type": "way",
+  "id": 837300607,
+  "center": {
+    "lat": 37.5794831,
+    "lon": 127.0394223
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "경동시장신관",
+    "name:en": "Gyeongdong Market New place",
+    "name:ja": "京東市場新館",
+    "name:ko": "경동시장신관"
+  }
+},
+{
+  "type": "way",
+  "id": 837300608,
+  "center": {
+    "lat": 37.5793857,
+    "lon": 127.0391994
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "경동시장",
+    "name:ko": "경동시장"
+  }
+},
+{
+  "type": "way",
+  "id": 874639191,
+  "center": {
+    "lat": 37.5259630,
+    "lon": 126.9284184
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "영등포구",
+    "addr:housenumber": "108",
+    "addr:postcode": "07335",
+    "addr:street": "여의대로",
+    "addr:subdistrict": "여의도동",
+    "brand": "더현대",
+    "brand:en": "The Hyundai",
+    "brand:ko": "더현대",
+    "brand:wikidata": "Q135417885",
+    "building": "retail",
+    "building:levels": "8",
+    "check_date": "2024-03-31",
+    "name": "더현대 서울",
+    "name:en": "THE HYUNDAI SEOUL",
+    "name:ja": "ザ現代ソウル",
+    "name:ko": "더현대 서울",
+    "opening_hours": "Mo-Th 10:30-20:00; Fr-Su 10:30-20:30",
+    "shop": "department_store",
+    "toilets": "yes",
+    "website": "http://thehyundaiseoul.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 878654495,
+  "center": {
+    "lat": 37.5691906,
+    "lon": 127.0128629
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "새평화쇼핑"
+  }
+},
+{
+  "type": "way",
+  "id": 901776582,
+  "center": {
+    "lat": 37.4747906,
+    "lon": 126.9656549
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "인헌시장",
+    "name:ko": "인헌시장"
+  }
+},
+{
+  "type": "way",
+  "id": 903231084,
+  "center": {
+    "lat": 37.5092446,
+    "lon": 127.0236829
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "영동시장",
+    "name:ko": "영동시장"
+  }
+},
+{
+  "type": "way",
+  "id": 905998809,
+  "center": {
+    "lat": 37.5669344,
+    "lon": 127.0193120
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "서울중앙시장",
+    "name:en": "Seoul Jungang Market",
+    "name:ja": "ソウル中央市場",
+    "name:ko": "서울중앙시장",
+    "name:zh-Hans": "首尔中央市场",
+    "name:zh-Hant": "首爾中央市場"
+  }
+},
+{
+  "type": "way",
+  "id": 905998810,
+  "center": {
+    "lat": 37.5694139,
+    "lon": 127.0184968
+  },
+  "tags": {
+    "alt_name": "황학동 벼룩시장",
+    "amenity": "marketplace",
+    "name": "황학동 도깨비시장",
+    "name:en": "Hwanghak-dong Flea Market",
+    "name:ja": "黄鶴洞トッケビ市場",
+    "name:ko": "황학동 도깨비시장",
+    "name:zh-Hans": "黄鹤洞小鬼市场",
+    "name:zh-Hant": "黃鶴洞小鬼市場",
+    "wikidata": "Q5952032",
+    "wikipedia": "en:Hwanghak-dong Flea Market"
+  }
+},
+{
+  "type": "way",
+  "id": 921902039,
+  "center": {
+    "lat": 37.5224276,
+    "lon": 126.9830920
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "용산가족공원",
+    "name:en": "Yongsan Family Park",
+    "name:fr": "Parc familial de Yongsan",
+    "name:ja": "龍山家族公園",
+    "name:ko": "용산가족공원",
+    "wikidata": "Q16190915",
+    "wikipedia": "ko:용산가족공원"
+  }
+},
+{
+  "type": "way",
+  "id": 954120866,
+  "center": {
+    "lat": 37.5396783,
+    "lon": 127.1121658
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "광나루한강공원",
+    "wikidata": "Q16219754",
+    "wikipedia": "ko:광나루한강공원"
+  }
+},
+{
+  "type": "way",
+  "id": 960049597,
+  "center": {
+    "lat": 37.6026127,
+    "lon": 127.0123910
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "아리랑 시장",
+    "name:ko": "아리랑 시장"
+  }
+},
+{
+  "type": "way",
+  "id": 984878777,
+  "center": {
+    "lat": 37.4938099,
+    "lon": 127.1128993
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "송파구",
+    "addr:subdistrict": "가락동",
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "가락과일시장",
+    "name:en": "Garak Fruit Market",
+    "name:ja": "可楽果物市場"
+  }
+},
+{
+  "type": "way",
+  "id": 1011327080,
+  "center": {
+    "lat": 37.5697831,
+    "lon": 127.0006587
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Gwangjang Market"
+  }
+},
+{
+  "type": "way",
+  "id": 1011328235,
+  "center": {
+    "lat": 37.5695717,
+    "lon": 126.9990840
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "중앙상우회",
+    "name:en": "Joongang Merchant Association",
+    "name:ko": "중앙상우회"
+  }
+},
+{
+  "type": "way",
+  "id": 1012565473,
+  "center": {
+    "lat": 37.5968981,
+    "lon": 126.9987354
+  },
+  "tags": {
+    "garden:type": "royal",
+    "leisure": "garden",
+    "name": "성북동 별서",
+    "name:en": "Garden in Seongbuk-dong",
+    "name:ko": "성북동 별서",
+    "name:ko-Hani": "城北洞 別墅",
+    "old_name": "성락원",
+    "old_name:en": "Seongrakwon",
+    "old_name:ko": "성락원",
+    "wikidata": "Q12601948",
+    "wikipedia": "ko:서울 성북동 별서"
+  }
+},
+{
+  "type": "way",
+  "id": 1030060920,
+  "center": {
+    "lat": 37.5972844,
+    "lon": 127.0984896
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "우림시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1039486893,
+  "center": {
+    "lat": 37.5207020,
+    "lon": 126.8541717
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "신정제일시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1043703849,
+  "center": {
+    "lat": 37.4825408,
+    "lon": 126.9271304
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "신원시장",
+    "name:en": "Shinwon Market"
+  }
+},
+{
+  "type": "way",
+  "id": 1046551537,
+  "center": {
+    "lat": 37.5638244,
+    "lon": 127.0526462
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "용답푸르미르상가시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1066837523,
+  "center": {
+    "lat": 37.4971733,
+    "lon": 126.9981370
+  },
+  "tags": {
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "yes",
+    "name": "Homeplus Express",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 1080863362,
+  "center": {
+    "lat": 37.4876990,
+    "lon": 127.0737929
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강남구",
+    "addr:postcode": "06331",
+    "addr:street": "삼성로",
+    "addr:subdistrict": "개포동",
+    "building": "commercial",
+    "building:levels": "4",
+    "name": "개포자이 프레지던스 상가",
+    "shop": "mall",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 1125230933,
+  "center": {
+    "lat": 37.5700483,
+    "lon": 127.0020225
+  },
+  "tags": {
+    "building:levels": "0",
+    "height": "0",
+    "layer": "-1",
+    "name": "마전교지하쇼핑센터",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1204392935,
+  "center": {
+    "lat": 37.6648562,
+    "lon": 127.0436994
+  },
+  "tags": {
+    "branch": "방학점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "yes",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "phone": "+82 2 912 2080",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 1258207418,
+  "center": {
+    "lat": 37.5621183,
+    "lon": 127.0383027
+  },
+  "tags": {
+    "air_conditioning": "yes",
+    "building": "retail",
+    "building:levels": "9",
+    "height": "66",
+    "layer": "1",
+    "name": "비트플렉스몰",
+    "name:en": "Bitplex",
+    "name:ko": "비트플렉스몰",
+    "shop": "mall",
+    "start_date": "2008"
+  }
+},
+{
+  "type": "way",
+  "id": 1284587449,
+  "center": {
+    "lat": 37.5699735,
+    "lon": 127.0401879
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "마장 축산물시장",
+    "name:en": "Majang Meat Market",
+    "name:ja": "馬場畜産物市場"
+  }
+},
+{
+  "type": "way",
+  "id": 1346575090,
+  "center": {
+    "lat": 37.6131063,
+    "lon": 127.0292370
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "숭인시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1354860678,
+  "center": {
+    "lat": 37.5061765,
+    "lon": 127.0050313
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "no",
+    "layer": "-1",
+    "name": "고속터미널 지하상가"
+  }
+},
+{
+  "type": "way",
+  "id": 1422991805,
+  "center": {
+    "lat": 37.4972085,
+    "lon": 127.0540687
+  },
+  "tags": {
+    "building": "yes",
+    "name": "롯데백화점 강남점 별관",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 1480619745,
+  "center": {
+    "lat": 37.5381377,
+    "lon": 127.0589475
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "14",
+    "height": "81",
+    "name": "Haus Nowhere Seoul",
+    "shop": "mall",
+    "start_date": "2025"
+  }
+},
+{
+  "type": "way",
+  "id": 1500119525,
+  "center": {
+    "lat": 37.6367206,
+    "lon": 127.0684349
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "노원구",
+    "addr:housenumber": "57",
+    "addr:postcode": "01784",
+    "addr:street": "한글비석로",
+    "addr:subdistrict": "하계동",
+    "building": "yes",
+    "name": "세이브존 노원점",
+    "name:en": "SAVE ZONE Nowon",
+    "shop": "mall"
+  }
+},
+{
+  "type": "relation",
+  "id": 180886,
+  "center": {
+    "lat": 37.5628586,
+    "lon": 126.8941910
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "평화의공원",
+    "name:en": "Pyeonghwa Park",
+    "name:ja": "平和の公園",
+    "name:ko": "평화의공원",
+    "name:zh": "和平公园",
+    "type": "multipolygon",
+    "wikidata": "Q11263863",
+    "wikipedia": "en:World Cup Park"
+  }
+},
+{
+  "type": "relation",
+  "id": 180889,
+  "center": {
+    "lat": 37.5716884,
+    "lon": 126.8866350
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "난지천공원",
+    "name:en": "Nanjicheon Park",
+    "name:ja": "蘭芝川公園",
+    "name:ko": "난지천공원",
+    "name:zh": "兰芝川公园",
+    "type": "multipolygon",
+    "wikidata": "Q11263863",
+    "wikipedia": "en:World Cup Park"
+  }
+},
+{
+  "type": "relation",
+  "id": 5317662,
+  "center": {
+    "lat": 37.5549855,
+    "lon": 126.9360132
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "마포구",
+    "addr:housenumber": "94",
+    "addr:street": "신촌로",
+    "addr:subdistrict": "노고산동",
+    "building": "yes",
+    "building:levels": "12",
+    "height": "53",
+    "level": "11",
+    "name": "그랜드플라자",
+    "name:en": "Grand Plaza",
+    "name:ja": "グランドプラザ",
+    "shop": "mall",
+    "start_date": "1985",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 6169292,
+  "center": {
+    "lat": 37.5089210,
+    "lon": 127.0076071
+  },
+  "tags": {
+    "building": "yes",
+    "name": "뉴코아아울렛 강남점",
+    "name:en": "NewCore Outlet Gangnam Store",
+    "shop": "department_store",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 6185423,
+  "center": {
+    "lat": 37.5189821,
+    "lon": 127.1224333
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "송파구",
+    "addr:housenumber": "424",
+    "addr:postcode": "05540",
+    "addr:street": "올림픽로",
+    "addr:subdistrict": "방이동",
+    "leisure": "park",
+    "name": "올림픽공원",
+    "name:en": "Olympic Park",
+    "name:ja": "オリンピック公園",
+    "name:ko": "올림픽공원",
+    "name:ko-Latn": "Ollimpikgongwon",
+    "name:zh": "奥林匹克公园",
+    "operator": "국민체육진흥공단",
+    "operator:type": "public",
+    "type": "multipolygon",
+    "wikidata": "Q486694"
+  }
+},
+{
+  "type": "relation",
+  "id": 6908169,
+  "center": {
+    "lat": 37.6375304,
+    "lon": 126.9179954
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "은평구",
+    "addr:housenumber": "1050",
+    "addr:postcode": "03306",
+    "addr:street": "통일로",
+    "addr:subdistrict": "진관동",
+    "building": "yes",
+    "building:levels": "9",
+    "height": "49",
+    "name": "롯데몰 은평점",
+    "name:en": "LOTTE MALL Eunpyeong",
+    "name:ja": "ロッテモール 恩平店",
+    "name:ko": "롯데몰 은평점",
+    "phone": "+82 2-2674-0000",
+    "shop": "mall",
+    "smoking": "no",
+    "start_date": "2017",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9038706,
+  "center": {
+    "lat": 37.4781573,
+    "lon": 126.8871015
+  },
+  "tags": {
+    "building": "yes",
+    "name": "마리오아울렛",
+    "name:ja": "MARIOアウトレット1館",
+    "shop": "mall",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 10657411,
+  "center": {
+    "lat": 37.5719359,
+    "lon": 127.0177271
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "동묘 구제시장",
+    "name:en": "Dongmyo Vintage Market",
+    "name:ja": "東廟 ヴィンテージ市場",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 10776429,
+  "center": {
+    "lat": 37.5741029,
+    "lon": 126.9568481
+  },
+  "tags": {
+    "alt_name:ko": "서대문독립공원",
+    "description:en": "Highly visited educational and cultural park with various monuments and buildings, most notably the Seodaemun Prison Museum. (Source: Wikipedia:en)",
+    "leisure": "park",
+    "name": "서대문독립공원",
+    "name:en": "Seodaemun Independence Park",
+    "name:ja": "西大門独立公園",
+    "name:zh": "西大门独立公园",
+    "type": "multipolygon",
+    "wikidata": "Q623629",
+    "wikipedia": "ko:서대문 독립공원",
+    "wikipedia:en": "Seodaemun Independence Park"
+  }
+},
+{
+  "type": "relation",
+  "id": 10832105,
+  "center": {
+    "lat": 37.5576938,
+    "lon": 127.0041924
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "장충단공원",
+    "name:en": "Jangchungdan Park",
+    "name:ja": "奨忠壇公園",
+    "name:ko": "장충단공원",
+    "type": "multipolygon",
+    "wikidata": "Q11268929"
+  }
+},
+{
+  "type": "relation",
+  "id": 11069145,
+  "center": {
+    "lat": 37.5671005,
+    "lon": 127.0100660
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "중구",
+    "addr:housenumber": "281",
+    "addr:postcode": "04566",
+    "addr:street": "을지로",
+    "addr:subdistrict": "을지로7가",
+    "leisure": "park",
+    "name": "동대문역사문화공원",
+    "name:en": "Dongdaemun History & Culture Park",
+    "name:ja": "東大門歴史文化公園",
+    "name:ko": "동대문역사문화공원",
+    "name:ko-Hani": "東大門歷史文化公園",
+    "name:zh": "东大门历史文化公园",
+    "name:zh-Hans": "东大门历史文化公园",
+    "name:zh-Hant": "東大門歷史文化公園",
+    "phone": "+82 02-2153-0000",
+    "type": "multipolygon",
+    "website": "http://www.ddp.or.kr/main",
+    "wikidata": "Q11235569"
+  }
+},
+{
+  "type": "relation",
+  "id": 11504980,
+  "center": {
+    "lat": 37.5711566,
+    "lon": 126.9882716
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "종로구",
+    "addr:housenumber": "99",
+    "addr:postcode": "03140",
+    "addr:street": "종로",
+    "addr:subdistrict": "종로2가",
+    "leisure": "park",
+    "name": "탑골공원",
+    "name:en": "Tapgol Park",
+    "name:ja": "タプコル公園",
+    "name:ko": "탑골공원",
+    "phone": "+82 2 731 0534",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "website": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?VdkVgwKey=13,03540000,11&pageNo=5_2_1_0",
+    "website:en": "http://english.cha.go.kr/english/search_plaza_new/ECulresult_Db_View.jsp?VdkVgwKey=13,03540000,11",
+    "website:ko": "http://www.cha.go.kr/korea/heritage/search/Culresult_Db_View.jsp?mc=NS_04_03_01&VdkVgwKey=13,03540000,11",
+    "wikidata": "Q483357",
+    "wikipedia": "en:Tapgol Park"
+  }
+},
+{
+  "type": "relation",
+  "id": 14280713,
+  "center": {
+    "lat": 37.5742637,
+    "lon": 126.9849007
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "종로구",
+    "addr:housenumber": "44",
+    "addr:postcode": "03146",
+    "addr:street": "인사동길",
+    "addr:subdistrict": "관훈동",
+    "alt_name:en": "Ssamzigil",
+    "building": "retail",
+    "building:levels": "3",
+    "building:levels:underground": "2",
+    "level": "1;2;3;4",
+    "name": "쌈지길",
+    "name:en": "Ssamziegil",
+    "name:ja": "サムジギル",
+    "name:zh": "仁寺洞森吉街人人商圈",
+    "old_name:en": "Ssamzie Market;Ssamzie Street",
+    "phone": "+82 2 736 0088",
+    "roof:levels": "1",
+    "shop": "mall",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "was:website": "http://ssamzigil.co.kr",
+    "wikimedia_commons": "File:쌈지길.jpg"
+  }
+},
+{
+  "type": "relation",
+  "id": 17338887,
+  "center": {
+    "lat": 37.5446296,
+    "lon": 127.0373769
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "서울숲",
+    "name:en": "Seoul Forest",
+    "name:ja": "ソウルの森",
+    "name:ko": "서울숲",
+    "type": "multipolygon",
+    "wikidata": "Q483014",
+    "wikipedia": "en:Seoul Forest"
+  }
+},
+{
+  "type": "relation",
+  "id": 19175488,
+  "center": {
+    "lat": 37.5689476,
+    "lon": 126.9933765
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "청계천공원",
+    "name:en": "Cheonggyecheon Stream Park",
+    "name:ja": "清渓川公園",
+    "name:ko": "청계천공원",
+    "name:ru": "Чхонгечхон",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wheelchair": "yes",
+    "wikidata": "Q495437",
+    "wikipedia": "en:Cheonggyecheon"
+  }
+},
+{
+  "type": "relation",
+  "id": 19696463,
+  "center": {
+    "lat": 37.5560912,
+    "lon": 126.9358185
+  },
+  "tags": {
+    "branch": "신촌점",
+    "brand": "현대백화점",
+    "brand:en": "Hyundai Department Store",
+    "brand:ko": "현대백화점",
+    "brand:wikidata": "Q624388",
+    "brand:wikipedia": "ko:현대백화점",
+    "building": "retail",
+    "building:levels": "12",
+    "height": "57",
+    "level": "12",
+    "name": "현대",
+    "name:en": "Hyundai",
+    "name:ja": "現代百貨店",
+    "name:ko": "현대",
+    "name:zh": "現代百貨",
+    "operator": "현대백화점그룹",
+    "operator:en": "Hyundai Department Store Group",
+    "operator:ko": "현대백화점그룹",
+    "operator:wikidata": "Q5962584",
+    "operator:wikipedia": "ko:현대백화점그룹",
+    "shop": "department_store",
+    "start_date": "1992",
+    "type": "multipolygon",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "relation",
+  "id": 20798403,
+  "center": {
+    "lat": 37.5561806,
+    "lon": 126.9538092
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "roof",
+    "covered": "arcade",
+    "layer": "1",
+    "name": "아현시장",
+    "name:en": "Ahyeon CT market",
+    "name:ko": "아현시장",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

@@ -12,7 +12,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TAG = sys.argv[1] if len(sys.argv) > 1 else "20261206-47"
 SRC = os.path.join(ROOT, "data", "osm", TAG)
 AREA = TAG.split("-")[1]
-AREA_NAME = {"47": "경상북도", "46": "전라남도·광주", "41": "경기도"}[AREA]
+AREA_NAME = {"47": "경상북도", "46": "전라남도·광주", "41": "경기도", "11": "서울"}[AREA]
 load = lambda n: json.load(open(os.path.join(SRC, n), encoding="utf8"))["elements"]
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 
@@ -200,7 +200,7 @@ if os.path.exists(whf):
     n_add = n_mark = 0
     ANNEX = re.compile(r"박물관|전시관|기념관|문화관|역사관|비$|대종|안내소|매표소|주차장|휴게소|식당")
     ALIAS = {"seokguram": ["불국사"], "gyeongju": ["첨성대", "대릉원", "동궁과 월지", "황룡사지", "분황사", "남산"]}
-    for pid, names in ALIAS.items():
+    for pid, names in (ALIAS.items() if AREA == "47" else []):  # 경주 유산 묶음 — 경북에만
         for p in places:
             if p[1] in ("sight", "culture") and any(nk2(p[3]) == nk2(n) or nk2(p[3]).startswith(nk2("경주 " + n)) or nk2(p[3]) == nk2("경주 " + n) for n in names) and not ANNEX.search(p[3]):
                 pr = props[pid]
@@ -266,7 +266,7 @@ from collections import Counter
 print(Counter((p[1], p[2]) for p in places))
 
 # ---------- 교통 거점 ----------
-STATIONS_BY_AREA = {"41": {
+STATIONS_BY_AREA = {"11": {"서울": "k", "용산": "k", "수서": "k", "청량리": "e", "영등포": "i", "상봉": "e"}, "41": {
     "광명": "k", "수원": "k", "행신": "k", "평택지제": "k", "동탄": "k", "양평": "e", "용문": "e",
     "평택": "i", "오산": "i", "가평": "i", "청평": "i", "지평": "i", "연천": "i", "안성": "i",
 }, "46": {
@@ -277,12 +277,28 @@ STATIONS = STATIONS_BY_AREA.get(AREA) or {  # 역: 정차 열차 등급 (k=KTX/S
     "김천(구미)": "k", "동대구": "k", "서대구": "k", "경주": "k", "포항": "k", "안동": "e", "영주": "e", "영천": "e", "의성": "e",
     "문경": "e", "영덕": "i", "울진": "i", "후포": "i", "구미": "i", "경산": "i", "점촌": "i", "상주": "i", "예천": "i", "봉화": "i", "청도": "i",
 }
+# ---------- 식당·카페가 너무 많은 시·군·구는 OSM 항목을 점수 순으로 줄인다(맛집차트는 모두 유지) ----------
+CAP = {"food": 250, "cafe": 80}
+from collections import defaultdict
+grp = defaultdict(list)
+for p in places:
+    if p[1] in CAP and not p[9].get("fc"):
+        grp[(p[6], p[1])].append(p)
+drop = set()
+for (si, cat), ls in grp.items():
+    if len(ls) > CAP[cat]:
+        ls.sort(key=lambda p: (-p[7], -len(p[9]), p[0]))
+        drop.update(p[0] for p in ls[CAP[cat]:])
+if drop:
+    places[:] = [p for p in places if p[0] not in drop]
+    print("OSM 식당·카페 줄임", len(drop), "→ 장소", len(places))
+
 st, tm = [], []
 for e in load("transit.json"):
     t = e.get("tags", {})
     c = e.get("center") or e
     nm = t.get("name") or ""
-    if t.get("railway") == "station" and nm in STATIONS and t.get("operator") == "한국철도공사" and not any(s[0] == nm for s in st):
+    if t.get("railway") == "station" and nm in STATIONS and (t.get("operator") in ("한국철도공사", "SR", "에스알", "주식회사 에스알", "(주)에스알") or t.get("train") == "yes") and not any(s[0] == nm for s in st):
         st.append([nm, STATIONS[nm], round(c["lat"], 4), round(c["lon"], 4)])
     if t.get("amenity") == "bus_station" and "터미널" in nm and "예정" not in nm and "시내" not in nm and not any(x[0] == nm.replace(" ", "") for x in tm):
         tm.append([nm.replace(" ", ""), round(c["lat"], 4), round(c["lon"], 4), 1 if "고속" in nm else 0])
