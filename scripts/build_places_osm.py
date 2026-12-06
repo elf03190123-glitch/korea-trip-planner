@@ -12,7 +12,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TAG = sys.argv[1] if len(sys.argv) > 1 else "20261206-47"
 SRC = os.path.join(ROOT, "data", "osm", TAG)
 AREA = TAG.split("-")[1]
-AREA_NAME = {"47": "경상북도", "46": "전라남도", "41": "경기도"}[AREA]
+AREA_NAME = {"47": "경상북도", "46": "전라남도·광주", "41": "경기도"}[AREA]
 load = lambda n: json.load(open(os.path.join(SRC, n), encoding="utf8"))["elements"]
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 
@@ -28,7 +28,10 @@ for rel in load("sigungu.json"):
         continue
     geom = unary_union(polys)
     c = geom.representative_point()
-    sgg.append({"name": rel["tags"]["name"], "geom": geom, "c": [round(c.y, 4), round(c.x, 4)]})
+    nm = rel["tags"]["name"]
+    if AREA == "46" and nm in ("동구", "서구", "남구", "북구", "광산구"):
+        nm = "광주 " + nm  # OSM은 전남·광주를 「전남광주통합특별시」 하나로 묶음
+    sgg.append({"name": nm, "geom": geom, "c": [round(c.y, 4), round(c.x, 4)]})
 sgg.sort(key=lambda s: s["name"])
 print("시군", len(sgg))
 
@@ -85,7 +88,7 @@ def classify(t):
         return ("sight", "nature", 50)
     if nat == "peak":
         return ("sight", "nature", 120)
-    if leis in ("park", "nature_reserve"):
+    if leis in ("park", "nature_reserve", "garden"):
         return ("sight", "nature", 60)
     if am == "place_of_worship":
         return ("sight", "temple", 70)
@@ -167,17 +170,22 @@ for fn in ("pois.json", "nature.json"):
 
 # ---------- 큐레이션 보강 (data/curated/<시도>.json) ----------
 cur_fn = os.path.join(ROOT, "data", "curated", f"{AREA}.json")
-CHAIN = re.compile(r"스타벅스|이디야|투썸|메가(MGC)?커피|빽다방|컴포즈|파스쿠찌|할리스|엔제리너스|탐앤탐스|커피빈|맥도날드|롯데리아|버거킹|KFC|맘스터치|서브웨이|파리바게뜨|뚜레쥬르|배스킨|던킨|김밥천국|교촌|BBQ|BHC")
+CHAIN = re.compile(r"(?i)starbucks|tom ?n ?toms|ediya|twosome|hollys|angel-?in-?us|paris ?baguette|mcdonald|lotteria|burger ?king|mega ?(mgc )?coffee|paik|compose ?coffee|스타벅스|이디야|투썸|메가(MGC)?커피|빽다방|컴포즈|파스쿠찌|할리스|엔제리너스|탐앤탐스|커피빈|맥도날드|롯데리아|버거킹|KFC|맘스터치|서브웨이|파리바게뜨|뚜레쥬르|배스킨|던킨|김밥천국|교촌|BBQ|BHC")
 for p in places:
     if p[1] in ("food", "cafe") and CHAIN.search(p[3]):
         p[7] = round(p[7] - 2.5, 2)
         p[9]["ch"] = 1
 if os.path.exists(cur_fn):
     cur = json.load(open(cur_fn, encoding="utf8"))
-    for nm, bonus in cur.get("boost", {}).items():
-        for p in places:
-            if nm in p[3] and p[1] in ("sight", "culture", "shop"):
+    BOOST = sorted(cur.get("boost", {}).items(), key=lambda kv: -len(kv[0]))
+    SUFFIX = re.compile(r"역사관|박물관|전시관|기념관|매표소|주차장|안내소|입구|휴게소|식당|카페")
+    for p in places:
+        if p[1] not in ("sight", "culture", "shop"):
+            continue
+        for nm, bonus in BOOST:  # 가장 긴 키 하나만, '○○역사관' 같은 부속 시설은 제외
+            if nm in p[3] and not (SUFFIX.search(p[3]) and not SUFFIX.search(nm)):
                 p[7] = round(p[7] + bonus, 2)
+                break
     for i, (nm, cat, sub, la, ln, sc, dwell, _note) in enumerate(cur.get("add", [])):
         si = sgg_of(la, ln)
         if si >= 0:
@@ -187,7 +195,11 @@ from collections import Counter
 print(Counter((p[1], p[2]) for p in places))
 
 # ---------- 교통 거점 ----------
-STATIONS = {  # 역: 정차 열차 등급 (k=KTX/SRT, e=KTX-이음, i=ITX·무궁화)
+STATIONS_BY_AREA = {"46": {
+    "광주송정": "k", "나주": "k", "목포": "k", "장성": "k", "순천": "k", "여천": "k", "여수엑스포": "k", "곡성": "k", "구례구": "k",
+    "광주": "i", "광양": "i", "보성": "i", "벌교": "i", "화순": "i", "함평": "i", "무안": "i", "백양사": "i", "영암": "i", "강진": "i", "해남": "i", "전남장흥": "i",
+}}
+STATIONS = STATIONS_BY_AREA.get(AREA) or {  # 역: 정차 열차 등급 (k=KTX/SRT, e=KTX-이음, i=ITX·무궁화)
     "김천(구미)": "k", "동대구": "k", "서대구": "k", "경주": "k", "포항": "k", "안동": "e", "영주": "e", "영천": "e", "의성": "e",
     "문경": "e", "영덕": "i", "울진": "i", "후포": "i", "구미": "i", "경산": "i", "점촌": "i", "상주": "i", "예천": "i", "봉화": "i", "청도": "i",
 }

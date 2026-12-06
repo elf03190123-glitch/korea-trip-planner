@@ -1,0 +1,10 @@
+[out:json][timeout:180];
+area(id:3621039457)->.a;
+(
+ nwr["natural"~"beach|waterfall"]["name"](area.a);
+ nwr["natural"="peak"]["name"]["wikidata"](area.a);
+ nwr["leisure"~"park|nature_reserve|garden"]["name"]["wikidata"](area.a);
+ nwr["shop"~"mall|department_store"]["name"](area.a);
+ nwr["amenity"="marketplace"]["name"](area.a);
+);
+out center tags;

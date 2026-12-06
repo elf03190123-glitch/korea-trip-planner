@@ -1,0 +1,11 @@
+[out:json][timeout:240];
+area(id:3621039457)->.a;
+(
+ nwr["tourism"~"attraction|museum|viewpoint|theme_park|gallery|zoo|aquarium"](area.a);
+ nwr["historic"~"monument|castle|archaeological_site|memorial|ruins|tomb|heritage"](area.a);
+ nwr["tourism"~"hotel|resort|guest_house|motel|hostel|apartment|chalet"](area.a);
+ nwr["leisure"="resort"](area.a);
+ nwr["amenity"~"restaurant|cafe"](area.a);
+ nwr["amenity"="place_of_worship"]["religion"="buddhist"](area.a);
+);
+out center tags;

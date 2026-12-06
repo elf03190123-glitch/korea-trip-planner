@@ -1,0 +1,8 @@
+[out:json][timeout:180];
+area(id:3621039457)->.a;
+(
+ nwr["place"~"village|hamlet|neighbourhood|quarter|island|islet"]["name"]["wikidata"](area.a);
+ nwr["boundary"~"national_park|protected_area"]["name"]["wikidata"](area.a);
+ nwr["name"~"순천만|낙안읍성|국가정원|죽녹원|메타세쿼이아|소쇄원|보성녹차|대한다원|오동도|향일암|돌산|여수밤바다|이순신광장|해상케이블카|땅끝|보길도|청산도|월출산|화엄사|송광사|선암사|대흥사|운주사|백양사|내장산|가우도|명사십리|증도|퍼플섬|섬진강|산수유|지리산|목포근대|유달산|갓바위|세량지|벌교|녹동|우수영|진도대교|신비의 바닷길"](area.a);
+);
+out center tags;
