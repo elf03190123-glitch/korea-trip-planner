@@ -1,0 +1,1785 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-06T23:33:50Z",
+    "timestamp_areas_base": "2026-12-06T20:39:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 368950914,
+  "lat": 37.5287682,
+  "lon": 126.3470109,
+  "tags": {
+    "name": "한들해수욕장",
+    "name:en": "Handeul Beach",
+    "name:ko": "한들해수욕장",
+    "name:ko-Latn": "Handeulhaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 601998434,
+  "lat": 37.8154740,
+  "lon": 124.6997084,
+  "tags": {
+    "ele": "343",
+    "name": "삼각산",
+    "name:en": "Samgaksan",
+    "name:ja": "三角山",
+    "name:ko": "삼각산",
+    "name:ko-Latn": "Samgaksan",
+    "natural": "peak",
+    "wikidata": "Q27290825",
+    "wikipedia": "ko:대청도"
+  }
+},
+{
+  "type": "node",
+  "id": 1943766210,
+  "lat": 37.6155420,
+  "lon": 126.4296828,
+  "tags": {
+    "ele": "469",
+    "name": "마니산",
+    "name:en": "Mt. Mani",
+    "name:ko": "마니산",
+    "name:ko-Latn": "Manisan",
+    "natural": "peak",
+    "source": "gps",
+    "source:ele": "marker",
+    "website": "https://english.visitkorea.or.kr/enu/SI/SI_EN_3_1_1_1.jsp?cid=264303",
+    "wikidata": "Q624003"
+  }
+},
+{
+  "type": "node",
+  "id": 3213092962,
+  "lat": 37.4056353,
+  "lon": 126.6843907,
+  "tags": {
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "opening_hours": "AM 09:00 ~ AM 12:00",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 3474802670,
+  "lat": 37.2167407,
+  "lon": 126.1162568,
+  "tags": {
+    "name": "서랑비치",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 4004228488,
+  "lat": 37.4609969,
+  "lon": 126.7087739,
+  "tags": {
+    "addr:housenumber": "880",
+    "addr:postcode": "21545",
+    "addr:street": "남동대로",
+    "name": "올리브 백화점",
+    "name:en": "Olive Outlet",
+    "opening_hours": "Mo-Fr 10:00~20:00",
+    "phone": "+82 032-434-1234",
+    "shop": "department_store",
+    "toilets": "yes",
+    "website": "https://allive.modoo.at/"
+  }
+},
+{
+  "type": "node",
+  "id": 4269434127,
+  "lat": 37.4440834,
+  "lon": 126.7006723,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "남동구",
+    "addr:subdistrict": "구월동",
+    "name": "뉴코아아울렛 인천점",
+    "name:en": "INCHEON NewCore Outlet",
+    "name:ko": "뉴코아아울렛 인천점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4324778542,
+  "lat": 37.4520519,
+  "lon": 126.7018711,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "남동구",
+    "addr:subdistrict": "구월동",
+    "branch": "구월점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4386956789,
+  "lat": 37.3965526,
+  "lon": 126.6392306,
+  "tags": {
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4396735090,
+  "lat": 37.7414283,
+  "lon": 126.4928314,
+  "tags": {
+    "amenity": "marketplace",
+    "check_date": "2024-09-22",
+    "name": "강화풍물시장",
+    "name:en": "Ganghwa traditional market",
+    "name:ja": "江華風物市場",
+    "name:ko": "강화풍물시장",
+    "website": "https://www.ganghwa.go.kr/open_content/tour/shopping/market/traditional.jsp"
+  }
+},
+{
+  "type": "node",
+  "id": 4416300896,
+  "lat": 37.4025533,
+  "lon": 126.6403704,
+  "tags": {
+    "name": "cube alışveriş merkezi",
+    "name:en": "NC CUBE Canal Walk",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4636777071,
+  "lat": 37.4920218,
+  "lon": 126.7229707,
+  "tags": {
+    "name": "부평모두몰 19번 출구",
+    "name:en": "Bupyeong Modoo Mall Exit 19",
+    "ref": "19",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 4636777117,
+  "lat": 37.4922726,
+  "lon": 126.7229270,
+  "tags": {
+    "name": "부평모두몰 25번 출입구",
+    "name:en": "Bupyeong Modoo Mall Exit 25",
+    "public_transport": "entrance",
+    "ref": "25",
+    "shop": "mall",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4636778093,
+  "lat": 37.4917821,
+  "lon": 126.7229345,
+  "tags": {
+    "name": "부평모두몰 18번 출구",
+    "name:en": "Bupyeong Modoo Mall Exit 18",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 4715879916,
+  "lat": 37.5320364,
+  "lon": 126.6824119,
+  "tags": {
+    "alt_name": "천마산",
+    "ele": "226",
+    "name": "철마산",
+    "natural": "peak",
+    "wikidata": "Q27299435"
+  }
+},
+{
+  "type": "node",
+  "id": 5254804584,
+  "lat": 37.7560500,
+  "lon": 126.4362800,
+  "tags": {
+    "ele": "250",
+    "name": "시루메산",
+    "name:ko": "시루메산",
+    "natural": "peak",
+    "wikidata": "Q27295368"
+  }
+},
+{
+  "type": "node",
+  "id": 5346726973,
+  "lat": 37.2527860,
+  "lon": 126.3057884,
+  "tags": {
+    "lifeguard": "yes",
+    "name": "큰말해수욕장",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "node",
+  "id": 5380264875,
+  "lat": 37.5323805,
+  "lon": 126.6487292,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "서해구",
+    "addr:housenumber": "587",
+    "addr:postcode": "22762",
+    "addr:street": "중봉대로",
+    "addr:subdistrict": "청라동",
+    "branch": "인천청라점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "opening_hours": "Mo-Su 10:00-24:00",
+    "phone": "+82 32-723-8800",
+    "shop": "department_store",
+    "website": "http://corporate.homeplus.co.kr/STORE/HyperMarket_view.aspx?sn=0120"
+  }
+},
+{
+  "type": "node",
+  "id": 5468330624,
+  "lat": 37.3980207,
+  "lon": 126.7388587,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "소래어시장"
+  }
+},
+{
+  "type": "node",
+  "id": 5557388678,
+  "lat": 37.9591879,
+  "lon": 124.7446566,
+  "tags": {
+    "ele": "136.1",
+    "name": "용기원산",
+    "name:en": "Yonggiwonsan",
+    "name:ja": "竜機院山",
+    "name:ko": "용기원산",
+    "name:ko-Latn": "Yonggiwonsan",
+    "natural": "peak",
+    "wikidata": "Q27264583"
+  }
+},
+{
+  "type": "node",
+  "id": 5915764275,
+  "lat": 37.4503724,
+  "lon": 126.7028932,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "남동구",
+    "addr:subdistrict": "구월동",
+    "name": "엔타스 듀티프리",
+    "name:en": "ENTAS DUTY FREE",
+    "name:ko": "엔타스 듀티프리",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 7428467619,
+  "lat": 37.6281663,
+  "lon": 126.3885605,
+  "tags": {
+    "ele": "254.6",
+    "name": "상봉",
+    "natural": "peak",
+    "wikidata": "Q27299679"
+  }
+},
+{
+  "type": "node",
+  "id": 7852059364,
+  "lat": 37.4442363,
+  "lon": 126.4235066,
+  "tags": {
+    "ele": "172",
+    "name": "오성산",
+    "natural": "peak",
+    "wikidata": "Q27299751"
+  }
+},
+{
+  "type": "node",
+  "id": 7972716210,
+  "lat": 37.3921781,
+  "lon": 126.4175535,
+  "tags": {
+    "ele": "230",
+    "name": "국사봉",
+    "natural": "peak",
+    "wikidata": "Q27295541"
+  }
+},
+{
+  "type": "node",
+  "id": 8118478113,
+  "lat": 37.5188032,
+  "lon": 126.6731255,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "서해구",
+    "addr:subdistrict": "가정동",
+    "amenity": "marketplace",
+    "name": "정서진중앙시장 입구"
+  }
+},
+{
+  "type": "node",
+  "id": 8118478114,
+  "lat": 37.5186739,
+  "lon": 126.6766558,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "서해구",
+    "addr:subdistrict": "가정동",
+    "amenity": "marketplace",
+    "name": "정서진중앙시장 입구"
+  }
+},
+{
+  "type": "node",
+  "id": 8713688687,
+  "lat": 37.4468587,
+  "lon": 126.6778012,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "신기시장",
+    "name:en": "Singi market"
+  }
+},
+{
+  "type": "node",
+  "id": 8713688688,
+  "lat": 37.4475274,
+  "lon": 126.6786396,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "남부종합시장"
+  }
+},
+{
+  "type": "node",
+  "id": 13014612342,
+  "lat": 37.2354045,
+  "lon": 126.5319096,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "리틀미코노스슈퍼"
+  }
+},
+{
+  "type": "node",
+  "id": 13021048327,
+  "lat": 37.2343436,
+  "lon": 126.5379408,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "크루즈마트"
+  }
+},
+{
+  "type": "node",
+  "id": 13917060028,
+  "lat": 37.5244420,
+  "lon": 126.5083922,
+  "tags": {
+    "addr:housenumber": "667",
+    "name": "오션포레베네스트상가",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 14106719387,
+  "lat": 37.4887445,
+  "lon": 126.4979580,
+  "tags": {
+    "addr:housenumber": "15-25",
+    "brand": "현대백화점",
+    "brand:en": "Hyundai Department Store",
+    "brand:ko": "현대백화점",
+    "brand:wikidata": "Q624388",
+    "name": "현대",
+    "name:en": "Hyundai",
+    "name:ko": "현대",
+    "operator": "현대백화점그룹",
+    "operator:en": "Hyundai Department Store Group",
+    "operator:ko": "현대백화점그룹",
+    "operator:wikidata": "Q5962584",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 14335087526,
+  "lat": 37.4695478,
+  "lon": 126.6891755,
+  "tags": {
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 14426350749,
+  "lat": 37.4941164,
+  "lon": 126.5499948,
+  "tags": {
+    "addr:housenumber": "140-23",
+    "amenity": "marketplace",
+    "name": "일등킹마트"
+  }
+},
+{
+  "type": "way",
+  "id": 217947345,
+  "center": {
+    "lat": 37.4471842,
+    "lon": 126.6508757
+  },
+  "tags": {
+    "branch": "인하점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "brand:wikipedia": "ko:홈플러스",
+    "building": "yes",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ja": "ホームプラス 仁荷店",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 228251351,
+  "center": {
+    "lat": 37.5261641,
+    "lon": 126.7213804
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "계양구",
+    "addr:subdistrict": "작전동",
+    "branch": "작전점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "yes",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 231020902,
+  "center": {
+    "lat": 37.4757919,
+    "lon": 126.6223993
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "자유공원",
+    "name:en": "Jayu Park",
+    "name:ja": "自由公園",
+    "name:ko": "자유공원",
+    "name:zh": "自由公园",
+    "start_date": "1888",
+    "wikidata": "Q11267359",
+    "wikipedia": "ko:자유공원 (인천)"
+  }
+},
+{
+  "type": "way",
+  "id": 237691098,
+  "center": {
+    "lat": 37.4120092,
+    "lon": 126.7477019
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "소래습지생태공원",
+    "name:en": "Sorae Wetland Ecology Park",
+    "name:ja": "蘇莱湿地生態公園",
+    "name:ko": "소래습지생태공원",
+    "wikidata": "Q66175402"
+  }
+},
+{
+  "type": "way",
+  "id": 243684552,
+  "center": {
+    "lat": 37.4271023,
+    "lon": 126.4181855
+  },
+  "tags": {
+    "name": "마시안해변",
+    "name:en": "Masian beach",
+    "name:ja": "マシアン海水浴場",
+    "name:ko": "마시안해변",
+    "natural": "beach",
+    "website": "http://www.masian.co.kr/"
+  }
+},
+{
+  "type": "way",
+  "id": 279346996,
+  "center": {
+    "lat": 37.4468780,
+    "lon": 126.3713684
+  },
+  "tags": {
+    "name": "을왕리해수욕장(Eulwangri Beach)",
+    "name:ja": "乙旺里海水浴場",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 279346997,
+  "center": {
+    "lat": 37.4553890,
+    "lon": 126.3678391
+  },
+  "tags": {
+    "name": "왕산해수욕장(Wangsan Beach)",
+    "name:ja": "旺山海水浴場",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 310417383,
+  "center": {
+    "lat": 37.3981639,
+    "lon": 126.6356302
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "연수구",
+    "addr:housenumber": "149",
+    "addr:street": "아트센터대로",
+    "addr:subdistrict": "송도동",
+    "building": "yes",
+    "building:levels": "5",
+    "height": "15 m",
+    "name": "봄동 101",
+    "name:en": "Builiding Spring 101",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 310417384,
+  "center": {
+    "lat": 37.3980385,
+    "lon": 126.6359004
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "연수구",
+    "addr:housenumber": "149",
+    "addr:street": "아트센터대로",
+    "addr:subdistrict": "송도동",
+    "building": "yes",
+    "building:levels": "5",
+    "height": "15",
+    "name": "봄동 102",
+    "name:en": "Building Spring 102",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 313414945,
+  "center": {
+    "lat": 37.4060722,
+    "lon": 126.6837770
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "연수구",
+    "addr:subdistrict": "동춘동",
+    "alt_name:en": "Square One",
+    "building": "yes",
+    "check_date:opening_hours": "2017-01-27",
+    "level": "4",
+    "name": "스퀘어원",
+    "name:en": "Square 1",
+    "name:ko": "스퀘어원",
+    "opening_hours": "10:30-22:00",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 313773972,
+  "center": {
+    "lat": 37.3994173,
+    "lon": 126.6369679
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "연수구",
+    "addr:housenumber": "131",
+    "addr:street": "아트센터대로",
+    "addr:subdistrict": "송도동",
+    "building": "yes",
+    "building:levels": "5",
+    "height": "15 m",
+    "height_1": "20",
+    "name": "여름동 201",
+    "name:en": "Building Summer 201",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 314997436,
+  "center": {
+    "lat": 37.3992538,
+    "lon": 126.6372271
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "연수구",
+    "addr:housenumber": "131",
+    "addr:street": "아트센터대로",
+    "addr:subdistrict": "송도동",
+    "building": "yes",
+    "building:levels": "5",
+    "height": "20",
+    "name": "여름동 202",
+    "name:en": "Building Summer 202",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 314997437,
+  "center": {
+    "lat": 37.4007611,
+    "lon": 126.6389004
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "연수구",
+    "addr:housenumber": "107",
+    "addr:street": "아트센터대로",
+    "addr:subdistrict": "송도동",
+    "building": "yes",
+    "building:levels": "5",
+    "height": "20",
+    "name": "가을동 302",
+    "name:en": "Building Autumn 302",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 314997439,
+  "center": {
+    "lat": 37.4009481,
+    "lon": 126.6386536
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "연수구",
+    "addr:housenumber": "107",
+    "addr:street": "아트센터대로",
+    "addr:subdistrict": "송도동",
+    "building": "yes",
+    "building:levels": "5",
+    "height": "20",
+    "name": "가을동 301",
+    "name:en": "Building Autumn 301",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 314997441,
+  "center": {
+    "lat": 37.4022173,
+    "lon": 126.6405165
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "연수구",
+    "addr:housenumber": "87",
+    "addr:street": "아트센터대로",
+    "addr:subdistrict": "송도동",
+    "building": "yes",
+    "building:levels": "5",
+    "name": "겨울동 402",
+    "name:en": "Building Winter 402",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 314997443,
+  "center": {
+    "lat": 37.4024093,
+    "lon": 126.6402109
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "연수구",
+    "addr:housenumber": "87",
+    "addr:street": "아트센터대로",
+    "addr:subdistrict": "송도동",
+    "building": "yes",
+    "building:levels": "5",
+    "name": "겨울동 401",
+    "name:en": "Building Winter 401",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 317191825,
+  "center": {
+    "lat": 37.3801972,
+    "lon": 126.6564124
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "연수구",
+    "addr:housenumber": "165",
+    "addr:street": "송도국제대로",
+    "addr:subdistrict": "송도동",
+    "branch": "송도점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "brand:wikipedia": "ko:홈플러스",
+    "building": "yes",
+    "building:levels": "7",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ja": "ホームプラス",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 376714835,
+  "center": {
+    "lat": 37.4060619,
+    "lon": 126.6371645
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "연수구",
+    "addr:subdistrict": "송도동",
+    "leisure": "park",
+    "name": "송도달빛축제 공원",
+    "name:en": "Songdo Moonlight Festival Park",
+    "name:ja": "松島月光祝祭公園",
+    "name:ko": "송도달빛축제 공원",
+    "wikidata": "Q66750898"
+  }
+},
+{
+  "type": "way",
+  "id": 399594350,
+  "center": {
+    "lat": 37.4934660,
+    "lon": 126.7196637
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "부평구",
+    "addr:housenumber": "35",
+    "addr:postcode": "21387",
+    "addr:street": "부평문화로",
+    "addr:subdistrict": "부평동",
+    "brand": "MODA",
+    "building": "yes",
+    "building:levels": "6",
+    "name": "모다 부평점",
+    "name:en": "MODA - Bupyeong",
+    "name:ja": "MODAアウトレット富平(ブピョン)店",
+    "opening_hours": "Mo-Th 10:30~20:30, Fr~Su 10:30~21:00",
+    "operator": "MODA Outlet",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "roof:levels": "1",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 409631018,
+  "center": {
+    "lat": 37.4423070,
+    "lon": 126.7014389
+  },
+  "tags": {
+    "branch": "인천점",
+    "brand": "롯데백화점",
+    "brand:en": "Lotte Department Store",
+    "brand:ko": "롯데백화점",
+    "brand:wikidata": "Q489905",
+    "building": "yes",
+    "name": "롯데백화점",
+    "name:en": "Lotte Department Store",
+    "name:ja": "ロッテ百貨店",
+    "name:ko": "롯데백화점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 424584631,
+  "center": {
+    "lat": 37.4397211,
+    "lon": 126.4583254
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:housenumber": "36",
+    "addr:postcode": "22382",
+    "addr:street": "공항로424번길",
+    "building": "yes",
+    "building:levels": "9",
+    "description": "폐건물 됨. 자세한 건 https://www.youtube.com/watch?v=FTUzLy2LXBg ← 요 영상 참조.",
+    "name": "에어조이 쇼핑몰",
+    "name:en": "Air Joy Shopping Mall",
+    "opening_hours": "closed",
+    "operator": "인천국제공항공사",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 448066381,
+  "center": {
+    "lat": 37.4426040,
+    "lon": 126.3996926
+  },
+  "tags": {
+    "name": "용유해변",
+    "name:ja": "龍遊海水浴場",
+    "name:ko": "용유해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 457712016,
+  "center": {
+    "lat": 37.4947448,
+    "lon": 126.7256867
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "layer": "1",
+    "name": "부평자유시장",
+    "name:ja": "富平自由市場"
+  }
+},
+{
+  "type": "way",
+  "id": 468667056,
+  "center": {
+    "lat": 37.4905659,
+    "lon": 126.7105883
+  },
+  "tags": {
+    "building": "yes",
+    "name": "2001 아울렛 부평점",
+    "name:en": "2001 Outlet - Bupyeong",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 469154717,
+  "center": {
+    "lat": 37.4976662,
+    "lon": 126.6707155
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "서해구",
+    "addr:subdistrict": "가좌동",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "yes",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 471492031,
+  "center": {
+    "lat": 37.4941743,
+    "lon": 126.6836540
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "서해구",
+    "addr:subdistrict": "가좌동",
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "가좌시장"
+  }
+},
+{
+  "type": "way",
+  "id": 481231917,
+  "center": {
+    "lat": 37.4468827,
+    "lon": 126.6772010
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "신기시장"
+  }
+},
+{
+  "type": "way",
+  "id": 481231918,
+  "center": {
+    "lat": 37.4474888,
+    "lon": 126.6787302
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "남부종합시장"
+  }
+},
+{
+  "type": "way",
+  "id": 493179862,
+  "center": {
+    "lat": 37.5286725,
+    "lon": 126.6329764
+  },
+  "tags": {
+    "name": "어반비치",
+    "name:en": "urban beach",
+    "name:ja": "アーバンビーチ",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 494726347,
+  "center": {
+    "lat": 37.5031534,
+    "lon": 126.6736897
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "서해구",
+    "addr:subdistrict": "석남동",
+    "amenity": "marketplace",
+    "building": "no",
+    "name": "거북시장"
+  }
+},
+{
+  "type": "way",
+  "id": 494877554,
+  "center": {
+    "lat": 37.5179712,
+    "lon": 126.6725684
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "서해구",
+    "addr:subdistrict": "신현동",
+    "building": "yes",
+    "name": "서경백화점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 511785998,
+  "center": {
+    "lat": 37.2237520,
+    "lon": 126.1466205
+  },
+  "tags": {
+    "name": "진리해변",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 562660890,
+  "center": {
+    "lat": 37.5390903,
+    "lon": 126.3296603
+  },
+  "tags": {
+    "name": "간어장해변",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 567350104,
+  "center": {
+    "lat": 37.5921759,
+    "lon": 126.4580297
+  },
+  "tags": {
+    "name": "동막해변",
+    "name:en": "Dongmak Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 567350108,
+  "center": {
+    "lat": 37.6505514,
+    "lon": 126.3337723
+  },
+  "tags": {
+    "name": "민머루해변",
+    "name:en": "Minmeoru Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 568437401,
+  "center": {
+    "lat": 37.4034718,
+    "lon": 126.4026237
+  },
+  "tags": {
+    "name": "실미도해변",
+    "name:en": "Silmido Beach",
+    "name:ja": "実尾島海岸",
+    "name:ko": "실미도해변",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 568437403,
+  "center": {
+    "lat": 37.3858419,
+    "lon": 126.4088933
+  },
+  "tags": {
+    "name": "하나개해변",
+    "name:en": "Hanagae Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 568437405,
+  "center": {
+    "lat": 37.2819539,
+    "lon": 126.4844424
+  },
+  "tags": {
+    "name": "십리포해변",
+    "name:en": "Simnipo Beach",
+    "name:ru": "Пляж Щимнипо",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 568437406,
+  "center": {
+    "lat": 37.2737920,
+    "lon": 126.4501422
+  },
+  "tags": {
+    "name": "장경리해변",
+    "name:en": "Janggyeongri Beach",
+    "name:ko": "장경리해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 640177769,
+  "center": {
+    "lat": 37.4239802,
+    "lon": 126.7194638
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "남촌농산물도매시장"
+  }
+},
+{
+  "type": "way",
+  "id": 702945643,
+  "center": {
+    "lat": 37.5686190,
+    "lon": 126.5856372
+  },
+  "tags": {
+    "name": "매도",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 799512817,
+  "center": {
+    "lat": 37.2563868,
+    "lon": 126.2926803
+  },
+  "tags": {
+    "name": "별난금해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 799514507,
+  "center": {
+    "lat": 37.2486924,
+    "lon": 126.3360364
+  },
+  "tags": {
+    "name": "갑진모래해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 799514508,
+  "center": {
+    "lat": 37.2560200,
+    "lon": 126.3330256
+  },
+  "tags": {
+    "name": "어릿골해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 799514512,
+  "center": {
+    "lat": 37.2571408,
+    "lon": 126.3273954
+  },
+  "tags": {
+    "name": "하늬께해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 841263124,
+  "center": {
+    "lat": 37.4375747,
+    "lon": 126.4576536
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "3",
+    "name": "파라다이스시티 플라자",
+    "name:en": "Paradise City Plaza",
+    "name:ja": "パラダイスシティプラザ",
+    "name:ko": "파라다이스시티 플라자",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 842692076,
+  "center": {
+    "lat": 37.3598916,
+    "lon": 126.5135843
+  },
+  "tags": {
+    "name": "팔미도 해수욕장",
+    "name:en": "Palmido Beach",
+    "name:ko": "팔미도 해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 871610391,
+  "center": {
+    "lat": 37.5187239,
+    "lon": 126.6748877
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "서해구",
+    "addr:housenumber": "10",
+    "addr:street": "원창로239번길",
+    "addr:subdistrict": "가정동",
+    "amenity": "marketplace",
+    "fax": "032-575-6008",
+    "name": "정서진중앙시장",
+    "operator": "정서진중앙시장 상인회",
+    "phone": "032-575-5002"
+  }
+},
+{
+  "type": "way",
+  "id": 894091327,
+  "center": {
+    "lat": 37.3708504,
+    "lon": 126.4446882
+  },
+  "tags": {
+    "name": "명사의해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 916491756,
+  "center": {
+    "lat": 37.1744609,
+    "lon": 126.1078518
+  },
+  "tags": {
+    "name": "문갑해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1025385844,
+  "center": {
+    "lat": 37.5280299,
+    "lon": 126.3452716
+  },
+  "tags": {
+    "name": "한들해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1039214092,
+  "center": {
+    "lat": 37.6560269,
+    "lon": 125.6837966
+  },
+  "tags": {
+    "name": "가래칠기해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1051518487,
+  "center": {
+    "lat": 37.7008408,
+    "lon": 126.3784984
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "외포항젓갈수산시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1264113253,
+  "center": {
+    "lat": 37.4664678,
+    "lon": 126.3893226
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "2",
+    "check_date": "2025-12-25",
+    "name": "인스파이어 몰",
+    "name:en": "INSPIRE MALL",
+    "name:ja": "インスパイアモール",
+    "name:ko": "인스파이어 몰",
+    "shop": "mall",
+    "website": "https://www.inspirekorea.com/ko/shop"
+  }
+},
+{
+  "type": "way",
+  "id": 1364169221,
+  "center": {
+    "lat": 37.5508061,
+    "lon": 126.3344451
+  },
+  "tags": {
+    "name": "진촌해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1364169227,
+  "center": {
+    "lat": 37.5277088,
+    "lon": 126.4069212
+  },
+  "tags": {
+    "name": "배미꾸미해변",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 1364169252,
+  "center": {
+    "lat": 37.5295392,
+    "lon": 126.3734539
+  },
+  "tags": {
+    "name": "옹암해수욕장",
+    "name:en": "Ong-am beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1415347077,
+  "center": {
+    "lat": 37.2339257,
+    "lon": 126.5155137
+  },
+  "tags": {
+    "name": "측도해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1415576063,
+  "center": {
+    "lat": 37.2342107,
+    "lon": 126.5300515
+  },
+  "tags": {
+    "name": "당너머",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1415745280,
+  "center": {
+    "lat": 37.2429598,
+    "lon": 126.5258981
+  },
+  "tags": {
+    "name": "낭하리",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1415847159,
+  "center": {
+    "lat": 37.2336812,
+    "lon": 126.5372062
+  },
+  "tags": {
+    "addr:housenumber": "63",
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "선재미니슈퍼"
+  }
+},
+{
+  "type": "way",
+  "id": 1416892698,
+  "center": {
+    "lat": 37.2576873,
+    "lon": 126.5173950
+  },
+  "tags": {
+    "name": "드무리해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1417180743,
+  "center": {
+    "lat": 37.2561547,
+    "lon": 126.4994875
+  },
+  "tags": {
+    "addr:housenumber": "31-1",
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "싸군마켓 영흥도점"
+  }
+},
+{
+  "type": "way",
+  "id": 1417180751,
+  "center": {
+    "lat": 37.2559736,
+    "lon": 126.4986226
+  },
+  "tags": {
+    "addr:housenumber": "23",
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "옹진낚시"
+  }
+},
+{
+  "type": "way",
+  "id": 1417204078,
+  "center": {
+    "lat": 37.2552017,
+    "lon": 126.4965886
+  },
+  "tags": {
+    "addr:housenumber": "109-10",
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "한국마트 영흥점"
+  }
+},
+{
+  "type": "way",
+  "id": 1417455418,
+  "center": {
+    "lat": 37.2572094,
+    "lon": 126.4949948
+  },
+  "tags": {
+    "addr:housenumber": "150",
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "진두프라자"
+  }
+},
+{
+  "type": "way",
+  "id": 1417718720,
+  "center": {
+    "lat": 37.2695419,
+    "lon": 126.4940169
+  },
+  "tags": {
+    "addr:housenumber": "215",
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "코지휴게소"
+  }
+},
+{
+  "type": "way",
+  "id": 1417736698,
+  "center": {
+    "lat": 37.2490882,
+    "lon": 126.3132944
+  },
+  "tags": {
+    "name": "장골해수욕장",
+    "name:en": "Janggol beach",
+    "name:ko": "장골해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1418230579,
+  "center": {
+    "lat": 37.2523634,
+    "lon": 126.3053441
+  },
+  "tags": {
+    "lifeguard": "yes",
+    "name": "큰말해수욕장",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 1418339563,
+  "center": {
+    "lat": 37.2808287,
+    "lon": 126.4834126
+  },
+  "tags": {
+    "addr:housenumber": "412",
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "바다슈퍼"
+  }
+},
+{
+  "type": "way",
+  "id": 1419109925,
+  "center": {
+    "lat": 37.2583769,
+    "lon": 126.4761772
+  },
+  "tags": {
+    "addr:housenumber": "104",
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "푸른수퍼"
+  }
+},
+{
+  "type": "way",
+  "id": 1420428559,
+  "center": {
+    "lat": 37.2851661,
+    "lon": 126.4714550
+  },
+  "tags": {
+    "name": "진여부리",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1420558388,
+  "center": {
+    "lat": 37.2841759,
+    "lon": 126.4668193
+  },
+  "tags": {
+    "name": "영흥도 몽돌해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1422938418,
+  "center": {
+    "lat": 37.2829671,
+    "lon": 126.4586258
+  },
+  "tags": {
+    "name": "농어바위",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1427059057,
+  "center": {
+    "lat": 37.2393041,
+    "lon": 126.4722432
+  },
+  "tags": {
+    "name": "용담리해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1432459126,
+  "center": {
+    "lat": 37.2656009,
+    "lon": 126.2836588
+  },
+  "tags": {
+    "name": "진모래해변",
+    "name:en": "Jinmorae beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1509413928,
+  "center": {
+    "lat": 37.4141385,
+    "lon": 126.4414544
+  },
+  "tags": {
+    "name": "매도랑 해안선",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1535700137,
+  "center": {
+    "lat": 37.2649406,
+    "lon": 126.1017340
+  },
+  "tags": {
+    "name": "능동자길마당",
+    "natural": "beach",
+    "surface": "pebblestone"
+  }
+},
+{
+  "type": "way",
+  "id": 1536418970,
+  "center": {
+    "lat": 37.1876726,
+    "lon": 125.9783363
+  },
+  "tags": {
+    "name": "굴업도해변",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 1536668343,
+  "center": {
+    "lat": 37.1933563,
+    "lon": 125.9868604
+  },
+  "tags": {
+    "name": "목기미해변",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "relation",
+  "id": 10147599,
+  "center": {
+    "lat": 37.3814638,
+    "lon": 126.6579737
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "연수구",
+    "addr:housenumber": "123",
+    "addr:street": "송도국제대로",
+    "addr:subdistrict": "송도동",
+    "building": "yes",
+    "description": "Premium Outlet Store -Hyundai Outlet",
+    "name": "현대프리미엄 아울렛 송도",
+    "name:en": "Hyundai Premium Outlet Songdo",
+    "name:ja": "現代プレミアムアウトレット 松島",
+    "shop": "mall",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 12367548,
+  "center": {
+    "lat": 37.4556928,
+    "lon": 126.7595650
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "인천대공원",
+    "name:en": "Incheon Grand Park",
+    "name:ja": "仁川大公園",
+    "name:ko": "인천대공원",
+    "type": "multipolygon",
+    "wikidata": "Q12613499"
+  }
+},
+{
+  "type": "relation",
+  "id": 17045025,
+  "center": {
+    "lat": 37.3731588,
+    "lon": 126.4456419
+  },
+  "tags": {
+    "name": "몽여해변",
+    "natural": "beach",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

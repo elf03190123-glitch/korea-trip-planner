@@ -1,0 +1,3042 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-06T23:34:50Z",
+    "timestamp_areas_base": "2026-12-06T20:39:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 368633536,
+  "lat": 37.7012440,
+  "lon": 126.3772880,
+  "tags": {
+    "name": "강화외포리관광안내소",
+    "name:en": "Ganghwaoepori Tourist Information Center",
+    "name:ko": "강화외포리관광안내소",
+    "name:ko-Latn": "Ganghwaoeporigwangwangannaeso",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 368635620,
+  "lat": 37.4197028,
+  "lon": 126.6538504,
+  "tags": {
+    "historic": "monument",
+    "name": "인천상륙작전기념관",
+    "name:en": "The Memorial Hall for Incheon Landing Operation",
+    "name:ja": "仁川上陸作戦記念館",
+    "name:zh": "仁川登陸紀念碑",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368635658,
+  "lat": 37.5539468,
+  "lon": 126.6071050,
+  "tags": {
+    "check_date": "2024-06-14",
+    "historic": "monument",
+    "name": "영종대교기념관",
+    "name:en": "Yeongjongdaegyo Memorial Hall",
+    "name:ja": "永宗大橋記念館",
+    "name:ko": "영종대교기념관",
+    "name:ko-Latn": "Yeongjongdaegyoginyeomgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368709941,
+  "lat": 37.6339390,
+  "lon": 126.4221020,
+  "tags": {
+    "name": "마니산모텔",
+    "name:en": "Manisan Motel",
+    "name:ko": "마니산모텔",
+    "name:ko-Latn": "Manisanmotel",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368735690,
+  "lat": 37.7948490,
+  "lon": 126.4560570,
+  "tags": {
+    "name": "강화은암자연사박물관",
+    "name:en": "Ganghwaeunam Natural History Museum",
+    "name:ko": "강화은암자연사박물관",
+    "name:ko-Latn": "Ganghwaeunamjayeonsabangmulgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368860240,
+  "lat": 37.6346530,
+  "lon": 126.4283980,
+  "tags": {
+    "leisure": "sauna",
+    "name": "마니산해수사우나",
+    "name:en": "Manisanhaesu Sauna",
+    "name:ko": "마니산해수사우나",
+    "name:ko-Latn": "Manisanhaesusauna"
+  }
+},
+{
+  "type": "node",
+  "id": 368867318,
+  "lat": 37.4595602,
+  "lon": 126.7683793,
+  "tags": {
+    "leisure": "swimming_pool",
+    "name": "인천대공원수영장",
+    "name:en": "Incheon Grand Park Swimming Pool",
+    "name:ko": "인천대공원수영장",
+    "name:ko-Latn": "Incheondaegongwonsuyeongjang",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "node",
+  "id": 368871429,
+  "lat": 37.7740211,
+  "lon": 126.4356021,
+  "tags": {
+    "historic": "memorial",
+    "name": "강화역사박물관",
+    "name:en": "Ganghwa History Museum",
+    "name:ko": "강화역사박물관",
+    "name:ko-Latn": "Ganghwayeoksagwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368882586,
+  "lat": 37.7040170,
+  "lon": 126.3719090,
+  "tags": {
+    "name": "강화유스호스텔",
+    "name:en": "Ganghwa Youth Hostel",
+    "name:ko": "강화유스호스텔",
+    "name:ko-Latn": "Ganghwayuseuhoseutel",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "node",
+  "id": 368942885,
+  "lat": 37.7011230,
+  "lon": 126.3816120,
+  "tags": {
+    "name": "강화도령팬션",
+    "name:en": "Ganghwadoryeong Pansion",
+    "name:ko": "강화도령팬션",
+    "name:ko-Latn": "Ganghwadoryeongpaensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368943123,
+  "lat": 37.6529879,
+  "lon": 126.3353668,
+  "tags": {
+    "name": "석모도 아름펜션",
+    "name:en": "Seongmodo Areum Pansion",
+    "name:ko": "석모도 아름펜션",
+    "name:ko-Latn": "Seongmodo Areumpensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368943218,
+  "lat": 37.6335670,
+  "lon": 126.4239680,
+  "tags": {
+    "name": "마니산펜션",
+    "name:en": "Manisan Pansion",
+    "name:ko": "마니산펜션",
+    "name:ko-Latn": "Manisanpensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368943282,
+  "lat": 37.5888530,
+  "lon": 126.5084550,
+  "tags": {
+    "name": "강화그랑빌펜션",
+    "name:en": "Ganghwageurangbil Pansion",
+    "name:ko": "강화그랑빌펜션",
+    "name:ko-Latn": "Ganghwageurangbilpensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368943394,
+  "lat": 37.6279260,
+  "lon": 126.5171700,
+  "tags": {
+    "name": "강화도령펜션",
+    "name:en": "Ganghwadoryeong Pansion",
+    "name:ko": "강화도령펜션",
+    "name:ko-Latn": "Ganghwadoryeongpensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368943428,
+  "lat": 37.7163760,
+  "lon": 126.3999620,
+  "tags": {
+    "name": "강화레이크펜션",
+    "name:en": "Ganghwa Lake Pansion",
+    "name:ko": "강화레이크펜션",
+    "name:ko-Latn": "Ganghwareikeupensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368943477,
+  "lat": 37.3880750,
+  "lon": 126.4280909,
+  "tags": {
+    "name": "무의도 소나무펜션",
+    "name:en": "Muuido Sonamu Pansion",
+    "name:ko": "무의도 소나무펜션",
+    "name:ko-Latn": "Muuido Sonamupensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368952301,
+  "lat": 37.5158445,
+  "lon": 126.7218188,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "부평구",
+    "addr:subdistrict": "갈산동",
+    "name": "부평 관광호텔",
+    "name:en": "Bupyeong Tourist Hotel",
+    "name:ko": "부평 관광호텔",
+    "name:ko-Latn": "Bupyeong Gwangwanghotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 415153590,
+  "lat": 37.5665944,
+  "lon": 126.7371608,
+  "tags": {
+    "description": "법정동 정보입니다. 지명의 변경이나 오류가 없다면 되도록 수정하지 말아주세요.",
+    "name": "귤현동",
+    "name:el": "Γκιούλχιον-ντονγκ",
+    "name:en": "Gyulhyeon-dong",
+    "name:ko": "귤현동",
+    "name:ko-Hani": "橘峴洞",
+    "name:zh": "橘峴洞",
+    "name:zh-Hans": "橘岘洞",
+    "name:zh-Hant": "橘峴洞",
+    "place": "quarter",
+    "wikidata": "Q139679783",
+    "wikipedia": "ko:귤현동"
+  }
+},
+{
+  "type": "node",
+  "id": 415154886,
+  "lat": 37.4725000,
+  "lon": 126.6392800,
+  "tags": {
+    "description": "법정동 정보입니다. 지명의 변경이나 오류가 없다면 되도록 수정하지 말아주세요.",
+    "name": "금곡동",
+    "name:el": "Γκούμγκοκ-ντονγκ",
+    "name:en": "Geumgok-dong",
+    "name:ko": "금곡동",
+    "name:ko-Hani": "金谷洞",
+    "name:ko-Latn": "Geumgok-dong",
+    "name:zh": "金谷洞",
+    "name:zh-Hant": "金谷洞",
+    "place": "quarter",
+    "wikidata": "Q5554848"
+  }
+},
+{
+  "type": "node",
+  "id": 415154900,
+  "lat": 37.4713487,
+  "lon": 126.6617180,
+  "tags": {
+    "description": "법정동 정보입니다. 지명의 변경이나 오류가 없다면 되도록 수정하지 말아주세요.",
+    "name": "도화동",
+    "name:el": "Ντόχουα-ντονγκ",
+    "name:en": "Dohwa-dong",
+    "name:ko": "도화동",
+    "name:ko-Hani": "道禾洞",
+    "name:zh": "道禾洞",
+    "name:zh-Hant": "道禾洞",
+    "place": "quarter",
+    "wikidata": "Q2681343"
+  }
+},
+{
+  "type": "node",
+  "id": 415154910,
+  "lat": 37.4906976,
+  "lon": 126.7238170,
+  "tags": {
+    "description": "법정동 정보입니다. 지명의 변경이나 오류가 없다면 되도록 수정하지 말아주세요.",
+    "name": "부평동",
+    "name:el": "Μπούπιονγκ-ντονγκ",
+    "name:en": "Bupyeong-dong",
+    "name:ja": "富平洞",
+    "name:ko": "부평동",
+    "name:ko-Hani": "富平洞",
+    "name:zh": "富平洞",
+    "name:zh-Hant": "富平洞",
+    "place": "quarter",
+    "wikidata": "Q12599021"
+  }
+},
+{
+  "type": "node",
+  "id": 1943754218,
+  "lat": 37.6156650,
+  "lon": 126.4295592,
+  "tags": {
+    "denotation": "natural_monument",
+    "designation": "Natural Monument No. 502",
+    "genus": "Carpinus",
+    "leaf_type": "broadleaved",
+    "name": "강화 참성단 소사나무 Turczaninow Hornbeam Tree at Chamseongdan Altar",
+    "name:en": "Turczaninow Hornbeam Tree at Chamseongdan Altar",
+    "name:ko": "강화 참성단 소사나무",
+    "name:ko-Latn": "Gangwha Chamseongdan Sosa Namu",
+    "natural": "tree",
+    "source": "gps",
+    "species": "Carpinus turczaninovii Hance",
+    "species:en": "Turczaninow Hornbeam",
+    "species:ko": "소사나",
+    "species:ko-Latn": "Sosa namu",
+    "species_url": "http://species.wikimedia.org/wiki/Carpinus_turczaninovii"
+  }
+},
+{
+  "type": "node",
+  "id": 1943766210,
+  "lat": 37.6155420,
+  "lon": 126.4296828,
+  "tags": {
+    "ele": "469",
+    "name": "마니산",
+    "name:en": "Mt. Mani",
+    "name:ko": "마니산",
+    "name:ko-Latn": "Manisan",
+    "natural": "peak",
+    "source": "gps",
+    "source:ele": "marker",
+    "website": "https://english.visitkorea.or.kr/enu/SI/SI_EN_3_1_1_1.jsp?cid=264303",
+    "wikidata": "Q624003"
+  }
+},
+{
+  "type": "node",
+  "id": 3127315330,
+  "lat": 37.4725001,
+  "lon": 126.6025475,
+  "tags": {
+    "ele": "108",
+    "name": "월미산",
+    "name:en": "Wolmisan Summit",
+    "name:ja": "月尾山頂上",
+    "name:ko": "월미산",
+    "natural": "peak",
+    "source": "survey",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 3781758474,
+  "lat": 37.8263700,
+  "lon": 126.4329230,
+  "tags": {
+    "alt_name:ko": "평화전망대",
+    "fee": "yes",
+    "name": "강화평화전망대",
+    "name:en": "Ganghwa Peace Observatory",
+    "name:ja": "江華平和展望台",
+    "name:ko": "강화평화전망대",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 4111749608,
+  "lat": 37.4142872,
+  "lon": 126.6551986,
+  "tags": {
+    "name": "라마다송도호텔 (Ramada Songdo Hotel)",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4294392293,
+  "lat": 37.4727422,
+  "lon": 126.5976527,
+  "tags": {
+    "name": "호텔 월미도",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4384941005,
+  "lat": 37.7487697,
+  "lon": 126.4900627,
+  "tags": {
+    "name": "강화산성 동문",
+    "name:ko": "강화산성 동문",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4384980201,
+  "lat": 37.7385347,
+  "lon": 126.4739540,
+  "tags": {
+    "name": "강화군 남산",
+    "name:en": "namsan",
+    "name:ko": "강화군 남산",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4385154894,
+  "lat": 37.7480225,
+  "lon": 126.4769760,
+  "tags": {
+    "name": "강화산성서문",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4385326990,
+  "lat": 37.6209463,
+  "lon": 126.5400787,
+  "tags": {
+    "name": "강화 황산도",
+    "name:ko": "강화 황산도",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4386921703,
+  "lat": 37.4182134,
+  "lon": 126.6523159,
+  "tags": {
+    "name": "송도 꽃게거리",
+    "name:ja": "松島ワタリガニ通り",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4388628289,
+  "lat": 37.7390848,
+  "lon": 126.4879956,
+  "tags": {
+    "name": "강화환경지킴이",
+    "name:ko": "강화환경지킴이",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4394363191,
+  "lat": 37.7438631,
+  "lon": 126.4868614,
+  "tags": {
+    "name": "강화산성남문",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4396779190,
+  "lat": 37.7330554,
+  "lon": 126.5182849,
+  "tags": {
+    "name": "강화전쟁역사박물관",
+    "name:ko": "강화전쟁역사박물관",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 4400761389,
+  "lat": 37.3938953,
+  "lon": 126.6303399,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "연수구",
+    "addr:subdistrict": "송도동",
+    "name": "송도 코마린 웨스트 보트 하우스",
+    "name:ja": "コマリンウエストボートハウス",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4642278215,
+  "lat": 37.3779919,
+  "lon": 126.6487162,
+  "tags": {
+    "leisure": "playground",
+    "name": "송도9호어린이공원"
+  }
+},
+{
+  "type": "node",
+  "id": 5634901321,
+  "lat": 37.4774664,
+  "lon": 126.6192678,
+  "tags": {
+    "name": "인천차이나타운",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 6513328413,
+  "lat": 37.4898237,
+  "lon": 126.7149503,
+  "tags": {
+    "information": "board",
+    "name": "부평공원 안내문",
+    "name:en": "Bupyeong Park Infomoration Board",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 6675882244,
+  "lat": 37.4931229,
+  "lon": 126.7245444,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "부평구",
+    "addr:subdistrict": "부평동",
+    "leisure": "amusement_arcade",
+    "name": "짱오락실 부평",
+    "name:en": "ZZANG Arcade - Bupyeong"
+  }
+},
+{
+  "type": "node",
+  "id": 6990010285,
+  "lat": 37.6083385,
+  "lon": 126.5008312,
+  "tags": {
+    "addr:street": "Seondu-ri",
+    "name": "강화씨사이드",
+    "name:en": "Ganghwa Seaside Resort",
+    "name:ja": "江華シーサイドリゾート",
+    "name:ko": "강화씨사이드리조트",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 7403763386,
+  "lat": 37.4729697,
+  "lon": 126.6028277,
+  "tags": {
+    "name": "월미도",
+    "name:en": "Wolmido",
+    "name:ja": "月尾島",
+    "name:ko": "월미도",
+    "name:ko-Hani": "月尾島",
+    "name:zh": "月尾島",
+    "name:zh-Hans": "月尾岛",
+    "name:zh-Hant": "月尾島",
+    "place": "island",
+    "wikidata": "Q623728"
+  }
+},
+{
+  "type": "node",
+  "id": 7984915409,
+  "lat": 37.5270886,
+  "lon": 126.5768325,
+  "tags": {
+    "name": "매도",
+    "place": "islet",
+    "wikidata": "Q12594911"
+  }
+},
+{
+  "type": "node",
+  "id": 8099866071,
+  "lat": 37.4929917,
+  "lon": 126.7225363,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "부평구",
+    "addr:housenumber": "5",
+    "addr:postcode": "21389",
+    "addr:street": "부평대로17번길",
+    "addr:subdistrict": "부평동",
+    "leisure": "escape_game",
+    "name": "어메이즈드 부평2호점"
+  }
+},
+{
+  "type": "node",
+  "id": 8700218335,
+  "lat": 37.4449484,
+  "lon": 126.6704914,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "주안동 문학동 고인돌"
+  }
+},
+{
+  "type": "node",
+  "id": 9021527267,
+  "lat": 37.4050519,
+  "lon": 126.6280345,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "연수구",
+    "addr:subdistrict": "송도동",
+    "name": "더노벰버스테이인송도랜드마크",
+    "name:en": "The Novemberstay in Songdo-Landmark",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 9645765337,
+  "lat": 37.6091669,
+  "lon": 126.3826691,
+  "tags": {
+    "name": "강화갯벌센터",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 9719775717,
+  "lat": 37.7822963,
+  "lon": 126.2806810,
+  "tags": {
+    "addr:city": "강화군",
+    "addr:housenumber": "460-2",
+    "addr:province": "인천광역시",
+    "addr:subdistrict": "대룡리",
+    "addr:town": "교동면",
+    "name": "대룡시장",
+    "name:en": "Daeryong Traditional Market",
+    "name:ko": "대룡시장",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 9767905887,
+  "lat": 37.7807274,
+  "lon": 126.4254407,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "강화하점면석조여래입상"
+  }
+},
+{
+  "type": "node",
+  "id": 10901448305,
+  "lat": 37.6911136,
+  "lon": 126.3264099,
+  "tags": {
+    "garden:type": "botanical",
+    "leisure": "garden",
+    "name": "석모도수목원"
+  }
+},
+{
+  "type": "node",
+  "id": 11925413969,
+  "lat": 37.4057350,
+  "lon": 126.6291929,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "연수구",
+    "addr:street": "센트럴로",
+    "addr:subdistrict": "송도동",
+    "name": "UH FLAT 더 송도",
+    "name:en": "UH Flat the Songdo",
+    "name:ko": "UH FLAT 더 송도",
+    "stars": "4",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12040274712,
+  "lat": 37.4516329,
+  "lon": 126.7564611,
+  "tags": {
+    "leisure": "pitch",
+    "name": "인천대공원궁도장",
+    "sport": "archery"
+  }
+},
+{
+  "type": "node",
+  "id": 12040274907,
+  "lat": 37.7443542,
+  "lon": 126.5230444,
+  "tags": {
+    "leisure": "pitch",
+    "name": "강화군 국궁장",
+    "sport": "archery"
+  }
+},
+{
+  "type": "node",
+  "id": 12718043698,
+  "lat": 37.7513968,
+  "lon": 126.4851303,
+  "tags": {
+    "name": "강화 고려궁지",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 12718043699,
+  "lat": 37.7487261,
+  "lon": 126.4863159,
+  "tags": {
+    "name": "강화성당",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 12737827701,
+  "lat": 37.7084564,
+  "lon": 126.4224753,
+  "tags": {
+    "archaeological_site": "tumulus",
+    "historic": "archaeological_site",
+    "name": "강화인산리석실분"
+  }
+},
+{
+  "type": "node",
+  "id": 12898361697,
+  "lat": 37.4029761,
+  "lon": 126.4085774,
+  "tags": {
+    "information": "board",
+    "name": "무의도종합안내판",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 13619564010,
+  "lat": 37.4490719,
+  "lon": 126.7565024,
+  "tags": {
+    "name": "인천대공원 어린이동물",
+    "tourism": "zoo"
+  }
+},
+{
+  "type": "node",
+  "id": 14051291309,
+  "lat": 37.4948510,
+  "lon": 126.4916935,
+  "tags": {
+    "addr:housenumber": "114",
+    "guest_house": "hotel",
+    "name": "더호텔영종",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "node",
+  "id": 14051505065,
+  "lat": 37.4940614,
+  "lon": 126.4922223,
+  "tags": {
+    "addr:housenumber": "15",
+    "leisure": "fitness_centre",
+    "name": "크로스핏 영종"
+  }
+},
+{
+  "type": "node",
+  "id": 14053601185,
+  "lat": 37.4947843,
+  "lon": 126.4898813,
+  "tags": {
+    "addr:housenumber": "100",
+    "leisure": "adult_gaming_centre",
+    "name": "PC 영종랜드"
+  }
+},
+{
+  "type": "node",
+  "id": 14056674061,
+  "lat": 37.4926970,
+  "lon": 126.4888977,
+  "tags": {
+    "leisure": "pitch",
+    "name": "영종힐링탁구장",
+    "sport": "table_tennis"
+  }
+},
+{
+  "type": "node",
+  "id": 14056883785,
+  "lat": 37.4933624,
+  "lon": 126.4894207,
+  "tags": {
+    "addr:housenumber": "5-8",
+    "leisure": "fitness_centre",
+    "name": "스카이영종GYM"
+  }
+},
+{
+  "type": "node",
+  "id": 14339624827,
+  "lat": 37.5030651,
+  "lon": 126.5139742,
+  "tags": {
+    "addr:housenumber": "80",
+    "leisure": "pitch",
+    "name": "영종풀스윙배팅센터",
+    "sport": "baseball"
+  }
+},
+{
+  "type": "node",
+  "id": 14395169904,
+  "lat": 37.4942692,
+  "lon": 126.5367632,
+  "tags": {
+    "addr:housenumber": "8",
+    "guest_house": "hotel",
+    "name": "영종스테이",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "node",
+  "id": 14414376823,
+  "lat": 37.4031940,
+  "lon": 126.6271658,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "연수구",
+    "addr:housenumber": "365",
+    "addr:postcode": "22007",
+    "addr:street": "인천타워대로",
+    "leisure": "fitness_centre",
+    "name": "지방부수리 송도점",
+    "phone": "+82507-1390-2081",
+    "website": "https://www.jibangbusuri.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 15474098,
+  "center": {
+    "lat": 37.1932215,
+    "lon": 125.9786847
+  },
+  "tags": {
+    "name": "굴업도",
+    "name:en": "Gureopdo",
+    "name:ko-Hani": "屈業島",
+    "name:zh": "屈業島",
+    "name:zh-Hans": "屈业岛",
+    "name:zh-Hant": "屈業島",
+    "natural": "coastline",
+    "place": "island",
+    "source": "PGS",
+    "wikidata": "Q16167065"
+  }
+},
+{
+  "type": "way",
+  "id": 15474410,
+  "center": {
+    "lat": 37.8246082,
+    "lon": 124.6955777
+  },
+  "tags": {
+    "name": "대청도",
+    "name:el": "Ντέτσονγκντο",
+    "name:en": "Daecheongdo",
+    "name:ja": "大青島",
+    "name:ko": "대청도",
+    "name:ko-Hani": "大靑島",
+    "name:zh": "大靑島",
+    "name:zh-Hans": "大靑岛",
+    "name:zh-Hant": "大靑島",
+    "natural": "coastline",
+    "place": "island",
+    "source": "PGS",
+    "wikidata": "Q484894"
+  }
+},
+{
+  "type": "way",
+  "id": 15474580,
+  "center": {
+    "lat": 37.0289435,
+    "lon": 125.9975651
+  },
+  "tags": {
+    "name": "울도",
+    "name:ko-Hani": "蔚島",
+    "name:zh": "蔚島",
+    "name:zh-Hans": "蔚岛",
+    "name:zh-Hant": "蔚島",
+    "natural": "coastline",
+    "place": "island",
+    "wikidata": "Q27266936"
+  }
+},
+{
+  "type": "way",
+  "id": 15475465,
+  "center": {
+    "lat": 37.6088705,
+    "lon": 125.9749930
+  },
+  "tags": {
+    "alt_name": "모로도",
+    "alt_name:ko": "모로도",
+    "alt_name:ko-Hani": "毛老島",
+    "name": "우도",
+    "name:el": "Ούντο",
+    "name:ja": "隅島",
+    "name:ko": "우도",
+    "name:ko-Hani": "隅島",
+    "name:zh": "隅島",
+    "name:zh-Hans": "隅岛",
+    "name:zh-Hant": "隅島",
+    "natural": "coastline",
+    "place": "island",
+    "source": "Maxar Premium Imagery (Beta)",
+    "wikidata": "Q12608825"
+  }
+},
+{
+  "type": "way",
+  "id": 15475544,
+  "center": {
+    "lat": 37.0801842,
+    "lon": 125.9544795
+  },
+  "tags": {
+    "name": "백아도",
+    "name:en": "Paega-do",
+    "name:ko-Hani": "白牙島",
+    "name:zh": "白牙島",
+    "name:zh-Hans": "白牙岛",
+    "name:zh-Hant": "白牙島",
+    "natural": "coastline",
+    "place": "island",
+    "wikidata": "Q12597827"
+  }
+},
+{
+  "type": "way",
+  "id": 22781992,
+  "center": {
+    "lat": 37.6978617,
+    "lon": 126.3241755
+  },
+  "tags": {
+    "name": "석모도",
+    "name:el": "Σόνγκμοντο",
+    "name:en": "Seongmodo",
+    "name:ko": "석모도",
+    "name:ko-Hani": "席毛島",
+    "name:zh": "席毛島",
+    "name:zh-Hans": "席毛岛",
+    "name:zh-Hant": "席毛島",
+    "natural": "coastline",
+    "place": "island",
+    "wikidata": "Q624579"
+  }
+},
+{
+  "type": "way",
+  "id": 22782520,
+  "center": {
+    "lat": 37.6925363,
+    "lon": 126.3718851
+  },
+  "tags": {
+    "name": "대섬",
+    "name:ko": "대섬",
+    "name:ko-Hani": "竹島",
+    "name:zh": "竹島",
+    "name:zh-Hans": "竹岛",
+    "name:zh-Hant": "竹島",
+    "natural": "coastline",
+    "place": "islet",
+    "wikidata": "Q27267175"
+  }
+},
+{
+  "type": "way",
+  "id": 22782541,
+  "center": {
+    "lat": 37.7246451,
+    "lon": 126.2336909
+  },
+  "tags": {
+    "name": "서검도",
+    "name:en": "Seogeomdo",
+    "name:ja": "西検島",
+    "name:ko": "서검도",
+    "name:ko-Hani": "西檢島",
+    "name:zh": "西檢島",
+    "name:zh-Hans": "西检岛",
+    "name:zh-Hant": "西檢島",
+    "natural": "coastline",
+    "place": "island",
+    "wikidata": "Q27290859"
+  }
+},
+{
+  "type": "way",
+  "id": 22782592,
+  "center": {
+    "lat": 37.6718146,
+    "lon": 126.1833175
+  },
+  "tags": {
+    "name": "볼음도",
+    "name:ja": "ポルム島",
+    "name:ko-Hani": "乶音島",
+    "name:zh": "乶音島",
+    "name:zh-Hans": "乶音岛",
+    "name:zh-Hant": "乶音島",
+    "natural": "coastline",
+    "place": "island",
+    "source": "PGS",
+    "wikidata": "Q12598554"
+  }
+},
+{
+  "type": "way",
+  "id": 22783047,
+  "center": {
+    "lat": 37.5074832,
+    "lon": 126.0451226
+  },
+  "tags": {
+    "description": "옹진 신도 노랑부리백로와 괭이갈매기 번식지",
+    "name": "신도",
+    "name:en": "Sindo",
+    "name:ko": "신도",
+    "natural": "coastline",
+    "note": "신시모도의 신도가 아닌, 장봉리에 속한 다른 신도.천연기념물 명칭은 옹진 신도 노랑부리백로와 괭이갈매기 번식지",
+    "place": "islet",
+    "wikidata": "Q12608322",
+    "wikipedia": "ko:신도 (장봉리)"
+  }
+},
+{
+  "type": "way",
+  "id": 22783137,
+  "center": {
+    "lat": 37.5467695,
+    "lon": 126.2722595
+  },
+  "tags": {
+    "name": "동만도",
+    "name:ja": "東晩島",
+    "natural": "coastline",
+    "place": "islet",
+    "source": "PGS",
+    "wikidata": "Q27266856"
+  }
+},
+{
+  "type": "way",
+  "id": 22783837,
+  "center": {
+    "lat": 37.1768332,
+    "lon": 126.1000350
+  },
+  "tags": {
+    "name": "문갑도",
+    "name:en": "Mungapdo",
+    "name:ko-Hani": "文甲島",
+    "name:zh": "文甲島",
+    "name:zh-Hans": "文甲岛",
+    "name:zh-Hant": "文甲島",
+    "natural": "coastline",
+    "place": "island",
+    "source": "PGS",
+    "wikidata": "Q27275707"
+  }
+},
+{
+  "type": "way",
+  "id": 22783971,
+  "center": {
+    "lat": 37.2826197,
+    "lon": 126.0865723
+  },
+  "tags": {
+    "name": "선미도",
+    "name:ko": "선미도",
+    "name:ko-Hani": "善尾島",
+    "name:zh": "善尾島",
+    "name:zh-Hans": "善尾岛",
+    "name:zh-Hant": "善尾島",
+    "natural": "coastline",
+    "place": "island",
+    "wikidata": "Q27267438"
+  }
+},
+{
+  "type": "way",
+  "id": 22784165,
+  "center": {
+    "lat": 37.0711083,
+    "lon": 126.0173482
+  },
+  "tags": {
+    "name": "지도",
+    "name:ko-Hani": "池島",
+    "name:zh": "池島",
+    "name:zh-Hans": "池岛",
+    "name:zh-Hant": "池島",
+    "natural": "coastline",
+    "place": "island",
+    "wikidata": "Q27288616"
+  }
+},
+{
+  "type": "way",
+  "id": 22784716,
+  "center": {
+    "lat": 37.5331058,
+    "lon": 126.4083630
+  },
+  "tags": {
+    "name": "모도",
+    "name:el": "Μόντο",
+    "name:ko": "모도",
+    "name:ko-Hani": "茅島",
+    "name:zh": "茅島",
+    "name:zh-Hans": "茅岛",
+    "name:zh-Hant": "茅島",
+    "natural": "coastline",
+    "place": "islet",
+    "source": "PGS",
+    "wikidata": "Q6889534"
+  }
+},
+{
+  "type": "way",
+  "id": 22784810,
+  "center": {
+    "lat": 37.5174165,
+    "lon": 126.4258513
+  },
+  "tags": {
+    "name": "신오도",
+    "natural": "coastline",
+    "place": "islet",
+    "source": "PGS",
+    "wikidata": "Q27299648"
+  }
+},
+{
+  "type": "way",
+  "id": 22785114,
+  "center": {
+    "lat": 37.6785241,
+    "lon": 126.3085458
+  },
+  "tags": {
+    "name": "소송도",
+    "name:ko-Hani": "小松島",
+    "name:zh": "小松島",
+    "name:zh-Hans": "小松岛",
+    "name:zh-Hant": "小松島",
+    "natural": "coastline",
+    "place": "islet"
+  }
+},
+{
+  "type": "way",
+  "id": 22785185,
+  "center": {
+    "lat": 37.5408276,
+    "lon": 126.3464283
+  },
+  "tags": {
+    "name": "장봉도",
+    "name:ko": "장봉도",
+    "name:ko-Hani": "長峰島",
+    "name:zh": "長峰島",
+    "name:zh-Hans": "长峰岛",
+    "name:zh-Hant": "長峰島",
+    "natural": "coastline",
+    "place": "island",
+    "source": "PGS",
+    "wikidata": "Q27288944"
+  }
+},
+{
+  "type": "way",
+  "id": 22785516,
+  "center": {
+    "lat": 37.1827251,
+    "lon": 126.2320799
+  },
+  "tags": {
+    "name": "소이작도",
+    "name:ko-Hani": "小伊作島",
+    "name:zh": "小伊作島",
+    "name:zh-Hans": "小伊作岛",
+    "name:zh-Hant": "小伊作島",
+    "natural": "coastline",
+    "place": "island",
+    "source": "PGS",
+    "wikidata": "Q27267918"
+  }
+},
+{
+  "type": "way",
+  "id": 22785701,
+  "center": {
+    "lat": 37.7311849,
+    "lon": 126.2640741
+  },
+  "tags": {
+    "name": "미법도",
+    "name:en": "Mibeopdo",
+    "name:ja": "彌法島",
+    "name:ko": "미법도",
+    "name:ko-Hani": "彌法島",
+    "name:zh": "彌法島",
+    "name:zh-Hans": "弥法岛",
+    "name:zh-Hant": "彌法島",
+    "natural": "coastline",
+    "place": "island",
+    "wikidata": "Q27331018"
+  }
+},
+{
+  "type": "way",
+  "id": 22785767,
+  "center": {
+    "lat": 37.5191343,
+    "lon": 126.4199158
+  },
+  "tags": {
+    "name": "시오도",
+    "natural": "coastline",
+    "place": "islet",
+    "source": "PGS",
+    "wikidata": "Q27299650"
+  }
+},
+{
+  "type": "way",
+  "id": 22786017,
+  "center": {
+    "lat": 37.5745355,
+    "lon": 126.5632209
+  },
+  "tags": {
+    "name": "세어도",
+    "name:ja": "細於島",
+    "name:ko-Hani": "細於島",
+    "name:zh": "細於島",
+    "name:zh-Hans": "细于岛",
+    "name:zh-Hant": "細於島",
+    "natural": "coastline",
+    "place": "islet",
+    "source": "PGS",
+    "wikidata": "Q27267826"
+  }
+},
+{
+  "type": "way",
+  "id": 22786582,
+  "center": {
+    "lat": 37.2113787,
+    "lon": 126.1764899
+  },
+  "tags": {
+    "name": "소야도",
+    "name:ko-Hani": "蘇爺島",
+    "name:zh": "蘇爺島",
+    "name:zh-Hans": "苏爷岛",
+    "name:zh-Hant": "蘇爺島",
+    "natural": "coastline",
+    "place": "island",
+    "source": "PGS",
+    "wikidata": "Q27267476"
+  }
+},
+{
+  "type": "way",
+  "id": 22786688,
+  "center": {
+    "lat": 37.4008350,
+    "lon": 126.3929762
+  },
+  "tags": {
+    "alt_name": "Silmido",
+    "name": "실미도",
+    "name:en": "Silmi Island",
+    "name:ja": "実尾島",
+    "name:ru": "Сильмидо",
+    "name:zh": "實尾島",
+    "natural": "coastline",
+    "place": "islet",
+    "source": "PGS",
+    "wikidata": "Q494986",
+    "wikipedia": "en:Silmido"
+  }
+},
+{
+  "type": "way",
+  "id": 22786866,
+  "center": {
+    "lat": 37.5279074,
+    "lon": 126.4514194
+  },
+  "tags": {
+    "name": "신도",
+    "name:ja": "信島",
+    "name:ko": "신도",
+    "name:ko-Hani": "信島",
+    "name:zh": "信島",
+    "name:zh-Hans": "信岛",
+    "name:zh-Hant": "信島",
+    "natural": "coastline",
+    "place": "island",
+    "source": "PGS & Bing",
+    "wikidata": "Q7522306"
+  }
+},
+{
+  "type": "way",
+  "id": 22787035,
+  "center": {
+    "lat": 37.6405149,
+    "lon": 126.2432299
+  },
+  "tags": {
+    "name": "주문도",
+    "name:en": "Jumundo",
+    "name:ja": "注文島",
+    "name:ko": "주문도",
+    "natural": "coastline",
+    "place": "island",
+    "wikidata": "Q27286221"
+  }
+},
+{
+  "type": "way",
+  "id": 22787286,
+  "center": {
+    "lat": 37.1667759,
+    "lon": 126.3076914
+  },
+  "tags": {
+    "name": "승봉도",
+    "name:ko": "승봉도",
+    "name:ko-Hani": "昇鳳島",
+    "name:zh": "昇鳳島",
+    "name:zh-Hans": "升凤岛",
+    "name:zh-Hant": "昇鳳島",
+    "natural": "coastline",
+    "place": "island",
+    "wikidata": "Q12603848"
+  }
+},
+{
+  "type": "way",
+  "id": 22787378,
+  "center": {
+    "lat": 37.2419094,
+    "lon": 126.1252477
+  },
+  "tags": {
+    "name": "덕적도",
+    "name:en": "Deokjeokdo",
+    "name:ko": "덕적도",
+    "name:ko-Hani": "德積島",
+    "name:zh": "德積島",
+    "name:zh-Hans": "德积岛",
+    "name:zh-Hant": "德積島",
+    "natural": "coastline",
+    "place": "island",
+    "wikidata": "Q486992"
+  }
+},
+{
+  "type": "way",
+  "id": 22787620,
+  "center": {
+    "lat": 37.0954737,
+    "lon": 126.0755459
+  },
+  "tags": {
+    "name": "선갑도",
+    "name:en": "Seongap Island",
+    "name:ja": "仙甲島",
+    "name:ko-Hani": "仙甲島",
+    "name:zh": "仙甲島",
+    "name:zh-Hans": "仙甲岛",
+    "name:zh-Hant": "仙甲島",
+    "natural": "coastline",
+    "place": "island",
+    "source": "PGS",
+    "wikidata": "Q27267395"
+  }
+},
+{
+  "type": "way",
+  "id": 231020891,
+  "center": {
+    "lat": 37.4730333,
+    "lon": 126.6021114
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "월미산공원",
+    "name:en": "Wolmisan Park",
+    "name:ja": "月尾山公園",
+    "name:ko": "월미산공원",
+    "name:zh": "月尾山公园"
+  }
+},
+{
+  "type": "way",
+  "id": 231020902,
+  "center": {
+    "lat": 37.4757919,
+    "lon": 126.6223993
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "자유공원",
+    "name:en": "Jayu Park",
+    "name:ja": "自由公園",
+    "name:ko": "자유공원",
+    "name:zh": "自由公园",
+    "start_date": "1888",
+    "wikidata": "Q11267359",
+    "wikipedia": "ko:자유공원 (인천)"
+  }
+},
+{
+  "type": "way",
+  "id": 234327326,
+  "center": {
+    "lat": 37.5349242,
+    "lon": 126.4288943
+  },
+  "tags": {
+    "name": "시도",
+    "name:ko": "시도",
+    "name:ko-Hani": "矢島",
+    "name:zh": "矢島",
+    "name:zh-Hans": "矢岛",
+    "name:zh-Hant": "矢島",
+    "natural": "coastline",
+    "place": "island",
+    "wikidata": "Q11683835"
+  }
+},
+{
+  "type": "way",
+  "id": 279346996,
+  "center": {
+    "lat": 37.4468780,
+    "lon": 126.3713684
+  },
+  "tags": {
+    "name": "을왕리해수욕장(Eulwangri Beach)",
+    "name:ja": "乙旺里海水浴場",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 307542459,
+  "center": {
+    "lat": 37.4714620,
+    "lon": 126.5965672
+  },
+  "tags": {
+    "name": "월미 테마파크 (Wolmi Theme Park)",
+    "name:en": "Wolmi Theme Park",
+    "name:ja": "月尾テーマパーク",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 311884720,
+  "center": {
+    "lat": 37.3945741,
+    "lon": 126.6308308
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "연수구",
+    "addr:subdistrict": "송도동",
+    "leisure": "park",
+    "name": "송도 센트럴파크",
+    "name:en": "Songdo Central Park",
+    "name:ja": "ソンド·セントラルパーク",
+    "name:ko": "송도 센트럴파크"
+  }
+},
+{
+  "type": "way",
+  "id": 311884721,
+  "center": {
+    "lat": 37.3940928,
+    "lon": 126.6310096
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "연수구",
+    "addr:subdistrict": "송도동",
+    "leisure": "park",
+    "name": "송도 센트럴파크",
+    "name:en": "Songdo Central Park",
+    "name:ja": "ソンド·セントラルパーク"
+  }
+},
+{
+  "type": "way",
+  "id": 312895053,
+  "center": {
+    "lat": 37.3881575,
+    "lon": 126.6408870
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "연수구",
+    "addr:housenumber": "151",
+    "addr:street": "테크노파크로",
+    "addr:subdistrict": "송도동",
+    "building": "yes",
+    "building:levels": "20",
+    "height": "83",
+    "internet_access": "wlan",
+    "name": "오라카이 송도파크호텔",
+    "name:en": "Orakai Songdo Park Hotel",
+    "name:ja": "オラカイ 松島パークホテル",
+    "start_date": "2009",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 314341190,
+  "center": {
+    "lat": 37.3843004,
+    "lon": 126.6187595
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "연수구",
+    "addr:subdistrict": "송도동",
+    "leisure": "park",
+    "name": "송도워터프런트공원"
+  }
+},
+{
+  "type": "way",
+  "id": 314596921,
+  "center": {
+    "lat": 37.3575931,
+    "lon": 126.6533075
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "연수구",
+    "addr:housenumber": "152",
+    "addr:street": "지식기반로",
+    "addr:subdistrict": "송도동",
+    "leisure": "golf_course",
+    "name": "송도 유니버스 골프클럽",
+    "name:en": "Songdo Universe Golf Club"
+  }
+},
+{
+  "type": "way",
+  "id": 314809031,
+  "center": {
+    "lat": 37.3618599,
+    "lon": 126.6460851
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "연수구",
+    "addr:housenumber": "60",
+    "addr:street": "지식기반로",
+    "addr:subdistrict": "송도동",
+    "name": "인천송도국제캠핑장 케이파크월드",
+    "name:en": "Incheon Songdo Int'l Campsite K-Park World",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 314997470,
+  "center": {
+    "lat": 37.3905869,
+    "lon": 126.6373477
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "연수구",
+    "addr:housenumber": "193",
+    "addr:street": "테크노파크로",
+    "addr:subdistrict": "송도동",
+    "building": "yes",
+    "name": "송도센트럴파크호텔",
+    "name:en": "Songdo Central Park Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 317148750,
+  "center": {
+    "lat": 37.4884547,
+    "lon": 126.7135880
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "부평구",
+    "addr:subdistrict": "부평동",
+    "leisure": "park",
+    "name": "부평공원",
+    "name:en": "Bupyeong Park",
+    "name:ja": "富平公園",
+    "name:ko": "부평공원",
+    "name:zh": "富平公园"
+  }
+},
+{
+  "type": "way",
+  "id": 321497210,
+  "center": {
+    "lat": 37.3845758,
+    "lon": 126.6387012
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "연수구",
+    "addr:housenumber": "233",
+    "addr:street": "컨벤시아대로",
+    "addr:subdistrict": "송도동",
+    "building": "yes",
+    "building:levels": "18",
+    "height": "81",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "호텔 스카이파크 인천송도",
+    "start_date": "2009",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 351440724,
+  "center": {
+    "lat": 37.1696450,
+    "lon": 126.2639550
+  },
+  "tags": {
+    "name": "대이작도",
+    "name:ko": "대이작도",
+    "name:ko-Hani": "大伊作島",
+    "name:zh": "大伊作島",
+    "name:zh-Hans": "大伊作岛",
+    "name:zh-Hant": "大伊作島",
+    "natural": "coastline",
+    "place": "island",
+    "source": "PGS",
+    "wikidata": "Q16167402"
+  }
+},
+{
+  "type": "way",
+  "id": 367287220,
+  "center": {
+    "lat": 37.3958141,
+    "lon": 126.6230484
+  },
+  "tags": {
+    "name": "송도워터프런트호수",
+    "name:en": "Songdo Water Front Lake",
+    "name:ja": "松島ウォーターフロント湖水",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 376714835,
+  "center": {
+    "lat": 37.4060619,
+    "lon": 126.6371645
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "연수구",
+    "addr:subdistrict": "송도동",
+    "leisure": "park",
+    "name": "송도달빛축제 공원",
+    "name:en": "Songdo Moonlight Festival Park",
+    "name:ja": "松島月光祝祭公園",
+    "name:ko": "송도달빛축제 공원",
+    "wikidata": "Q66750898"
+  }
+},
+{
+  "type": "way",
+  "id": 376784971,
+  "center": {
+    "lat": 37.3803450,
+    "lon": 126.6455221
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "송도8호어린이공원"
+  }
+},
+{
+  "type": "way",
+  "id": 377496122,
+  "center": {
+    "lat": 37.4011408,
+    "lon": 126.6627761
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "푸른송도배수지공원"
+  }
+},
+{
+  "type": "way",
+  "id": 377649838,
+  "center": {
+    "lat": 37.3512833,
+    "lon": 126.6184620
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "연수구",
+    "addr:subdistrict": "송도동",
+    "building": "yes",
+    "building:levels": "8",
+    "leisure": "sports_centre",
+    "name": "인천환경공단 송도종합스포츠센터",
+    "name:en": "Songdo Sports Complex"
+  }
+},
+{
+  "type": "way",
+  "id": 439106456,
+  "center": {
+    "lat": 37.4749912,
+    "lon": 126.6929850
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "부평열우물숲"
+  }
+},
+{
+  "type": "way",
+  "id": 447703438,
+  "center": {
+    "lat": 37.4342320,
+    "lon": 126.4601610
+  },
+  "tags": {
+    "leisure": "golf_course",
+    "name": "오렌지듄스영종GC"
+  }
+},
+{
+  "type": "way",
+  "id": 468244481,
+  "center": {
+    "lat": 37.5121681,
+    "lon": 126.7378125
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "부평구",
+    "addr:subdistrict": "삼산동",
+    "building": "yes",
+    "name": "부평역사박물관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 468648510,
+  "center": {
+    "lat": 37.7516038,
+    "lon": 126.4855472
+  },
+  "tags": {
+    "area": "yes",
+    "building:levels": "1",
+    "historic": "yes",
+    "name": "강화 고려궁지",
+    "wikipedia": "ko:강화 고려궁지"
+  }
+},
+{
+  "type": "way",
+  "id": 469277148,
+  "center": {
+    "lat": 37.7462097,
+    "lon": 126.4750729
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "강화공설운동장"
+  }
+},
+{
+  "type": "way",
+  "id": 469382620,
+  "center": {
+    "lat": 37.4729717,
+    "lon": 126.6211503
+  },
+  "tags": {
+    "building": "yes",
+    "name": "인천개항장근대건축전시관",
+    "name:ja": "仁川開港場近代建築展示館",
+    "tourism": "museum",
+    "website": "https://www.icjgss.or.kr/architecture/index.asp"
+  }
+},
+{
+  "type": "way",
+  "id": 469991450,
+  "center": {
+    "lat": 37.5093201,
+    "lon": 126.7303598
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "부평구",
+    "addr:subdistrict": "갈산동",
+    "leisure": "park",
+    "name": "부평굴포누리아이뜨락 생태공원"
+  }
+},
+{
+  "type": "way",
+  "id": 471497105,
+  "center": {
+    "lat": 37.4136125,
+    "lon": 126.6507328
+  },
+  "tags": {
+    "leisure": "golf_course",
+    "name": "송도GC",
+    "name:ja": "松島GC"
+  }
+},
+{
+  "type": "way",
+  "id": 471668372,
+  "center": {
+    "lat": 37.4605830,
+    "lon": 126.7524947
+  },
+  "tags": {
+    "building": "yes",
+    "name": "인천대공원 목재문화체험장",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 472865364,
+  "center": {
+    "lat": 37.4550952,
+    "lon": 126.7502398
+  },
+  "tags": {
+    "name": "인천대공원 너나들이 캠핑장",
+    "name:en": "Incheon Grand Park Neonadeuri Campground",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 482283335,
+  "center": {
+    "lat": 37.5354710,
+    "lon": 126.5745656
+  },
+  "tags": {
+    "name": "소운염도",
+    "name:ja": "小雲廉島",
+    "place": "islet",
+    "wikidata": "Q27299610"
+  }
+},
+{
+  "type": "way",
+  "id": 566303053,
+  "center": {
+    "lat": 37.6250311,
+    "lon": 126.4872197
+  },
+  "tags": {
+    "building": "yes",
+    "name": "강화로얄호스텔",
+    "name:en": "Ganghwa Royal Hostel & Waterpark",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 567338533,
+  "center": {
+    "lat": 37.6326287,
+    "lon": 126.5322009
+  },
+  "tags": {
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "초지진(초지돈대)",
+    "name:en": "Chojijin Fort",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 568437403,
+  "center": {
+    "lat": 37.3858419,
+    "lon": 126.4088933
+  },
+  "tags": {
+    "name": "하나개해변",
+    "name:en": "Hanagae Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 649383758,
+  "center": {
+    "lat": 37.7553547,
+    "lon": 126.4692888
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "인천아시안게임강화경기장",
+    "name:ko": "인천아시안게임강화경기장"
+  }
+},
+{
+  "type": "way",
+  "id": 703829121,
+  "center": {
+    "lat": 37.5399257,
+    "lon": 126.5749263
+  },
+  "tags": {
+    "alt_name": "운렴도",
+    "name": "운염도",
+    "name:ja": "雲廉島",
+    "name:ko": "운염도",
+    "old_name": "운겸도",
+    "place": "islet",
+    "wikidata": "Q27266958"
+  }
+},
+{
+  "type": "way",
+  "id": 747162868,
+  "center": {
+    "lat": 37.7739330,
+    "lon": 126.4371443
+  },
+  "tags": {
+    "archaeological_site": "megalith",
+    "historic": "archaeological_site",
+    "name": "강화 고인돌 유적",
+    "name:en": "Ganghwa Dolmen Sites"
+  }
+},
+{
+  "type": "way",
+  "id": 894079002,
+  "center": {
+    "lat": 37.3727935,
+    "lon": 126.4433631
+  },
+  "tags": {
+    "name": "소무의도",
+    "name:ko-Hani": "小舞衣島",
+    "name:zh": "小舞衣島",
+    "name:zh-Hans": "小舞衣岛",
+    "name:zh-Hant": "小舞衣島",
+    "natural": "coastline",
+    "place": "islet"
+  }
+},
+{
+  "type": "way",
+  "id": 894091336,
+  "center": {
+    "lat": 37.3587069,
+    "lon": 126.5121550
+  },
+  "tags": {
+    "name": "팔미도",
+    "name:ko": "팔미도",
+    "name:ko-Hani": "八尾島",
+    "place": "islet",
+    "wikidata": "Q12621580",
+    "wikipedia": "ko:팔미도"
+  }
+},
+{
+  "type": "way",
+  "id": 978096823,
+  "center": {
+    "lat": 37.6143606,
+    "lon": 126.4972971
+  },
+  "tags": {
+    "addr:housenumber": "217",
+    "addr:street": "장흥로",
+    "leisure": "resort",
+    "name": "강화씨사이드리조트",
+    "name:en": "gwanghwa seaside resort",
+    "name:ko": "강화씨사이드리조트",
+    "website": "https://www.ganghwa-resort.co.kr/"
+  }
+},
+{
+  "type": "way",
+  "id": 1009552487,
+  "center": {
+    "lat": 37.5882300,
+    "lon": 126.7115201
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "검단구",
+    "addr:subdistrict": "당하동",
+    "leisure": "park",
+    "name": "아라센트럴파크"
+  }
+},
+{
+  "type": "way",
+  "id": 1011687990,
+  "center": {
+    "lat": 37.4110276,
+    "lon": 126.6219431
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "연수구",
+    "addr:subdistrict": "송도동",
+    "leisure": "park",
+    "name": "송도랜드마크씨티7호근린공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1025202148,
+  "center": {
+    "lat": 37.3657047,
+    "lon": 126.4166407
+  },
+  "tags": {
+    "access": "yes",
+    "backcountry": "yes",
+    "camp_site": "basic",
+    "fee": "no",
+    "name": "무의도 세렝게티",
+    "sanitary_dump_station": "no",
+    "toilets": "no",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1035289826,
+  "center": {
+    "lat": 37.3944412,
+    "lon": 126.6380017
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "연수구",
+    "addr:subdistrict": "송도동",
+    "air_conditioning": "yes",
+    "building": "yes",
+    "check_date": "2024-11-19",
+    "contact:instagram": "mow___official",
+    "fee": "no",
+    "museum": "history",
+    "name": "국립세계문자박물관",
+    "name:en": "National Museum of World Writing Systems",
+    "name:ja": "国立世界文字博物館",
+    "opening_date": "2023-05-01",
+    "opening_hours": "Tu-Su 10:00-18:00",
+    "tourism": "museum",
+    "website": "https://www.mow.or.kr/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1035567591,
+  "center": {
+    "lat": 37.3922764,
+    "lon": 126.6363283
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "연수구",
+    "addr:housenumber": "196",
+    "addr:street": "인천타워대로",
+    "addr:subdistrict": "송도동",
+    "building": "yes",
+    "check_date": "2024-11-19",
+    "information": "office",
+    "name": "센트럴파크 안내소",
+    "name:en": "Central Park Information Center",
+    "name:ja": "セントラルパーク案内所",
+    "operator": "인천광역시",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 1035575620,
+  "center": {
+    "lat": 37.3903661,
+    "lon": 126.6435884
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "송도 센트럴파크",
+    "name:en": "Songdo Central Park",
+    "name:ja": "ソンド·セントラルパーク",
+    "name:ko": "송도 센트럴파크",
+    "name:zh": "ソンド·セントラルパーク"
+  }
+},
+{
+  "type": "way",
+  "id": 1035907000,
+  "center": {
+    "lat": 37.3944848,
+    "lon": 126.6337881
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "연수구",
+    "addr:subdistrict": "송도동",
+    "leisure": "park",
+    "name": "송도 센트럴파크",
+    "name:en": "Songdo Central Park",
+    "name:ja": "ソンド·セントラルパーク",
+    "name:ko": "송도 센트럴파크"
+  }
+},
+{
+  "type": "way",
+  "id": 1036334608,
+  "center": {
+    "lat": 37.6260372,
+    "lon": 126.5337287
+  },
+  "tags": {
+    "addr:housenumber": "13-12",
+    "leisure": "sauna",
+    "name": "강화해수랜드"
+  }
+},
+{
+  "type": "way",
+  "id": 1037008403,
+  "center": {
+    "lat": 37.6227495,
+    "lon": 126.5347261
+  },
+  "tags": {
+    "name": "강화카라반캠핑장",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1037008414,
+  "center": {
+    "lat": 37.6188997,
+    "lon": 126.5328833
+  },
+  "tags": {
+    "building": "yes",
+    "name": "강화궁",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1039248302,
+  "center": {
+    "lat": 37.3931926,
+    "lon": 126.6328698
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "연수구",
+    "addr:housenumber": "251",
+    "addr:street": "인천타워대로",
+    "addr:subdistrict": "송도동",
+    "building": "hotel",
+    "building:flats": "237",
+    "building:levels": "20",
+    "contact:phone": "+82 32-250-0000",
+    "contact:website": "http://holidayinnincheonsongdo.com",
+    "height": "87",
+    "name": "홀리데이인 인천송도",
+    "name:en": "Holiday Inn IncheonSongdo",
+    "start_date": "2015",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1065173404,
+  "center": {
+    "lat": 37.7741333,
+    "lon": 126.4356127
+  },
+  "tags": {
+    "building": "yes",
+    "museum": "history",
+    "name": "강화역사박물관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1069362576,
+  "center": {
+    "lat": 37.7288612,
+    "lon": 126.5100087
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "강화 신정체육시설"
+  }
+},
+{
+  "type": "way",
+  "id": 1071610448,
+  "center": {
+    "lat": 37.6927995,
+    "lon": 126.5328075
+  },
+  "tags": {
+    "area": "yes",
+    "name": "강화해협(염하)",
+    "natural": "strait"
+  }
+},
+{
+  "type": "way",
+  "id": 1074261785,
+  "center": {
+    "lat": 37.7034085,
+    "lon": 126.4354340
+  },
+  "tags": {
+    "name": "강화아르미애월드",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1074961714,
+  "center": {
+    "lat": 37.6627817,
+    "lon": 126.5301526
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "강화광성보"
+  }
+},
+{
+  "type": "way",
+  "id": 1075279233,
+  "center": {
+    "lat": 37.7193782,
+    "lon": 126.4920266
+  },
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "강화선원사지"
+  }
+},
+{
+  "type": "way",
+  "id": 1076336758,
+  "center": {
+    "lat": 37.7438652,
+    "lon": 126.4868608
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "building",
+    "name": "강화산성남문"
+  }
+},
+{
+  "type": "way",
+  "id": 1087528414,
+  "center": {
+    "lat": 37.7487754,
+    "lon": 126.4900303
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "building",
+    "name": "강화산성동문"
+  }
+},
+{
+  "type": "way",
+  "id": 1087533436,
+  "center": {
+    "lat": 37.7555030,
+    "lon": 126.4828693
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "building",
+    "name": "강화산성북문"
+  }
+},
+{
+  "type": "way",
+  "id": 1087846961,
+  "center": {
+    "lat": 37.7563631,
+    "lon": 126.4706416
+  },
+  "tags": {
+    "leisure": "stadium",
+    "name": "강화아시아드BMX경기장",
+    "sport": "bmx"
+  }
+},
+{
+  "type": "way",
+  "id": 1087846963,
+  "center": {
+    "lat": 37.7546200,
+    "lon": 126.4680689
+  },
+  "tags": {
+    "leisure": "stadium",
+    "name": "강화고인돌체육관"
+  }
+},
+{
+  "type": "way",
+  "id": 1087928170,
+  "center": {
+    "lat": 37.7480271,
+    "lon": 126.4769769
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "building",
+    "name": "강화산성서문"
+  }
+},
+{
+  "type": "way",
+  "id": 1087928171,
+  "center": {
+    "lat": 37.7481143,
+    "lon": 126.4769415
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "강화산성서문공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1088146429,
+  "center": {
+    "lat": 37.7534948,
+    "lon": 126.4786701
+  },
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "강화향교"
+  }
+},
+{
+  "type": "way",
+  "id": 1103242488,
+  "center": {
+    "lat": 37.4116995,
+    "lon": 126.6106898
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "연수구",
+    "addr:subdistrict": "송도동",
+    "leisure": "park",
+    "name": "송도랜드마크시티1호수변공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1120954293,
+  "center": {
+    "lat": 37.7427522,
+    "lon": 126.3079197
+  },
+  "tags": {
+    "name": "석모도부자캠핑장",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1151904948,
+  "center": {
+    "lat": 37.3948656,
+    "lon": 126.6311405
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "연수구",
+    "addr:subdistrict": "송도동",
+    "leisure": "park",
+    "name": "송도 센트럴파크",
+    "name:en": "Songdo Central Park",
+    "name:ja": "ソンド·セントラルパーク",
+    "name:ko": "송도 센트럴파크"
+  }
+},
+{
+  "type": "way",
+  "id": 1151904951,
+  "center": {
+    "lat": 37.3992067,
+    "lon": 126.6270945
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "연수구",
+    "addr:subdistrict": "송도동",
+    "leisure": "park",
+    "name": "송도 제33호 근린공원",
+    "name:ja": "松島第33号近隣公園"
+  }
+},
+{
+  "type": "way",
+  "id": 1187215464,
+  "center": {
+    "lat": 37.4198057,
+    "lon": 126.6539003
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "인천상륙작전 기념탑공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1258512698,
+  "center": {
+    "lat": 37.4696028,
+    "lon": 126.6053178
+  },
+  "tags": {
+    "building": "yes",
+    "man_made": "tower",
+    "name": "월미전망대",
+    "tourism": "viewpoint",
+    "tower:type": "observation"
+  }
+},
+{
+  "type": "way",
+  "id": 1298702512,
+  "center": {
+    "lat": 37.3894246,
+    "lon": 126.4100379
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "국립무의도자연휴양림"
+  }
+},
+{
+  "type": "way",
+  "id": 1364200979,
+  "center": {
+    "lat": 37.6982998,
+    "lon": 126.3154873
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "석모도자연휴양림"
+  }
+},
+{
+  "type": "way",
+  "id": 1369514816,
+  "center": {
+    "lat": 37.4729212,
+    "lon": 126.5265103
+  },
+  "tags": {
+    "name": "영종씨사이드캠핑장",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1423696130,
+  "center": {
+    "lat": 37.3944412,
+    "lon": 126.6380017
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "연수구",
+    "addr:subdistrict": "송도동",
+    "leisure": "park",
+    "location": "roof",
+    "name": "송도 센트럴파크조각파크"
+  }
+},
+{
+  "type": "way",
+  "id": 1484566237,
+  "center": {
+    "lat": 37.5278306,
+    "lon": 126.5634199
+  },
+  "tags": {
+    "leisure": "golf_course",
+    "name": "베르힐CC 영종"
+  }
+},
+{
+  "type": "way",
+  "id": 1528926447,
+  "center": {
+    "lat": 37.5047841,
+    "lon": 126.5034271
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "영종하늘도시4호소공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1528926451,
+  "center": {
+    "lat": 37.5042996,
+    "lon": 126.5031887
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "영종하늘도시4호소공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1528928380,
+  "center": {
+    "lat": 37.5053078,
+    "lon": 126.4992242
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "영종하늘도시3호소공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1529271102,
+  "center": {
+    "lat": 37.5000039,
+    "lon": 126.5035544
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "영종하늘도시1호근린공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1543069142,
+  "center": {
+    "lat": 37.4957329,
+    "lon": 126.5000086
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "영종하늘도시1호소공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1543090415,
+  "center": {
+    "lat": 37.4949413,
+    "lon": 126.4994309
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "영종하늘도시13호소공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1543187505,
+  "center": {
+    "lat": 37.4950868,
+    "lon": 126.4982978
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "영종하늘도시12호소공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1543759977,
+  "center": {
+    "lat": 37.4974711,
+    "lon": 126.5026476
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "영종하늘도시20호소공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1543992018,
+  "center": {
+    "lat": 37.4958407,
+    "lon": 126.5016993
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "영종하늘도시21호소공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1544004834,
+  "center": {
+    "lat": 37.4938909,
+    "lon": 126.5007341
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "영종하늘도시22호소공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1551217337,
+  "center": {
+    "lat": 37.4891262,
+    "lon": 126.4954534
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "영종하늘도시23호소공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1551509202,
+  "center": {
+    "lat": 37.4885067,
+    "lon": 126.4965538
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "영종하늘도시14호소공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1552184284,
+  "center": {
+    "lat": 37.4886126,
+    "lon": 126.5080500
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "영종하늘도시15호공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1553769059,
+  "center": {
+    "lat": 37.4944646,
+    "lon": 126.5077532
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "영종하늘도시27호근린공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1566489263,
+  "center": {
+    "lat": 37.4740134,
+    "lon": 126.5199920
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "영종하늘도시6호소공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1566701535,
+  "center": {
+    "lat": 37.4756813,
+    "lon": 126.5228779
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "영종하늘도시8호소공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1566701563,
+  "center": {
+    "lat": 37.4770613,
+    "lon": 126.5274905
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "영종하늘도시10호소공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1566715520,
+  "center": {
+    "lat": 37.4783264,
+    "lon": 126.5269840
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "영종하늘도시9호소공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1567473231,
+  "center": {
+    "lat": 37.4829140,
+    "lon": 126.5215908
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "영종하늘도시19호소공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1567473239,
+  "center": {
+    "lat": 37.4832066,
+    "lon": 126.5226563
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "영종하늘도시2호소공원"
+  }
+},
+{
+  "type": "relation",
+  "id": 7140995,
+  "center": {
+    "lat": 37.9497668,
+    "lon": 124.6783205
+  },
+  "tags": {
+    "name": "백령도",
+    "name:de": "Baengnyeong-Insel",
+    "name:el": "Μπένγκνιονγκντο",
+    "name:en": "Baengnyeongdo Island",
+    "name:ja": "白翎島",
+    "name:ko": "백령도",
+    "name:ko-Hani": "白翎島",
+    "name:ru": "Пэннёндо",
+    "name:zh": "白翎島",
+    "name:zh-Hans": "白翎岛",
+    "name:zh-Hant": "白翎島",
+    "place": "island",
+    "type": "multipolygon",
+    "wikidata": "Q485315",
+    "wikipedia": "ko:백령도"
+  }
+},
+{
+  "type": "relation",
+  "id": 8400057,
+  "center": {
+    "lat": 37.7104321,
+    "lon": 126.4472234
+  },
+  "tags": {
+    "name": "강화도",
+    "name:de": "Ganghwa",
+    "name:el": "Γκάγχουαντο",
+    "name:en": "Ganghwa Island",
+    "name:ja": "江華島",
+    "name:ko": "강화도",
+    "name:ko-Hani": "江華島",
+    "name:ru": "Канхвадо",
+    "name:zh": "江華島",
+    "name:zh-Hans": "江华岛",
+    "name:zh-Hant": "江華島",
+    "place": "island",
+    "type": "multipolygon",
+    "wikidata": "Q494786",
+    "wikipedia": "ko:강화도"
+  }
+},
+{
+  "type": "relation",
+  "id": 8520267,
+  "center": {
+    "lat": 37.3922785,
+    "lon": 126.6387187
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "연수구",
+    "addr:subdistrict": "송도동",
+    "leisure": "park",
+    "name": "송도 센트럴파크",
+    "name:en": "Songdo Central Park",
+    "name:ja": "ソンド·セントラルパーク",
+    "name:ko": "송도 센트럴파크",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 11579594,
+  "center": {
+    "lat": 37.3888216,
+    "lon": 126.4189241
+  },
+  "tags": {
+    "name": "대무의도",
+    "name:en": "Muuido",
+    "name:ko-Hani": "大舞衣島",
+    "name:zh": "大舞衣島",
+    "name:zh-Hans": "大舞衣岛",
+    "name:zh-Hant": "大舞衣島",
+    "place": "island",
+    "type": "multipolygon",
+    "wikidata": "Q490942"
+  }
+},
+{
+  "type": "relation",
+  "id": 11626290,
+  "center": {
+    "lat": 37.2461611,
+    "lon": 126.5241681
+  },
+  "tags": {
+    "name": "선재도",
+    "name:ar": "جزيرة سونجيدو",
+    "name:el": "Σόντζεντο",
+    "name:en": "Seonjaedo",
+    "name:ko-Hani": "仙才島",
+    "name:ru": "остров Сонджэдо",
+    "name:uk": "острів Сонджедо",
+    "name:zh": "仙才島",
+    "name:zh-Hans": "仙才岛",
+    "name:zh-Hant": "仙才島",
+    "place": "island",
+    "type": "multipolygon",
+    "wikidata": "Q16172866"
+  }
+},
+{
+  "type": "relation",
+  "id": 12367548,
+  "center": {
+    "lat": 37.4556928,
+    "lon": 126.7595650
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "인천대공원",
+    "name:en": "Incheon Grand Park",
+    "name:ja": "仁川大公園",
+    "name:ko": "인천대공원",
+    "type": "multipolygon",
+    "wikidata": "Q12613499"
+  }
+},
+{
+  "type": "relation",
+  "id": 12596203,
+  "center": {
+    "lat": 37.4775049,
+    "lon": 126.4690940
+  },
+  "tags": {
+    "alt_name:en": "Yeongjong Island",
+    "name": "영종도",
+    "name:ceb": "Yonchon Island",
+    "name:de": "Yeongjongdo",
+    "name:el": "Γιόνγκτζονγκντο",
+    "name:en": "Yeongjongdo",
+    "name:ja": "永宗島",
+    "name:ko": "영종도",
+    "name:ko-Hani": "永宗島",
+    "name:ko-Latn": "Yeongjongdo",
+    "name:nl": "Yeongjong",
+    "name:ru": "Ёнджондо",
+    "name:sv": "Yonchon Island",
+    "name:zh-Hans": "永宗岛",
+    "name:zh-Hant": "永宗島",
+    "place": "island",
+    "type": "multipolygon",
+    "wikidata": "Q490495",
+    "wikipedia": "ko:영종도"
+  }
+},
+{
+  "type": "relation",
+  "id": 13911748,
+  "center": {
+    "lat": 37.6652876,
+    "lon": 125.6967251
+  },
+  "tags": {
+    "alt_name:en": "Daeyeonpyeongdo;Yeonpyeong",
+    "name": "대연평도",
+    "name:el": "Ντέγιονπιονγκντο",
+    "name:en": "DaeYeongpyeongdo Island",
+    "name:ja": "大延坪島",
+    "name:ko": "대연평도",
+    "name:ko-Hani": "大延坪島",
+    "name:ru": "Большой Ёнпхёндо",
+    "name:zh": "大延坪島",
+    "name:zh-Hans": "大延坪岛",
+    "name:zh-Hant": "大延坪島",
+    "place": "island",
+    "type": "multipolygon",
+    "wikidata": "Q273890"
+  }
+}
+
+  ]
+}
