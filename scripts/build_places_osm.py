@@ -190,6 +190,39 @@ if os.path.exists(cur_fn):
         si = sgg_of(la, ln)
         if si >= 0:
             places.append([f"c{AREA}-{i}", cat, sub, nm, la, ln, si, sc, dwell, {"cur": 1}])
+# ---------- 관광공사 맛집차트 (data/foodchart/<기준월>/<시도>.json, 가장 최근 것) ----------
+import glob
+fc_files = sorted(glob.glob(os.path.join(ROOT, "data", "foodchart", "*", f"{AREA}.json")))
+food_base = ""
+if fc_files:
+    fc = json.load(open(fc_files[-1], encoding="utf8"))
+    food_base = fc["base"]
+    agg = {}
+    for r in fc["rows"]:
+        if not r.get("lat") or not r.get("name") or CHAIN.search(r["name"]) or re.search(r"DT점|드라이브", r["name"]):
+            continue
+        k = (r["name"], r["addr"])
+        a = agg.setdefault(k, {"r": r, "v": 99, "l": 99})
+        a[r["who"][0]] = min(a[r["who"][0]], r["rank"])
+    nk = lambda n: re.sub(r"\s|\(.*?\)|본점|지점", "", n)
+    added = 0
+    for (nm, addr), a in agg.items():
+        r = a["r"]
+        la, ln = round(float(r["lat"]), 5), round(float(r["lng"]), 5)
+        si = sgg_of(la, ln)
+        if si < 0:
+            continue
+        cat = "cafe" if r["ico"] in ("cafe", "bakery") else "food"
+        # 같은 가게의 OSM 항목은 지운다(150m 안, 이름 포함 관계)
+        places[:] = [p for p in places if not (p[1] in ("food", "cafe") and abs(p[4] - la) < 0.0015 and abs(p[5] - ln) < 0.0018
+                                                 and (nk(p[3]) in nk(nm) or nk(nm) in nk(p[3])))]
+        sc = 6 + max(0, 11 - a["v"]) * 0.35 + max(0, 11 - a["l"]) * 0.15
+        ex = {"fc": [a["v"] if a["v"] < 99 else 0, a["l"] if a["l"] < 99 else 0], "k": r["kind"], "ad": addr}
+        if r.get("kto"):
+            ex["kto"] = r["kto"]
+        places.append([f"f{AREA}-{added}", cat, "restaurant" if cat == "food" else "cafe", nm, la, ln, si, round(sc, 2), 60 if cat == "food" else 45, ex])
+        added += 1
+    print("맛집차트", food_base, added, "곳")
 print("장소", len(places))
 from collections import Counter
 print(Counter((p[1], p[2]) for p in places))
@@ -214,7 +247,7 @@ for e in load("transit.json"):
         tm.append([nm.replace(" ", ""), round(c["lat"], 4), round(c["lon"], 4), 1 if "고속" in nm else 0])
 print("역", len(st), "터미널", len(tm))
 
-out = {"area": AREA, "name": AREA_NAME, "source": "OpenStreetMap", "built": TAG.split("-")[0],
+out = {"area": AREA, "name": AREA_NAME, "source": "OpenStreetMap", "built": TAG.split("-")[0], "foodBase": food_base,
        "sgg": [{"n": s["name"], "c": s["c"]} for s in sgg], "stations": st, "terminals": tm,
        "places": places}
 dst = os.path.join(ROOT, "docs", "data", f"{AREA}.json")

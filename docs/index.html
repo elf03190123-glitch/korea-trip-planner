@@ -140,7 +140,7 @@ footer.src{font-size:12px;color:var(--muted);line-height:1.5}
   <div class="fld"><span class="lb">숙소</span><div class="seg" id="stay" role="group" aria-label="숙소 기준"><button type="button" data-v="hotel">호텔·리조트</button><button type="button" data-v="all">게스트하우스·한옥 포함</button></div></div>
   <button class="go" id="go" type="button">일정 만들기</button>
   <div class="fld" id="savedBox" hidden><span class="lb">저장한 일정</span><div class="saved" id="saved"></div></div>
-  <footer class="src">장소·지도 데이터 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> 기여자(ODbL). 이동시간은 거리로 추정한 값이라 실제와 다를 수 있습니다. 운영 시간·예약은 각 장소에서 확인하세요.<br>만든 사람 EJ</footer>
+  <footer class="src">장소·지도 데이터 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> 기여자(ODbL). 맛집 순위: 한국관광공사 <a href="https://korean.visitkorea.or.kr/main/area_chart.do" target="_blank" rel="noopener">대한민국 구석구석 맛집차트</a>(티맵 내비게이션 데이터). 이동시간은 거리로 추정한 값이라 실제와 다를 수 있습니다. 운영 시간·예약은 각 장소에서 확인하세요.<br>만든 사람 EJ</footer>
 </aside>
 <main id="main">
   <div class="empty" id="empty"><b>어디로, 며칠 떠나세요?</b>왼쪽에서 출발지·기간·인원·교통편을 고르고 ‘일정 만들기’를 누르세요.<br><span id="regionInfo">지금은 경상북도·전라남도(광주 포함)의 관광지·식당·숙소로 일정을 짭니다.</span></div>
@@ -248,9 +248,12 @@ function generate(){const data=D[S.region],P=data.places,rand=rng(S.seed+1),jit=
     days.push({b,hotel,sights:ord,start})}
   return {data,bases,days,there,back,hotels,nightsOf}}
 
-function pickMeal(at,cat,usedMeals,radius){const P=D[S.region].places,food=S.styles.includes("food");let best=null,bs=-1e9;
-  for(const p of P){if(p[1]!==cat||usedMeals.has(p[0]))continue;const d=km(at,ll(p));if(d>radius)continue;const s=p[7]*(food?1.2:0.6)-d*(food?0.35:0.8)+(cat==="food"&&/한식|korean/i.test(p[9].cu||"")?0.4:0);if(s>bs){bs=s;best=p}}
-  if(best)usedMeals.add(best[0]);return best}
+function pickMeal(at,cat,usedMeals,radius){const P=D[S.region].places,food=S.styles.includes("food"),pub=S.mode!=="car";let best=null,bs=-1e9;
+  const fr=Math.max(radius,pub?7:(food?15:12));// 관광공사 맛집차트 식당은 조금 멀어도 먼저
+  const brand=n=>n.split(/\s/)[0];
+  for(const p of P){if(p[1]!==cat||usedMeals.has(p[0])||usedMeals.has("b:"+brand(p[3])))continue;const d=km(at,ll(p)),chart=!!p[9].fc;if(d>(chart?fr:radius))continue;
+    const s=(chart?8:0)+p[7]*(food?1.2:0.6)-d*(chart?(pub?0.6:0.3):(food?0.35:0.8))+(cat==="food"&&/한식|korean/i.test(p[9].cu||p[9].k||"")?0.4:0);if(s>bs){bs=s;best=p}}
+  if(best){usedMeals.add(best[0]);usedMeals.add("b:"+brand(best[3]))}return best}
 
 /* 시간표 만들기 */
 function schedule(plan){const mode=S.mode==="car"?"car":"pt",nDays=plan.days.length,usedMeals=new Set();const out=[];
@@ -277,7 +280,8 @@ function schedule(plan){const mode=S.mode==="car"?"car":"pt",nDays=plan.days.len
 /* ---------- 화면 ---------- */
 function dcol(i){return cssv("--d"+((i%6)+1))}
 function pTypeTxt(p){return [SUB_KO[p[2]]||CAT_KO[p[1]],D[S.region].sgg[p[6]].n].join(" · ")}
-function placeLinks(p){const q=encodeURIComponent(p[3]);return `<a href="https://map.kakao.com/link/map/${q},${p[4]},${p[5]}" target="_blank" rel="noopener">카카오맵</a><a href="https://map.naver.com/p/search/${q}" target="_blank" rel="noopener">네이버 지도</a><a href="https://www.google.com/maps/search/?api=1&query=${p[4]},${p[5]}" target="_blank" rel="noopener">구글 지도</a>${p[9].w?`<a href="${esc(p[9].w)}" target="_blank" rel="noopener">웹사이트</a>`:""}`}
+function fcTag(p){const f=p[9].fc;if(!f)return "";const [v,l]=f,b=D[S.region].foodBase||"";const m=b?` (${+b.slice(4)}월)`:"";return `<span class="tag warn" title="한국관광공사 맛집차트: 티맵 내비게이션 검색 순위">맛집차트 ${v?`외지인 ${v}위`:`현지인 ${l}위`}${m}</span>`}
+function placeLinks(p){const q=encodeURIComponent(p[3]),nq=encodeURIComponent(p[3]+" "+D[S.region].sgg[p[6]].n.replace(/^광주 /,"광주 "));const fd=p[1]==="food"||p[1]==="cafe";return `${fd?`<a href="https://map.naver.com/p/search/${nq}" target="_blank" rel="noopener">네이버 지도 (영업시간·메뉴)</a>`:""}<a href="https://map.kakao.com/link/map/${q},${p[4]},${p[5]}" target="_blank" rel="noopener">카카오맵</a>${fd?"":`<a href="https://map.naver.com/p/search/${nq}" target="_blank" rel="noopener">네이버 지도</a>`}${p[9].kto?`<a href="${esc(p[9].kto)}" target="_blank" rel="noopener">구석구석 소개</a>`:""}<a href="https://www.google.com/maps/search/?api=1&query=${p[4]},${p[5]}" target="_blank" rel="noopener">구글 지도</a>${p[9].w?`<a href="${esc(p[9].w)}" target="_blank" rel="noopener">웹사이트</a>`:""}`}
 function render(){const plan=PLAN,sch=plan.sched,data=plan.data,nD=plan.days.length;
   const bn=[...new Set(plan.days.map(d=>data.sgg[d.b].n))];
   $("#title").textContent=`${bn.join(" · ")} ${S.n?`${S.n}박 ${nD}일`:"당일치기"}`;
@@ -287,13 +291,13 @@ function render(){const plan=PLAN,sch=plan.sched,data=plan.data,nD=plan.days.len
     H.push(`<section class="card day" style="--dc:${dc}"><div class="dayhead"><span class="dnum">DAY ${di+1}</span><h3>${esc(data.sgg[plan.days[di].b].n)}</h3><span class="sub">${esc(date)}</span></div>`);
     items.forEach((it,ii)=>{if(it.kind==="move"||it.kind==="note"){H.push(`<div class="slot move"><div class="tm">${hm(it.t)}</div><div class="rail"><i class="dot"></i></div><div class="body">${esc(it.txt)}${(it.links||[]).length?`<div class="ln">${it.links.map(([l,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a>`).join("")}</div>`:""}</div></div>`);return}
       const p=it.p;no++;it.no=no;const cc=`var(--c-${p[1]})`;
-      H.push(`<div class="slot" style="--cc:${cc}"><div class="tm">${hm(it.t)}</div><div class="rail"><i class="dot"></i></div><div class="body"><div class="nm"><span class="no">${no}</span>${esc(p[3])}${it.label?`<span class="tag">${esc(it.label)}</span>`:""}${p[7]>=5&&it.kind==="sight"?`<span class="tag warn">대표 명소</span>`:""}</div>
-        <div class="ty">${esc(pTypeTxt(p))}${it.kind==="stay"?"":` · ${it.kind==="sight"||it.kind==="cafe"?"머무는 시간 ":""}${it.dwell?dur(it.dwell):""}`}${it.mv?` · 이동 ${dur(it.mv)}`:""}${p[9].cu?` · ${esc(CUI[p[9].cu]||p[9].cu)}`:""}</div>
+      H.push(`<div class="slot" style="--cc:${cc}"><div class="tm">${hm(it.t)}</div><div class="rail"><i class="dot"></i></div><div class="body"><div class="nm"><span class="no">${no}</span>${esc(p[3])}${it.label?`<span class="tag">${esc(it.label)}</span>`:""}${p[7]>=5&&it.kind==="sight"?`<span class="tag warn">대표 명소</span>`:""}${fcTag(p)}</div>
+        <div class="ty">${esc(pTypeTxt(p))}${it.kind==="stay"?"":` · ${it.kind==="sight"||it.kind==="cafe"?"머무는 시간 ":""}${it.dwell?dur(it.dwell):""}`}${it.mv?` · 이동 ${dur(it.mv)}`:""}${p[9].k?` · ${esc(p[9].k)}`:p[9].cu?` · ${esc(CUI[p[9].cu]||p[9].cu)}`:""}</div>
         <div class="ln">${placeLinks(p)}<button type="button" data-swap="${di}:${ii}">다른 곳으로</button></div></div></div>`)});
     H.push(`</section>`)});
   const a=plan.there;
   $("#days").innerHTML=`${S.mode!=="car"?`<div class="note">기차·버스 시간은 거리로 추정한 값입니다. 실제 시간표는 예매 사이트에서 확인하세요. 여행지 안 이동은 택시·시내버스 기준입니다.</div>`:""}`+H.join("")+
-    `<div class="note">식당·카페는 OpenStreetMap에 등록된 곳 중 가까운 곳을 고른 것입니다. 영업 여부와 평은 카카오맵·네이버 지도에서 확인하세요.</div>`;
+    `<div class="note">식당·카페는 한국관광공사 맛집차트(티맵 내비게이션 검색 순위${D[S.region].foodBase?`, ${D[S.region].foodBase.slice(0,4)}년 ${+D[S.region].foodBase.slice(4)}월 기준`:""}) 식당을 먼저 고르고, 근처에 없으면 OpenStreetMap에 등록된 곳으로 채웁니다. 영업시간·메뉴는 ‘네이버 지도’ 링크에서 확인하세요.</div>`;
   $("#empty").hidden=true;$("#result").hidden=false;drawMap();writeHash()}
 function drawMap(){if(!MAP){MAP=L.map("map",{zoomSnap:.5});L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 기여자'}).addTo(MAP);LAYER=L.layerGroup().addTo(MAP)}
   LAYER.clearLayers();const all=[];

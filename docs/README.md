@@ -8,5 +8,6 @@
 ## 데이터
 - 장소·지도: © OpenStreetMap 기여자, [ODbL](https://www.openstreetmap.org/copyright). `data/*.json`은 OpenStreetMap에서 뽑아 정리한 파생 데이터베이스이며 ODbL을 따릅니다.
 - 일부 대표 관광지는 수동으로 보강했습니다.
+- 맛집: 한국관광공사 [대한민국 구석구석 맛집차트](https://korean.visitkorea.or.kr/main/area_chart.do)(티맵 내비게이션 검색 순위, 시·군·구별 현지인·외지인 TOP10). 영업시간·메뉴는 네이버 지도에서 확인하세요.
 
 만든 사람: EJ
