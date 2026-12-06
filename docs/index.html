@@ -206,7 +206,7 @@ const cssv=n=>getComputedStyle(document.documentElement).getPropertyValue(n).tri
 function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),2400)}
 
 /* ---------- 고정 자료 ---------- */
-const ORIGINS={서울:[37.5547,126.9707],인천:[37.4563,126.7052],수원:[37.2659,127.0],청주:[36.6200,127.3270],대전:[36.3326,127.4345],대구:[35.8792,128.6283],부산:[35.1151,129.0422],울산:[35.5514,129.1387],창원:[35.2156,128.6826],광주:[35.1379,126.7930],전주:[35.8497,127.1617],강릉:[37.7637,128.8990]};
+const ORIGINS={서울:[37.5547,126.9707],인천:[37.4563,126.7052],수원:[37.2659,127.0],청주:[36.6200,127.3270],대전:[36.3326,127.4345],대구:[35.8792,128.6283],부산:[35.1151,129.0422],울산:[35.5514,129.1387],포항:[36.0717,129.3420],창원:[35.2156,128.6826],광주:[35.1379,126.7930],전주:[35.8497,127.1617],강릉:[37.7637,128.8990]};
 // 출발 도시 → 역 (분, 가장 빠른 보통 열차 기준 추정)
 const TRAIN={
  서울:{"부산":160,"구포":150,"밀양":130,"물금":145,"진영":155,"창원중앙":165,"창원":170,"마산":180,"진주":210,"광명":15,"수원":30,"행신":15,"평택지제":35,"동탄":20,"평택":50,"오산":40,"양평":40,"용문":50,"가평":55,"청평":45,"지평":60,"연천":80,"광주송정":105,"나주":120,"목포":150,"장성":100,"곡성":140,"구례구":150,"순천":160,"여천":170,"여수엑스포":180,"광양":210,"벌교":225,"보성":240,"김천(구미)":80,"서대구":105,"동대구":110,"경주":125,"포항":150,"안동":120,"영주":100,"영천":160,"의성":140,"문경":95,"영덕":185,"울진":225,"후포":215,"구미":160,"경산":125,"점촌":200,"상주":210,"예천":210,"봉화":150,"청도":135},
@@ -218,8 +218,9 @@ const TRAIN={
  광주:{"하동":150,"북천":165,"진주":180,"용산":110,"수서":115,"광명":105,"수원":125,"평택지제":95,"동탄":100,"나주":12,"목포":30,"장성":15,"함평":25,"무안":35,"화순":40,"보성":100,"벌교":125,"순천":150},
  전주:{"용산":100,"광명":100,"수원":120,"곡성":35,"구례구":45,"순천":60,"여천":75,"여수엑스포":85,"광주송정":60,"나주":75,"목포":100}
 };
+TRAIN.포항={"경주":15,"동대구":35,"서대구":45,"영천":40,"경산":45,"청도":55,"김천(구미)":60,"구미":75,"영덕":25,"후포":50,"울진":60,"부전":80,"센텀":70,"신해운대":65,"기장":55,"서울":150,"수서":145,"광명":135,"동탄":125,"평택지제":115,"대전":80};
 TRAIN.창원={"창원":5,"창원중앙":5,"마산":10,"진영":15,"함안":15,"밀양":30,"진주":35,"삼랑진":35,"물금":45,"구포":45,"부산":60,"북천":60,"하동":75,"서울":175,"수서":170,"광명":165,"수원":185,"동대구":70,"경주":110};
-const TRAIN_VIA={인천:["서울",40],수원:["서울",15],청주:["대전",20],광주:["대전",75],전주:["대전",70],창원:["부산",60]};
+const TRAIN_VIA={포항:["대구",35],인천:["서울",40],수원:["서울",15],청주:["대전",20],광주:["대전",75],전주:["대전",70],창원:["부산",60]};
 const REGION_INFO={"11":"서울 25개 구","48":"부산 16개 구·군 · 경상남도 18개 시·군","47":"경상북도 22개 시·군","46":"전라남도 22개 시·군과 광주 5개 구","41":"경기도 31개 시·군"};
 const STYLE=[["heritage","세계유산"],["history","역사·유적"],["temple","사찰"],["nature","자연·바다"],["museum","박물관·전시"],["theme","테마파크·체험"],["food","맛집"],["cafe","카페"],["market","전통시장"]];
 const SUB_STYLE={heritage:["history","heritage"],history:["history"],temple:["temple","history"],view:["nature"],nature:["nature"],beach:["nature"],museum:["museum","history"],gallery:["museum"],theme:["theme"],attraction:["history","nature"],market:["market"],mall:[]};
@@ -242,7 +243,9 @@ const dur=m=>m>=60?`${Math.floor(m/60)}시간${m%60?" "+m%60+"분":""}`:`${m}분
 /* 출발 도시 ↔ 여행지 이동 (도착 거점·시간·예매 링크) */
 function trainTable(o){const own=TRAIN[o]||{},v=TRAIN_VIA[o],tb={},via={};if(v&&TRAIN[v[0]])for(const [k,t] of Object.entries(TRAIN[v[0]])){tb[k]=t+v[1];via[k]=v[0]}Object.assign(tb,own);Object.keys(own).forEach(k=>delete via[k]);return [tb,0,via]}
 function access(origin,target,mode){const O=ORIGINS[origin],data=D[S.region];
-  if(km(O,target)<(mode==="car"?28:50)){const m=localMin(O,target,mode==="car"?"car":"pt");return {kind:"local",from:origin,hub:null,hubLL:O,min:m,km:Math.round(km(O,target)*1.3),links:mode==="car"?[["카카오맵 길찾기",`https://map.kakao.com/link/to/${encodeURIComponent("도착지")},${target[0]},${target[1]}`]]:[]}}
+  const near50=km(O,target)<(mode==="car"?28:50);let trainFaster=false;
+  if(near50&&mode==="train"){const [tb,add]=trainTable(origin);const lm=localMin(O,target,"pt");for(const [nm,lv,la,ln] of data.stations){const t=tb[nm];if(t!=null&&t+add+localMin([la,ln],target,"pt")+15<lm)trainFaster=true}}
+  if(near50&&!trainFaster){const m=localMin(O,target,mode==="car"?"car":"pt");return {kind:"local",from:origin,hub:null,hubLL:O,min:m,km:Math.round(km(O,target)*1.3),links:mode==="car"?[["카카오맵 길찾기",`https://map.kakao.com/link/to/${encodeURIComponent("도착지")},${target[0]},${target[1]}`]]:[]}}
   if(mode==="car"){const d=km(O,target);return {kind:"car",from:origin,hub:null,hubLL:null,min:r5(d*1.28/78*60+20),km:Math.round(d*1.28),links:[["카카오맵 길찾기",`https://map.kakao.com/link/to/${encodeURIComponent("도착지")},${target[0]},${target[1]}`]]}}
   if(mode==="train"){const [tb,add,via]=trainTable(origin);let best=null;
     for(const [nm,lv,la,ln] of data.stations){const t=tb[nm];if(t==null||(nm===origin+"송정"&&origin==="광주"))continue;const tot=t+add+localMin([la,ln],target,"pt")+15;if(!best||tot<best.tot)best={nm,lv,ll:[la,ln],t:t+add,tot}}
