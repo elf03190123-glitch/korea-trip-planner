@@ -1,0 +1,1963 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-06T23:24:33Z",
+    "timestamp_areas_base": "2026-12-06T20:39:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 368631189,
+  "lat": 35.5302980,
+  "lon": 129.2937670,
+  "tags": {
+    "name": "울산대공원",
+    "name:en": "Ulsan Grand Park",
+    "name:ko": "울산대공원",
+    "name:ko-Latn": "Ulsandaegongwon",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 368633075,
+  "lat": 35.8687220,
+  "lon": 128.5808310,
+  "tags": {
+    "name": "서문시장관광안내소",
+    "name:en": "Seomun Market Tourist Information Center",
+    "name:ja": "西門市場 観光案内所",
+    "name:ko": "서문시장관광안내소",
+    "name:ko-Latn": "Seomunsijanggwangwangannaeso",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 368664015,
+  "lat": 35.3849500,
+  "lon": 129.3469160,
+  "tags": {
+    "name": "진하리조트",
+    "name:en": "Jinha Resort Hotel",
+    "name:ko": "진하리조트",
+    "name:ko-Latn": "Jinharijoteu",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368714258,
+  "lat": 35.5560440,
+  "lon": 129.0725390,
+  "tags": {
+    "name": "자수정모텔",
+    "name:en": "Jasujeong Motel",
+    "name:ko": "자수정모텔",
+    "name:ko-Latn": "Jasujeongmotel",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368734222,
+  "lat": 35.5027746,
+  "lon": 129.3807331,
+  "tags": {
+    "name": "장생포고래박물관",
+    "name:en": "Jangsaengpogorae Museum",
+    "name:ko": "장생포고래박물관",
+    "name:ko-Latn": "Jangsaengpogoraebangmulgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368735556,
+  "lat": 35.5028051,
+  "lon": 129.3809798,
+  "tags": {
+    "name": "장생포고래박물관",
+    "name:en": "Jangsaengpogorae Museum",
+    "name:ko": "장생포고래박물관",
+    "name:ko-Latn": "Jangsaengpogoraebangmulgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368861858,
+  "lat": 35.7153560,
+  "lon": 128.5023510,
+  "tags": {
+    "name": "비슬산장",
+    "name:en": "Biseul Mountain Villa",
+    "name:ko": "비슬산장",
+    "name:ko-Latn": "Biseulsanjang",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368864233,
+  "lat": 35.5595650,
+  "lon": 129.0637940,
+  "tags": {
+    "name": "신불산장",
+    "name:en": "Sinbul Mountain Villa",
+    "name:ko": "신불산장",
+    "name:ko-Latn": "Sinbulsanjang",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368871210,
+  "lat": 36.3062750,
+  "lon": 128.4667690,
+  "tags": {
+    "name": "군위학생야영장",
+    "name:en": "Gunwi Student Camping Site",
+    "name:ko": "군위학생야영장",
+    "name:ko-Latn": "Gunwihaksaengyayeongjang",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "node",
+  "id": 368874609,
+  "lat": 35.9910390,
+  "lon": 128.6916460,
+  "tags": {
+    "leisure": "sauna",
+    "name": "팔공산온천",
+    "name:en": "Palgongsan Hot Spring",
+    "name:ko": "팔공산온천",
+    "name:ko-Latn": "Palgongsanoncheon",
+    "natural": "spring"
+  }
+},
+{
+  "type": "node",
+  "id": 368874678,
+  "lat": 35.5539970,
+  "lon": 129.0776190,
+  "tags": {
+    "leisure": "sauna",
+    "name": "신불산온천",
+    "name:en": "Sinbulsan Hot Spring",
+    "name:ko": "신불산온천",
+    "name:ko-Latn": "Sinbulsanoncheon",
+    "natural": "spring"
+  }
+},
+{
+  "type": "node",
+  "id": 368874680,
+  "lat": 35.5540240,
+  "lon": 129.0776190,
+  "tags": {
+    "leisure": "sauna",
+    "name": "신불산온천",
+    "name:en": "Sinbulsan Hot Spring",
+    "name:ko": "신불산온천",
+    "name:ko-Latn": "Sinbulsanoncheon",
+    "natural": "spring"
+  }
+},
+{
+  "type": "node",
+  "id": 368943110,
+  "lat": 35.6893670,
+  "lon": 128.5024750,
+  "tags": {
+    "name": "비슬산펜션",
+    "name:en": "Biseulsan Pansion",
+    "name:ko": "비슬산펜션",
+    "name:ko-Latn": "Biseulsanpensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368943529,
+  "lat": 35.3872090,
+  "lon": 129.3464150,
+  "tags": {
+    "name": "진하하늘바다펜션",
+    "name:en": "Jinhahaneulbada Pansion",
+    "name:ko": "진하하늘바다펜션",
+    "name:ko-Latn": "Jinhahaneulbadapensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368950765,
+  "lat": 35.3829316,
+  "lon": 129.3456758,
+  "tags": {
+    "name": "진하해수욕장",
+    "name:en": "Jinha Beach",
+    "name:ko": "진하해수욕장",
+    "name:ko-Latn": "Jinhahaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368952256,
+  "lat": 35.8458280,
+  "lon": 128.5804310,
+  "tags": {
+    "name": "앞산 관광호텔",
+    "name:en": "Apsan Tourist Hotel",
+    "name:ko": "앞산 관광호텔",
+    "name:ko-Latn": "Apsan Gwangwanghotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368954722,
+  "lat": 35.5519160,
+  "lon": 129.0775470,
+  "tags": {
+    "name": "영남알프스스카이호텔",
+    "name:en": "Yeongnam Alps Sky Hotel",
+    "name:ko": "영남알프스스카이호텔",
+    "name:ko-Latn": "Yeongnamalpeuseuseukaihotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368975390,
+  "lat": 35.6922020,
+  "lon": 128.5098190,
+  "tags": {
+    "name": "비슬산자연휴양림",
+    "name:en": "Biseulsan Forest",
+    "name:ko": "비슬산자연휴양림",
+    "name:ko-Latn": "Biseulsanjayeonhyuyangnim",
+    "tourism": "picnic_site",
+    "tourism_1": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368975432,
+  "lat": 35.5620430,
+  "lon": 129.0306980,
+  "tags": {
+    "name": "신불산자연휴양림",
+    "name:en": "Sinbulsan Forest",
+    "name:ko": "신불산자연휴양림",
+    "name:ko-Latn": "Sinbulsanjayeonhyuyangnim",
+    "tourism": "picnic_site",
+    "tourism_1": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 414979485,
+  "lat": 35.4364007,
+  "lon": 129.2689905,
+  "tags": {
+    "name": "고산리",
+    "name:el": "Γκόσαν-ρι",
+    "name:en": "Gosan-ri",
+    "name:ja": "高山里",
+    "name:ko": "고산리",
+    "name:ko-Latn": "Gosan-ri",
+    "place": "village",
+    "wikidata": "Q15221932"
+  }
+},
+{
+  "type": "node",
+  "id": 414979489,
+  "lat": 35.4145177,
+  "lon": 129.2806469,
+  "tags": {
+    "name": "남창리",
+    "name:el": "Νάμτσανγκ-ρι",
+    "name:en": "Namchang-ri",
+    "name:ja": "南倉里",
+    "name:ko": "남창리",
+    "name:ko-Latn": "Namchang-ri",
+    "place": "village",
+    "wikidata": "Q15260883"
+  }
+},
+{
+  "type": "node",
+  "id": 414979492,
+  "lat": 35.4559242,
+  "lon": 129.2924711,
+  "tags": {
+    "name": "망양리",
+    "name:en": "Mangyang-ri",
+    "name:ja": "望陽里",
+    "name:ko": "망양리",
+    "name:ko-Latn": "Mangyang-ri",
+    "place": "village",
+    "wikidata": "Q15244752"
+  }
+},
+{
+  "type": "node",
+  "id": 414979493,
+  "lat": 35.4200675,
+  "lon": 129.2902808,
+  "tags": {
+    "name": "동상리",
+    "name:el": "Ντόνγκσαν-ρι",
+    "name:en": "Dongsang-ri",
+    "name:ja": "東上里",
+    "name:ko": "동상리",
+    "name:ko-Latn": "Dongsang-ri",
+    "place": "village",
+    "wikidata": "Q15214656"
+  }
+},
+{
+  "type": "node",
+  "id": 414979494,
+  "lat": 35.3958700,
+  "lon": 129.2937600,
+  "tags": {
+    "name": "발리",
+    "name:en": "Bal-ri",
+    "name:ja": "鉢里",
+    "name:ko": "발리",
+    "name:ko-Latn": "Bal-ri",
+    "place": "village",
+    "wikidata": "Q15196211"
+  }
+},
+{
+  "type": "node",
+  "id": 414979538,
+  "lat": 35.4836900,
+  "lon": 129.4200400,
+  "tags": {
+    "name": "방어동",
+    "name:el": "Μπάνγο-ντονγκ",
+    "name:en": "Bangeo-dong",
+    "name:ko": "방어동",
+    "name:ko-Latn": "Bangeo-dong",
+    "place": "quarter",
+    "wikidata": "Q12597555"
+  }
+},
+{
+  "type": "node",
+  "id": 414979960,
+  "lat": 35.4296400,
+  "lon": 129.2196600,
+  "tags": {
+    "name": "내광리",
+    "name:el": "Νέγκουανγκ-ρι",
+    "name:en": "Naegwang-ri",
+    "name:ja": "内光里",
+    "name:ko": "내광리",
+    "name:ko-Latn": "Naegwang-ri",
+    "place": "village",
+    "wikidata": "Q15260750"
+  }
+},
+{
+  "type": "node",
+  "id": 414979961,
+  "lat": 35.3996400,
+  "lon": 129.2422000,
+  "tags": {
+    "name": "운화리",
+    "name:en": "Unhwa-ri",
+    "name:ja": "雲化里",
+    "name:ko": "운화리",
+    "name:ko-Latn": "Unhwa-ri",
+    "place": "village",
+    "wikidata": "Q16256807"
+  }
+},
+{
+  "type": "node",
+  "id": 414979971,
+  "lat": 35.4417600,
+  "lon": 129.2459500,
+  "tags": {
+    "name": "삼광리",
+    "name:en": "Samgwang-ri",
+    "name:ja": "三光里",
+    "name:ko": "삼광리",
+    "name:ko-Latn": "Samgwang-ri",
+    "place": "village",
+    "wikidata": "Q15274689"
+  }
+},
+{
+  "type": "node",
+  "id": 414979972,
+  "lat": 35.4282900,
+  "lon": 129.2457100,
+  "tags": {
+    "name": "외광리",
+    "name:en": "Oegwang-ri",
+    "name:ja": "外光里",
+    "name:ko": "외광리",
+    "name:ko-Latn": "Oegwang-ri",
+    "place": "village",
+    "wikidata": "Q15263459"
+  }
+},
+{
+  "type": "node",
+  "id": 415150367,
+  "lat": 35.5430751,
+  "lon": 129.2549052,
+  "tags": {
+    "name": "무거동",
+    "name:el": "Μούγκο-ντονγκ",
+    "name:en": "Mugeo-dong",
+    "name:ko": "무거동",
+    "name:ko-Latn": "Mugeo-dong",
+    "place": "quarter",
+    "wikidata": "Q11862764"
+  }
+},
+{
+  "type": "node",
+  "id": 415150371,
+  "lat": 35.5335600,
+  "lon": 129.2856400,
+  "tags": {
+    "name": "옥동",
+    "name:el": "Οκ-ντονγκ",
+    "name:en": "Ok-dong",
+    "name:ko": "옥동",
+    "name:ko-Latn": "Ok-dong",
+    "place": "quarter",
+    "wikidata": "Q11862765"
+  }
+},
+{
+  "type": "node",
+  "id": 415150379,
+  "lat": 35.5586960,
+  "lon": 129.2713821,
+  "tags": {
+    "name": "다운동",
+    "name:el": "Ντάουν-ντονγκ",
+    "name:en": "Daun-dong",
+    "name:ko": "다운동",
+    "name:ko-Latn": "Daun-dong",
+    "place": "quarter",
+    "wikidata": "Q12590843"
+  }
+},
+{
+  "type": "node",
+  "id": 415150387,
+  "lat": 35.5348700,
+  "lon": 129.3119900,
+  "tags": {
+    "name": "신정동",
+    "name:el": "Σίντζονγκ-ντονγκ",
+    "name:en": "Sinjeong-dong",
+    "name:ko": "신정동",
+    "name:ko-Hani": "新亭洞",
+    "name:ko-Latn": "Sinjeong-dong",
+    "name:zh": "新亭洞",
+    "name:zh-Hant": "新亭洞",
+    "place": "quarter",
+    "wikidata": "Q11862771"
+  }
+},
+{
+  "type": "node",
+  "id": 415150389,
+  "lat": 35.5358800,
+  "lon": 129.3239700,
+  "tags": {
+    "name": "달동",
+    "name:el": "Νταλ-ντονγκ",
+    "name:en": "Dal-dong",
+    "name:ko": "달동",
+    "name:ko-Hani": "達洞",
+    "name:ko-Latn": "Dal-dong",
+    "name:zh": "達洞",
+    "name:zh-Hans": "达洞",
+    "name:zh-Hant": "達洞",
+    "place": "quarter",
+    "wikidata": "Q11862762"
+  }
+},
+{
+  "type": "node",
+  "id": 415150393,
+  "lat": 35.5157131,
+  "lon": 129.3243602,
+  "tags": {
+    "name": "선암동",
+    "name:el": "Σόναμ-ντονγκ",
+    "name:en": "Seonam-dong",
+    "name:ko": "선암동",
+    "name:ko-Hani": "仙巖洞",
+    "name:ko-Latn": "Seonam-dong",
+    "name:zh": "仙巖洞",
+    "name:zh-Hans": "仙岩洞",
+    "name:zh-Hant": "仙巖洞",
+    "place": "quarter",
+    "wikidata": "Q11862768"
+  }
+},
+{
+  "type": "node",
+  "id": 415150394,
+  "lat": 35.5412600,
+  "lon": 129.3438800,
+  "tags": {
+    "name": "삼산동",
+    "name:el": "Σάμσαν-ντονγκ",
+    "name:en": "Samsan-dong",
+    "name:ko": "삼산동",
+    "name:ko-Hani": "三山洞",
+    "name:ko-Latn": "Samsan-dong",
+    "name:zh": "三山洞",
+    "name:zh-Hant": "三山洞",
+    "place": "quarter",
+    "wikidata": "Q11862757"
+  }
+},
+{
+  "type": "node",
+  "id": 415150396,
+  "lat": 35.5589900,
+  "lon": 129.3444000,
+  "tags": {
+    "name": "반구동",
+    "name:el": "Μπάνγκου-ντονγκ",
+    "name:en": "Bangu-dong",
+    "name:ko": "반구동",
+    "name:ko-Hani": "伴鷗洞",
+    "name:ko-Latn": "Bangu-dong",
+    "name:zh": "伴鷗洞",
+    "name:zh-Hans": "伴鸥洞",
+    "name:zh-Hant": "伴鷗洞",
+    "place": "quarter",
+    "wikidata": "Q12597385"
+  }
+},
+{
+  "type": "node",
+  "id": 415150398,
+  "lat": 35.5206393,
+  "lon": 129.3364174,
+  "tags": {
+    "name": "야음동",
+    "name:el": "Γιάουμ-ντονγκ",
+    "name:en": "Yaeum-dong",
+    "name:ko": "야음동",
+    "name:ko-Hani": "也音洞",
+    "name:ko-Latn": "Yaeum-dong",
+    "name:zh": "也音洞",
+    "name:zh-Hant": "也音洞",
+    "place": "quarter",
+    "wikidata": "Q8046657"
+  }
+},
+{
+  "type": "node",
+  "id": 415150443,
+  "lat": 35.5621200,
+  "lon": 129.3101800,
+  "tags": {
+    "name": "우정동",
+    "name:el": "Ούτζονγκ-ντονγκ",
+    "name:en": "Ujeong-dong",
+    "name:ko": "우정동",
+    "name:ko-Latn": "Ujeong-dong",
+    "place": "quarter",
+    "wikidata": "Q12608956"
+  }
+},
+{
+  "type": "node",
+  "id": 415150459,
+  "lat": 35.5562531,
+  "lon": 129.3561990,
+  "tags": {
+    "name": "명촌동",
+    "name:el": "Μιόνγκτσον-ντονγκ",
+    "name:en": "Myeongchon-dong",
+    "name:ko": "명촌동",
+    "name:ko-Hani": "明村洞",
+    "name:ko-Latn": "Myeongchon-dong",
+    "name:zh": "明村洞",
+    "name:zh-Hant": "明村洞",
+    "place": "quarter",
+    "wikidata": "Q16726424"
+  }
+},
+{
+  "type": "node",
+  "id": 415150480,
+  "lat": 35.5571800,
+  "lon": 129.4438600,
+  "tags": {
+    "name": "주전동",
+    "name:el": "Τζούτζον-ντονγκ",
+    "name:en": "Dongbu-dong",
+    "name:ko": "주전동",
+    "name:ko-Latn": "Dongbu-dong",
+    "place": "quarter",
+    "wikidata": "Q25513825"
+  }
+},
+{
+  "type": "node",
+  "id": 1475992187,
+  "lat": 35.5479179,
+  "lon": 129.0451136,
+  "tags": {
+    "ele": "901",
+    "name": "간월재",
+    "name:en": "GANWEOLJAE",
+    "natural": "saddle"
+  }
+},
+{
+  "type": "node",
+  "id": 1475996577,
+  "lat": 35.5394127,
+  "lon": 129.0540979,
+  "tags": {
+    "ele": "1209",
+    "name": "신불산",
+    "name:en": "Sinbool-san",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 1660845966,
+  "lat": 35.4070220,
+  "lon": 129.2754592,
+  "tags": {
+    "name": "대안리",
+    "name:el": "Ντέαν-ρι",
+    "name:en": "Daean-ri",
+    "name:ja": "大安里",
+    "name:ko": "대안리",
+    "name:ko-Latn": "Daean-ri",
+    "place": "village",
+    "wikidata": "Q15212508"
+  }
+},
+{
+  "type": "node",
+  "id": 2641912267,
+  "lat": 36.0135240,
+  "lon": 128.6968594,
+  "tags": {
+    "name": "팔공산",
+    "name:ko": "팔공산",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4336918190,
+  "lat": 35.8535044,
+  "lon": 128.5662742,
+  "tags": {
+    "historic": "monument",
+    "name": "83타워",
+    "name:en": "83 Tower",
+    "name:ja": "83タワー"
+  }
+},
+{
+  "type": "node",
+  "id": 4695460466,
+  "lat": 35.7982983,
+  "lon": 128.4889393,
+  "tags": {
+    "board_type": "plants",
+    "information": "board",
+    "name": "김광석 생가 안내표지판",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 4868934822,
+  "lat": 35.9814948,
+  "lon": 128.7367522,
+  "tags": {
+    "name": "갓바위",
+    "name:en": "Gatbawi",
+    "name:ko": "갓바위",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4869627121,
+  "lat": 35.8618677,
+  "lon": 128.6076764,
+  "tags": {
+    "name": "김광석거리 입구",
+    "name:en": "Kim Kwang Seok Road Entrance",
+    "name:ja": "キム･グァンソク通り 入口",
+    "name:zh": "金光石街入口",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5645115359,
+  "lat": 35.8279189,
+  "lon": 128.5897388,
+  "tags": {
+    "information": "map",
+    "name": "앞산공원안내도",
+    "name:ja": "アプ山公園案内図",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 5661350700,
+  "lat": 35.5056515,
+  "lon": 129.3810779,
+  "tags": {
+    "name": "고래문화마을",
+    "name:ko": "고래문화마을",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5750035647,
+  "lat": 36.0165476,
+  "lon": 128.6953232,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/GB-011",
+    "ele": "1193",
+    "name": "팔공산비로봉",
+    "name:en": "Palgongsan Birobong",
+    "name:ko": "팔공산비로봉",
+    "name:ko-Latn": "Palgongsan Birobong",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 5923867887,
+  "lat": 35.6038758,
+  "lon": 129.1778042,
+  "tags": {
+    "archaeological_site": "petroglyph",
+    "heritage": "2",
+    "historic": "archaeological_site",
+    "name": "대곡리반구대암각화",
+    "name:en": "Petroglyphs of Bangudae Terrace in Daegok-ri, Ulju",
+    "name:ko": "울주 대곡리반구대암각화",
+    "ref:CHA": "285",
+    "tourism": "attraction",
+    "wikidata": "Q483714",
+    "wikipedia": "ko:울주 대곡리 반구대 암각화"
+  }
+},
+{
+  "type": "node",
+  "id": 5923867888,
+  "lat": 35.6143747,
+  "lon": 129.1751095,
+  "tags": {
+    "archaeological_site": "petroglyph",
+    "historic": "archaeological_site",
+    "name": "천전리 각석",
+    "name:en": "Cheonjeon-ri petroglyphs",
+    "name:ko": "울주 천전리 각석",
+    "tourism": "attraction",
+    "wikidata": "Q12609164",
+    "wikipedia": "ko:울주 천전리 각석"
+  }
+},
+{
+  "type": "node",
+  "id": 6054956435,
+  "lat": 35.3720523,
+  "lon": 129.3382844,
+  "tags": {
+    "leisure": "fitness_centre",
+    "name": "간절곶 스포츠파크",
+    "name:ko": "간절곶 스포츠파크"
+  }
+},
+{
+  "type": "node",
+  "id": 6819846987,
+  "lat": 35.8610677,
+  "lon": 128.6073290,
+  "tags": {
+    "name": "김광석거리",
+    "name:en": "Kim Kwang Seok Road",
+    "name:ja": "キム･グァンソク通り",
+    "name:zh": "金光石街",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 7264999333,
+  "lat": 35.5471552,
+  "lon": 129.0461717,
+  "tags": {
+    "drinking_water": "yes",
+    "name": "간월재 샘",
+    "natural": "spring"
+  }
+},
+{
+  "type": "node",
+  "id": 7435856013,
+  "lat": 35.7008988,
+  "lon": 128.3719954,
+  "tags": {
+    "name": "도동서원",
+    "name:en": "Dodong Seowon",
+    "name:ko": "도동서원",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 7592786296,
+  "lat": 35.7155970,
+  "lon": 128.5231844,
+  "tags": {
+    "ele": "1083",
+    "name": "비슬산",
+    "natural": "peak",
+    "wikidata": "Q4917297"
+  }
+},
+{
+  "type": "node",
+  "id": 7679207643,
+  "lat": 35.8169316,
+  "lon": 128.5763100,
+  "tags": {
+    "ele": "658.7",
+    "name": "앞산",
+    "name:en": "Apsan(Mt. Ap)",
+    "name:ja": "アプ山",
+    "natural": "peak",
+    "wikidata": "Q27288907"
+  }
+},
+{
+  "type": "node",
+  "id": 8763966768,
+  "lat": 35.3592125,
+  "lon": 129.3617851,
+  "tags": {
+    "name": "간절곶",
+    "name:en": "Ganjeolgot",
+    "name:ko": "간절곶",
+    "natural": "cape",
+    "wikidata": "Q10855091",
+    "wikipedia": "ko:간절곶"
+  }
+},
+{
+  "type": "node",
+  "id": 9276533685,
+  "lat": 35.8295211,
+  "lon": 128.5901506,
+  "tags": {
+    "access": "no",
+    "fixme": "Still exist?",
+    "leisure": "swimming_pool",
+    "name": "구앞산수영장부지"
+  }
+},
+{
+  "type": "node",
+  "id": 9408714097,
+  "lat": 35.5297085,
+  "lon": 129.2771386,
+  "tags": {
+    "name": "울산대공원동물원",
+    "tourism": "zoo"
+  }
+},
+{
+  "type": "node",
+  "id": 9509550574,
+  "lat": 35.8269843,
+  "lon": 128.6743023,
+  "tags": {
+    "name": "대구미술관",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 9935652680,
+  "lat": 36.1260263,
+  "lon": 128.6956946,
+  "tags": {
+    "name": "군위경찰서 산성지서",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 9935652681,
+  "lat": 36.1246238,
+  "lon": 128.6951909,
+  "tags": {
+    "name": "화본역 구 철도관사",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 10250199794,
+  "lat": 35.4876933,
+  "lon": 129.4405868,
+  "tags": {
+    "ele": "10",
+    "name": "대왕암",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 10250613619,
+  "lat": 35.8844111,
+  "lon": 128.4895333,
+  "tags": {
+    "ele": "79.3",
+    "name": "앞산",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 10250650944,
+  "lat": 36.2119306,
+  "lon": 128.5702278,
+  "tags": {
+    "ele": "183.1",
+    "name": "앞산",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 10312930773,
+  "lat": 36.0233079,
+  "lon": 128.6962000,
+  "tags": {
+    "name": "팔공산하늘정원전망대",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 10689843225,
+  "lat": 35.6143236,
+  "lon": 129.1750590,
+  "tags": {
+    "name": "천전리각석",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 10689843715,
+  "lat": 35.6044922,
+  "lon": 129.1771012,
+  "tags": {
+    "name": "반구대암각화",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 10745053017,
+  "lat": 36.1246715,
+  "lon": 128.6947806,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "화본리 고인돌"
+  }
+},
+{
+  "type": "node",
+  "id": 10879789680,
+  "lat": 35.5276644,
+  "lon": 129.0261493,
+  "tags": {
+    "information": "guidepost",
+    "name": "신불산갈림길",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 11028212576,
+  "lat": 35.8671511,
+  "lon": 128.5854765,
+  "tags": {
+    "name": "청라언덕",
+    "name:ja": "青羅の丘",
+    "name:ko": "청라언덕",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 11389901225,
+  "lat": 35.7016139,
+  "lon": 128.4937272,
+  "tags": {
+    "information": "board",
+    "name": "비슬산 정자",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 11389901226,
+  "lat": 35.7138047,
+  "lon": 128.5003579,
+  "tags": {
+    "information": "board",
+    "name": "비슬산 안내판",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 11411577800,
+  "lat": 35.6794168,
+  "lon": 129.0984857,
+  "tags": {
+    "name": "고래등바위",
+    "natural": "rock"
+  }
+},
+{
+  "type": "node",
+  "id": 11671625152,
+  "lat": 36.0264103,
+  "lon": 128.6976166,
+  "tags": {
+    "information": "guidepost",
+    "name": "팔공산하늘정원입구",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 12450361492,
+  "lat": 35.6244435,
+  "lon": 129.4359561,
+  "tags": {
+    "artist_name": "신치현",
+    "artwork_type": "statue",
+    "material": "metal",
+    "name": "춤추는 꽃고래",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 12657801074,
+  "lat": 36.0982566,
+  "lon": 128.7813413,
+  "tags": {
+    "historic": "fort",
+    "name": "군위화산산성"
+  }
+},
+{
+  "type": "node",
+  "id": 12777893952,
+  "lat": 35.6265008,
+  "lon": 129.4427533,
+  "tags": {
+    "name": "강동몽돌해변",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 14324633353,
+  "lat": 35.8414400,
+  "lon": 128.6130620,
+  "tags": {
+    "leisure": "indoor_play",
+    "name": "플레이월드 대구점"
+  }
+},
+{
+  "type": "way",
+  "id": 176265082,
+  "center": {
+    "lat": 35.4956097,
+    "lon": 129.4320786
+  },
+  "tags": {
+    "access": "yes",
+    "name": "일산해수욕장 (Ilsan beach)",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 176265083,
+  "center": {
+    "lat": 35.3834168,
+    "lon": 129.3463184
+  },
+  "tags": {
+    "access": "yes",
+    "name": "진하해수욕장 (Jinha beach)",
+    "name:ko": "진하해수욕장 (Jinha beach)",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 176412465,
+  "center": {
+    "lat": 35.3594662,
+    "lon": 129.3604716
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "간절곶공원",
+    "name:en": "Ganjeolgot park",
+    "name:ko": "간절곶공원"
+  }
+},
+{
+  "type": "way",
+  "id": 385591583,
+  "center": {
+    "lat": 36.1340148,
+    "lon": 128.8049244
+  },
+  "tags": {
+    "intermittent": "no",
+    "name": "군위호",
+    "name:en": "Gunwi Lake",
+    "name:ko": "군위호",
+    "natural": "water",
+    "salt": "no",
+    "tidal": "no",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 386422349,
+  "center": {
+    "lat": 36.1319600,
+    "lon": 128.6999051
+  },
+  "tags": {
+    "name": "화본저수지",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 469004820,
+  "center": {
+    "lat": 35.6949959,
+    "lon": 128.4528388
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "고래들공원"
+  }
+},
+{
+  "type": "way",
+  "id": 469075907,
+  "center": {
+    "lat": 35.8291080,
+    "lon": 128.6207463
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "수성못상화동산"
+  }
+},
+{
+  "type": "way",
+  "id": 469890264,
+  "center": {
+    "lat": 35.5793735,
+    "lon": 129.2369959
+  },
+  "tags": {
+    "addr:city": "울산광역시",
+    "addr:district": "울주군",
+    "addr:housenumber": "31",
+    "addr:postcode": "44920",
+    "addr:street": "구영로",
+    "addr:subdistrict": "구영리",
+    "addr:town": "범서읍",
+    "building": "yes",
+    "name": "태화강 생태관",
+    "name:en": "Taehwa River Eco Center",
+    "name:ko": "태화강 생태관",
+    "opening_hours": "Tu-Su 09:00-18:00; Mo,PH off",
+    "phone": "+82 52 204 1650",
+    "tourism": "museum",
+    "website": "https://taehwaeco.ulju.ulsan.kr/"
+  }
+},
+{
+  "type": "way",
+  "id": 471330175,
+  "center": {
+    "lat": 35.5027919,
+    "lon": 129.3807518
+  },
+  "tags": {
+    "building": "yes",
+    "name": "장생포고래박물관",
+    "name:ko": "장생포고래박물관",
+    "operator": "울산광역시",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 471330176,
+  "center": {
+    "lat": 35.5022764,
+    "lon": 129.3820670
+  },
+  "tags": {
+    "building": "yes",
+    "name": "고래생태체험관",
+    "name:ko": "고래생태체험관",
+    "name:zh": "鯨魚博物館",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 472902704,
+  "center": {
+    "lat": 36.1677921,
+    "lon": 128.6935988
+  },
+  "tags": {
+    "name": "앞산",
+    "name:ko": "앞산",
+    "natural": "wood"
+  }
+},
+{
+  "type": "way",
+  "id": 473315979,
+  "center": {
+    "lat": 35.5559846,
+    "lon": 129.0677654
+  },
+  "tags": {
+    "name": "영남알프스복합웰컴센터",
+    "name:en": "Yeougnam-Alps Complex Welcome Center",
+    "name:ko": "영남알프스복합웰컴센터",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 476518093,
+  "center": {
+    "lat": 35.4923799,
+    "lon": 129.4396872
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "대왕암공원",
+    "name:en": "Daewangam Park",
+    "name:ko": "대왕암공원",
+    "website": "https://daewangam.donggu.ulsan.kr/",
+    "wikidata": "Q61100314"
+  }
+},
+{
+  "type": "way",
+  "id": 476518101,
+  "center": {
+    "lat": 35.4911349,
+    "lon": 129.4454449
+  },
+  "tags": {
+    "name": "대왕암(Daewangam)",
+    "natural": "bare_rock"
+  }
+},
+{
+  "type": "way",
+  "id": 481321095,
+  "center": {
+    "lat": 36.2396916,
+    "lon": 128.5620532
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "군위 생활체육공원"
+  }
+},
+{
+  "type": "way",
+  "id": 507038971,
+  "center": {
+    "lat": 35.5502190,
+    "lon": 129.3152121
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "태화강변 공원",
+    "name:ko": "태화강변 공원"
+  }
+},
+{
+  "type": "way",
+  "id": 520311867,
+  "center": {
+    "lat": 35.5511688,
+    "lon": 129.3316479
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "옥교동 태화강공원",
+    "name:ko": "옥교동 태화강공원"
+  }
+},
+{
+  "type": "way",
+  "id": 520314210,
+  "center": {
+    "lat": 35.5290482,
+    "lon": 129.2922076
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "울산대공원",
+    "name:en": "Ulsan Grand Park",
+    "name:ja": "蔚山大公園",
+    "name:ko": "울산대공원"
+  }
+},
+{
+  "type": "way",
+  "id": 520317821,
+  "center": {
+    "lat": 35.5477905,
+    "lon": 129.3596329
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "아산로 태화강 공원",
+    "name:ko": "아산로 태화강 공원"
+  }
+},
+{
+  "type": "way",
+  "id": 520317822,
+  "center": {
+    "lat": 35.5472897,
+    "lon": 129.3385284
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "삼산 태화강 공원",
+    "name:ko": "삼산 태화강 공원"
+  }
+},
+{
+  "type": "way",
+  "id": 525991800,
+  "center": {
+    "lat": 35.8713379,
+    "lon": 128.5904149
+  },
+  "tags": {
+    "building": "yes",
+    "levels": "2",
+    "name": "희움일본군위안부역사관",
+    "name:en": "Haemin Museum",
+    "opening_hours": "Tu-Sa 10:00-18:00",
+    "tourism": "museum",
+    "website": "http://www.heeummuseum.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 568437411,
+  "center": {
+    "lat": 35.6269782,
+    "lon": 129.4451230
+  },
+  "tags": {
+    "alt_name": "정자해변",
+    "alt_name:en": "Jeongja Beach",
+    "name": "강동몽돌해변",
+    "name:en": "Gangdong Pebble Beach",
+    "natural": "shingle",
+    "surface": "gravel"
+  }
+},
+{
+  "type": "way",
+  "id": 569372446,
+  "center": {
+    "lat": 35.5707841,
+    "lon": 129.4547752
+  },
+  "tags": {
+    "name": "주전몽돌해변",
+    "name:en": "Jujeon Beach",
+    "natural": "shingle"
+  }
+},
+{
+  "type": "way",
+  "id": 583267787,
+  "center": {
+    "lat": 35.8522335,
+    "lon": 128.5648491
+  },
+  "tags": {
+    "name": "이월드 E World",
+    "name:en": "E World",
+    "name:ko": "이월드",
+    "tourism": "theme_park",
+    "website": "https://eworld.kr/main/main.htm",
+    "wikidata": "Q12612274"
+  }
+},
+{
+  "type": "way",
+  "id": 584807280,
+  "center": {
+    "lat": 35.5535630,
+    "lon": 129.3072672
+  },
+  "tags": {
+    "description": "태화강대공원",
+    "leisure": "park",
+    "name": "태화강대공원",
+    "name:ko": "태화강대공원"
+  }
+},
+{
+  "type": "way",
+  "id": 586064715,
+  "center": {
+    "lat": 36.2375739,
+    "lon": 128.5749451
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "군위테니스장",
+    "name:en": "Gunwi Tennis Court",
+    "name:ko": "군위테니스장",
+    "sport": "tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 604152593,
+  "center": {
+    "lat": 35.5416241,
+    "lon": 129.0970237
+  },
+  "tags": {
+    "leisure": "golf_course",
+    "name": "영남알프스CC",
+    "name:en": "Yeongnam-Alps CC",
+    "name:ko": "영남알프스CC"
+  }
+},
+{
+  "type": "way",
+  "id": 604152594,
+  "center": {
+    "lat": 35.5456673,
+    "lon": 129.0934021
+  },
+  "tags": {
+    "name": "자수정동굴나라",
+    "name:en": "Jasujeong Land",
+    "name:ko": "자수정동굴나라",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 631447817,
+  "center": {
+    "lat": 35.4350724,
+    "lon": 129.2795216
+  },
+  "tags": {
+    "building": "yes",
+    "fee": "yes",
+    "name": "울산옹기박물관",
+    "name:ko": "울산옹기박물관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 666217999,
+  "center": {
+    "lat": 35.5514348,
+    "lon": 129.1397620
+  },
+  "tags": {
+    "area": "yes",
+    "artwork_type": "sculpture",
+    "name": "고래 모양 조형물",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "way",
+  "id": 691182474,
+  "center": {
+    "lat": 35.6080969,
+    "lon": 129.1706344
+  },
+  "tags": {
+    "building": "yes",
+    "name": "울산암각화박물관",
+    "name:en": "Ulsanamgakhwa Museum",
+    "name:ko": "울산암각화박물관",
+    "name:ko-Latn": "Ulsanamgakhwabangmulgwan",
+    "tourism": "museum",
+    "wikidata": "Q16099077",
+    "wikipedia": "ko:울산암각화박물관"
+  }
+},
+{
+  "type": "way",
+  "id": 732034874,
+  "center": {
+    "lat": 35.8487330,
+    "lon": 128.5665858
+  },
+  "tags": {
+    "name": "이월드 동물농장",
+    "tourism": "zoo"
+  }
+},
+{
+  "type": "way",
+  "id": 790801537,
+  "center": {
+    "lat": 35.7008781,
+    "lon": 128.3719157
+  },
+  "tags": {
+    "archaeological_site": "temple",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/1498/",
+    "historic": "heritage",
+    "name": "도동서원",
+    "name:en": "Dodong Seowon",
+    "ref:whc": "1498-006",
+    "whc:criteria": "(iii)",
+    "whc:inscription_date": "2019",
+    "wikidata": "Q12592972",
+    "wikipedia": "ko:달성 도동서원"
+  }
+},
+{
+  "type": "way",
+  "id": 808696446,
+  "center": {
+    "lat": 35.5427114,
+    "lon": 129.0222823
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "신불산 자연휴양림"
+  }
+},
+{
+  "type": "way",
+  "id": 808696447,
+  "center": {
+    "lat": 35.5260397,
+    "lon": 129.0235489
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "신불산자연휴양림"
+  }
+},
+{
+  "type": "way",
+  "id": 875375609,
+  "center": {
+    "lat": 36.2473317,
+    "lon": 128.5579147
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "삼국유사 군위야구장",
+    "name:en": "Samgukyusa Gunwi Baseball Stadium",
+    "name:ko": "삼국유사 군위야구장",
+    "sport": "baseball"
+  }
+},
+{
+  "type": "way",
+  "id": 887454258,
+  "center": {
+    "lat": 35.8269593,
+    "lon": 128.6178821
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "수성못"
+  }
+},
+{
+  "type": "way",
+  "id": 892127834,
+  "center": {
+    "lat": 36.2342928,
+    "lon": 128.5687831
+  },
+  "tags": {
+    "area": "yes",
+    "name": "군위향교",
+    "tourism": "Heritage"
+  }
+},
+{
+  "type": "way",
+  "id": 910371717,
+  "center": {
+    "lat": 35.8282835,
+    "lon": 128.6031962
+  },
+  "tags": {
+    "addr:city": "대구광역시",
+    "addr:district": "남구",
+    "addr:postcode": "42503",
+    "addr:street": "고산3길",
+    "addr:subdistrict": "봉덕동",
+    "leisure": "park",
+    "name": "앞산공룡공원",
+    "nohousenumber": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1000522088,
+  "center": {
+    "lat": 35.5042739,
+    "lon": 129.3813002
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "장생포문화마을"
+  }
+},
+{
+  "type": "way",
+  "id": 1032599650,
+  "center": {
+    "lat": 35.9910579,
+    "lon": 128.6921482
+  },
+  "tags": {
+    "building": "yes",
+    "name": "팔공산온천관광호텔",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1033195177,
+  "center": {
+    "lat": 36.0490011,
+    "lon": 128.6408634
+  },
+  "tags": {
+    "area": "yes",
+    "artwork_type": "statue",
+    "name": "군위 아미타여래삼존 석굴",
+    "name:zh": "軍威 阿彌陀如來三尊 石窟",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "way",
+  "id": 1033198005,
+  "center": {
+    "lat": 36.0608804,
+    "lon": 128.6537591
+  },
+  "tags": {
+    "area": "yes",
+    "artwork_type": "statue",
+    "name": "군위대율리석조여래입상",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "way",
+  "id": 1155812218,
+  "center": {
+    "lat": 35.8458223,
+    "lon": 128.6374108
+  },
+  "tags": {
+    "addr:housenumber": "321",
+    "addr:postcode": "42111",
+    "addr:street": "청호로",
+    "museum": "history",
+    "name": "국립대구박물관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1177467763,
+  "center": {
+    "lat": 35.5560000,
+    "lon": 129.0677402
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "영남알프스복합웰컴센터"
+  }
+},
+{
+  "type": "way",
+  "id": 1238719010,
+  "center": {
+    "lat": 35.6901932,
+    "lon": 128.5171598
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "비슬산자연휴양림"
+  }
+},
+{
+  "type": "way",
+  "id": 1243972021,
+  "center": {
+    "lat": 35.6921369,
+    "lon": 128.5092960
+  },
+  "tags": {
+    "name": "비슬산자연휴양림캠핑장",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1243977992,
+  "center": {
+    "lat": 35.6916695,
+    "lon": 128.5094026
+  },
+  "tags": {
+    "building": "yes",
+    "information": "office",
+    "name": "비슬산자연휴양림관리사무소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 1272221550,
+  "center": {
+    "lat": 35.4378423,
+    "lon": 129.2811203
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "옹기 문화 공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1272221552,
+  "center": {
+    "lat": 35.4344162,
+    "lon": 129.2800765
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "외고산 옹기마을"
+  }
+},
+{
+  "type": "way",
+  "id": 1273976190,
+  "center": {
+    "lat": 35.5521446,
+    "lon": 129.2829392
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "태화강변 공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1273976191,
+  "center": {
+    "lat": 35.5501235,
+    "lon": 129.3459269
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "태화강변 공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1288252688,
+  "center": {
+    "lat": 35.8280871,
+    "lon": 128.6761204
+  },
+  "tags": {
+    "building": "yes",
+    "name": "대구간송미술관",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "way",
+  "id": 1343635573,
+  "center": {
+    "lat": 36.2384572,
+    "lon": 128.5593778
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "군위힐링도시숲"
+  }
+},
+{
+  "type": "way",
+  "id": 1367246568,
+  "center": {
+    "lat": 36.1153977,
+    "lon": 128.7715888
+  },
+  "tags": {
+    "name": "고래못",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1420863172,
+  "center": {
+    "lat": 35.9720445,
+    "lon": 128.7264298
+  },
+  "tags": {
+    "garden:type": "arboretum",
+    "leisure": "garden",
+    "name": "팔공산 자생식물원"
+  }
+},
+{
+  "type": "way",
+  "id": 1495031172,
+  "center": {
+    "lat": 35.6546243,
+    "lon": 129.2210492
+  },
+  "tags": {
+    "name": "고래못",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "relation",
+  "id": 11313014,
+  "center": {
+    "lat": 35.5492240,
+    "lon": 129.2917129
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "태화강 국가정원",
+    "name:en": "Taehwagang National Garden",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 18080662,
+  "center": {
+    "lat": 35.8272418,
+    "lon": 128.6178758
+  },
+  "tags": {
+    "name": "수성못",
+    "name:en": "Suseongmot",
+    "name:ja": "寿城湖",
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "lake",
+    "wikidata": "Q55731190"
+  }
+},
+{
+  "type": "relation",
+  "id": 18641197,
+  "center": {
+    "lat": 36.1149167,
+    "lon": 128.6822611
+  },
+  "tags": {
+    "leisure": "golf_course",
+    "name": "군위오펠GC",
+    "name:en": "Gunwi O'phel Golf Club",
+    "type": "multipolygon",
+    "website": "https://www.ophelgc.com/_Gunwi/"
+  }
+}
+
+  ]
+}
