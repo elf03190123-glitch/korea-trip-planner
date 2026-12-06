@@ -222,7 +222,7 @@ TRAIN.포항={"태화강":45,"북울산":35,"울산(통도사)":45,"울산":45,"
 TRAIN.창원={"창원":5,"창원중앙":5,"마산":10,"진영":15,"함안":15,"밀양":30,"진주":35,"삼랑진":35,"물금":45,"구포":45,"부산":60,"북천":60,"하동":75,"서울":175,"수서":170,"광명":165,"수원":185,"동대구":70,"경주":110};
 const TRAIN_VIA={포항:["대구",35],인천:["서울",40],수원:["서울",15],청주:["대전",20],광주:["대전",75],전주:["대전",70],창원:["부산",60]};
 const REGION_INFO={"11":"서울 25개 구","52":"전라북도 14개 시·군","27":"대구 9개·울산 5개 구·군","30":"대전 5개 구·세종시","28":"인천 11개 구·군","50":"제주시·서귀포시","51":"강원도 18개 시·군","44":"충청남도 15개 시·군","43":"충청북도 11개 시·군","48":"부산 16개 구·군 · 경상남도 18개 시·군","47":"경상북도 22개 시·군","46":"전라남도 22개 시·군과 광주 5개 구","41":"경기도 31개 시·군"};
-const STYLE=[["heritage","세계유산"],["history","역사·유적"],["temple","사찰"],["nature","자연·바다"],["museum","박물관·전시"],["theme","테마파크·체험"],["food","맛집"],["cafe","카페"],["market","전통시장"]];
+const STYLE=[["heritage","세계유산"],["history","역사·유적"],["temple","사찰"],["nature","자연·바다"],["museum","박물관·전시"],["theme","테마파크·체험"],["film","영화·드라마 촬영지"],["lit","문학기행"],["food","맛집"],["cafe","카페"],["market","전통시장"]];
 const SUB_STYLE={heritage:["history","heritage"],history:["history"],temple:["temple","history"],view:["nature"],nature:["nature"],beach:["nature"],museum:["museum","history"],gallery:["museum"],theme:["theme"],attraction:["history","nature"],market:["market"],mall:[]};
 const CUI={korean:"한식",chinese:"중식",japanese:"일식",italian:"이탈리안",western:"양식",pizza:"피자",burger:"버거",chicken:"치킨",noodle:"국수",coffee_shop:"커피",regional:"향토음식",seafood:"해산물",barbecue:"고기구이",sushi:"초밥",bakery:"베이커리",cafe:"카페",dessert:"디저트",fish:"생선",soup:"탕·국밥",steak_house:"스테이크",asian:"아시안",french:"프렌치",ice_cream:"아이스크림",fast_food:"패스트푸드",kimbap:"김밥",tteokbokki:"떡볶이"};
 const CAT_KO={sight:"관광지",culture:"박물관·전시",food:"식당",cafe:"카페",stay:"숙소",shop:"시장·쇼핑"};
@@ -262,7 +262,7 @@ function access(origin,target,mode){const O=ORIGINS[origin],data=D[S.region];
   const d=km(O,bt.ll);return {kind:"bus",from:origin,hub:bt.nm,hubLL:bt.ll,min:r5(d*1.3/80*60+25),km:Math.round(d*1.3),links:[["고속버스 예매","https://www.kobus.co.kr/"],["시외버스 예매","https://txbus.t-money.co.kr/"]],fallback:mode!=="bus"}}
 
 /* ---------- 점수 ---------- */
-function eff(p){const st=new Set(S.styles);let s=p[7];if(p[9].wh){s+=1.5;if(st.has("heritage"))s+=5}
+function eff(p){const st=new Set(S.styles);let s=p[7];if(p[9].wh){s+=1.5;if(st.has("heritage"))s+=5}if(p[9].th&&st.has(p[9].th))s+=12;
   if(p[1]==="sight"||p[1]==="culture"||p[2]==="market"){if((SUB_STYLE[p[2]]||[]).some(x=>st.has(x)))s+=3.5;
     if(S.k>0){if(p[2]==="theme")s+=3;if(["beach","museum"].includes(p[2]))s+=1;if(p[2]==="temple")s-=1}}
   return s}
@@ -291,7 +291,7 @@ function generate(){const data=D[S.region],P=data.places,rand=rng(S.seed+1),jit=
   const E=foodMode?(p=>p[2]==="market"?eff(p)+6:p[1]==="cafe"?(p[9].fc?p[7]+4:p[7]-1):p[1]==="food"?p[7]:eff(p)-30):eff;
   const kindOf=p=>p[2]==="market"?"m":p[1]==="cafe"?"c":p[1]==="food"?"f":"s";
   const capOf=(k,cnt,pick)=>k==="s"?0:k==="f"?1:Math.ceil(cnt/T);const usedBr=new Set(),brOf=p=>p[3].split(/\s/)[0];
-  const sgScore=i=>P.filter(p=>p[6]===i&&sightOK(p)).map(E).sort((a,b)=>b-a).slice(0,6).reduce((a,b)=>a+b,0);
+  const thSt=S.styles.filter(x=>x==="film"||x==="lit");const sgScore=i=>P.filter(p=>p[6]===i&&sightOK(p)).map(E).sort((a,b)=>b-a).slice(0,6).reduce((a,b)=>a+b,0)+(thSt.length?Math.min(3,P.filter(p=>p[6]===i&&thSt.includes(p[9].th)).length)*15:0);  // 촬영지·문학기행을 고르면 그런 곳이 있는 시·군 우선
   // 1) 숙박 거점 시군 정하기
   let bases=S.sggs.map(n=>data.sgg.findIndex(s=>s.n===n)).filter(i=>i>=0);
   if(!bases.length){const rank=data.sgg.map((s,i)=>[sgScore(i)+jit()*3,i]).sort((a,b)=>b[0]-a[0]);bases=[rank[0][1]];
@@ -323,7 +323,9 @@ function generate(){const data=D[S.region],P=data.places,rand=rng(S.seed+1),jit=
   const there=access(S.origin,data.sgg[dayGroup.length?dayGroup[0][0]:dayBase[0]].c,S.mode);const back=access(S.origin,data.sgg[dayBase[nDays-1]].c,S.mode);
   for(let d=0;d<nDays;d++){const b=dayBase[d],hotel=nightHotel(d),prevHotel=d>0?nightHotel(d-1):null;
     const start=d===0?(there.hubLL||data.sgg[b].c):(prevHotel?ll(prevHotel):data.sgg[b].c);
-    const grp=chosen.size&&dayGroup[d]&&dayBase[d]===b?dayGroup[d]:(chosen.size?[b]:[]),gset=new Set(grp);const cnt=Math.max(pace,grp.length);
+    const grp=chosen.size&&dayGroup[d]&&dayBase[d]===b?dayGroup[d]:(chosen.size?[b]:[]),gset=new Set(grp);const arr=d===0?toMin(S.dep)+(there.kind==="local"?20:there.min+15):9*60+30,dEnd=d===nDays-1?Math.max(15*60,Math.min(17*60,24*60-back.min-60)):18*60;
+    const fit=Math.max(1,Math.floor((dEnd-arr-(arr<13*60?60:0))/105));  // 첫날·마지막 날은 남는 시간만큼만(넘치면 다음 날로 넘길 수 있게)
+    const cnt=Math.max(Math.min(pace,fit),grp.length);
     const radius=(pub?18:38)*(foodMode?1.6:1),anchorC=hotel?ll(hotel):data.sgg[b].c;
     const endLL=d<S.n?anchorC:(back.kind==="local"?ORIGINS[S.origin]:(back.hubLL||ORIGINS[S.origin]));
     // 고른 시·군이 있으면 그 안에서만(그날 거점 우선). 모자랄 때만 주변으로
@@ -400,7 +402,7 @@ function render(){const plan=PLAN,sch=plan.sched,data=plan.data,nD=plan.days.len
     H.push(`<section class="card day" style="--dc:${dc}"><div class="dayhead"><span class="dnum">DAY ${di+1}</span><h3>${esc(dayName(plan,di))}</h3><span class="sub">${esc(date)}</span></div>`);
     items.forEach((it,ii)=>{if(it.kind==="move"||it.kind==="note"){H.push(`<div class="slot move"><div class="tm">${hm(it.t)}</div><div class="rail"><i class="dot"></i></div><div class="body">${esc(it.txt)}${(it.links||[]).length?`<div class="ln">${it.links.map(([l,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a>`).join("")}</div>`:""}</div></div>`);return}
       const p=it.p;no++;it.no=no;const cc=`var(--c-${p[1]})`;
-      H.push(`<div class="slot" style="--cc:${cc}"><div class="tm">${hm(it.t)}</div><div class="rail"><i class="dot"></i></div><div class="body"><div class="nm"><span class="no">${no}</span>${esc(p[3])}${it.label?`<span class="tag">${esc(it.label)}</span>`:""}${p[9].wh?`<span class="tag wh" title="유네스코 세계유산 「${esc(p[9].wh)}」">유네스코 세계유산 · ${p[9].wy}</span>`:p[7]>=5&&it.kind==="sight"&&(p[1]==="sight"||p[1]==="culture")&&p[2]!=="market"?`<span class="tag warn">대표 명소</span>`:""}${fcTag(p)}</div>
+      H.push(`<div class="slot" style="--cc:${cc}"><div class="tm">${hm(it.t)}</div><div class="rail"><i class="dot"></i></div><div class="body"><div class="nm"><span class="no">${no}</span>${esc(p[3])}${it.label?`<span class="tag">${esc(it.label)}</span>`:""}${p[9].wh?`<span class="tag wh" title="유네스코 세계유산 「${esc(p[9].wh)}」">유네스코 세계유산 · ${p[9].wy}</span>`:p[7]>=5&&it.kind==="sight"&&(p[1]==="sight"||p[1]==="culture")&&p[2]!=="market"?`<span class="tag warn">대표 명소</span>`:""}${p[9].th?`<span class="tag" title="${p[9].th==="film"?"영화·드라마 촬영지":"문학기행"}">${p[9].th==="film"?"촬영지":"문학기행"}${p[9].tn?" · "+esc(p[9].tn):""}</span>`:""}${fcTag(p)}</div>
         <div class="ty">${esc(pTypeTxt(p))}${it.kind==="stay"?"":` · ${it.kind==="sight"||it.kind==="cafe"?"머무는 시간 ":""}${it.dwell?dur(it.dwell):""}`}${it.mv?` · 이동 ${dur(it.mv)}`:""}${p[9].k?` · ${esc(p[9].k)}`:p[9].cu?` · ${esc(CUI[p[9].cu]||p[9].cu)}`:""}</div>
         <div class="ln">${placeLinks(p)}${p[2]==="my"?`<button type="button" data-mystay="${di}">숙소 바꾸기</button>`:it.kind==="stay"?`<button type="button" data-swap="${di}:${ii}">다른 추천 숙소</button><button type="button" data-mystay="${di}">내 숙소 입력</button>`:`<button type="button" data-swap="${di}:${ii}">다른 곳으로</button>`}</div></div></div>`)});
     H.push(`</section>`)});

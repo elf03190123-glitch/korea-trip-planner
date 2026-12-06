@@ -246,6 +246,26 @@ if os.path.exists(whf):
             n_add += 1
     print("세계유산", n_mark, "곳 표시 ·", n_add, "곳 추가")
 
+# ---------- 테마: 영화·드라마 촬영지, 문학기행 (data/curated/themes.json) ----------
+thf = os.path.join(ROOT, "data", "curated", "themes.json")
+if os.path.exists(thf):
+    TH = json.load(open(thf, encoding="utf8"))
+    nth = {"film": 0, "lit": 0}
+    for p in places:
+        if p[1] not in ("sight", "culture"):
+            continue
+        for k in ("film", "lit"):
+            note = next((n for key, n in sorted(TH[k], key=lambda x: -len(x[0])) if key in p[3]), None)
+            if note is None and re.search(TH[k + "_re"], p[3]) and not re.search(TH[k + "_not"], p[3]):
+                note = ""
+            if note is not None and not re.search(TH[k + "_not"], p[3]):
+                p[9]["th"] = k
+                if note:
+                    p[9]["tn"] = note
+                nth[k] += 1
+                break
+    print("테마 촬영지", nth["film"], "· 문학", nth["lit"])
+
 # ---------- 관광공사 맛집차트 (data/foodchart/<기준월>/<시도>.json, 가장 최근 것) ----------
 import glob
 fc_files = sorted(glob.glob(os.path.join(ROOT, "data", "foodchart", "*", f"{AREA}.json")))
