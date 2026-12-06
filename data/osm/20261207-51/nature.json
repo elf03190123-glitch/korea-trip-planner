@@ -1,0 +1,2808 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-06T22:43:49Z",
+    "timestamp_areas_base": "2026-12-06T20:39:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 359872547,
+  "lat": 37.7040780,
+  "lon": 129.0175529,
+  "tags": {
+    "name": "동명해수욕장",
+    "name:en": "DongMyung Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359874411,
+  "lat": 37.6302946,
+  "lon": 129.0484225,
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "name": "옥계 해수욕장",
+    "name:en": "OkGye Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359875006,
+  "lat": 37.6096425,
+  "lon": 129.0684762,
+  "tags": {
+    "name": "도작 해수욕장",
+    "name:en": "DoJak Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359875165,
+  "lat": 37.5942455,
+  "lon": 129.0900160,
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "name": "망상 해수욕장",
+    "name:en": "MangSang Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359875337,
+  "lat": 37.5864581,
+  "lon": 129.1017748,
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "name": "노봉 해수욕장",
+    "name:en": "NoBong Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359896716,
+  "lat": 37.3889411,
+  "lon": 129.2348931,
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "name": "맹방 해수욕장",
+    "name:en": "MaengBang Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359898412,
+  "lat": 37.3196228,
+  "lon": 129.2724870,
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "name": "원평 해수욕장",
+    "name:en": "WonPyong Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359898846,
+  "lat": 37.2905597,
+  "lon": 129.3032144,
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "name": "용화 해수욕장",
+    "name:en": "YongHwa Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 359899152,
+  "lat": 37.2647497,
+  "lon": 129.3273194,
+  "tags": {
+    "name": "신남 해수욕장",
+    "name:en": "Sinnam Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368631020,
+  "lat": 38.1669103,
+  "lon": 128.5172053,
+  "tags": {
+    "leisure": "nature_reserve",
+    "name": "설악산 국립공원",
+    "name:en": "Seoraksan National Park",
+    "name:ko": "설악산 국립공원",
+    "name:ko-Latn": "Seoraksan Gungnipgongwon",
+    "wikidata": "Q706310",
+    "wikipedia": "en:Seoraksan National Park"
+  }
+},
+{
+  "type": "node",
+  "id": 368950762,
+  "lat": 37.5977220,
+  "lon": 129.0820210,
+  "tags": {
+    "name": "망상해수욕장",
+    "name:en": "Mangsang Beach",
+    "name:ko": "망상해수욕장",
+    "name:ko-Latn": "Mangsanghaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368950776,
+  "lat": 37.4781519,
+  "lon": 129.1595965,
+  "tags": {
+    "name": "추암해수욕장",
+    "name:en": "Chuam Beach",
+    "name:ko": "추암해수욕장",
+    "name:ko-Latn": "Chuamhaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368950808,
+  "lat": 37.4084958,
+  "lon": 129.2053505,
+  "tags": {
+    "name": "한재밑해수욕장",
+    "name:en": "Hanjaemit Beach",
+    "name:ko": "한재밑해수욕장",
+    "name:ko-Latn": "Hanjaemithaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368950839,
+  "lat": 38.0575693,
+  "lon": 128.6839299,
+  "tags": {
+    "name": "동호해수욕장",
+    "name:en": "Dongho Beach",
+    "name:ko": "동호해수욕장",
+    "name:ko-Latn": "Donghohaesuyokjang",
+    "natural": "beach",
+    "surface": "fine_sand",
+    "wikidata": "Q27341123"
+  }
+},
+{
+  "type": "node",
+  "id": 368950858,
+  "lat": 37.3905501,
+  "lon": 129.2314907,
+  "tags": {
+    "name": "맹방해수욕장",
+    "name:en": "Maengbang Beach",
+    "name:ja": "孟芳海水浴場",
+    "name:ko": "맹방해수욕장",
+    "name:ko-Latn": "Maengbanghaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368950865,
+  "lat": 37.9094238,
+  "lon": 128.8212080,
+  "tags": {
+    "name": "주문진해수욕장",
+    "name:en": "Jumunjin Beach",
+    "name:ja": "注文津海水浴場",
+    "name:ko": "주문진해수욕장",
+    "name:ko-Latn": "Jumunjinhaesuyokjang",
+    "natural": "beach",
+    "surface": "sand",
+    "wikidata": "Q27303383"
+  }
+},
+{
+  "type": "node",
+  "id": 368950908,
+  "lat": 38.4202310,
+  "lon": 128.4640670,
+  "tags": {
+    "name": "반암해수욕장",
+    "name:en": "Banam Beach",
+    "name:ko": "반암해수욕장",
+    "name:ko-Latn": "Banamhaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 444195866,
+  "lat": 38.1421613,
+  "lon": 128.3256525,
+  "tags": {
+    "ele": "1436",
+    "name": "안산",
+    "name:en": "Ansan",
+    "name:ko": "안산",
+    "name:ko-Latn": "Ansan",
+    "natural": "peak",
+    "wikidata": "Q4770501"
+  }
+},
+{
+  "type": "node",
+  "id": 444209863,
+  "lat": 38.1249040,
+  "lon": 128.4566697,
+  "tags": {
+    "ele": "1550",
+    "name": "소청봉",
+    "name:en": "Socheongbong",
+    "name:ko": "소청봉",
+    "name:ko-Latn": "Socheongbong",
+    "natural": "peak",
+    "wikidata": "Q12602594"
+  }
+},
+{
+  "type": "node",
+  "id": 444218677,
+  "lat": 38.1465521,
+  "lon": 128.4892603,
+  "tags": {
+    "ele": "1089.3",
+    "name": "칠성봉",
+    "name:en": "Chilseongbong",
+    "name:ko": "칠성봉",
+    "name:ko-Latn": "Chilseongbong",
+    "natural": "peak",
+    "wikidata": "Q27341169"
+  }
+},
+{
+  "type": "node",
+  "id": 444218729,
+  "lat": 38.1379894,
+  "lon": 128.4919237,
+  "tags": {
+    "ele": "1333.4",
+    "name": "화채봉",
+    "name:en": "Hwachaebong",
+    "name:ko": "화채봉",
+    "name:ko-Latn": "Hwachaebong",
+    "natural": "peak",
+    "wikidata": "Q27283736"
+  }
+},
+{
+  "type": "node",
+  "id": 444223898,
+  "lat": 38.1828954,
+  "lon": 128.4984039,
+  "tags": {
+    "ele": "676",
+    "name": "달마봉",
+    "name:en": "Dalmabong",
+    "name:ko": "달마봉",
+    "name:ko-Latn": "Dalmabong",
+    "natural": "peak",
+    "wikidata": "Q27290291"
+  }
+},
+{
+  "type": "node",
+  "id": 444224895,
+  "lat": 38.1783037,
+  "lon": 128.5721956,
+  "tags": {
+    "ele": "233",
+    "name": "청대산",
+    "name:en": "Cheongdaesan Mountain",
+    "name:ja": "靑垈山",
+    "name:ko": "청대산",
+    "name:ko-Hani": "靑垈山",
+    "name:ko-Latn": "Cheongdaesan",
+    "natural": "peak",
+    "wikidata": "Q27287369"
+  }
+},
+{
+  "type": "node",
+  "id": 454982272,
+  "lat": 37.3090605,
+  "lon": 129.2890802,
+  "tags": {
+    "name": "문암해수욕장 (Munam Beach)",
+    "name:en": "Munam Beach",
+    "name:ko": "문암해수욕장",
+    "name:ko-Latn": "Munamhaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 455033917,
+  "lat": 37.1487075,
+  "lon": 129.3622862,
+  "tags": {
+    "name": "고포해수욕장 (Gopo Beach)",
+    "name:en": "Gopo Beach",
+    "name:ko": "고포해수욕장",
+    "name:ko-Latn": "Gopohaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 455033959,
+  "lat": 37.1597349,
+  "lon": 129.3556600,
+  "tags": {
+    "name": "월천해수욕장 (Wolcheon Beach)",
+    "name:en": "Wolcheon Beach",
+    "name:ko": "월천해수욕장",
+    "name:ko-Latn": "Wolcheonhaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 455036941,
+  "lat": 37.2266924,
+  "lon": 129.3414379,
+  "tags": {
+    "name": "임원해수욕장 (Imwon Beach)",
+    "name:en": "Imwon Beach",
+    "name:ko": "임원해수욕장",
+    "name:ko-Latn": "Imwonhaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 1012069796,
+  "lat": 37.7937490,
+  "lon": 128.5426535,
+  "tags": {
+    "ele": "1566",
+    "name": "비로봉",
+    "name:en": "Birobong",
+    "name:ko": "비로봉",
+    "name:ko-Latn": "Birobong",
+    "natural": "peak",
+    "wikidata": "Q27313051"
+  }
+},
+{
+  "type": "node",
+  "id": 1012071912,
+  "lat": 37.8088378,
+  "lon": 128.5557458,
+  "tags": {
+    "ele": "1495",
+    "name": "상왕봉",
+    "name:en": "Sangwangbong",
+    "name:ko": "상왕봉",
+    "name:ko-Latn": "Sangwangbong",
+    "natural": "peak",
+    "wikidata": "Q27313050"
+  }
+},
+{
+  "type": "node",
+  "id": 1839297570,
+  "lat": 38.2305523,
+  "lon": 128.4368893,
+  "tags": {
+    "ele": "1242.6",
+    "name": "상봉",
+    "name:en": "Sangbong",
+    "name:ko": "상봉",
+    "name:ko-Latn": "Sangbong",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27341412"
+  }
+},
+{
+  "type": "node",
+  "id": 1839297576,
+  "lat": 38.2411807,
+  "lon": 128.4408579,
+  "tags": {
+    "ele": "1212.2",
+    "name": "신선봉",
+    "name:en": "Sinseonbong",
+    "name:ko": "신선봉",
+    "name:ko-Latn": "Sinseonbong",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27267859"
+  }
+},
+{
+  "type": "node",
+  "id": 1873819479,
+  "lat": 37.4486186,
+  "lon": 128.9276403,
+  "tags": {
+    "ele": "1262",
+    "name": "중봉산",
+    "name:en": "Jungbongsan",
+    "name:ko": "중봉산",
+    "name:ko-Latn": "Jungbongsan",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27286235"
+  }
+},
+{
+  "type": "node",
+  "id": 1873819536,
+  "lat": 37.4346712,
+  "lon": 128.9727262,
+  "tags": {
+    "ele": "1403.7",
+    "name": "청옥산",
+    "name:en": "cheongoksan",
+    "name:ko": "청옥산",
+    "name:ko-Latn": "cheongoksan",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27303415"
+  }
+},
+{
+  "type": "node",
+  "id": 1873819570,
+  "lat": 37.4474570,
+  "lon": 128.9567881,
+  "tags": {
+    "ele": "1353.9",
+    "name": "고적대",
+    "name:en": "gojeokdae",
+    "name:ko": "고적대",
+    "name:ko-Latn": "gojeokdae",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27303228"
+  }
+},
+{
+  "type": "node",
+  "id": 1873979715,
+  "lat": 37.4697100,
+  "lon": 128.9630100,
+  "tags": {
+    "ele": "1220.5",
+    "name": "괘병산",
+    "name:en": "Subyeongsan",
+    "name:ko": "괘병산",
+    "name:ko-Latn": "Subyeongsan",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27306473"
+  }
+},
+{
+  "type": "node",
+  "id": 1876816411,
+  "lat": 37.5925712,
+  "lon": 128.8853740,
+  "tags": {
+    "ele": "1033",
+    "name": "두리봉",
+    "name:en": "duribong",
+    "name:ko": "두리봉",
+    "name:ko-Latn": "duribong",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27313170"
+  }
+},
+{
+  "type": "node",
+  "id": 1876816430,
+  "lat": 37.6262196,
+  "lon": 128.7896563,
+  "tags": {
+    "ele": "1069.9",
+    "name": "화란봉",
+    "name:en": "hwaranbong",
+    "name:ko": "화란봉",
+    "name:ko-Latn": "hwaranbong",
+    "natural": "peak",
+    "note": "화란봉은 쌍봉(1069.1, 1050)",
+    "source": "gps",
+    "wikidata": "Q27313186"
+  }
+},
+{
+  "type": "node",
+  "id": 1876816436,
+  "lat": 37.6728050,
+  "lon": 128.7650290,
+  "tags": {
+    "ele": "1123.2",
+    "name": "능경봉",
+    "name:en": "neunggyeongbong",
+    "name:ko": "능경봉",
+    "name:ko-Latn": "neunggyeongbong",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27272962"
+  }
+},
+{
+  "type": "node",
+  "id": 1876818620,
+  "lat": 37.5869780,
+  "lon": 128.8977200,
+  "tags": {
+    "ele": "1052.5",
+    "name": "석병산",
+    "name:en": "seokbyeongsan",
+    "name:ko": "석병산",
+    "name:ko-Latn": "seokbyeongsan",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27267937"
+  }
+},
+{
+  "type": "node",
+  "id": 1876818621,
+  "lat": 37.6083980,
+  "lon": 128.8236380,
+  "tags": {
+    "ele": "995",
+    "name": "석두봉",
+    "name:en": "seokdubong",
+    "name:ko": "석두봉",
+    "name:ko-Latn": "seokdubong",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27313183"
+  }
+},
+{
+  "type": "node",
+  "id": 1878883543,
+  "lat": 37.8212812,
+  "lon": 128.5827067,
+  "tags": {
+    "ele": "1422.7",
+    "name": "두로봉",
+    "name:en": "Durobong",
+    "name:ko": "두로봉",
+    "name:ko-Latn": "Durobong",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27313048"
+  }
+},
+{
+  "type": "node",
+  "id": 1878883590,
+  "lat": 37.8645930,
+  "lon": 128.5738060,
+  "tags": {
+    "ele": "1280.4",
+    "name": "만월봉",
+    "name:en": "Manwolbong",
+    "name:ko": "만월봉",
+    "name:ko-Latn": "Manwolbong",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27313035"
+  }
+},
+{
+  "type": "node",
+  "id": 1878883627,
+  "lat": 37.8830790,
+  "lon": 128.5262450,
+  "tags": {
+    "ele": "1306.2",
+    "name": "약수산",
+    "name:en": "Yaksusan",
+    "name:ko": "약수산",
+    "name:ko-Latn": "Yaksusan",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q8047211"
+  }
+},
+{
+  "type": "node",
+  "id": 1878883655,
+  "lat": 37.7413286,
+  "lon": 128.7396008,
+  "tags": {
+    "ele": "1131",
+    "name": "곤신봉",
+    "name:en": "gonsinbong",
+    "name:ko": "곤신봉",
+    "name:ko-Latn": "gonsinbong",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27311676"
+  }
+},
+{
+  "type": "node",
+  "id": 1878883657,
+  "lat": 38.0062080,
+  "lon": 128.6637378,
+  "tags": {
+    "ele": "329.5",
+    "name": "한천산",
+    "name:ko": "한천산",
+    "name:ko-Latn": "Hancheonsan",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27296178"
+  }
+},
+{
+  "type": "node",
+  "id": 1878883659,
+  "lat": 37.7650440,
+  "lon": 128.7114946,
+  "tags": {
+    "ele": "1173.4",
+    "name": "매봉",
+    "name:en": "maebong",
+    "name:ko": "매봉",
+    "name:ko-Latn": "maebong",
+    "natural": "peak",
+    "wikidata": "Q27304269"
+  }
+},
+{
+  "type": "node",
+  "id": 1878883660,
+  "lat": 37.9530980,
+  "lon": 128.6935244,
+  "tags": {
+    "ele": "628.1",
+    "name": "만월산",
+    "name:en": "manwolsan",
+    "name:ko": "만월산",
+    "name:ko-Latn": "manwolsan",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27278602"
+  }
+},
+{
+  "type": "node",
+  "id": 1878890649,
+  "lat": 37.7826270,
+  "lon": 128.6398160,
+  "tags": {
+    "ele": "1338.1",
+    "name": "노인봉",
+    "name:en": "noinbong",
+    "name:ko": "노인봉",
+    "name:ko-Latn": "noinbong",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27312997"
+  }
+},
+{
+  "type": "node",
+  "id": 1878890651,
+  "lat": 37.7110670,
+  "lon": 128.7520900,
+  "tags": {
+    "ele": "1071",
+    "name": "새봉",
+    "name:en": "saebong",
+    "name:ko": "새봉",
+    "name:ko-Latn": "saebong",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27313200"
+  }
+},
+{
+  "type": "node",
+  "id": 1878890653,
+  "lat": 37.7677125,
+  "lon": 128.6699674,
+  "tags": {
+    "ele": "1338",
+    "name": "소황병산",
+    "name:en": "sohwangbyeongsan",
+    "name:ko": "소황병산",
+    "name:ko-Latn": "sohwangbyeongsan",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27312988"
+  }
+},
+{
+  "type": "node",
+  "id": 1881933263,
+  "lat": 37.8848264,
+  "lon": 128.4124289,
+  "tags": {
+    "ele": "1389",
+    "name": "구룡덕봉",
+    "name:en": "Guryongdeokbong",
+    "name:ko": "구룡덕봉",
+    "name:ko-Latn": "Guryongdeokbong",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27278267"
+  }
+},
+{
+  "type": "node",
+  "id": 1881933284,
+  "lat": 37.8931190,
+  "lon": 128.4818110,
+  "tags": {
+    "ele": "1204.0",
+    "name": "갈전곡봉",
+    "name:en": "galjeongokbong",
+    "name:ko": "갈전곡봉",
+    "name:ko-Latn": "galjeongokbong",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27283958"
+  }
+},
+{
+  "type": "node",
+  "id": 1881933290,
+  "lat": 38.0578380,
+  "lon": 128.4191130,
+  "tags": {
+    "ele": "1236",
+    "name": "망대암산",
+    "name:en": "mangdaeamsan",
+    "name:ko": "망대암산",
+    "name:ko-Latn": "mangdaeamsan",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27296189"
+  }
+},
+{
+  "type": "node",
+  "id": 1885181015,
+  "lat": 38.1213935,
+  "lon": 128.4576533,
+  "tags": {
+    "ele": "1664",
+    "name": "중청봉",
+    "name:en": "Jungcheongbong",
+    "name:ko": "중청봉",
+    "name:ko-Latn": "jungcheongbong",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q12617718",
+    "wikipedia": "ko:중청봉"
+  }
+},
+{
+  "type": "node",
+  "id": 1973557695,
+  "lat": 37.5240365,
+  "lon": 129.1172580,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "이마트 동해점",
+    "name:en": "E-mart Donghae",
+    "name:ko": "이마트 동해점"
+  }
+},
+{
+  "type": "node",
+  "id": 2375891382,
+  "lat": 37.8128204,
+  "lon": 128.8987427,
+  "tags": {
+    "name": "사근진해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 3803636181,
+  "lat": 38.1942639,
+  "lon": 128.4745364,
+  "tags": {
+    "ele": "780",
+    "name": "설악산 울산바위",
+    "name:en": "Ulsan Bawi",
+    "name:ko": "설악산 울산바위",
+    "natural": "peak",
+    "wikidata": "Q56063386",
+    "wikipedia": "ko:설악산 울산바위"
+  }
+},
+{
+  "type": "node",
+  "id": 4218736393,
+  "lat": 37.9142409,
+  "lon": 128.7863244,
+  "tags": {
+    "ele": "84",
+    "name": "발우봉",
+    "natural": "peak",
+    "wikidata": "Q27304035"
+  }
+},
+{
+  "type": "node",
+  "id": 4630789001,
+  "lat": 38.2595614,
+  "lon": 128.5600530,
+  "tags": {
+    "name": "Cheonjin Beach",
+    "name:ko": "천진해변",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "node",
+  "id": 4635076370,
+  "lat": 37.1240017,
+  "lon": 128.5680180,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "장터"
+  }
+},
+{
+  "type": "node",
+  "id": 4715921890,
+  "lat": 37.4444599,
+  "lon": 128.5979543,
+  "tags": {
+    "ele": "1381",
+    "name": "하봉",
+    "natural": "peak",
+    "wikidata": "Q27303358"
+  }
+},
+{
+  "type": "node",
+  "id": 4849627263,
+  "lat": 37.3177209,
+  "lon": 127.9671761,
+  "tags": {
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4992736996,
+  "lat": 37.3506165,
+  "lon": 127.9484498,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "자유시장",
+    "name:ko": "자유시장",
+    "wikidata": "Q89978790",
+    "wikipedia": "ko:원주자유시장"
+  }
+},
+{
+  "type": "node",
+  "id": 5141269324,
+  "lat": 38.2110649,
+  "lon": 128.1347132,
+  "tags": {
+    "ele": "1312.6",
+    "name": "대암산",
+    "name:ko": "대암산",
+    "natural": "peak",
+    "tourism": "attraction",
+    "wikidata": "Q5208144"
+  }
+},
+{
+  "type": "node",
+  "id": 5182674321,
+  "lat": 37.7159579,
+  "lon": 128.0106651,
+  "tags": {
+    "ele": "887",
+    "name": "공작산",
+    "name:ko": "공작산",
+    "natural": "peak",
+    "wikidata": "Q626966"
+  }
+},
+{
+  "type": "node",
+  "id": 5264129783,
+  "lat": 38.2314551,
+  "lon": 128.3072126,
+  "tags": {
+    "ele": "1270.8",
+    "name": "매봉산",
+    "name:en": "Maebong-san",
+    "name:ko": "매봉산",
+    "natural": "peak",
+    "wikidata": "Q27278464"
+  }
+},
+{
+  "type": "node",
+  "id": 5264244290,
+  "lat": 38.3337272,
+  "lon": 128.3184704,
+  "tags": {
+    "ele": "1293",
+    "name": "향로봉",
+    "name:ko": "향로봉",
+    "natural": "peak",
+    "wikidata": "Q27283815"
+  }
+},
+{
+  "type": "node",
+  "id": 5281573420,
+  "lat": 38.1301983,
+  "lon": 127.4923135,
+  "tags": {
+    "ele": "1152.8",
+    "name": "복주산",
+    "name:ko": "복주산",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q4938787"
+  }
+},
+{
+  "type": "node",
+  "id": 5379905196,
+  "lat": 37.8397223,
+  "lon": 127.6603714,
+  "tags": {
+    "ele": "655.8",
+    "name": "삼악산",
+    "name:en": "Samaksan",
+    "name:ko": "삼악산",
+    "natural": "peak",
+    "wikidata": "Q7408508"
+  }
+},
+{
+  "type": "node",
+  "id": 5391069867,
+  "lat": 37.2799900,
+  "lon": 128.5960900,
+  "tags": {
+    "ele": "883.5",
+    "name": "백운산",
+    "name:ko": "백운산",
+    "natural": "peak",
+    "source": "GNSS",
+    "wikidata": "Q27304085"
+  }
+},
+{
+  "type": "node",
+  "id": 5392409440,
+  "lat": 38.1042997,
+  "lon": 127.3381489,
+  "tags": {
+    "ele": "922",
+    "name": "명성산",
+    "name:ko": "명성산",
+    "natural": "peak",
+    "source": "GNSS",
+    "wikidata": "Q6947377"
+  }
+},
+{
+  "type": "node",
+  "id": 5465826841,
+  "lat": 37.6899670,
+  "lon": 127.9130645,
+  "tags": {
+    "ele": "356",
+    "name": "오룡산",
+    "name:ko": "오룡산",
+    "natural": "peak",
+    "wikidata": "Q27312958"
+  }
+},
+{
+  "type": "node",
+  "id": 5472122585,
+  "lat": 37.0947090,
+  "lon": 128.9401140,
+  "tags": {
+    "ele": "1514.9",
+    "name": "문수봉",
+    "name:ko": "문수봉",
+    "natural": "peak",
+    "wikidata": "Q27304192"
+  }
+},
+{
+  "type": "node",
+  "id": 5472122586,
+  "lat": 38.0930000,
+  "lon": 128.3430000,
+  "tags": {
+    "ele": "1518.5",
+    "name": "가리봉",
+    "name:ko": "가리봉",
+    "natural": "peak",
+    "wikidata": "Q27281086"
+  }
+},
+{
+  "type": "node",
+  "id": 5508234718,
+  "lat": 38.1226355,
+  "lon": 128.2044703,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "원통시장",
+    "name:ko": "원통시장"
+  }
+},
+{
+  "type": "node",
+  "id": 5579887521,
+  "lat": 37.9551090,
+  "lon": 127.6028709,
+  "tags": {
+    "ele": "690",
+    "name": "몽덕산",
+    "name:ko": "몽덕산",
+    "natural": "peak",
+    "wikidata": "Q27308531"
+  }
+},
+{
+  "type": "node",
+  "id": 5579887527,
+  "lat": 37.9203792,
+  "lon": 127.6126602,
+  "tags": {
+    "ele": "857",
+    "name": "북배산",
+    "name:ko": "북배산",
+    "natural": "peak",
+    "wikidata": "Q27270442"
+  }
+},
+{
+  "type": "node",
+  "id": 5588259567,
+  "lat": 37.9784412,
+  "lon": 127.5478256,
+  "tags": {
+    "ele": "1167",
+    "name": "촉대봉",
+    "name:ko": "촉대봉",
+    "natural": "peak",
+    "wikidata": "Q27308489"
+  }
+},
+{
+  "type": "node",
+  "id": 5739515162,
+  "lat": 38.1191725,
+  "lon": 128.4653076,
+  "tags": {
+    "ele": "1708",
+    "name": "대청봉",
+    "name:de": "Daecheongbong",
+    "name:en": "Daecheongbong",
+    "name:ko": "대청봉",
+    "name:ko-Latn": "Daecheongbong",
+    "natural": "peak",
+    "note": "gpsnmap",
+    "wikidata": "Q12591876"
+  }
+},
+{
+  "type": "node",
+  "id": 5750035709,
+  "lat": 37.7798241,
+  "lon": 128.5330155,
+  "tags": {
+    "ele": "1566",
+    "name": "호령봉",
+    "name:en": "Horyeongbong",
+    "name:ko": "호령봉",
+    "name:ko-Latn": "Horyeongbong",
+    "natural": "peak",
+    "wikidata": "Q27283706"
+  }
+},
+{
+  "type": "node",
+  "id": 5750035925,
+  "lat": 37.2112000,
+  "lon": 128.9669030,
+  "tags": {
+    "ele": "1303.1",
+    "name": "매봉산",
+    "name:en": "maebongsan",
+    "name:ko": "매봉산",
+    "name:ko-Latn": "maebongsan",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27278456"
+  }
+},
+{
+  "type": "node",
+  "id": 5870717956,
+  "lat": 37.1262956,
+  "lon": 128.8598917,
+  "tags": {
+    "ele": "1409",
+    "name": "장산",
+    "name:ko": "장산",
+    "natural": "peak",
+    "note": "SOTA : HL/GW-023",
+    "wikidata": "Q27302447"
+  }
+},
+{
+  "type": "node",
+  "id": 6231773325,
+  "lat": 37.7807229,
+  "lon": 127.6112859,
+  "tags": {
+    "ele": "525.8",
+    "name": "봉화산",
+    "natural": "peak",
+    "wikidata": "Q27308520"
+  }
+},
+{
+  "type": "node",
+  "id": 6761013573,
+  "lat": 37.8894609,
+  "lon": 128.8287421,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "주문진 수협 회센터",
+    "name:en": "Suhyup Hoe Fish & Seafood Market Center"
+  }
+},
+{
+  "type": "node",
+  "id": 6761019209,
+  "lat": 37.8910790,
+  "lon": 128.8277028,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "주문진 수산시장",
+    "name:en": "Jumunjin Fish & Seafood Makret"
+  }
+},
+{
+  "type": "node",
+  "id": 6761019210,
+  "lat": 37.8921765,
+  "lon": 128.8282864,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "주문진 활어 회센터"
+  }
+},
+{
+  "type": "node",
+  "id": 6761019221,
+  "lat": 37.8933661,
+  "lon": 128.8295830,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "어민수산시장",
+    "name:en": "Eomin Susan Fish & Seafood Street Market"
+  }
+},
+{
+  "type": "node",
+  "id": 6762142911,
+  "lat": 37.2239692,
+  "lon": 128.8358278,
+  "tags": {
+    "ele": "875",
+    "name": "두치산",
+    "natural": "peak",
+    "wikidata": "Q27307496"
+  }
+},
+{
+  "type": "node",
+  "id": 6762142913,
+  "lat": 37.2133326,
+  "lon": 128.8469072,
+  "tags": {
+    "ele": "950.7",
+    "name": "건암산",
+    "natural": "peak",
+    "wikidata": "Q27303217"
+  }
+},
+{
+  "type": "node",
+  "id": 6762142914,
+  "lat": 37.2141941,
+  "lon": 128.8252334,
+  "tags": {
+    "ele": "922.8",
+    "name": "지장산",
+    "natural": "peak",
+    "wikidata": "Q27302428"
+  }
+},
+{
+  "type": "node",
+  "id": 6762142916,
+  "lat": 37.2544475,
+  "lon": 128.8457089,
+  "tags": {
+    "ele": "1150",
+    "name": "노목산",
+    "natural": "peak",
+    "wikidata": "Q27304160"
+  }
+},
+{
+  "type": "node",
+  "id": 6766156785,
+  "lat": 38.1966517,
+  "lon": 128.5941991,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "속초시 수협 청호 활어 센터",
+    "name:en": "Sokcho Sashimi Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 6821012674,
+  "lat": 37.5723190,
+  "lon": 128.6497212,
+  "tags": {
+    "ele": "1227",
+    "name": "두루봉",
+    "natural": "peak",
+    "wikidata": "Q27313057"
+  }
+},
+{
+  "type": "node",
+  "id": 7232920304,
+  "lat": 37.7537770,
+  "lon": 128.6623649,
+  "tags": {
+    "ele": "1407",
+    "name": "황병산",
+    "name:en": "Hwangbyeongsan",
+    "natural": "peak",
+    "wikidata": "Q27283766"
+  }
+},
+{
+  "type": "node",
+  "id": 7530772696,
+  "lat": 37.5415498,
+  "lon": 128.7621011,
+  "tags": {
+    "ele": "1322",
+    "name": "노추산",
+    "natural": "peak",
+    "wikidata": "Q27272912"
+  }
+},
+{
+  "type": "node",
+  "id": 7530790562,
+  "lat": 37.2117196,
+  "lon": 128.7505665,
+  "tags": {
+    "ele": "1470",
+    "name": "두위봉",
+    "natural": "peak",
+    "wikidata": "Q5317648"
+  }
+},
+{
+  "type": "node",
+  "id": 7630864532,
+  "lat": 37.2283423,
+  "lon": 128.1425269,
+  "tags": {
+    "ele": "954",
+    "name": "감악산",
+    "name:en": "Gamaksan",
+    "name:ko": "감악산",
+    "natural": "peak",
+    "wikidata": "Q27303275"
+  }
+},
+{
+  "type": "node",
+  "id": 7642345340,
+  "lat": 37.8617238,
+  "lon": 128.4010910,
+  "tags": {
+    "ele": "1342",
+    "name": "개인산",
+    "name:en": "Gaeinsan",
+    "name:ko": "개인산",
+    "natural": "peak",
+    "wikidata": "Q695153"
+  }
+},
+{
+  "type": "node",
+  "id": 7642345341,
+  "lat": 37.8515349,
+  "lon": 128.3756019,
+  "tags": {
+    "ele": "1107",
+    "name": "숫돌봉",
+    "name:en": "Sutdolbong",
+    "name:ko": "숫돌봉",
+    "natural": "peak",
+    "wikidata": "Q27311809"
+  }
+},
+{
+  "type": "node",
+  "id": 7642345342,
+  "lat": 37.8586347,
+  "lon": 128.3820839,
+  "tags": {
+    "ele": "1320",
+    "name": "침석봉",
+    "name:en": "Chimseokbong",
+    "name:ko": "침석봉",
+    "natural": "peak",
+    "wikidata": "Q27340844"
+  }
+},
+{
+  "type": "node",
+  "id": 7698659117,
+  "lat": 38.1856785,
+  "lon": 127.2007551,
+  "tags": {
+    "ele": "946.9",
+    "name": "금학산",
+    "natural": "peak",
+    "wikidata": "Q27279471"
+  }
+},
+{
+  "type": "node",
+  "id": 7704137800,
+  "lat": 37.9283930,
+  "lon": 128.1081045,
+  "tags": {
+    "ele": "887",
+    "name": "응봉산",
+    "name:ko": "응봉산",
+    "natural": "peak",
+    "wikidata": "Q27311845"
+  }
+},
+{
+  "type": "node",
+  "id": 7972716191,
+  "lat": 38.0381932,
+  "lon": 127.7479919,
+  "tags": {
+    "ele": "877.8",
+    "name": "용화산",
+    "name:ko": "용화산",
+    "natural": "peak",
+    "wikidata": "Q8055011"
+  }
+},
+{
+  "type": "node",
+  "id": 7972716197,
+  "lat": 37.2118179,
+  "lon": 128.9159999,
+  "tags": {
+    "ele": "1418.1",
+    "name": "금대봉",
+    "name:en": "geumdaebong",
+    "name:ko": "금대봉",
+    "name:ko-Latn": "geumdaebong",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27304331"
+  }
+},
+{
+  "type": "node",
+  "id": 7972716247,
+  "lat": 37.8286076,
+  "lon": 127.5702191,
+  "tags": {
+    "name": "굴봉",
+    "natural": "peak",
+    "wikidata": "Q27308536"
+  }
+},
+{
+  "type": "node",
+  "id": 7972716258,
+  "lat": 37.1946709,
+  "lon": 128.9129179,
+  "tags": {
+    "ele": "1442.3",
+    "name": "은대봉",
+    "name:en": "eundaebong",
+    "name:ko": "은대봉",
+    "name:ko-Latn": "eundaebong",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27307471"
+  }
+},
+{
+  "type": "node",
+  "id": 7972716260,
+  "lat": 37.5147670,
+  "lon": 128.6102870,
+  "tags": {
+    "ele": "1269",
+    "name": "갈미봉",
+    "natural": "peak",
+    "wikidata": "Q27283966"
+  }
+},
+{
+  "type": "node",
+  "id": 7972716262,
+  "lat": 37.7745194,
+  "lon": 128.5988229,
+  "tags": {
+    "ele": "1433.5",
+    "name": "동대산",
+    "name:en": "dongdaesan",
+    "name:ko": "동대산",
+    "name:ko-Latn": "dongdaesan",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27313054"
+  }
+},
+{
+  "type": "node",
+  "id": 7972716270,
+  "lat": 37.1753808,
+  "lon": 128.8291870,
+  "tags": {
+    "ele": "1426",
+    "name": "백운산",
+    "natural": "peak",
+    "wikidata": "Q27273130"
+  }
+},
+{
+  "type": "node",
+  "id": 7972724190,
+  "lat": 38.1548508,
+  "lon": 128.4388459,
+  "tags": {
+    "ele": "1288",
+    "name": "나한봉",
+    "name:en": "Nahanbong",
+    "name:ko": "나한봉",
+    "name:ko-Latn": "Nahanbong",
+    "natural": "peak",
+    "wikidata": "Q27331132"
+  }
+},
+{
+  "type": "node",
+  "id": 7972724199,
+  "lat": 37.5083548,
+  "lon": 128.6767948,
+  "tags": {
+    "ele": "1421",
+    "name": "상원산",
+    "natural": "peak",
+    "wikidata": "Q27313064"
+  }
+},
+{
+  "type": "node",
+  "id": 7972724213,
+  "lat": 37.5839831,
+  "lon": 128.0695591,
+  "tags": {
+    "ele": "789",
+    "name": "어답산",
+    "natural": "peak",
+    "wikidata": "Q27311699"
+  }
+},
+{
+  "type": "node",
+  "id": 7972724223,
+  "lat": 37.4856116,
+  "lon": 128.6423930,
+  "tags": {
+    "ele": "1238",
+    "name": "백석봉",
+    "natural": "peak",
+    "wikidata": "Q27304080"
+  }
+},
+{
+  "type": "node",
+  "id": 7972724239,
+  "lat": 37.6858986,
+  "lon": 128.3665045,
+  "tags": {
+    "ele": "1331",
+    "name": "회령봉",
+    "natural": "peak",
+    "wikidata": "Q27283697"
+  }
+},
+{
+  "type": "node",
+  "id": 7972724259,
+  "lat": 37.4636257,
+  "lon": 128.5238989,
+  "tags": {
+    "ele": "1376",
+    "name": "중왕산",
+    "natural": "peak",
+    "wikidata": "Q27303364"
+  }
+},
+{
+  "type": "node",
+  "id": 7972724260,
+  "lat": 38.2038073,
+  "lon": 127.5027560,
+  "tags": {
+    "ele": "1057",
+    "name": "복계산",
+    "natural": "peak",
+    "wikidata": "Q4938762"
+  }
+},
+{
+  "type": "node",
+  "id": 7972724264,
+  "lat": 37.6770525,
+  "lon": 128.3144815,
+  "tags": {
+    "ele": "1274",
+    "name": "흥정산",
+    "natural": "peak",
+    "wikidata": "Q27290120"
+  }
+},
+{
+  "type": "node",
+  "id": 7972724268,
+  "lat": 37.6070157,
+  "lon": 128.6708866,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/GW-013",
+    "ele": "1458",
+    "name": "발왕산",
+    "name:en": "Balwangsan",
+    "natural": "peak",
+    "wikidata": "Q4853127",
+    "wikipedia": "en:Balwangsan"
+  }
+},
+{
+  "type": "node",
+  "id": 7972724285,
+  "lat": 37.7283389,
+  "lon": 128.4654971,
+  "tags": {
+    "ele": "1579.1",
+    "name": "계방산",
+    "name:en": "Gyebangsan",
+    "name:ko": "계방산",
+    "natural": "peak",
+    "wikidata": "Q623665"
+  }
+},
+{
+  "type": "node",
+  "id": 7972724287,
+  "lat": 37.6502642,
+  "lon": 128.2021430,
+  "tags": {
+    "ele": "980",
+    "name": "운무산",
+    "natural": "peak",
+    "wikidata": "Q27311754"
+  }
+},
+{
+  "type": "node",
+  "id": 7998357391,
+  "lat": 37.2751922,
+  "lon": 128.1251203,
+  "tags": {
+    "ele": "1085",
+    "name": "매봉산",
+    "natural": "peak",
+    "wikidata": "Q27304268"
+  }
+},
+{
+  "type": "node",
+  "id": 8120381622,
+  "lat": 37.4102517,
+  "lon": 128.5083559,
+  "tags": {
+    "ele": "1255",
+    "name": "청옥산",
+    "natural": "peak",
+    "wikidata": "Q27303413"
+  }
+},
+{
+  "type": "node",
+  "id": 8120396326,
+  "lat": 37.0877701,
+  "lon": 128.5741192,
+  "tags": {
+    "ele": "1052",
+    "name": "마대산",
+    "natural": "peak",
+    "wikidata": "Q27304279"
+  }
+},
+{
+  "type": "node",
+  "id": 9355221602,
+  "lat": 37.3499937,
+  "lon": 127.9495975,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "미로예술중앙시장",
+    "name:ko": "미로예술중앙시장",
+    "name:zh": "原州中央市場",
+    "website": "https://miromarket.com/",
+    "wikidata": "Q98534775",
+    "wikipedia": "ko:원주중앙시장"
+  }
+},
+{
+  "type": "node",
+  "id": 9423947232,
+  "lat": 38.0040564,
+  "lon": 128.4215173,
+  "tags": {
+    "ele": "1165",
+    "name": "가칠봉",
+    "name:ko": "가칠봉",
+    "name:ko-Hani": "加漆峰",
+    "natural": "peak",
+    "wikidata": "Q27296187",
+    "wikipedia": "en:Gachilbong (Inje County)"
+  }
+},
+{
+  "type": "node",
+  "id": 9676717198,
+  "lat": 37.8794767,
+  "lon": 128.4585512,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/GW-059 SOTA",
+    "ele": "1240",
+    "name": "가칠봉",
+    "name:ko": "가칠봉",
+    "name:ko-Hani": "柯七峰",
+    "natural": "peak",
+    "wikidata": "Q27290124"
+  }
+},
+{
+  "type": "node",
+  "id": 9830825950,
+  "lat": 38.3140219,
+  "lon": 128.0897658,
+  "tags": {
+    "ele": "1242",
+    "name": "가칠봉",
+    "name:ja": "加七峰",
+    "name:ko": "가칠봉",
+    "name:ko-Hani": "加七峰",
+    "name:ru": "гора Качхильбон",
+    "natural": "peak",
+    "wikidata": "Q5516211",
+    "wikipedia": "en:Gachilbong (Inje County/Yanggu County)"
+  }
+},
+{
+  "type": "node",
+  "id": 11233277838,
+  "lat": 37.4032408,
+  "lon": 129.2116069,
+  "tags": {
+    "name": "상맹방해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 11250405754,
+  "lat": 37.3624357,
+  "lon": 129.2513058,
+  "tags": {
+    "name": "부남해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 11662187253,
+  "lat": 38.1743666,
+  "lon": 128.6060323,
+  "tags": {
+    "amenity": "marketplace",
+    "check_date": "2024-02-25",
+    "name": "난전활어시장",
+    "name:ko": "난전활어시장"
+  }
+},
+{
+  "type": "node",
+  "id": 13538541360,
+  "lat": 38.1040277,
+  "lon": 127.9891714,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "양구5일장"
+  }
+},
+{
+  "type": "node",
+  "id": 14412112239,
+  "lat": 37.4951252,
+  "lon": 128.8512325,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "송계시장"
+  }
+},
+{
+  "type": "way",
+  "id": 38482067,
+  "center": {
+    "lat": 37.2696092,
+    "lon": 129.3256205
+  },
+  "tags": {
+    "alt_name:en": "Penis Park",
+    "leisure": "park",
+    "name": "해신당공원",
+    "name:en": "Haesindang Park",
+    "name:ko": "해신당공원",
+    "name:ko-Latn": "Haesindanggongwon",
+    "name:ru": "Хэсиндан",
+    "tourism": "attraction",
+    "wikidata": "Q5638290",
+    "wikipedia": "ru:Хэсиндан"
+  }
+},
+{
+  "type": "way",
+  "id": 168827521,
+  "center": {
+    "lat": 38.1154827,
+    "lon": 128.6375117
+  },
+  "tags": {
+    "access": "yes",
+    "name": "낙산해수욕장",
+    "name:en": "Naksan Beach",
+    "name:ja": "洛山海水浴場",
+    "name:ko": "낙산해수욕장",
+    "natural": "beach",
+    "surface": "sand",
+    "wikidata": "Q27331168"
+  }
+},
+{
+  "type": "way",
+  "id": 168827535,
+  "center": {
+    "lat": 38.1300848,
+    "lon": 128.6234731
+  },
+  "tags": {
+    "access": "yes",
+    "name": "설악해수욕장",
+    "name:en": "Seorak Beach",
+    "name:ko": "설악해수욕장",
+    "natural": "beach",
+    "surface": "sand",
+    "wikidata": "Q27341131"
+  }
+},
+{
+  "type": "way",
+  "id": 168875206,
+  "center": {
+    "lat": 38.1630377,
+    "lon": 128.6079752
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "설악해맞이공원",
+    "wikidata": "Q27341171"
+  }
+},
+{
+  "type": "way",
+  "id": 169093337,
+  "center": {
+    "lat": 38.0231112,
+    "lon": 128.7253729
+  },
+  "tags": {
+    "name": "하조대 해수욕장",
+    "natural": "beach",
+    "surface": "sand",
+    "wikidata": "Q27331274"
+  }
+},
+{
+  "type": "way",
+  "id": 178808338,
+  "center": {
+    "lat": 38.1880319,
+    "lon": 128.6061423
+  },
+  "tags": {
+    "access": "yes",
+    "alt_name": "속초해변",
+    "alt_name:ja": "束草海岸",
+    "alt_name:ko": "속초해변",
+    "alt_name:ko-Hani": "束草海邊",
+    "lifeguard": "yes",
+    "name": "속초해수욕장",
+    "name:en": "Sokcho Beach",
+    "name:ja": "束草海水浴場",
+    "name:ko": "속초해수욕장",
+    "name:ko-Hani": "束草海水浴場",
+    "natural": "beach",
+    "operator": "속초시",
+    "surface": "sand",
+    "wikipedia": "ko:속초해수욕장"
+  }
+},
+{
+  "type": "way",
+  "id": 178808353,
+  "center": {
+    "lat": 38.1836279,
+    "lon": 128.6089723
+  },
+  "tags": {
+    "access": "yes",
+    "alt_name": "외옹치해수욕장",
+    "name": "외옹치해변",
+    "name:en": "Oeongchi Beach",
+    "name:ko": "외옹치해변",
+    "natural": "beach",
+    "operator": "속초시",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 179520942,
+  "center": {
+    "lat": 38.2039399,
+    "lon": 128.5951991
+  },
+  "tags": {
+    "access": "yes",
+    "alt_name": "청호해변;청호간이해수욕장",
+    "name": "청호해수욕장",
+    "name:ko": "청호해수욕장",
+    "natural": "beach",
+    "operator": "속초시",
+    "surface": "sand",
+    "wikimedia_commons": "File:Lighthouses in Sokcho.jpg"
+  }
+},
+{
+  "type": "way",
+  "id": 184365068,
+  "center": {
+    "lat": 38.1533358,
+    "lon": 128.6088054
+  },
+  "tags": {
+    "access": "yes",
+    "name": "물치해수욕장",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 184516601,
+  "center": {
+    "lat": 38.1383171,
+    "lon": 128.6166032
+  },
+  "tags": {
+    "access": "yes",
+    "name": "정암해수욕장",
+    "natural": "beach",
+    "surface": "sand",
+    "wikidata": "Q27341134"
+  }
+},
+{
+  "type": "way",
+  "id": 302746737,
+  "center": {
+    "lat": 37.7637144,
+    "lon": 128.9555869
+  },
+  "tags": {
+    "name": "남항진해변",
+    "name:en": "Namhangjin Beach",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 390955414,
+  "center": {
+    "lat": 37.8038918,
+    "lon": 128.9096851
+  },
+  "tags": {
+    "name": "경포해수욕장",
+    "name:en": "Gyeongpo Beach",
+    "name:ja": "鏡浦海水浴場",
+    "natural": "beach",
+    "surface": "sand",
+    "wikidata": "Q27304284"
+  }
+},
+{
+  "type": "way",
+  "id": 468642968,
+  "center": {
+    "lat": 37.3546948,
+    "lon": 127.9237090
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "원주시농산물공영시장",
+    "name:ko": "원주시농산물공영시장"
+  }
+},
+{
+  "type": "way",
+  "id": 468961641,
+  "center": {
+    "lat": 37.7773825,
+    "lon": 128.8988700
+  },
+  "tags": {
+    "alt_name:ja": "オリンピック公園",
+    "leisure": "park",
+    "name": "강릉 올림픽 공원",
+    "name:en": "Gangneung Olympic Park",
+    "name:ja": "江陵オリンピック公園",
+    "name:ru": "Олимпийский Парк Каннына",
+    "name:zh": "江陵奥林匹克公园",
+    "wikidata": "Q20807579",
+    "wikipedia": "ko:강릉 올림픽 파크"
+  }
+},
+{
+  "type": "way",
+  "id": 469387052,
+  "center": {
+    "lat": 37.8506320,
+    "lon": 127.7348405
+  },
+  "tags": {
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "commercial",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 469538210,
+  "center": {
+    "lat": 37.4682253,
+    "lon": 129.1695800
+  },
+  "tags": {
+    "name": "삼척해수욕장",
+    "name:en": "Samcheok Beach",
+    "name:ja": "三陟海水浴場",
+    "name:ko": "삼척해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 469542860,
+  "center": {
+    "lat": 37.4743735,
+    "lon": 129.1621189
+  },
+  "tags": {
+    "name": "증산해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 469561532,
+  "center": {
+    "lat": 37.2861867,
+    "lon": 129.3123394
+  },
+  "tags": {
+    "name": "장호해수욕장",
+    "name:en": "Jangho Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 469935091,
+  "center": {
+    "lat": 37.7498854,
+    "lon": 128.9738576
+  },
+  "tags": {
+    "name": "염전해변",
+    "name:en": "Yeomjeon Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 469945166,
+  "center": {
+    "lat": 37.5684460,
+    "lon": 129.1180069
+  },
+  "tags": {
+    "name": "어달해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 472257447,
+  "center": {
+    "lat": 37.8785249,
+    "lon": 127.7286427
+  },
+  "tags": {
+    "building": "yes",
+    "name": "M백화점 (구)미도파백화점",
+    "name:ko": "M백화점 (구)미도파백화점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 477371679,
+  "center": {
+    "lat": 38.4781337,
+    "lon": 128.4394377
+  },
+  "tags": {
+    "name": "화진포해수욕장",
+    "name:en": "Hwajinpo Beach",
+    "name:ja": "花津浦 海水浴場",
+    "name:ko": "화진포해수욕장",
+    "name:ko-Latn": "Hwajinpohaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 478537249,
+  "center": {
+    "lat": 37.8447983,
+    "lon": 127.7137648
+  },
+  "tags": {
+    "building": "yes",
+    "name": "한토이",
+    "name:ko": "한토이",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 489277688,
+  "center": {
+    "lat": 37.3456716,
+    "lon": 127.9275947
+  },
+  "tags": {
+    "addr:city": "원주시",
+    "addr:housenumber": "1",
+    "addr:postcode": "26437",
+    "addr:street": "봉화로",
+    "building": "yes",
+    "layer": "1",
+    "name": "Ak플라자원주점",
+    "name:en": "AK Plaza",
+    "name:ja": "AKプラザ 原州店",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 510170613,
+  "center": {
+    "lat": 37.6973862,
+    "lon": 129.0272228
+  },
+  "tags": {
+    "name": "정동진해변",
+    "name:en": "Jeongdongjin Beach",
+    "name:ja": "正東津海岸",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 567399432,
+  "center": {
+    "lat": 38.2582560,
+    "lon": 128.5605906
+  },
+  "tags": {
+    "name": "천진해변",
+    "name:en": "Cheonjin Beach",
+    "name:ko": "천진해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 567399433,
+  "center": {
+    "lat": 38.2544652,
+    "lon": 128.5635914
+  },
+  "tags": {
+    "name": "봉포해변",
+    "name:en": "Bongpo Beach",
+    "name:ko": "봉포해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 567399434,
+  "center": {
+    "lat": 38.2677223,
+    "lon": 128.5573050
+  },
+  "tags": {
+    "name": "청간해변",
+    "name:en": "Cheonggan Beach",
+    "name:ko": "청간해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 567399435,
+  "center": {
+    "lat": 38.2768888,
+    "lon": 128.5534182
+  },
+  "tags": {
+    "name": "아야진해변",
+    "name:en": "Ayajin Beach",
+    "name:ko": "아야진해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 567399436,
+  "center": {
+    "lat": 38.2926944,
+    "lon": 128.5480594
+  },
+  "tags": {
+    "name": "교암리해변",
+    "name:en": "Gyoamni Beach",
+    "name:ko": "교암리해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 567399437,
+  "center": {
+    "lat": 38.2998786,
+    "lon": 128.5469193
+  },
+  "tags": {
+    "name": "백도해변",
+    "name:en": "Baekdo Beach",
+    "name:ko": "백도해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 567399438,
+  "center": {
+    "lat": 38.2969836,
+    "lon": 128.5482010
+  },
+  "tags": {
+    "name": "문암해변",
+    "name:en": "Munam Beach",
+    "name:ko": "문암해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 567399439,
+  "center": {
+    "lat": 38.3085803,
+    "lon": 128.5430576
+  },
+  "tags": {
+    "name": "자작도해변",
+    "name:en": "Jajakdo Beach",
+    "name:ko": "자작도해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 567399440,
+  "center": {
+    "lat": 38.3152324,
+    "lon": 128.5367090
+  },
+  "tags": {
+    "name": "삼포해수욕장",
+    "name:en": "Sampo Beach",
+    "name:ko": "삼포해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 567399441,
+  "center": {
+    "lat": 38.3227686,
+    "lon": 128.5282664
+  },
+  "tags": {
+    "name": "봉수대해수욕장",
+    "name:en": "Bongsudae Beach",
+    "name:ko": "봉수대해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 567399442,
+  "center": {
+    "lat": 38.3408449,
+    "lon": 128.5195916
+  },
+  "tags": {
+    "name": "송지호해수욕장",
+    "name:en": "Songjiho Beach",
+    "name:ko": "송지호해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 567706518,
+  "center": {
+    "lat": 38.3593342,
+    "lon": 128.5089901
+  },
+  "tags": {
+    "name": "공현진해변",
+    "name:en": "Gonghyeonjin Beach",
+    "name:ko": "공현진해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 568437408,
+  "center": {
+    "lat": 38.3738929,
+    "lon": 128.5091656
+  },
+  "tags": {
+    "name": "가진해변",
+    "name:en": "Gajin Beach",
+    "name:ko": "가진해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 621023793,
+  "center": {
+    "lat": 38.0041175,
+    "lon": 128.7333000
+  },
+  "tags": {
+    "addr:city": "양양군",
+    "addr:housenumber": "1242",
+    "addr:street": "동해대로",
+    "description": "양양 최고의 멍비치 해피플레이스애견비치 입니다",
+    "name": "해피플레이스애견비치",
+    "name:en": "happyplace beach",
+    "name_1": "멍비치",
+    "name_2": "해피플레이스비치",
+    "name_3": "해피비치",
+    "name_4": "happy beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 648051405,
+  "center": {
+    "lat": 37.7958401,
+    "lon": 128.9184981
+  },
+  "tags": {
+    "name": "강문해변",
+    "name:en": "Gangmun Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 671165990,
+  "center": {
+    "lat": 37.8125690,
+    "lon": 128.8988371
+  },
+  "tags": {
+    "name": "사근진해수욕장",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 679344933,
+  "center": {
+    "lat": 37.7726972,
+    "lon": 128.9477772
+  },
+  "tags": {
+    "name": "안목해수욕장",
+    "name:en": "Anmok Beach",
+    "name:ko": "안목해수욕장",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 684762304,
+  "center": {
+    "lat": 37.3667315,
+    "lon": 128.3948029
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "평창올림픽시장",
+    "name:en": "Pyeongchang Olympic Market",
+    "name:zh": "平昌奥林匹克市场"
+  }
+},
+{
+  "type": "way",
+  "id": 713761327,
+  "center": {
+    "lat": 37.3177151,
+    "lon": 127.9673329
+  },
+  "tags": {
+    "addr:city": "원주시",
+    "addr:housenumber": "1489",
+    "addr:postcode": "26471",
+    "addr:province": "강원특별자치도",
+    "addr:street": "치악로",
+    "branch": "원주점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "yes",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "operator": "yes",
+    "shop": "department_store",
+    "source": "도로명주소"
+  }
+},
+{
+  "type": "way",
+  "id": 720409908,
+  "center": {
+    "lat": 37.8934835,
+    "lon": 128.8297212
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "어민 수산시장",
+    "name:en": "Eomin Susan Fish & Seafood Street Market"
+  }
+},
+{
+  "type": "way",
+  "id": 724203982,
+  "center": {
+    "lat": 37.4871402,
+    "lon": 129.1057467
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "동해남부시장",
+    "name:ko": "동해남부시장"
+  }
+},
+{
+  "type": "way",
+  "id": 839777310,
+  "center": {
+    "lat": 37.3804327,
+    "lon": 128.6646145
+  },
+  "tags": {
+    "addr:city": "정선군",
+    "addr:housenumber": "39",
+    "addr:postcode": "26130",
+    "addr:province": "강원특별자치도",
+    "addr:street": "봉양7길",
+    "addr:town": "정선읍",
+    "amenity": "marketplace",
+    "building": "service",
+    "building:levels": "4",
+    "layer": "1",
+    "name": "정선장터",
+    "name:en": "Jeongseon Arirang Market",
+    "name:ja": "旌善市場",
+    "name:ko": "정선장터",
+    "operator": "정선군",
+    "website": "https://blog.naver.com/jungsun_mk"
+  }
+},
+{
+  "type": "way",
+  "id": 891480846,
+  "center": {
+    "lat": 37.9102348,
+    "lon": 127.7273470
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "춘천시농수산물도매시장"
+  }
+},
+{
+  "type": "way",
+  "id": 902359937,
+  "center": {
+    "lat": 37.3838083,
+    "lon": 129.2454897
+  },
+  "tags": {
+    "name": "덕산해변",
+    "name:en": "Deoksan Beach",
+    "name:ko": "덕산해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 904713384,
+  "center": {
+    "lat": 37.3513411,
+    "lon": 127.9474506
+  },
+  "tags": {
+    "inside": "area",
+    "layer": "-1",
+    "level": "-1",
+    "name": "원주지하상가",
+    "shop": "mall",
+    "wikipedia": "ko:원주지지하상가"
+  }
+},
+{
+  "type": "way",
+  "id": 937003451,
+  "center": {
+    "lat": 37.9755022,
+    "lon": 128.7603590
+  },
+  "tags": {
+    "name": "죽도해변",
+    "name:en": "Jukdo Beach",
+    "name:ko": "죽도해변",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 942812006,
+  "center": {
+    "lat": 37.8772221,
+    "lon": 127.7341774
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "commercial",
+    "name": "동부시장",
+    "name:ko": "동부시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1097872651,
+  "center": {
+    "lat": 37.4384604,
+    "lon": 129.1911205
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "삼척항 회센터"
+  }
+},
+{
+  "type": "way",
+  "id": 1175525829,
+  "center": {
+    "lat": 37.5343877,
+    "lon": 129.1160488
+  },
+  "tags": {
+    "name": "하평해변",
+    "name:ko": "하평해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1175525830,
+  "center": {
+    "lat": 37.5277891,
+    "lon": 129.1223875
+  },
+  "tags": {
+    "name": "고불개해변",
+    "name:ko": "고불개해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1175525831,
+  "center": {
+    "lat": 37.5189210,
+    "lon": 129.1231620
+  },
+  "tags": {
+    "name": "한섬해수욕장",
+    "name:en": "Hanseom Beach",
+    "name:ko": "한섬해수욕장",
+    "name:ko-Latn": "Hanseomhaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1187557777,
+  "center": {
+    "lat": 38.2146906,
+    "lon": 128.2001361
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "평화공원",
+    "name:ko": "평화공원",
+    "wikidata": "Q27341435"
+  }
+},
+{
+  "type": "way",
+  "id": 1304108319,
+  "center": {
+    "lat": 37.4991128,
+    "lon": 129.1249747
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "송정시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1306387160,
+  "center": {
+    "lat": 38.2047707,
+    "lon": 128.5900729
+  },
+  "tags": {
+    "addr:city": "속초시",
+    "addr:province": "강원특별자치도",
+    "alt_name": "속초중앙시장",
+    "alt_name:en": "Sokcho Central Market",
+    "alt_name:ja": "束草中央市場",
+    "alt_name:ko": "속초중앙시장",
+    "alt_name:zh-Hans": "束草中央市场",
+    "amenity": "marketplace",
+    "name": "속초관광수산시장",
+    "name:en": "Sokcho Tourist & Fishery Market",
+    "name:ja": "束草観光水産市場",
+    "name:ko": "속초관광수산시장",
+    "name:ko-Hani": "束草觀光水産市場",
+    "name:zh-Hans": "束草观光水产市场",
+    "wikimedia_commons": "Category:Markets in Sokcho"
+  }
+},
+{
+  "type": "way",
+  "id": 1374050746,
+  "center": {
+    "lat": 37.3276853,
+    "lon": 127.9168917
+  },
+  "tags": {
+    "name": "대성가구단지",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1460970145,
+  "center": {
+    "lat": 37.2912335,
+    "lon": 129.3041079
+  },
+  "tags": {
+    "name": "용화해수욕장",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 1469021670,
+  "center": {
+    "lat": 37.8278362,
+    "lon": 128.8815151
+  },
+  "tags": {
+    "name": "사천해변",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 1473786410,
+  "center": {
+    "lat": 37.6382364,
+    "lon": 128.5579696
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "진부전통시장 야시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1475944050,
+  "center": {
+    "lat": 38.1040449,
+    "lon": 127.9893458
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "양구중앙시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1573234668,
+  "center": {
+    "lat": 37.4421271,
+    "lon": 129.1652097
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "marketplace",
+    "name": "삼척중앙시장",
+    "name:en": "Samcheok Central Market"
+  }
+},
+{
+  "type": "relation",
+  "id": 18454638,
+  "center": {
+    "lat": 37.3431138,
+    "lon": 127.9543874
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "원주남부시장",
+    "start_date": "1965",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,1570 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-06T22:49:04Z",
+    "timestamp_areas_base": "2026-12-06T20:39:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 368868401,
+  "lat": 36.8121390,
+  "lon": 127.1509520,
+  "tags": {
+    "amenity": "marketplace",
+    "landuse": "retail",
+    "name": "천안자유시장",
+    "name:en": "Cheonan Jayu Market",
+    "name:ko-Latn": "Cheonan Jayu Sijang"
+  }
+},
+{
+  "type": "node",
+  "id": 368950814,
+  "lat": 36.8407770,
+  "lon": 126.1911230,
+  "tags": {
+    "name": "신두리해수욕장",
+    "name:en": "Sinduri Beach",
+    "name:ko": "신두리해수욕장",
+    "name:ko-Latn": "Sindurihaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368950843,
+  "lat": 36.5812810,
+  "lon": 126.3132800,
+  "tags": {
+    "name": "백사장해수욕장",
+    "name:en": "Baeksajang Beach",
+    "name:ko": "백사장해수욕장",
+    "name:ko-Latn": "Baeksajanghaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368950868,
+  "lat": 36.1626967,
+  "lon": 126.5226731,
+  "tags": {
+    "name": "춘장대해수욕장",
+    "name:en": "Chunjangdae Beach",
+    "name:ko": "춘장대해수욕장",
+    "name:ko-Latn": "Chunjangdaehaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368950871,
+  "lat": 36.2631821,
+  "lon": 126.5479723,
+  "tags": {
+    "name": "용두해수욕장",
+    "name:en": "Yongdu Beach",
+    "name:ko": "용두해수욕장",
+    "name:ko-Latn": "Yongduhaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368950905,
+  "lat": 36.9353784,
+  "lon": 126.2926422,
+  "tags": {
+    "name": "꾸지나무골해수욕장",
+    "name:en": "Ggujinamugol Beach",
+    "name:ko": "꾸지나무골해수욕장",
+    "name:ko-Latn": "Ggujinamugolhaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368950951,
+  "lat": 36.2447836,
+  "lon": 126.5360642,
+  "tags": {
+    "name": "무창포해수욕장",
+    "name:en": "Muchangpo Beach",
+    "name:ko": "무창포해수욕장",
+    "name:ko-Latn": "Muchangpohaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 370537912,
+  "lat": 36.2003618,
+  "lon": 126.5392138,
+  "tags": {
+    "name": "장안해수욕장",
+    "name:en": "Jangan Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 414666440,
+  "lat": 36.4873300,
+  "lon": 126.6129546,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "홍성특화시장",
+    "name:en": "Hongseongteukhwa Market",
+    "name:ko": "홍성특화시장",
+    "name:ko-Latn": "Hongseongteukhwasijang"
+  }
+},
+{
+  "type": "node",
+  "id": 414698735,
+  "lat": 36.3520094,
+  "lon": 127.2003502,
+  "tags": {
+    "ele": "771",
+    "name": "관음봉",
+    "name:en": "Gwaneumbong",
+    "name:ko": "관음봉",
+    "natural": "peak",
+    "wikidata": "Q27320265"
+  }
+},
+{
+  "type": "node",
+  "id": 414698737,
+  "lat": 36.3500275,
+  "lon": 127.1915418,
+  "tags": {
+    "ele": "745",
+    "name": "연천봉",
+    "name:en": "Yeoncheonbong",
+    "name:ko": "연천봉",
+    "natural": "peak",
+    "wikidata": "Q27314138"
+  }
+},
+{
+  "type": "node",
+  "id": 448093748,
+  "lat": 36.3490253,
+  "lon": 127.2778650,
+  "tags": {
+    "ele": "534",
+    "name": "도덕봉",
+    "name:en": "Dodeokbong",
+    "name:ko": "도덕봉",
+    "natural": "peak",
+    "wikidata": "Q27267240"
+  }
+},
+{
+  "type": "node",
+  "id": 1451297496,
+  "lat": 36.3711064,
+  "lon": 127.2460274,
+  "tags": {
+    "ele": "512.4",
+    "name": "장군봉",
+    "natural": "peak",
+    "wikidata": "Q27320267"
+  }
+},
+{
+  "type": "node",
+  "id": 1812426730,
+  "lat": 36.8366381,
+  "lon": 127.1260204,
+  "tags": {
+    "ele": "141",
+    "name": "노태산",
+    "natural": "peak",
+    "wikidata": "Q27309358"
+  }
+},
+{
+  "type": "node",
+  "id": 1814934937,
+  "lat": 36.8807844,
+  "lon": 127.0887733,
+  "tags": {
+    "ele": "149.6",
+    "name": "용암산",
+    "natural": "peak",
+    "wikidata": "Q27310593"
+  }
+},
+{
+  "type": "node",
+  "id": 1814934942,
+  "lat": 36.8625331,
+  "lon": 127.0869127,
+  "tags": {
+    "ele": "239.2",
+    "name": "용와산",
+    "natural": "peak",
+    "wikidata": "Q27295755"
+  }
+},
+{
+  "type": "node",
+  "id": 1833320817,
+  "lat": 36.7206185,
+  "lon": 127.0806397,
+  "tags": {
+    "ele": "460.5",
+    "name": "태화산",
+    "natural": "peak",
+    "wikidata": "Q27267125"
+  }
+},
+{
+  "type": "node",
+  "id": 1833323392,
+  "lat": 36.7083006,
+  "lon": 127.0584767,
+  "tags": {
+    "ele": "600.8",
+    "name": "망경산",
+    "natural": "peak",
+    "wikidata": "Q27278544"
+  }
+},
+{
+  "type": "node",
+  "id": 1833324319,
+  "lat": 36.6875578,
+  "lon": 127.0275761,
+  "tags": {
+    "ele": "700",
+    "name": "광덕산",
+    "name:en": "Gwangdeoksan",
+    "natural": "peak",
+    "wikidata": "Q27278307"
+  }
+},
+{
+  "type": "node",
+  "id": 4643869463,
+  "lat": 36.7052446,
+  "lon": 126.6683139,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "덕산시장",
+    "name:ko": "덕산시장"
+  }
+},
+{
+  "type": "node",
+  "id": 4683327849,
+  "lat": 36.7950984,
+  "lon": 127.1378348,
+  "tags": {
+    "ele": "133",
+    "name": "일봉산",
+    "natural": "peak",
+    "wikidata": "Q27310581"
+  }
+},
+{
+  "type": "node",
+  "id": 4687112906,
+  "lat": 36.7967357,
+  "lon": 127.2081749,
+  "tags": {
+    "ele": "519",
+    "name": "흑성산",
+    "natural": "peak",
+    "wikidata": "Q12626154"
+  }
+},
+{
+  "type": "node",
+  "id": 4747250774,
+  "lat": 36.7982842,
+  "lon": 127.1012436,
+  "tags": {
+    "name": "모다아울렛 천안아산점",
+    "name:en": "MODA Outlet Cheonan-Asan Branch",
+    "name:ja": "MODAアウトレット 天安牙山店",
+    "name:ko": "모다아울렛 천안아산점",
+    "opening_hours": "Mo-Su 11:00-21:00",
+    "shop": "department_store",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5282288410,
+  "lat": 36.8023583,
+  "lon": 127.1491953,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "천안중앙시장"
+  }
+},
+{
+  "type": "node",
+  "id": 5371870467,
+  "lat": 36.2206600,
+  "lon": 127.5383700,
+  "tags": {
+    "ele": "904.1",
+    "name": "서대산",
+    "name:ko": "서대산",
+    "natural": "peak",
+    "wikidata": "Q7451509"
+  }
+},
+{
+  "type": "node",
+  "id": 5377252847,
+  "lat": 36.4130234,
+  "lon": 126.8848823,
+  "tags": {
+    "ele": "560",
+    "name": "칠갑산",
+    "name:ko": "칠갑산",
+    "natural": "peak",
+    "wikidata": "Q5098908"
+  }
+},
+{
+  "type": "node",
+  "id": 5381320862,
+  "lat": 36.1591297,
+  "lon": 127.5999517,
+  "tags": {
+    "ele": "715.2",
+    "name": "천태산",
+    "name:ko": "천태산",
+    "natural": "peak",
+    "wikidata": "Q626656"
+  }
+},
+{
+  "type": "node",
+  "id": 5614502987,
+  "lat": 36.3508575,
+  "lon": 126.5929757,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "보령 중앙시장"
+  }
+},
+{
+  "type": "node",
+  "id": 5681883547,
+  "lat": 36.7993101,
+  "lon": 127.1648693,
+  "tags": {
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 7480263578,
+  "lat": 36.7066212,
+  "lon": 126.6083242,
+  "tags": {
+    "ele": "678",
+    "name": "가야산 가야봉",
+    "natural": "peak",
+    "wikidata": "Q5528709"
+  }
+},
+{
+  "type": "node",
+  "id": 7629554814,
+  "lat": 36.8100348,
+  "lon": 127.1490380,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "천안역전시장",
+    "name:en": "Cheonan Yeokjeon Market",
+    "name:ko": "천안역전시장"
+  }
+},
+{
+  "type": "node",
+  "id": 7633973681,
+  "lat": 36.6437036,
+  "lon": 126.6492774,
+  "tags": {
+    "ele": "381",
+    "name": "용봉산",
+    "name:en": "Yongbongsan",
+    "name:ko": "용봉산",
+    "natural": "peak",
+    "wikidata": "Q27264548"
+  }
+},
+{
+  "type": "node",
+  "id": 8190314948,
+  "lat": 36.2930153,
+  "lon": 127.2018033,
+  "tags": {
+    "ele": "575",
+    "name": "향적산",
+    "natural": "peak",
+    "wikidata": "Q27283812"
+  }
+},
+{
+  "type": "node",
+  "id": 8625411711,
+  "lat": 36.3459949,
+  "lon": 127.2038916,
+  "tags": {
+    "ele": "830.6",
+    "name": "쌀개봉",
+    "natural": "peak",
+    "wikidata": "Q27320260"
+  }
+},
+{
+  "type": "node",
+  "id": 8699769018,
+  "lat": 36.4113115,
+  "lon": 126.9478675,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "정산시장"
+  }
+},
+{
+  "type": "node",
+  "id": 8774822952,
+  "lat": 36.9923637,
+  "lon": 126.3300254,
+  "tags": {
+    "ele": "152.2",
+    "name": "황금산",
+    "name:en": "Hwanggeum Mountain",
+    "name:ko": "황금산",
+    "name:ko-Hani": "黃金山",
+    "natural": "peak",
+    "wikidata": "Q55736199"
+  }
+},
+{
+  "type": "node",
+  "id": 9095862621,
+  "lat": 36.7482183,
+  "lon": 126.3010060,
+  "tags": {
+    "addr:city": "태안군",
+    "addr:housenumber": "22-6",
+    "addr:province": "충청남도",
+    "addr:street": "군청5길",
+    "addr:subdistrict": "남문리",
+    "addr:town": "태안읍",
+    "amenity": "marketplace",
+    "building": "commercial",
+    "name": "신차부 종합시장"
+  }
+},
+{
+  "type": "node",
+  "id": 10141942262,
+  "lat": 36.8775800,
+  "lon": 127.2508894,
+  "tags": {
+    "ele": "523",
+    "name": "위례산",
+    "name:ko": "위례산",
+    "name:ko-Hani": "慰禮山",
+    "name:ko-Latn": "Wiryesan",
+    "natural": "peak",
+    "wikidata": "Q12609564",
+    "wikipedia": "ko:위례산"
+  }
+},
+{
+  "type": "node",
+  "id": 10203771283,
+  "lat": 36.4012892,
+  "lon": 126.3450874,
+  "tags": {
+    "name": "명장섬해수욕장",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "node",
+  "id": 10252763949,
+  "lat": 36.9051250,
+  "lon": 126.3384806,
+  "tags": {
+    "ele": "69.7",
+    "name": "당산",
+    "natural": "peak",
+    "wikidata": "Q27310523"
+  }
+},
+{
+  "type": "node",
+  "id": 10252763979,
+  "lat": 36.9215810,
+  "lon": 126.3818660,
+  "tags": {
+    "ele": "91",
+    "name": "당봉산",
+    "natural": "peak",
+    "wikidata": "Q27309682"
+  }
+},
+{
+  "type": "node",
+  "id": 10252764050,
+  "lat": 36.9268400,
+  "lon": 126.3761900,
+  "tags": {
+    "ele": "84.6",
+    "name": "불농산",
+    "natural": "peak",
+    "wikidata": "Q27309609"
+  }
+},
+{
+  "type": "node",
+  "id": 10556948646,
+  "lat": 36.9094598,
+  "lon": 126.3379717,
+  "tags": {
+    "name": "고파도해수욕장",
+    "name:en": "Gopa Island Beach",
+    "name:ko": "고파도해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 11002056725,
+  "lat": 36.6252910,
+  "lon": 126.3122811,
+  "tags": {
+    "name": "하나로마트 청포대점",
+    "operator": "남면농협",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "phone": "82 41 674 2070",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 11755870586,
+  "lat": 36.3574591,
+  "lon": 126.4533855,
+  "tags": {
+    "name": "저두해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 11998024963,
+  "lat": 36.4484897,
+  "lon": 126.8004478,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "청양구기자약초시장"
+  }
+},
+{
+  "type": "node",
+  "id": 11998024964,
+  "lat": 36.4491690,
+  "lon": 126.7987422,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "청양특화시장"
+  }
+},
+{
+  "type": "node",
+  "id": 13929381590,
+  "lat": 36.4394465,
+  "lon": 126.5209292,
+  "tags": {
+    "addr:city": "보령시",
+    "addr:housenumber": "782-9",
+    "addr:postcode": "33412",
+    "addr:province": "충청남도",
+    "addr:street": "오천해안로",
+    "addr:town": "오천면",
+    "amenity": "marketplace",
+    "name": "오천항수산물판매센터"
+  }
+},
+{
+  "type": "node",
+  "id": 14087393103,
+  "lat": 36.3401855,
+  "lon": 126.6031840,
+  "tags": {
+    "addr:city": "보령시",
+    "addr:housenumber": "22",
+    "addr:postcode": "33475",
+    "addr:province": "충청남도",
+    "addr:street": "흥덕로",
+    "amenity": "marketplace",
+    "name": "소상공인시장진흥공단보령센터"
+  }
+},
+{
+  "type": "way",
+  "id": 84331571,
+  "center": {
+    "lat": 36.8194751,
+    "lon": 127.1562065
+  },
+  "tags": {
+    "addr:city": "천안시",
+    "addr:district": "동남구",
+    "addr:housename": "신세계백화점 충청점",
+    "addr:housenumber": "43",
+    "addr:province": "충청남도",
+    "addr:street": "만남로",
+    "addr:subdistrict": "신부동",
+    "alt_name": "신세계백화점",
+    "building": "yes",
+    "building:levels": "6",
+    "name": "신세계백화점 천안아산점",
+    "name:en": "Shinsegae Department Store Cheonan Asan",
+    "name:ja": "新世界百貨店 天安牙山店",
+    "name:ko": "신세계백화점 아산점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 99981959,
+  "center": {
+    "lat": 36.8976822,
+    "lon": 126.2032279
+  },
+  "tags": {
+    "name": "학암포해수욕장",
+    "name:en": "Hakampo Beach",
+    "name:ko": "학암포해수욕장",
+    "name:ko-Latn": "Hakampohaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 99981982,
+  "center": {
+    "lat": 36.8120500,
+    "lon": 126.1543123
+  },
+  "tags": {
+    "name": "백리포해수욕장",
+    "name:en": "Baengnipo Beach",
+    "name:ko": "백리포해수욕장",
+    "name:ko-Hani": "百里浦海水浴場",
+    "natural": "beach",
+    "short_name": "백리포"
+  }
+},
+{
+  "type": "way",
+  "id": 99981987,
+  "center": {
+    "lat": 36.8875139,
+    "lon": 126.1964832
+  },
+  "tags": {
+    "name": "구례포해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 99998513,
+  "center": {
+    "lat": 36.9352262,
+    "lon": 126.2924290
+  },
+  "tags": {
+    "name": "꾸지나무골해수욕장",
+    "name:en": "Ggujinamugol Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 100102333,
+  "center": {
+    "lat": 36.9676193,
+    "lon": 126.3358180
+  },
+  "tags": {
+    "name": "벌천포해수욕장",
+    "name:en": "Beolcheonpo Beach",
+    "name:ja": "伐天浦海水浴場",
+    "name:ja-Hira": "ポルチョンポかいすいよくじょう",
+    "name:ko": "벌천포해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 100103630,
+  "center": {
+    "lat": 37.0446712,
+    "lon": 126.5290958
+  },
+  "tags": {
+    "name": "왜목마을해수욕장",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 117156670,
+  "center": {
+    "lat": 36.8005607,
+    "lon": 127.1047481
+  },
+  "tags": {
+    "addr:city": "천안시",
+    "addr:district": "서북구",
+    "addr:housenumber": "227",
+    "addr:postcode": "31168",
+    "addr:province": "충청남도",
+    "addr:street": "공원로",
+    "building": "yes",
+    "height": "45",
+    "name": "갤러리아백화점 센터시티점",
+    "name:en": "Galleria Department Store Centercity Branch",
+    "name:ja": "ギャラリア百貨店 センターシティ店",
+    "name:ko": "갤러리아백화점 센터시티점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 143197620,
+  "center": {
+    "lat": 36.1002062,
+    "lon": 127.4963338
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "금산수삼센타",
+    "name:en": "Geumsan Ginseng Centre",
+    "name:ko": "금산수삼센타",
+    "name:zh": "正官庄(莲洞店)"
+  }
+},
+{
+  "type": "way",
+  "id": 277767022,
+  "center": {
+    "lat": 36.0749087,
+    "lon": 126.6869420
+  },
+  "tags": {
+    "addr:city": "서천군",
+    "addr:housenumber": "42",
+    "addr:postcode": "33647",
+    "addr:province": "충청남도",
+    "addr:street": "충절로",
+    "addr:subdistrict": "군사리",
+    "addr:town": "서천읍",
+    "amenity": "marketplace",
+    "name": "서천특화시장",
+    "name:en": "Seocheon Traditional Market (Fish & Grocery)",
+    "name:ko": "서천특화시장"
+  }
+},
+{
+  "type": "way",
+  "id": 281776232,
+  "center": {
+    "lat": 36.2434554,
+    "lon": 126.5337321
+  },
+  "tags": {
+    "access": "yes",
+    "name": "무창포 해수욕장",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 366966600,
+  "center": {
+    "lat": 36.2793201,
+    "lon": 126.9148896
+  },
+  "tags": {
+    "access": "yes",
+    "archaeological_site": "temple",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/1477",
+    "historic": "archaeological_site",
+    "historic:civilization": "korean",
+    "leisure": "park",
+    "name": "부여 정림사지",
+    "name:en": "Buyeo Jeongnimsaji",
+    "name:ko": "부여 정림사지",
+    "name:zh": "扶餘 定林寺址",
+    "note": "#BaekjeProject",
+    "project:baekje": "공인",
+    "ref:baekje": "bj-0001",
+    "ref:whc": "1477-004",
+    "whc:criteria": "(ii)(iii)",
+    "whc:inscription_date": "2015",
+    "wikidata": "Q16094566",
+    "wikipedia": "ko:부여 정림사지"
+  }
+},
+{
+  "type": "way",
+  "id": 468969807,
+  "center": {
+    "lat": 36.1836222,
+    "lon": 127.0983294
+  },
+  "tags": {
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "commercial",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 469412363,
+  "center": {
+    "lat": 36.7871236,
+    "lon": 127.1205914
+  },
+  "tags": {
+    "branch": "천안신방점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "yes",
+    "height": "25",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 469939604,
+  "center": {
+    "lat": 36.0158037,
+    "lon": 126.6942788
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "장항 시장",
+    "name:ko": "장항 시장"
+  }
+},
+{
+  "type": "way",
+  "id": 472265679,
+  "center": {
+    "lat": 36.2773695,
+    "lon": 126.9426584
+  },
+  "tags": {
+    "addr:city": "부여군",
+    "addr:housenumber": "61",
+    "addr:postcode": "33161",
+    "addr:province": "충청남도",
+    "addr:street": "왕릉로",
+    "addr:town": "부여읍",
+    "archaeological_site": "tomb",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/1477",
+    "historic": "archaeological_site",
+    "leisure": "park",
+    "name": "능산리고분군 (백제역사유적지구)",
+    "name:en": "Royal Tombs in Neungsan-ri, Buyeo (Baekje Historic Areas)",
+    "name:ja": "扶餘 陵山里 古墳群",
+    "name:ko": "능산리고분군 (백제역사유적지구)",
+    "name:zh": "扶餘 陵山里 古墳群",
+    "ref:whc": "1477-005",
+    "tourism": "attraction",
+    "whc:criteria": "(ii)(iii)",
+    "whc:inscription_date": "2015",
+    "wikidata": "Q12598929",
+    "wikipedia": "ko:부여 능산리 고분군"
+  }
+},
+{
+  "type": "way",
+  "id": 481828604,
+  "center": {
+    "lat": 36.7983146,
+    "lon": 127.1014871
+  },
+  "tags": {
+    "addr:city": "천안시",
+    "addr:housenumber": "196",
+    "addr:postcode": "31168",
+    "addr:street": "공원로",
+    "building": "yes",
+    "building:levels": "6",
+    "name": "펜타포트몰",
+    "name:en": "Pentaport Mall",
+    "name:ja": "ペンタポートモール",
+    "name:ko": "펜타포트몰",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 495225199,
+  "center": {
+    "lat": 36.7883979,
+    "lon": 126.1395672
+  },
+  "tags": {
+    "name": "만리포해수욕장",
+    "name:en": "Mallipo Beach",
+    "name:ko": "만리포해수욕장",
+    "name:ko-Hani": "萬里浦海水浴場",
+    "natural": "beach",
+    "short_name": "만리포",
+    "wikidata": "Q97208472",
+    "wikipedia": "ko:만리포해수욕장"
+  }
+},
+{
+  "type": "way",
+  "id": 558646580,
+  "center": {
+    "lat": 36.4622039,
+    "lon": 127.1138185
+  },
+  "tags": {
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/1477",
+    "historic": "archaeological_site",
+    "leisure": "park",
+    "name": "송산리 고분군",
+    "name:en": "Ancient Tombs in Songsan-ri",
+    "name:ko": "송산리 고분군",
+    "ref:whc": "1477-002",
+    "whc:criteria": "(ii)(iii)",
+    "whc:inscription_date": "2015",
+    "wikidata": "Q12584758",
+    "wikipedia": "ko:공주 송산리 고분군"
+  }
+},
+{
+  "type": "way",
+  "id": 576346101,
+  "center": {
+    "lat": 36.3440204,
+    "lon": 126.6138359
+  },
+  "tags": {
+    "addr:city": "보령시",
+    "addr:housenumber": "17",
+    "addr:postcode": "33430",
+    "addr:province": "충청남도",
+    "addr:street": "명암1길",
+    "branch": "보령점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "yes",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 578397020,
+  "center": {
+    "lat": 36.7826791,
+    "lon": 126.4571470
+  },
+  "tags": {
+    "addr:city": "서산시",
+    "addr:housenumber": "20",
+    "addr:province": "충청남도",
+    "addr:street": "시장2로",
+    "addr:subdistrict": "동문동",
+    "building": "yes",
+    "name": "그린필백화점",
+    "name:en": "GreenFeel Department Store",
+    "name:ko": "그린필백화점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 589879639,
+  "center": {
+    "lat": 36.4960570,
+    "lon": 127.1004497
+  },
+  "tags": {
+    "addr:housenumber": "210",
+    "addr:postcode": "32528",
+    "addr:street": "월미동길",
+    "amenity": "marketplace",
+    "name": "공주가축시장",
+    "name:en": "Gongju Livestock Market",
+    "name:ko": "공주가축시장"
+  }
+},
+{
+  "type": "way",
+  "id": 591698660,
+  "center": {
+    "lat": 36.3112465,
+    "lon": 126.5113080
+  },
+  "tags": {
+    "name": "대천해수욕장",
+    "name:en": "Daecheon beach",
+    "name:ja": "大川海水浴場",
+    "name:ko": "대천해수욕장",
+    "name:ko-Latn": "Daecheonhaesuyokjang",
+    "natural": "beach",
+    "wikidata": "Q12591871",
+    "wikipedia": "en:Daecheon Beach"
+  }
+},
+{
+  "type": "way",
+  "id": 618024365,
+  "center": {
+    "lat": 36.9410042,
+    "lon": 126.8095409
+  },
+  "tags": {
+    "addr:city": "당진시",
+    "addr:housenumber": "276",
+    "addr:postcode": "31750",
+    "addr:province": "충청남도",
+    "addr:street": "서해안고속도로",
+    "addr:town": "신평면",
+    "building": "retail",
+    "name": "모다아울렛 행담도점",
+    "name:en": "MODA Outlet - Haengdamdo",
+    "name:ko": "모다아울렛 행담도점",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 668063527,
+  "center": {
+    "lat": 36.2739992,
+    "lon": 127.2571110
+  },
+  "tags": {
+    "branch": "계룡점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "yes",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 699061393,
+  "center": {
+    "lat": 36.3073006,
+    "lon": 126.9017691
+  },
+  "tags": {
+    "building": "commercial",
+    "name": "롯데아울렛 부여점",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 892874476,
+  "center": {
+    "lat": 36.7981417,
+    "lon": 126.1501305
+  },
+  "tags": {
+    "garden:type": "botanical",
+    "leisure": "garden",
+    "name": "천리포수목원",
+    "name:en": "Cheollipo Arboretum",
+    "name:ko": "천리포수목원",
+    "name:ko-Latn": "Cheolliposumokwon",
+    "wikidata": "Q12618857"
+  }
+},
+{
+  "type": "way",
+  "id": 919602458,
+  "center": {
+    "lat": 36.5190455,
+    "lon": 127.1362498
+  },
+  "tags": {
+    "historic": "archaeological_site",
+    "leisure": "park",
+    "name": "수촌리 고분군",
+    "name:ko": "수촌리 고분군",
+    "wikidata": "Q20444340",
+    "wikipedia": "ko:공주 수촌리 고분군"
+  }
+},
+{
+  "type": "way",
+  "id": 931722090,
+  "center": {
+    "lat": 36.8968308,
+    "lon": 127.0274545
+  },
+  "tags": {
+    "addr:city": "아산시",
+    "addr:housenumber": "127",
+    "addr:postcode": "31421",
+    "addr:province": "충청남도",
+    "addr:street": "해위안길",
+    "addr:subdistrict": "신항리",
+    "addr:town": "둔포면",
+    "building": "yes",
+    "name": "퍼스트빌리지",
+    "name:en": "First Village",
+    "name:ko": "퍼스트빌리지",
+    "shop": "mall",
+    "website": "https://www.1stvillage.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 939121095,
+  "center": {
+    "lat": 36.4113326,
+    "lon": 126.9479735
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "정산시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1115695014,
+  "center": {
+    "lat": 36.3959521,
+    "lon": 126.3349824
+  },
+  "tags": {
+    "name": "당너머해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1132391050,
+  "center": {
+    "lat": 36.6770640,
+    "lon": 126.8496315
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "예산상설시장"
+  }
+},
+{
+  "type": "way",
+  "id": 1136955607,
+  "center": {
+    "lat": 36.4876463,
+    "lon": 126.3342102
+  },
+  "tags": {
+    "name": "꽃지해수욕장",
+    "name:en": "Ggotji Beach",
+    "name:ko": "꽃지해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1144105444,
+  "center": {
+    "lat": 36.5091179,
+    "lon": 126.3321598
+  },
+  "tags": {
+    "name": "방포해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1189786589,
+  "center": {
+    "lat": 36.6253225,
+    "lon": 126.3122399
+  },
+  "tags": {
+    "addr:city": "태안군",
+    "addr:housenumber": "1498",
+    "addr:province": "충청남도",
+    "addr:street": "안면대로",
+    "addr:town": "남면",
+    "building": "commercial",
+    "name": "하나로마트 청포대점",
+    "operator": "남면농협",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1265565337,
+  "center": {
+    "lat": 36.3573630,
+    "lon": 126.4533361
+  },
+  "tags": {
+    "lifeguard": "no",
+    "name": "저두해수욕장",
+    "natural": "beach",
+    "supervised": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1265582687,
+  "center": {
+    "lat": 36.3625368,
+    "lon": 126.4287138
+  },
+  "tags": {
+    "lifeguard": "no",
+    "name": "원산도해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1274373979,
+  "center": {
+    "lat": 36.7522281,
+    "lon": 126.2989498
+  },
+  "tags": {
+    "addr:city": "태안군",
+    "addr:housenumber": "29",
+    "addr:postcode": "32143",
+    "addr:province": "충청남도",
+    "addr:street": "시장4길",
+    "addr:town": "태안읍",
+    "amenity": "marketplace",
+    "name": "태안동부전통시장",
+    "name:en": "Taean Dongbu Traditional Market",
+    "name:ko": "태안동부시장",
+    "phone": "+82 41-675-5797"
+  }
+},
+{
+  "type": "way",
+  "id": 1319823293,
+  "center": {
+    "lat": 36.7992109,
+    "lon": 127.1650272
+  },
+  "tags": {
+    "branch": "천안점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "홈플러스_천안점",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 1333093773,
+  "center": {
+    "lat": 36.7772853,
+    "lon": 126.4672243
+  },
+  "tags": {
+    "building": "yes",
+    "name": "가구백화점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 1363010550,
+  "center": {
+    "lat": 36.5679857,
+    "lon": 126.3173327
+  },
+  "tags": {
+    "name": "삼봉해수욕장",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 1363010613,
+  "center": {
+    "lat": 36.5294446,
+    "lon": 126.3302274
+  },
+  "tags": {
+    "name": "밧개해수욕장",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 1422788879,
+  "center": {
+    "lat": 36.3646884,
+    "lon": 126.4146244
+  },
+  "tags": {
+    "name": "사창해수욕장",
+    "name:en": "Sachanghaesuyokjang",
+    "name:ko": "사창해수욕장",
+    "name:ko-Latn": "Sachanghaesuyokjang",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 1422788884,
+  "center": {
+    "lat": 36.3674929,
+    "lon": 126.4003967
+  },
+  "tags": {
+    "name": "오봉산해수욕장",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 1442002331,
+  "center": {
+    "lat": 36.6223193,
+    "lon": 126.2848391
+  },
+  "tags": {
+    "addr:city": "태안군",
+    "addr:housenumber": "427-26",
+    "addr:province": "충청남도",
+    "addr:street": "마검포길",
+    "addr:town": "남면",
+    "amenity": "marketplace",
+    "building": "yes",
+    "description": "수산물 위판장 seafood auction market",
+    "name": "마검포위판장",
+    "name:en": "Mageompo Fish Market",
+    "operator": "태안남부수협",
+    "phone": "041-674-8703"
+  }
+},
+{
+  "type": "way",
+  "id": 1464582029,
+  "center": {
+    "lat": 36.3834690,
+    "lon": 126.4495159
+  },
+  "tags": {
+    "name": "몽돌자갈밭해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1533161013,
+  "center": {
+    "lat": 36.7823542,
+    "lon": 126.4558107
+  },
+  "tags": {
+    "addr:city": "서산시",
+    "addr:housenumber": "10",
+    "addr:postcode": "31981",
+    "addr:province": "충청남도",
+    "addr:street": "시장1로",
+    "addr:subdistrict": "동문동",
+    "amenity": "marketplace",
+    "layer": "1",
+    "name": "서산동부전통시장",
+    "name:en": "Seosan Dongbu Traditional Market",
+    "name:ko": "서산동부시장",
+    "name:ko-Hani": "瑞山東部市場",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "way",
+  "id": 1537869122,
+  "center": {
+    "lat": 36.3320134,
+    "lon": 126.3648333
+  },
+  "tags": {
+    "name": "밤섬해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1537869123,
+  "center": {
+    "lat": 36.3299023,
+    "lon": 126.3523033
+  },
+  "tags": {
+    "name": "수루미해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1537869132,
+  "center": {
+    "lat": 36.3461112,
+    "lon": 126.3512841
+  },
+  "tags": {
+    "name": "진너머해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1537869133,
+  "center": {
+    "lat": 36.3517993,
+    "lon": 126.3528961
+  },
+  "tags": {
+    "name": "거덜너미해변",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1579693117,
+  "center": {
+    "lat": 36.4204363,
+    "lon": 126.3603896
+  },
+  "tags": {
+    "name": "장삼포해수욕장",
+    "name:en": "Jangsampo Beach",
+    "name:ko": "장삼포해수욕장",
+    "name:ko-Latn": "Jangsampohaesuyokjang",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "relation",
+  "id": 11833870,
+  "center": {
+    "lat": 36.7801890,
+    "lon": 126.4684349
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "나라사랑공원",
+    "name:ko": "나라사랑공원",
+    "type": "multipolygon",
+    "wikidata": "Q42708679"
+  }
+},
+{
+  "type": "relation",
+  "id": 12300427,
+  "center": {
+    "lat": 36.8019873,
+    "lon": 126.1499038
+  },
+  "tags": {
+    "name": "천리포해수욕장",
+    "name:en": "Cheollipo Beach",
+    "name:ko": "천리포해수욕장",
+    "name:ko-Hani": "千里浦海水浴場",
+    "natural": "beach",
+    "short_name": "천리포",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 12665591,
+  "center": {
+    "lat": 37.0467397,
+    "lon": 126.4229861
+  },
+  "tags": {
+    "name": "난지도 해수욕장",
+    "name:ko": "난지도 해수욕장",
+    "natural": "beach",
+    "surface": "sand",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,2831 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-06T22:41:51Z",
+    "timestamp_areas_base": "2026-12-06T20:39:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 34404345,
+  "lat": 37.5859601,
+  "lon": 128.4144272,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "장평 버스 터미널",
+    "name:en": "JangPyung Bus Terminal"
+  }
+},
+{
+  "type": "node",
+  "id": 359884834,
+  "lat": 37.3788429,
+  "lon": 128.6503528,
+  "tags": {
+    "addr:city": "정선군",
+    "addr:housenumber": "1226",
+    "addr:postcode": "26132",
+    "addr:province": "강원특별자치도",
+    "addr:street": "정선로",
+    "addr:town": "정선읍",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "정선공영버스터미널",
+    "name:en": "Jeongseon Bus Terminal",
+    "name:ko": "정선공영버스터미널",
+    "phone": "+82-033-563-9265",
+    "public_transport": "station",
+    "website": "https://map.kakao.com/pubtrans/intercity/timetable?id=BT40408&name=%EC%A0%95%EC%84%A0%EB%B2%84%EC%8A%A4%ED%84%B0%EB%AF%B8%EB%84%90",
+    "website2": "https://transportation.asamaru.net/%EC%8B%9C%EC%99%B8%EB%B2%84%EC%8A%A4/%ED%84%B0%EB%AF%B8%EB%84%90/%EC%A0%95%EC%84%A0%EC%8B%9C%EC%99%B8%EB%B2%84%EC%8A%A4%ED%84%B0%EB%AF%B8%EB%84%90/"
+  }
+},
+{
+  "type": "node",
+  "id": 360155802,
+  "lat": 37.3879456,
+  "lon": 128.6726322,
+  "tags": {
+    "name": "정선",
+    "name:en": "Jeongseon",
+    "name:ja": "旌善",
+    "name:ja-Hira": "チョンソン",
+    "name:ko": "정선",
+    "name:ko-Latn": "Jeongseon",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "정선",
+    "wikidata": "Q1599470",
+    "wikipedia": "ko:정선역"
+  }
+},
+{
+  "type": "node",
+  "id": 360172632,
+  "lat": 37.1362530,
+  "lon": 128.8360434,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "상동시외버스터미널",
+    "name:en": "Sangdong Bus Terminal",
+    "name:ko": "상동시외버스터미널"
+  }
+},
+{
+  "type": "node",
+  "id": 360198537,
+  "lat": 37.2261666,
+  "lon": 128.8170335,
+  "tags": {
+    "alt_name": "사북역",
+    "alt_name:en": "Sabuk Station",
+    "alt_name:ko": "사북역",
+    "name": "사북",
+    "name:en": "Sabuk",
+    "name:ja": "舍北",
+    "name:ja-Hira": "サブク",
+    "name:ko": "사북",
+    "name:ko-Hani": "舍北",
+    "name:ko-Latn": "Sabuk",
+    "name:zh": "舍北",
+    "name:zh-Hans": "舍北",
+    "name:zh-Hant": "舍北",
+    "network": "태백선",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "사북",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1599264",
+    "wikipedia": "ko:사북역"
+  }
+},
+{
+  "type": "node",
+  "id": 368636319,
+  "lat": 37.2008397,
+  "lon": 128.8529765,
+  "tags": {
+    "alt_name": "고한역",
+    "alt_name:en": "Gohan Station",
+    "alt_name:ko": "고한역",
+    "name": "고한",
+    "name:en": "Gohan",
+    "name:ja": "古汗",
+    "name:ja-Hira": "コハン",
+    "name:ko": "고한",
+    "name:ko-Hani": "古汗",
+    "name:ko-Latn": "Gohan",
+    "name:zh": "古汗",
+    "name:zh-Hans": "古汗",
+    "name:zh-Hant": "古汗",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "고한",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1599074",
+    "wikipedia": "ko:고한역"
+  }
+},
+{
+  "type": "node",
+  "id": 368636422,
+  "lat": 37.3461065,
+  "lon": 129.0852087,
+  "tags": {
+    "name": "신기",
+    "name:en": "Singi",
+    "name:ko": "신기",
+    "name:ko-Latn": "Singiyeok",
+    "network": "코레일",
+    "network:en": "Korail",
+    "network:ko": "코레일",
+    "network:wikidata": "Q18169",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "신기",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q43941"
+  }
+},
+{
+  "type": "node",
+  "id": 368636680,
+  "lat": 37.1821719,
+  "lon": 128.4809263,
+  "tags": {
+    "name": "영월역",
+    "name:en": "Yeongwol",
+    "name:ja": "寧越",
+    "name:ja-Hira": "ヨンウォル",
+    "name:ko": "영월역",
+    "name:ko-Hani": "寧越",
+    "name:ko-Latn": "Yeongwol",
+    "name:zh": "寧越",
+    "name:zh-Hans": "宁越",
+    "name:zh-Hant": "寧越",
+    "network": "ITX-마음",
+    "network:en": "ITX-Maum",
+    "network:ko": "ITX-마음",
+    "network:wikidata": "Q122238452",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "영월",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1599411",
+    "wikipedia": "ko:영월역"
+  }
+},
+{
+  "type": "node",
+  "id": 368636692,
+  "lat": 37.2293925,
+  "lon": 129.0442886,
+  "tags": {
+    "name": "도계",
+    "name:en": "Dogye",
+    "name:ja": "道渓",
+    "name:ja-Hira": "トゲ",
+    "name:ko": "도계",
+    "name:ko-Hani": "道溪",
+    "name:ko-Latn": "Dogyeyeok",
+    "name:zh": "道溪",
+    "name:zh-Hans": "道溪",
+    "name:zh-Hant": "道溪",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "도계",
+    "start_date": "1940-08-01",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q983373",
+    "wikipedia": "ko:도계역"
+  }
+},
+{
+  "type": "node",
+  "id": 368636781,
+  "lat": 37.1130771,
+  "lon": 129.0362943,
+  "tags": {
+    "name": "철암",
+    "name:en": "Cheoram",
+    "name:ko": "철암",
+    "name:ko-Latn": "Cheoramyeok",
+    "network": "영동선",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "platform",
+    "railway": "station",
+    "railway:ref": "철암",
+    "wikidata": "Q1162666"
+  }
+},
+{
+  "type": "node",
+  "id": 368637061,
+  "lat": 37.4975753,
+  "lon": 129.1226016,
+  "tags": {
+    "name": "동해",
+    "name:en": "Donghae",
+    "name:ja": "東海",
+    "name:ja-Hira": "トンヘ",
+    "name:ko": "동해",
+    "name:ko-Hani": "東海",
+    "name:ko-Latn": "Donghae",
+    "name:zh": "東海",
+    "name:zh-Hans": "东海",
+    "name:zh-Hant": "東海",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "동해",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1162839",
+    "wikipedia": "ko:동해역"
+  }
+},
+{
+  "type": "node",
+  "id": 368637247,
+  "lat": 37.4298261,
+  "lon": 129.1787780,
+  "tags": {
+    "addr:city": "삼척시",
+    "addr:housenumber": "13",
+    "addr:postcode": "25930",
+    "addr:province": "강원특별자치도",
+    "addr:street": "중앙로",
+    "addr:subdistrict": "사직동",
+    "alt_name": "삼척역",
+    "alt_name:en": "Samcheok Station",
+    "alt_name:ko": "삼척역",
+    "name": "삼척",
+    "name:en": "Samcheok",
+    "name:ja": "三陟",
+    "name:ja-Hira": "サムチョク",
+    "name:ko": "삼척",
+    "name:ko-Hani": "三陟",
+    "name:ko-Latn": "Samcheok",
+    "name:zh": "三陟",
+    "name:zh-Hans": "三陟",
+    "name:zh-Hant": "三陟",
+    "network": "코레일",
+    "network:en": "Korail",
+    "network:ko": "코레일",
+    "network:wikidata": "Q18169",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "삼척",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1599269",
+    "wikipedia": "ko:삼척역"
+  }
+},
+{
+  "type": "node",
+  "id": 368637281,
+  "lat": 37.1972666,
+  "lon": 128.6205564,
+  "tags": {
+    "name": "석항",
+    "name:en": "Seokhang",
+    "name:ja": "石項",
+    "name:ja-Hira": "ソカン",
+    "name:ko": "석항",
+    "name:ko-Hani": "石項",
+    "name:ko-Latn": "Seokhang",
+    "name:zh": "石項",
+    "name:zh-Hans": "石项",
+    "name:zh-Hant": "石項",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "석항",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1599301",
+    "wikipedia": "ko:석항역"
+  }
+},
+{
+  "type": "node",
+  "id": 368637399,
+  "lat": 37.2124522,
+  "lon": 128.6483309,
+  "tags": {
+    "name": "예미",
+    "name:en": "Yemi",
+    "name:ja": "礼美",
+    "name:ja-Hira": "イェミ",
+    "name:ko": "예미",
+    "name:ko-Hani": "禮美",
+    "name:ko-Latn": "Yemi",
+    "name:zh": "禮美",
+    "name:zh-Hans": "礼美",
+    "name:zh-Hant": "禮美",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "예미",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1599418",
+    "wikipedia": "ko:예미역"
+  }
+},
+{
+  "type": "node",
+  "id": 368637895,
+  "lat": 37.1849921,
+  "lon": 128.3960793,
+  "tags": {
+    "name": "연당",
+    "name:en": "Yeondang",
+    "name:ja": "淵堂",
+    "name:ja-Hira": "ヨンダン",
+    "name:ko": "연당",
+    "name:ko-Hani": "淵堂",
+    "name:ko-Latn": "Yeondang",
+    "name:zh": "淵堂",
+    "name:zh-Hans": "渊堂",
+    "name:zh-Hant": "淵堂",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "연당",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1599392",
+    "wikipedia": "ko:연당역"
+  }
+},
+{
+  "type": "node",
+  "id": 368637901,
+  "lat": 37.5398520,
+  "lon": 129.1120320,
+  "tags": {
+    "name": "묵호항",
+    "name:en": "Mukhohang",
+    "name:ja": "墨湖港",
+    "name:ja-Hira": "ムコハン",
+    "name:ko": "묵호항",
+    "name:ko-Hani": "墨湖港",
+    "name:ko-Latn": "Mukhohang",
+    "name:zh": "墨湖港",
+    "name:zh-Hans": "墨湖港",
+    "name:zh-Hant": "墨湖港",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "묵호항",
+    "wikidata": "Q1599202"
+  }
+},
+{
+  "type": "node",
+  "id": 368637950,
+  "lat": 37.5461786,
+  "lon": 129.1082108,
+  "tags": {
+    "name": "묵호",
+    "name:en": "Mukho",
+    "name:ja": "墨湖",
+    "name:ja-Hira": "ムコ",
+    "name:ko": "묵호",
+    "name:ko-Hani": "墨湖",
+    "name:ko-Latn": "Mukho",
+    "name:zh": "墨湖",
+    "name:zh-Hans": "墨湖",
+    "name:zh-Hant": "墨湖",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "묵호",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1162845"
+  }
+},
+{
+  "type": "node",
+  "id": 368736247,
+  "lat": 37.7546152,
+  "lon": 128.8786671,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "internet_access": "wlan",
+    "name": "강릉시외버스터미널",
+    "name:en": "Gangneung Intercity Bus Terminal",
+    "name:ja": "江陵市外ターミナル",
+    "name:ko": "강릉시외버스터미널",
+    "name:ko-Latn": "Gangneungsioebeoseuteomineol",
+    "public_transport": "station",
+    "wikidata": "Q16099064",
+    "wikipedia": "ko:강릉시외버스터미널"
+  }
+},
+{
+  "type": "node",
+  "id": 368736255,
+  "lat": 37.7545478,
+  "lon": 128.8798105,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "internet_access": "wlan",
+    "name": "강릉고속버스터미널",
+    "name:en": "Gangneung Express Bus Terminal",
+    "name:ja": "江陵高速バスターミナル",
+    "name:ko": "강릉고속버스터미널",
+    "name:ko-Latn": "Gangneung Gosok Beosu Teomineol",
+    "public_transport": "station",
+    "wikidata": "Q12582816",
+    "wikipedia": "ko:강릉고속버스터미널"
+  }
+},
+{
+  "type": "node",
+  "id": 368736260,
+  "lat": 37.8841645,
+  "lon": 128.8252608,
+  "tags": {
+    "addr:housenumber": "4",
+    "addr:postcode": "25419",
+    "addr:street": "주문로 (Jumun-ro)",
+    "amenity": "bus_station",
+    "name": "주문진 버스 터미널",
+    "name:en": "Jumunjin Intercity Bus Terminal",
+    "name:ja": "注文津 バスターミナル",
+    "name:ko": "주문진 버스 터미널",
+    "name:zh": "注文津 巴士客运站",
+    "phone": "+82-33-661-2233"
+  }
+},
+{
+  "type": "node",
+  "id": 368736276,
+  "lat": 37.4401243,
+  "lon": 129.1691698,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "삼척 터미널",
+    "name:en": "Samcheok Terminal",
+    "name:ko": "삼척 터미널",
+    "name:ko-Latn": "Samcheok Teomineol"
+  }
+},
+{
+  "type": "node",
+  "id": 368736290,
+  "lat": 37.2331627,
+  "lon": 129.3433782,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "임원시외버스터미널",
+    "name:en": "Imwon Intercity Bus Terminal",
+    "name:ko": "임원시외버스터미널",
+    "name:ko-Latn": "Imwonsioebeoseuteomineol",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 368736295,
+  "lat": 37.1717606,
+  "lon": 129.3372252,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "호산버스정류장",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 368736811,
+  "lat": 38.2386941,
+  "lon": 127.4374018,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "와수시외버스터미널",
+    "name:en": "Wasu Intercity Bus Terminal",
+    "name:ko": "와수시외버스터미널"
+  }
+},
+{
+  "type": "node",
+  "id": 368736817,
+  "lat": 38.2076737,
+  "lon": 127.2176699,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "동송시외버스공용터미널",
+    "name:en": "Dongsong Intercity Bus Terminal",
+    "name:ja": "東松市外バス公営ターミナル",
+    "name:ko": "동송시외버스공용터미널",
+    "name:ko-Latn": "Dongsongteomineol",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 368736818,
+  "lat": 38.1756434,
+  "lon": 127.5333548,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "다목시외버스터미널",
+    "name:en": "Damok Intercity Bus Terminal",
+    "name:ko": "다목시외버스터미널",
+    "name:ko-Latn": "Damoksioebeoseuteomineol",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 368736831,
+  "lat": 38.1076589,
+  "lon": 127.9893747,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "양구시외버스터미널",
+    "name:en": "Yanggu Intercity Bus Terminal",
+    "name:ko": "양구시외버스터미널",
+    "name:ko-Latn": "Yanggusioebeoseuteomineol"
+  }
+},
+{
+  "type": "node",
+  "id": 368736839,
+  "lat": 38.0659051,
+  "lon": 128.1749584,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "인제시외버스터미널",
+    "name:en": "Inje Intercity Bus Terminal",
+    "name:ja": "麟蹄市外バスターミナル",
+    "name:ko": "인제시외버스터미널",
+    "name:ko-Latn": "Injesioebeoseuteomineol",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 368736852,
+  "lat": 38.1177176,
+  "lon": 128.6282414,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "낙산종합버스터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 368736889,
+  "lat": 37.4873985,
+  "lon": 127.9840360,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "횡성 시외버스 터미널",
+    "name:en": "Hoengseong Terminal",
+    "name:ja": "横城市外バスターミナル",
+    "name:ko": "횡성 시외버스 터미널",
+    "name:ko-Latn": "Hoengseongteomineol"
+  }
+},
+{
+  "type": "node",
+  "id": 368736897,
+  "lat": 37.5861290,
+  "lon": 128.4144790,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "장평시외버스터미널",
+    "name:en": "Jangpyeong Intercity Bus Terminal",
+    "name:ko": "장평시외버스터미널",
+    "name:ko-Latn": "Jangpyeongsioebeoseuteomineol"
+  }
+},
+{
+  "type": "node",
+  "id": 368736901,
+  "lat": 37.2196941,
+  "lon": 128.8345363,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "고한사북시외버스터미널",
+    "name:en": "Gohansabuk Intercity Bus Terminal",
+    "name:ko": "고한사북시외버스터미널",
+    "name:ko-Latn": "Gohansabuksioebeoseuteomineol",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 675494721,
+  "lat": 37.5003795,
+  "lon": 128.4528929,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "대화터미널 (Daehwa Terminal)",
+    "name:en": "Daehwa Terminal",
+    "name:ko": "대화터미널",
+    "name:ko-Latn": "Daehwa Terminal"
+  }
+},
+{
+  "type": "node",
+  "id": 910394748,
+  "lat": 37.4402838,
+  "lon": 129.1680297,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "삼척고속버스터미널",
+    "name:en": "Samcheok Express Intercity Bus Terminal",
+    "name:ko": "삼척고속버스터미널"
+  }
+},
+{
+  "type": "node",
+  "id": 917957234,
+  "lat": 38.2111808,
+  "lon": 128.5908801,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "속초시외버스터미널",
+    "name:en": "Sokcho Intercity Bus Terminal",
+    "name:ja": "束草市外バスターミナル",
+    "name:ko": "속초시외버스터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 1939806959,
+  "lat": 38.2575293,
+  "lon": 127.1660346,
+  "tags": {
+    "alt_name": "백마고지역",
+    "internet_access": "no",
+    "name": "백마고지",
+    "name:en": "Baengmagoji",
+    "name:ja": "ペンマゴジ(白馬高地)",
+    "name:ko": "백마고지",
+    "name:ko-Hani": "白馬高地",
+    "name:zh": "白馬高地",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:position": "94.3",
+    "railway:ref": "백마고",
+    "ref:KROIS": "130944",
+    "ref:XROIS": "3901008",
+    "start_date": "2002-11-20",
+    "station": "train",
+    "train": "no",
+    "wikidata": "Q492003",
+    "wikipedia": "ko:백마고지역"
+  }
+},
+{
+  "type": "node",
+  "id": 2272337436,
+  "lat": 38.5675639,
+  "lon": 128.3886950,
+  "tags": {
+    "name": "제진",
+    "name:en": "Jejin",
+    "name:ja": "猪津",
+    "name:ja-Hira": "チェジン",
+    "name:ko": "제진",
+    "name:ko-Hani": "猪津",
+    "name:ko-Latn": "Jejinyeok",
+    "name:zh": "猪津",
+    "name:zh-Hans": "猪津",
+    "name:zh-Hant": "猪津",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "제진",
+    "station": "train",
+    "train": "no",
+    "wikidata": "Q1333531"
+  }
+},
+{
+  "type": "node",
+  "id": 2783256700,
+  "lat": 37.8307811,
+  "lon": 127.5891684,
+  "tags": {
+    "name": "백양리",
+    "name:en": "Baegyangri",
+    "name:ja": "白楊里",
+    "name:ja-Hira": "ペギャンニ",
+    "name:ko": "백양리",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "백양리",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q49962"
+  }
+},
+{
+  "type": "node",
+  "id": 2783311708,
+  "lat": 37.8057137,
+  "lon": 127.6341294,
+  "tags": {
+    "name": "강촌",
+    "name:en": "Gangchon",
+    "name:ja": "江村",
+    "name:ja-Hira": "カンチョン",
+    "name:ko": "강촌",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "강촌",
+    "station": "train",
+    "train": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q49956"
+  }
+},
+{
+  "type": "node",
+  "id": 2971001751,
+  "lat": 37.6889850,
+  "lon": 127.8785976,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "홍천시외버스터미널"
+  }
+},
+{
+  "type": "node",
+  "id": 2981998153,
+  "lat": 37.4944831,
+  "lon": 128.8524471,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "임계시외버스터미널",
+    "name:en": "Imgye Bus Terminal",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 4108732591,
+  "lat": 37.3446431,
+  "lon": 127.9307831,
+  "tags": {
+    "addr:city": "원주시",
+    "addr:housenumber": "171",
+    "addr:street": "서원대로",
+    "alt_name": "원주터미널",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "internet_access": "wlan",
+    "name": "원주종합버스터미널",
+    "name:en": "Wonju Bus Terminal",
+    "name:ko": "원주종합버스터미널",
+    "old_name": "원주시외버스터미널",
+    "operator": "동신운수, 동부고속",
+    "public_transport": "station",
+    "wikidata": "Q16220253",
+    "wikipedia": "ko:원주종합버스터미널"
+  }
+},
+{
+  "type": "node",
+  "id": 4292242739,
+  "lat": 37.6918304,
+  "lon": 129.0325076,
+  "tags": {
+    "alt_name": "정동진역",
+    "name": "정동진",
+    "name:en": "Jeongdongjin",
+    "name:ko": "정동진",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:position": "176.5",
+    "railway:ref": "정동진",
+    "ref:ARS": "0262",
+    "ref:KROIS": "601774",
+    "ref:XROIS": "3900585",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q983383"
+  }
+},
+{
+  "type": "node",
+  "id": 4405229231,
+  "lat": 37.7957597,
+  "lon": 127.5266099,
+  "tags": {
+    "name": "선착장",
+    "name:en": "Nami Wharf",
+    "name:ja": "碼頭",
+    "name:ko": "선착장",
+    "operator": "주식회사 남이섬",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4405229232,
+  "lat": 37.7897013,
+  "lon": 127.5261246,
+  "tags": {
+    "name": "중앙",
+    "name:en": "Central",
+    "name:ko": "중앙",
+    "operator": "주식회사 남이섬",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4423233270,
+  "lat": 37.1742252,
+  "lon": 128.3286805,
+  "tags": {
+    "name": "쌍룡",
+    "name:en": "Ssangnyong",
+    "name:ja": "双龍",
+    "name:ja-Hira": "サンニョン",
+    "name:ko": "쌍룡",
+    "name:ko-Hani": "雙龍",
+    "name:zh": "雙龍",
+    "name:zh-Hans": "双龙",
+    "name:zh-Hant": "雙龍",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "쌍룡",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1599367",
+    "wikipedia": "ko:쌍룡역"
+  }
+},
+{
+  "type": "node",
+  "id": 4456505490,
+  "lat": 37.3539490,
+  "lon": 127.8931116,
+  "tags": {
+    "alt_name": "만종역",
+    "alt_name:en": "Manjong station",
+    "internet_access": "wlan",
+    "name": "만종",
+    "name:en": "Manjong",
+    "name:ja": "万鍾",
+    "name:ja-Hira": "マンジョン",
+    "name:ko": "만종",
+    "name:ko-Hani": "萬鐘",
+    "name:zh": "萬鐘",
+    "name:zh-Hans": "万钟",
+    "name:zh-Hant": "萬鐘",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "만종",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q545459",
+    "wikipedia": "ko:만종역"
+  }
+},
+{
+  "type": "node",
+  "id": 4631348723,
+  "lat": 37.3571402,
+  "lon": 127.9363060,
+  "tags": {
+    "amenity": "bus_station"
+  }
+},
+{
+  "type": "node",
+  "id": 4634117377,
+  "lat": 37.4506067,
+  "lon": 128.0846869,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "상대리 2반 버스 정류장",
+    "name:zh": "上上里盘2巴士站",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 4635073308,
+  "lat": 37.1255157,
+  "lon": 128.5694815,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "옥동버스정류장"
+  }
+},
+{
+  "type": "node",
+  "id": 4635073309,
+  "lat": 37.1253406,
+  "lon": 128.5694375,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "옥동버스정류장"
+  }
+},
+{
+  "type": "node",
+  "id": 4636763870,
+  "lat": 37.8387435,
+  "lon": 128.4771384,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "삼봉입구",
+    "name:ko": "삼봉입구"
+  }
+},
+{
+  "type": "node",
+  "id": 4636770317,
+  "lat": 37.8388143,
+  "lon": 128.4773469,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "삼봉입구",
+    "name:ko": "삼봉입구"
+  }
+},
+{
+  "type": "node",
+  "id": 4637057484,
+  "lat": 37.6731515,
+  "lon": 128.7049512,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "횡계시외버스터미널",
+    "name:en": "Heonggye Intercity Bus Terminal",
+    "name:ja": "横渓市外バスターミナル",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 4656490722,
+  "lat": 37.7376397,
+  "lon": 128.9485372,
+  "tags": {
+    "amenity": "bus_station"
+  }
+},
+{
+  "type": "node",
+  "id": 4656490723,
+  "lat": 37.7400998,
+  "lon": 128.9301967,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "공군부대 철길건널목 정류장(강릉시내방향)",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 4663148488,
+  "lat": 38.1454179,
+  "lon": 127.3081245,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "신철원터미널",
+    "name:ja": "新鉄原ターミナル",
+    "name:ko": "신철원터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 4664818369,
+  "lat": 37.1817071,
+  "lon": 129.0392949,
+  "tags": {
+    "internet_access": "wlan",
+    "internet_access:fee": "yes",
+    "name": "추추스테이션",
+    "name:en": "ChooChoo Station",
+    "name:ko": "추추스테이션",
+    "operator": "하이원추추파크",
+    "public_transport": "station",
+    "railway": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 4665237904,
+  "lat": 37.6360935,
+  "lon": 128.5583486,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "진부공영버스정류장",
+    "name:en": "Jinbu Bus Terminal",
+    "name:ja": "珍富公営バス停留場",
+    "name:ko": "진부공영버스정류장"
+  }
+},
+{
+  "type": "node",
+  "id": 4693461947,
+  "lat": 37.5166348,
+  "lon": 128.7269867,
+  "tags": {
+    "name": "구절리",
+    "name:en": "Gujeolli",
+    "name:ko": "구절리",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "구절리",
+    "station": "train",
+    "wikidata": "Q1599080"
+  }
+},
+{
+  "type": "node",
+  "id": 4693461948,
+  "lat": 37.4728673,
+  "lon": 128.7221084,
+  "tags": {
+    "name": "아우라지",
+    "name:en": "Auraji",
+    "name:ko": "아우라지",
+    "network": "코레일",
+    "network:en": "Korail",
+    "network:ko": "코레일",
+    "network:wikidata": "Q18169",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "아우라",
+    "ref:ARS": "0202",
+    "ref:KROIS": "610387",
+    "ref:XROIS": "3900592",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1599376",
+    "wikipedia": "ko:아우라지역"
+  }
+},
+{
+  "type": "node",
+  "id": 4693461949,
+  "lat": 37.4501149,
+  "lon": 128.6683377,
+  "tags": {
+    "name": "나전",
+    "name:en": "Najeon",
+    "name:ko": "나전",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "나전",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1599110"
+  }
+},
+{
+  "type": "node",
+  "id": 4767326624,
+  "lat": 37.1706749,
+  "lon": 128.4496819,
+  "tags": {
+    "name": "청령포",
+    "name:en": "Cheongnyeongpo",
+    "name:ja": "淸泠浦",
+    "name:ja-Hira": "チョンニョンポ",
+    "name:ko": "청령포",
+    "name:ko-Hani": "淸泠浦",
+    "name:zh": "淸泠浦",
+    "name:zh-Hans": "清冷浦",
+    "name:zh-Hant": "淸泠浦",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "청령포",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1599501",
+    "wikipedia": "ko:청령포역"
+  }
+},
+{
+  "type": "node",
+  "id": 4767326709,
+  "lat": 37.1833577,
+  "lon": 128.5091641,
+  "tags": {
+    "name": "탄부",
+    "name:en": "Tanbu",
+    "name:ja": "炭釜",
+    "name:ja-Hira": "タンブ",
+    "name:ko": "탄부",
+    "name:ko-Hani": "炭釜",
+    "name:zh": "炭釜",
+    "name:zh-Hans": "炭釜",
+    "name:zh-Hant": "炭釜",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "탄부",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1599538",
+    "wikipedia": "ko:탄부역"
+  }
+},
+{
+  "type": "node",
+  "id": 4767488289,
+  "lat": 37.1907577,
+  "lon": 128.5552232,
+  "tags": {
+    "name": "연하",
+    "name:en": "Yeonha",
+    "name:ja": "蓮下",
+    "name:ja-Hira": "ヨンハ",
+    "name:ko": "연하",
+    "name:ko-Hani": "蓮下",
+    "name:zh": "蓮下",
+    "name:zh-Hans": "莲下",
+    "name:zh-Hant": "蓮下",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "연하",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1599401",
+    "wikipedia": "ko:연하역"
+  }
+},
+{
+  "type": "node",
+  "id": 4767891477,
+  "lat": 37.2158382,
+  "lon": 128.6975579,
+  "tags": {
+    "abandoned:railway": "station",
+    "name": "함백",
+    "name:en": "Hambaek",
+    "name:ja": "咸白",
+    "name:ja-Hira": "ハンベク",
+    "name:ko": "함백",
+    "name:ko-Hani": "咸白",
+    "name:zh": "咸白",
+    "name:zh-Hans": "咸白",
+    "name:zh-Hant": "咸白",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "함백",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1599564"
+  }
+},
+{
+  "type": "node",
+  "id": 4767891478,
+  "lat": 37.2283884,
+  "lon": 128.6965707,
+  "tags": {
+    "name": "조동",
+    "name:en": "Jodong",
+    "name:ja": "鳥洞",
+    "name:ja-Hira": "チョドン",
+    "name:ko": "조동",
+    "name:ko-Hani": "鳥洞",
+    "name:zh": "鳥洞",
+    "name:zh-Hans": "鸟洞",
+    "name:zh-Hant": "鳥洞",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "조동",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1599479",
+    "wikipedia": "ko:조동역"
+  }
+},
+{
+  "type": "node",
+  "id": 4767891713,
+  "lat": 37.2366767,
+  "lon": 128.7338805,
+  "tags": {
+    "name": "자미원",
+    "name:en": "Jamiwon",
+    "name:ja": "紫味院",
+    "name:ja-Hira": "チャミウォン",
+    "name:ko": "자미원",
+    "name:ko-Hani": "紫味院",
+    "name:zh": "紫味院",
+    "name:zh-Hans": "紫味院",
+    "name:zh-Hant": "紫味院",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "자미원",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1599457",
+    "wikipedia": "ko:자미원역"
+  }
+},
+{
+  "type": "node",
+  "id": 4767891732,
+  "lat": 37.2453412,
+  "lon": 128.7729595,
+  "tags": {
+    "alt_name": "민둥산역",
+    "alt_name:en": "Mindungsan Station",
+    "alt_name:ko": "민둥산역",
+    "name": "민둥산",
+    "name:en": "Mindungsan",
+    "name:ja": "ンドゥン山",
+    "name:ja-Hira": "ンドゥンサン",
+    "name:ko": "민둥산",
+    "name:zh": "禿山",
+    "name:zh-Hans": "秃山",
+    "name:zh-Hant": "禿山",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "민둥산",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1599221",
+    "wikipedia": "ko:민둥산역"
+  }
+},
+{
+  "type": "node",
+  "id": 4779079334,
+  "lat": 37.1517538,
+  "lon": 128.9898642,
+  "tags": {
+    "alt_name": "문곡역",
+    "alt_name:en": "Mungok Station",
+    "alt_name:ko": "문곡역",
+    "name": "문곡",
+    "name:en": "Mungok",
+    "name:ja": "文曲",
+    "name:ja-Hira": "ムンゴク",
+    "name:ko": "문곡",
+    "name:ko-Hani": "文曲",
+    "name:ko-Latn": "Mungok",
+    "name:zh": "文曲",
+    "name:zh-Hans": "文曲",
+    "name:zh-Hant": "文曲",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "문곡",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1599211",
+    "wikipedia": "ko:문곡역"
+  }
+},
+{
+  "type": "node",
+  "id": 4789111065,
+  "lat": 37.2696770,
+  "lon": 128.7396323,
+  "tags": {
+    "name": "별어곡",
+    "name:en": "Byeoreogok",
+    "name:ko": "별어곡",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "별어곡",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1599254"
+  }
+},
+{
+  "type": "node",
+  "id": 4790155124,
+  "lat": 37.3216986,
+  "lon": 128.7125071,
+  "tags": {
+    "name": "선평",
+    "name:en": "Seonpyeong",
+    "name:ko": "선평",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "선평",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q1599306"
+  }
+},
+{
+  "type": "node",
+  "id": 4826452445,
+  "lat": 37.3485297,
+  "lon": 127.8393953,
+  "tags": {
+    "alt_name": "서원주역",
+    "alt_name:en": "Seowonju station",
+    "name": "서원주",
+    "name:en": "Seowonju",
+    "name:ja": "西原州",
+    "name:ja-Hira": "ソウォンジュ",
+    "name:ko": "서원주",
+    "name:ko-Hani": "西原州",
+    "name:zh": "西原州",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "서원주",
+    "start_date": "2020-01-05",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q545380",
+    "wikipedia": "ko:서원주역"
+  }
+},
+{
+  "type": "node",
+  "id": 4880228659,
+  "lat": 37.5619574,
+  "lon": 128.4300343,
+  "tags": {
+    "addr:city": "평창군",
+    "addr:housenumber": "1715",
+    "addr:postcode": "25317",
+    "addr:street": "평창대로",
+    "alt_name": "평창역",
+    "alt_name:en": "Pyeongchang station",
+    "internet_access": "wlan",
+    "name": "평창",
+    "name:en": "Pyeongchang",
+    "name:ja": "平昌",
+    "name:ja-Hira": "ピョンチャン",
+    "name:ko": "평창",
+    "name:ko-Hani": "平昌",
+    "name:zh": "平昌",
+    "name:zh-Hans": "平昌",
+    "name:zh-Hant": "平昌",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "평창",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q31179708",
+    "wikipedia": "ko:평창역"
+  }
+},
+{
+  "type": "node",
+  "id": 4880228662,
+  "lat": 37.5100212,
+  "lon": 128.2212714,
+  "tags": {
+    "alt_name": "둔내역",
+    "alt_name:en": "Dunnae station",
+    "name": "둔내",
+    "name:en": "Dunnae",
+    "name:ja": "屯内",
+    "name:ja-Hira": "トゥンネ",
+    "name:ko": "둔내",
+    "name:ko-Hani": "屯內",
+    "name:zh": "屯內",
+    "name:zh-Hans": "屯内",
+    "name:zh-Hant": "屯內",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "둔내",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q31179696",
+    "wikipedia": "ko:둔내역"
+  }
+},
+{
+  "type": "node",
+  "id": 5007736021,
+  "lat": 38.5083523,
+  "lon": 128.4201722,
+  "tags": {
+    "amenity": "bus_station"
+  }
+},
+{
+  "type": "node",
+  "id": 5008559622,
+  "lat": 37.9219514,
+  "lon": 127.7111779,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "신매대교",
+    "name:en": "sinmeadeagyo(bridge)",
+    "name:ko": "신매대교"
+  }
+},
+{
+  "type": "node",
+  "id": 5073661024,
+  "lat": 37.3229952,
+  "lon": 127.9806464,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "원주혁신도시고속버스정류소",
+    "name:ko": "원주혁신도시고속버스정류소",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 5750036145,
+  "lat": 37.3235052,
+  "lon": 129.0084816,
+  "tags": {
+    "name": "환선굴승강장",
+    "operator": "삼척모노레일",
+    "railway": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 5779355253,
+  "lat": 38.4461010,
+  "lon": 128.4539630,
+  "tags": {
+    "addr:housenumber": "21-2",
+    "addr:street": "거진길",
+    "amenity": "bus_station",
+    "name": "거진종합버스터미널",
+    "name:ko": "거진종합버스터미널",
+    "phone": "033-682-2723"
+  }
+},
+{
+  "type": "node",
+  "id": 5821698813,
+  "lat": 37.8845604,
+  "lon": 127.7166640,
+  "tags": {
+    "name": "춘천",
+    "name:ca": "Chuncheon",
+    "name:de": "Chuncheon",
+    "name:el": "Τσούντσον",
+    "name:en": "Chuncheon",
+    "name:es": "Chuncheon",
+    "name:et": "Chuncheon",
+    "name:eu": "Chuncheon",
+    "name:fr": "Chuncheon",
+    "name:ja": "春川",
+    "name:ja-Hira": "チュンチョン",
+    "name:ko": "춘천",
+    "name:ko-Hani": "春川",
+    "name:lt": "Čunčonas",
+    "name:ru": "Чхунчхон",
+    "name:th": "ชุนช็อน",
+    "name:uk": "Чхунчхон",
+    "name:vi": "Chuncheon",
+    "name:zh": "春川",
+    "name:zh-Hant": "春川",
+    "not:network:wikidata": "Q167674",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "춘천",
+    "station": "train",
+    "train": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q49948"
+  }
+},
+{
+  "type": "node",
+  "id": 5881583344,
+  "lat": 37.8319287,
+  "lon": 127.5571369,
+  "tags": {
+    "name": "굴봉산",
+    "name:en": "Gulbongsan",
+    "name:ja": "屈峰山",
+    "name:ja-Hira": "クルボンサン",
+    "name:ko": "굴봉산",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "굴봉산",
+    "station": "train",
+    "train": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q49966"
+  }
+},
+{
+  "type": "node",
+  "id": 5881583619,
+  "lat": 37.8184357,
+  "lon": 127.7140763,
+  "tags": {
+    "name": "김유정",
+    "name:en": "Gimyujeong",
+    "name:ja": "金裕貞",
+    "name:ja-Hira": "キムユジョン",
+    "name:ko": "김유정",
+    "name:zh": "金裕贞",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "김유정",
+    "station": "train",
+    "train": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q49954"
+  }
+},
+{
+  "type": "node",
+  "id": 5881583631,
+  "lat": 37.8640114,
+  "lon": 127.7239381,
+  "tags": {
+    "name": "남춘천",
+    "name:en": "Namchuncheon",
+    "name:ja": "南春川",
+    "name:ja-Hira": "ナムチュンチョン",
+    "name:ko": "남춘천",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "남춘천",
+    "station": "train",
+    "train": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q49952"
+  }
+},
+{
+  "type": "node",
+  "id": 6031661185,
+  "lat": 37.8998040,
+  "lon": 127.7797986,
+  "tags": {
+    "amenity": "bus_station"
+  }
+},
+{
+  "type": "node",
+  "id": 6353989250,
+  "lat": 37.1543454,
+  "lon": 129.0342354,
+  "tags": {
+    "name": "동백산",
+    "name:en": "Dongbaeksan",
+    "name:ja": "東栢山",
+    "name:ja-Hira": "トンベクサン",
+    "name:ko": "동백산",
+    "name:ko-Hani": "東栢山",
+    "name:zh": "東栢山",
+    "name:zh-Hans": "东柏山",
+    "name:zh-Hant": "東栢山",
+    "operator": "한국철도공사",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "동백산",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q983366",
+    "wikipedia": "ko:동백산역"
+  }
+},
+{
+  "type": "node",
+  "id": 7068570386,
+  "lat": 38.0715700,
+  "lon": 127.5229531,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "사창리버스터미널",
+    "name:en": "Sachang-ri Bus Teminal",
+    "name:ko": "사창리버스터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 7397984719,
+  "lat": 37.4828074,
+  "lon": 128.0104835,
+  "tags": {
+    "name": "횡성",
+    "name:en": "Hoengseong",
+    "name:ja": "横城",
+    "name:ja-Hira": "フェンソン",
+    "name:ko": "횡성",
+    "name:ko-Hani": "橫城",
+    "name:zh": "橫城",
+    "name:zh-Hans": "横城",
+    "name:zh-Hant": "橫城",
+    "official_name": "횡성역",
+    "official_name:en": "Hoengseong Station",
+    "official_name:ja": "横城駅",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "횡성",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q31179710",
+    "wikipedia": "ko:횡성역"
+  }
+},
+{
+  "type": "node",
+  "id": 7634592485,
+  "lat": 38.2070823,
+  "lon": 127.6623913,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "산양리 버스터미널"
+  }
+},
+{
+  "type": "node",
+  "id": 8223919750,
+  "lat": 37.7645200,
+  "lon": 128.8993979,
+  "tags": {
+    "addr:city": "강릉시",
+    "addr:housenumber": "176",
+    "addr:postcode": "25491",
+    "addr:province": "강원특별자치도",
+    "addr:street": "용지로",
+    "alt_name": "강릉역",
+    "alt_name:en": "Gangneung station",
+    "building": "yes",
+    "internet_access": "wlan",
+    "name": "강릉",
+    "name:en": "Gangneung",
+    "name:ja": "江陵",
+    "name:ja-Hira": "カンヌン",
+    "name:ko": "강릉",
+    "name:ko-Hani": "江陵",
+    "name:zh": "江陵",
+    "name:zh-Hans": "江陵",
+    "name:zh-Hant": "江陵",
+    "network": "KTX",
+    "network:wikidata": "Q167674",
+    "note": "\"역\"이라는 단어를 추가하지 마십시오. 이름 = 강릉",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "강릉",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q983377",
+    "wikipedia": "ko:강릉역"
+  }
+},
+{
+  "type": "node",
+  "id": 8305399629,
+  "lat": 37.3164083,
+  "lon": 127.9228206,
+  "tags": {
+    "addr:city": "원주시",
+    "addr:housenumber": "1860",
+    "addr:postcode": "26395",
+    "addr:street": "북원로",
+    "alt_name": "원주역",
+    "name": "원주",
+    "name:en": "Wonju",
+    "name:ja": "原州",
+    "name:ja-Hira": "ウォンジュ",
+    "name:ko": "원주",
+    "name:ko-Hani": "原州",
+    "name:zh": "原州",
+    "name:zh-Hans": "原州",
+    "name:zh-Hant": "原州",
+    "note": "원주\"역\"이름 기입 금지.",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "원주",
+    "start_date": "2021-01-05",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q545473",
+    "wikipedia": "ko:원주역"
+  }
+},
+{
+  "type": "node",
+  "id": 9385057416,
+  "lat": 37.6165930,
+  "lon": 127.7683186,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "양덕원터미널"
+  }
+},
+{
+  "type": "node",
+  "id": 10591459522,
+  "lat": 37.6425685,
+  "lon": 128.5748224,
+  "tags": {
+    "alt_name": "진부역;오대산역",
+    "alt_name:en": "Jinbu station;Odaesan Station",
+    "alt_name:ja": "珍富駅;五台山駅",
+    "alt_name:ja-Hira": "チンブヨク;オデサンヨク",
+    "alt_name:ko-Hani": "珍富驛;五臺山驛",
+    "alt_name:zh": "珍富站;五臺山站",
+    "alt_name:zh-Hans": "珍富站;五台山站",
+    "alt_name:zh-Hant": "珍富站;五臺山站",
+    "name": "진부(오대산)",
+    "name:en": "Jinbu (Odaesan)",
+    "name:ja": "珍富",
+    "name:ja-Hira": "チンブ",
+    "name:ko": "진부(오대산)",
+    "name:zh": "珍富(五臺山)",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "진부",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q31179712",
+    "wikipedia": "ko:진부역"
+  }
+},
+{
+  "type": "node",
+  "id": 12178154628,
+  "lat": 37.3876847,
+  "lon": 127.7870580,
+  "tags": {
+    "name": "간현레일바이크종점",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "train",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12237832341,
+  "lat": 37.1838947,
+  "lon": 129.3238755,
+  "tags": {
+    "addr:city": "삼척시",
+    "addr:housenumber": "94",
+    "addr:postcode": "25957",
+    "addr:province": "강원특별자치도",
+    "addr:street": "옥원이천로",
+    "addr:subdistrict": "옥원리",
+    "addr:town": "원덕읍",
+    "alt_name": "옥원역",
+    "alt_name:en": "Ogwon Station",
+    "alt_name:ko": "옥원역",
+    "name": "옥원",
+    "name:en": "Ogwon",
+    "name:ja": "沃原",
+    "name:ja-Hira": "オグォン",
+    "name:ko": "옥원",
+    "name:ko-Hani": "沃原",
+    "name:zh": "沃原",
+    "name:zh-Hans": "沃原",
+    "name:zh-Hant": "沃原",
+    "network": "코레일",
+    "network:en": "Korail",
+    "network:ko": "코레일",
+    "network:wikidata": "Q18169",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "옥원",
+    "start_date": "2025-01-01",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q126371029"
+  }
+},
+{
+  "type": "node",
+  "id": 12237832342,
+  "lat": 37.2401169,
+  "lon": 129.3265078,
+  "tags": {
+    "addr:city": "삼척시",
+    "addr:housenumber": "266",
+    "addr:postcode": "25956",
+    "addr:province": "강원특별자치도",
+    "addr:street": "임원안길",
+    "addr:subdistrict": "임원리",
+    "addr:town": "원덕읍",
+    "alt_name": "임원역",
+    "alt_name:en": "Imwon Station",
+    "alt_name:ko": "임원역",
+    "name": "임원",
+    "name:en": "Imwon",
+    "name:ja": "臨院",
+    "name:ja-Hira": "イムォン",
+    "name:ko": "임원",
+    "name:ko-Hani": "臨院",
+    "name:zh": "臨院",
+    "name:zh-Hans": "临院",
+    "name:zh-Hant": "臨院",
+    "network": "코레일",
+    "network:en": "Korail",
+    "network:ko": "코레일",
+    "network:wikidata": "Q18169",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "임원",
+    "start_date": "2025-01-01",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q126371037"
+  }
+},
+{
+  "type": "node",
+  "id": 12237832353,
+  "lat": 37.3136408,
+  "lon": 129.2788657,
+  "tags": {
+    "addr:city": "삼척시",
+    "addr:housenumber": "2717",
+    "addr:postcode": "25937",
+    "addr:province": "강원특별자치도",
+    "addr:street": "삼척로",
+    "addr:subdistrict": "초곡리",
+    "addr:town": "근덕면",
+    "alt_name": "근덕역",
+    "alt_name:en": "Geundeok Station",
+    "alt_name:ko": "근덕역",
+    "name": "근덕",
+    "name:en": "Geundeok",
+    "name:ja": "近徳",
+    "name:ja-Hira": "クンドク",
+    "name:ko": "근덕",
+    "name:ko-Hani": "近德",
+    "name:zh": "近德",
+    "name:zh-Hans": "近德",
+    "name:zh-Hant": "近德",
+    "network": "코레일",
+    "network:en": "Korail",
+    "network:ko": "코레일",
+    "network:wikidata": "Q18169",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "근덕",
+    "start_date": "2025-01-01",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q126371045"
+  }
+},
+{
+  "type": "node",
+  "id": 13500722513,
+  "lat": 37.3207151,
+  "lon": 127.9816762,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "원주심사평가원고속버스정류소",
+    "name:ko": "원주심사평가원고속버스정류소",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13676737827,
+  "lat": 37.1759118,
+  "lon": 128.9839970,
+  "tags": {
+    "name": "태백",
+    "name:en": "Taebaek",
+    "name:ja": "太白",
+    "name:ko": "태백",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "태백",
+    "station": "train",
+    "train": "yes",
+    "wikidata": "Q11278108"
+  }
+},
+{
+  "type": "node",
+  "id": 14030266819,
+  "lat": 37.3247944,
+  "lon": 127.9874000,
+  "tags": {
+    "addr:city": "원주시",
+    "addr:district": "반곡동",
+    "addr:postcode": "220170",
+    "addr:province": "강원특별자치도",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "훤주혁신정류장",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 14218784581,
+  "lat": 38.3072418,
+  "lon": 127.2519992,
+  "tags": {
+    "monorail": "yes",
+    "public_transport": "station",
+    "railway": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 14218784588,
+  "lat": 38.3088659,
+  "lon": 127.2513194,
+  "tags": {
+    "monorail": "yes",
+    "public_transport": "station",
+    "railway": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 32081088,
+  "center": {
+    "lat": 37.1766742,
+    "lon": 128.9855941
+  },
+  "tags": {
+    "alt_name": "태백버스터미널",
+    "alt_name:ko": "태백버스터미널; 태백시외버스터미널; 태백터미널",
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "태백버스정류장",
+    "name:en": "Taebaek Bus Terminal",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 32090171,
+  "center": {
+    "lat": 37.1831358,
+    "lon": 128.4654082
+  },
+  "tags": {
+    "alt_name:ko": "영월시외버스터미널",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "영월버스터미널",
+    "name:en": "Yeongweol Bus Terminal",
+    "name:ko": "영월버스터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 168664768,
+  "center": {
+    "lat": 38.0774453,
+    "lon": 128.6259471
+  },
+  "tags": {
+    "addr:city": "양양군",
+    "addr:housename": "(구) 양양시외버스터미널",
+    "addr:housenumber": "23",
+    "addr:street": "양양로",
+    "amenity": "bus_station",
+    "name": "(구) 양양고속시외버스터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 368708591,
+  "center": {
+    "lat": 38.3791803,
+    "lon": 128.4725116
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "commercial",
+    "name": "간성터미널",
+    "name:en": "Ganseong Bus Terminal",
+    "name:ko": "간성터미널"
+  }
+},
+{
+  "type": "way",
+  "id": 455731699,
+  "center": {
+    "lat": 38.1905092,
+    "lon": 128.5987285
+  },
+  "tags": {
+    "addr:city": "속초시",
+    "addr:housenumber": "3988",
+    "addr:postcode": "24885",
+    "addr:province": "강원특별자치도",
+    "addr:street": "동해대로",
+    "addr:subdistrict": "조양동",
+    "air_conditioning": "yes",
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "internet_access": "wlan",
+    "name": "속초고속버스터미널",
+    "name:en": "Sokcho Express Bus Terminal",
+    "name:ja": "束草高速バスターミナル",
+    "name:ko": "속초고속버스터미널",
+    "operator": "동부고속",
+    "public_transport": "station",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 466150269,
+  "center": {
+    "lat": 37.2243366,
+    "lon": 129.0421117
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "도계터미널",
+    "name:en": "Dogye Terminal",
+    "name:ko": "도계터미널",
+    "name:ko-Latn": "Dogyeteomineol",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 469371516,
+  "center": {
+    "lat": 37.6731456,
+    "lon": 128.7049358
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "횡계시외버스터미널",
+    "name:en": "Heonggye Intercity Bus Terminal",
+    "name:ja": "横渓市外バスターミナル",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 470115869,
+  "center": {
+    "lat": 37.7740401,
+    "lon": 128.3906400
+  },
+  "tags": {
+    "addr:city": "홍천군",
+    "addr:province": "강원특별자치도",
+    "addr:town": "내면",
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "내면시외버스터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 470697746,
+  "center": {
+    "lat": 38.1044696,
+    "lon": 127.7043321
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "화천공용버스터미널",
+    "name:ko": "화천공용버스터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 471459405,
+  "center": {
+    "lat": 37.3788451,
+    "lon": 128.6503510
+  },
+  "tags": {
+    "addr:city": "정선군",
+    "addr:housenumber": "1226",
+    "addr:postcode": "26132",
+    "addr:province": "강원특별자치도",
+    "addr:street": "정선로",
+    "addr:town": "정선읍",
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "정선버스터미널",
+    "name:en": "Jeongseon Bus Terminal",
+    "name:ko": "정선버스터미널",
+    "phone": "+82-033-563-9265",
+    "public_transport": "station",
+    "website": "https://map.kakao.com/pubtrans/intercity/timetable?id=BT40408&name=%EC%A0%95%EC%84%A0%EB%B2%84%EC%8A%A4%ED%84%B0%EB%AF%B8%EB%84%90",
+    "website2": "https://transportation.asamaru.net/%EC%8B%9C%EC%99%B8%EB%B2%84%EC%8A%A4/%ED%84%B0%EB%AF%B8%EB%84%90/%EC%A0%95%EC%84%A0%EC%8B%9C%EC%99%B8%EB%B2%84%EC%8A%A4%ED%84%B0%EB%AF%B8%EB%84%90/"
+  }
+},
+{
+  "type": "way",
+  "id": 472085550,
+  "center": {
+    "lat": 38.0658957,
+    "lon": 128.1749438
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 472308899,
+  "center": {
+    "lat": 37.3665203,
+    "lon": 128.3934427
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "평창버스터미널",
+    "name:en": "PyeongChang Bus Terminal",
+    "name:ja": "平昌バスターミナル",
+    "name:zh": "平昌汽车客运站",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 477377610,
+  "center": {
+    "lat": 38.4924647,
+    "lon": 128.4275638
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "name": "대진 시외버스 터미널",
+    "name:ko": "대진 시외버스 터미널"
+  }
+},
+{
+  "type": "way",
+  "id": 477906799,
+  "center": {
+    "lat": 37.1832410,
+    "lon": 128.4656343
+  },
+  "tags": {
+    "addr:city": "영월군",
+    "addr:housenumber": "23",
+    "addr:postcode": "26235",
+    "addr:province": "강원특별자치도",
+    "addr:street": "중앙1로",
+    "addr:town": "영월읍",
+    "alt_name:ko": "영월시외버스터미널",
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "internet_access": "wlan",
+    "name": "영월버스터미널",
+    "name:en": "Yeongweol Bus Terminal",
+    "name:ko": "영월버스터미널",
+    "phone": "+82-033-374-2450",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 478205376,
+  "center": {
+    "lat": 37.8631449,
+    "lon": 127.7184817
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "name": "춘천시외버스터미널",
+    "name:en": "Chuncheon Bus Terminal",
+    "name:ko": "춘천시외버스터미널"
+  }
+},
+{
+  "type": "way",
+  "id": 478539249,
+  "center": {
+    "lat": 37.8646844,
+    "lon": 127.7175342
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "name": "춘천고속버스터미널",
+    "name:en": "Chuncheon Express Bus Terminal",
+    "name:ko": "춘천고속버스터미널",
+    "wikidata": "Q12620051"
+  }
+},
+{
+  "type": "way",
+  "id": 481121884,
+  "center": {
+    "lat": 37.2197158,
+    "lon": 128.8345673
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "고한사북공영버스터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 483392645,
+  "center": {
+    "lat": 38.2110105,
+    "lon": 128.5909274
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "check_date": "2024-04-18",
+    "name": "속초시외버스터미널",
+    "name:en": "Sokcho Intercity Bus Terminal",
+    "name:ja": "束草市外バスターミナル",
+    "name:ko": "속초시외버스터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 573571500,
+  "center": {
+    "lat": 38.1232906,
+    "lon": 128.2029065
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "원통 버스터미널 매표소",
+    "name:ko": "원통 버스터미널 매표소",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 573571506,
+  "center": {
+    "lat": 38.1231969,
+    "lon": 128.2030847
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "원통 버스터미널",
+    "name:ko": "원통 버스터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 681075012,
+  "center": {
+    "lat": 37.5277167,
+    "lon": 129.1040529
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "동해시종합버스터미널",
+    "name:en": "Donghae Bus Terminal",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 684378205,
+  "center": {
+    "lat": 37.1362685,
+    "lon": 128.8360434
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "상동시외버스터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 698739458,
+  "center": {
+    "lat": 38.2076709,
+    "lon": 127.2177075
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "동송시외버스공용터미널",
+    "name:en": "Dongsong Intercity Bus Terminal",
+    "name:ko": "동송시외버스공용터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 957502725,
+  "center": {
+    "lat": 38.2111742,
+    "lon": 128.5908271
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 983860060,
+  "center": {
+    "lat": 37.5003020,
+    "lon": 128.4529604
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1125588467,
+  "center": {
+    "lat": 37.3446547,
+    "lon": 127.9308312
+  },
+  "tags": {
+    "addr:city": "원주시",
+    "addr:housenumber": "171",
+    "addr:postcode": "26436",
+    "addr:street": "서원대로",
+    "amenity": "bus_station",
+    "building": "transportation",
+    "building:levels": "9",
+    "bus": "yes",
+    "internet_access": "wlan",
+    "level": "10",
+    "name": "더블유시티",
+    "name:ko": "더블유시티",
+    "public_transport": "station",
+    "smoking": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1217702161,
+  "center": {
+    "lat": 37.2331838,
+    "lon": 129.3433978
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1218427600,
+  "center": {
+    "lat": 37.1717523,
+    "lon": 129.3372290
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "호산버스정류장",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1297354292,
+  "center": {
+    "lat": 38.0853211,
+    "lon": 128.6299789
+  },
+  "tags": {
+    "addr:city": "양양군",
+    "addr:housenumber": "2700",
+    "addr:province": "강원특별자치도",
+    "addr:street": "동해대로",
+    "addr:town": "양양읍",
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "양양종합여객터미널",
+    "name:en": "Yangyang Bus Terminal",
+    "name:ja": "襄陽綜合バスターミナル",
+    "name:ko": "양양종합여객터미널",
+    "name:zh-Hans": "襄陽綜合客运站",
+    "network": "270",
+    "operator": "(주)동부고속",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1324987895,
+  "center": {
+    "lat": 37.4874380,
+    "lon": 127.9839285
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1375982750,
+  "center": {
+    "lat": 37.3788756,
+    "lon": 128.6505104
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "정선공영버스터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1408589223,
+  "center": {
+    "lat": 37.4298826,
+    "lon": 129.1785859
+  },
+  "tags": {
+    "addr:city": "삼척시",
+    "addr:housenumber": "13",
+    "addr:postcode": "25930",
+    "addr:province": "강원특별자치도",
+    "addr:street": "중앙로",
+    "addr:subdistrict": "사직동",
+    "alt_name": "삼척역",
+    "alt_name:en": "Samcheok Station",
+    "alt_name:ko": "삼척역",
+    "name": "삼척",
+    "name:en": "Samcheok",
+    "name:ja": "三陟",
+    "name:ja-Hira": "サムチョク",
+    "name:ko": "삼척",
+    "name:ko-Hani": "三陟",
+    "name:ko-Latn": "Samcheok",
+    "name:zh": "三陟",
+    "name:zh-Hans": "三陟",
+    "name:zh-Hant": "三陟",
+    "network": "코레일",
+    "network:en": "Korail",
+    "network:ko": "코레일",
+    "network:wikidata": "Q18169",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q1599269",
+    "wikipedia": "ko:삼척역"
+  }
+},
+{
+  "type": "way",
+  "id": 1462259343,
+  "center": {
+    "lat": 38.0715892,
+    "lon": 127.5231964
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1471086595,
+  "center": {
+    "lat": 37.6893166,
+    "lon": 127.8788896
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1473783895,
+  "center": {
+    "lat": 37.6360787,
+    "lon": 128.5583676
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1475930582,
+  "center": {
+    "lat": 38.1077165,
+    "lon": 127.9895317
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1583962946,
+  "center": {
+    "lat": 37.4944523,
+    "lon": 128.8524928
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "임계시외버스터미널",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "relation",
+  "id": 19313016,
+  "center": {
+    "lat": 37.3158229,
+    "lon": 127.9220016
+  },
+  "tags": {
+    "addr:city": "원주시",
+    "addr:housenumber": "1860",
+    "addr:postcode": "26395",
+    "addr:street": "북원로",
+    "building": "train_station;roof",
+    "building:levels": "1",
+    "layer": "1",
+    "network": "KTX",
+    "network:wikidata": "Q167674",
+    "note": "역 이름 기입 금지.",
+    "operator": "한국철도공사",
+    "operator:en": "Korea Railroad Corporation",
+    "operator:ko": "한국철도공사",
+    "operator:short": "KORAIL",
+    "operator:type": "public",
+    "operator:wikidata": "Q18169",
+    "operator:wikipedia": "en:Korail",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2021-01-05",
+    "train": "yes",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

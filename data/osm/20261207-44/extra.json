@@ -1,0 +1,6484 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-06T22:51:03Z",
+    "timestamp_areas_base": "2026-12-06T20:39:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 364709499,
+  "lat": 36.4621427,
+  "lon": 127.1139400,
+  "tags": {
+    "archaeological_site": "tomb",
+    "historic": "tomb",
+    "name": "무령왕릉",
+    "name:en": "Tomb of King Muryeong",
+    "name:ja": "武寧王陵",
+    "name:ko": "무령왕릉",
+    "wikidata": "Q7818619",
+    "wikipedia": "ko:무령왕릉"
+  }
+},
+{
+  "type": "node",
+  "id": 368621375,
+  "lat": 36.3667150,
+  "lon": 127.1876600,
+  "tags": {
+    "name": "갑사계곡",
+    "name:en": "Gapsa Valley",
+    "name:ko": "갑사계곡",
+    "name:ko-Latn": "Gapsagyegok",
+    "tourism": "valley",
+    "tourism_2": "picnic_site"
+  }
+},
+{
+  "type": "node",
+  "id": 368621386,
+  "lat": 36.3587810,
+  "lon": 127.2422064,
+  "tags": {
+    "name": "동학사계곡",
+    "name:en": "Donghaksa Valley",
+    "name:ko": "동학사계곡",
+    "name:ko-Latn": "Donghaksagyegok",
+    "tourism": "valley",
+    "tourism_1": "camp_site",
+    "tourism_2": "picnic_site"
+  }
+},
+{
+  "type": "node",
+  "id": 368631103,
+  "lat": 36.7532660,
+  "lon": 126.2912150,
+  "tags": {
+    "leisure": "nature_reserve",
+    "name": "태안해안 국립공원",
+    "name:en": "Taeanhaean National Park",
+    "name:it": "Parco Nazionale di Taeanhaean",
+    "name:ko": "태안해안 국립공원",
+    "name:ko-Latn": "Taeanhaean Gungnipgongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368633303,
+  "lat": 36.2076429,
+  "lon": 127.0924104,
+  "tags": {
+    "name": "논산관광안내소",
+    "name:en": "Nonsan Tourist Information Center",
+    "name:ko": "논산관광안내소",
+    "name:ko-Latn": "Nonsangwangwangannaeso",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 368633308,
+  "lat": 36.2751454,
+  "lon": 126.9101123,
+  "tags": {
+    "name": "부여관광안내소",
+    "name:en": "Buyeo Tourist Information Center",
+    "name:ko": "부여관광안내소",
+    "name:ko-Latn": "Buyeogwangwangannaeso",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 368633321,
+  "lat": 36.1002327,
+  "lon": 127.5011224,
+  "tags": {
+    "information": "office",
+    "name": "금산관광안내소",
+    "name:en": "Geumsan Tourist Information Center",
+    "name:ko": "금산관광안내소",
+    "name:ko-Latn": "Geumsangwangwangannaeso",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 368633405,
+  "lat": 36.2836200,
+  "lon": 126.9145140,
+  "tags": {
+    "name": "부여군관광안내소",
+    "name:en": "Buyeogun Tourist Information Center",
+    "name:ko": "부여군관광안내소",
+    "name:ko-Latn": "Buyeogungwangwangannaeso",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 368633448,
+  "lat": 36.4613060,
+  "lon": 127.1133382,
+  "tags": {
+    "name": "무령왕릉관광안내소",
+    "name:en": "Muryeongwangneung Tourist Information Center",
+    "name:ja": "武寧王陵観光案内所",
+    "name:ko": "무령왕릉관광안내소",
+    "name:ko-Latn": "Muryeongwangneunggwangwangannaeso",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 368635603,
+  "lat": 36.7830450,
+  "lon": 127.2248760,
+  "tags": {
+    "fee": "no",
+    "historic": "monument",
+    "name": "독립기념관",
+    "name:en": "Independence Hall of Korea",
+    "name:ja": "独立記念館",
+    "name:ko": "독립기념관",
+    "name:ko-Latn": "Dongnipginyeomgwan",
+    "tourism": "museum",
+    "wheelchair": "yes",
+    "wikidata": "Q626811"
+  }
+},
+{
+  "type": "node",
+  "id": 368637025,
+  "lat": 36.7610579,
+  "lon": 126.8672868,
+  "tags": {
+    "name": "아산 레일바이크",
+    "name:en": "Asan Rail Bike",
+    "name:ko": "아산 레일바이크",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 368662927,
+  "lat": 36.7371690,
+  "lon": 127.2989070,
+  "tags": {
+    "name": "천안상록리조트",
+    "name:en": "Cheonansangnok Resort Hotel",
+    "name:ko": "천안상록리조트",
+    "name:ko-Latn": "Cheonansangnongnijoteu",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368663470,
+  "lat": 35.9943040,
+  "lon": 127.4851410,
+  "tags": {
+    "name": "금산무릉콘도",
+    "name:en": "Geumsanmureung Condominium",
+    "name:ko": "금산무릉콘도",
+    "name:ko-Latn": "Geumsanmureungkondo",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368663742,
+  "lat": 36.3012184,
+  "lon": 126.5225331,
+  "tags": {
+    "name": "국군대천콘도",
+    "name:en": "Korea Armed Forces Welfare Agency Daecheon Condo",
+    "name:ko": "육군대천콘도",
+    "name:ko-Latn": "Yukgundaecheonkondo",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368720264,
+  "lat": 36.5845800,
+  "lon": 126.3158460,
+  "tags": {
+    "name": "안면도리모텔",
+    "name:en": "Anmyeondori Motel",
+    "name:ko": "안면도리모텔",
+    "name:ko-Latn": "Anmyeondorimotel",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368728887,
+  "lat": 36.3602750,
+  "lon": 127.2432900,
+  "tags": {
+    "name": "계룡산 스타민박",
+    "name:en": "Gyeryongsan Star Homestay",
+    "name:ko": "계룡산 스타민박",
+    "name:ko-Latn": "Gyeryongsan Seutaminbak",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368728989,
+  "lat": 36.3083770,
+  "lon": 126.5177830,
+  "tags": {
+    "name": "부여민박",
+    "name:en": "Buyeo Homestay",
+    "name:ja": "プヨ民泊",
+    "name:ko": "부여민박",
+    "name:ko-Latn": "Buyeominbak",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368729007,
+  "lat": 36.3085070,
+  "lon": 126.5165890,
+  "tags": {
+    "name": "부여민박",
+    "name:en": "Buyeo Homestay",
+    "name:ko": "부여민박",
+    "name:ko-Latn": "Buyeominbak",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368729022,
+  "lat": 36.3178790,
+  "lon": 126.5093170,
+  "tags": {
+    "name": "대천민박",
+    "name:en": "Daecheon Homestay",
+    "name:ko": "대천민박",
+    "name:ko-Latn": "Daecheonminbak",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368729108,
+  "lat": 36.2286410,
+  "lon": 126.5375430,
+  "tags": {
+    "name": "무창포즐거운민박",
+    "name:en": "Muchangpojeulgeoun Homestay",
+    "name:ko": "무창포즐거운민박",
+    "name:ko-Latn": "Muchangpojeulgeounminbak",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368729113,
+  "lat": 36.3194620,
+  "lon": 126.5089980,
+  "tags": {
+    "name": "대천엘림콘도민박",
+    "name:en": "Daecheonellimkondo Homestay",
+    "name:ko": "대천엘림콘도민박",
+    "name:ko-Latn": "Daecheonellimkondominbak",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368729124,
+  "lat": 36.3194890,
+  "lon": 126.5089860,
+  "tags": {
+    "name": "대천엘림콘도민박",
+    "name:en": "Daecheonellimkondo Homestay",
+    "name:ko": "대천엘림콘도민박",
+    "name:ko-Latn": "Daecheonellimkondominbak",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368731102,
+  "lat": 36.6952870,
+  "lon": 126.1601020,
+  "tags": {
+    "name": "태안민박",
+    "name:en": "Taean Homestay",
+    "name:ko": "태안민박",
+    "name:ko-Latn": "Taeanminbak",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368731415,
+  "lat": 36.5190870,
+  "lon": 126.3440620,
+  "tags": {
+    "name": "금산민박",
+    "name:en": "Geumsan Homestay",
+    "name:ko": "금산민박",
+    "name:ko-Latn": "Geumsanminbak",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368731592,
+  "lat": 36.8437310,
+  "lon": 126.1939790,
+  "tags": {
+    "name": "신두리1번지민박",
+    "name:en": "Sinduri 1 Beonji Homestay",
+    "name:ko": "신두리1번지민박",
+    "name:ko-Latn": "Sinduri 1 Beonjiminbak",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368731614,
+  "lat": 36.6091050,
+  "lon": 126.2907100,
+  "tags": {
+    "name": "안면도 낚시배 및 민박",
+    "name:en": "Anmyeondo Fishing Bae Mich Homestay",
+    "name:ko": "안면도 낚시배 및 민박",
+    "name:ko-Latn": "Anmyeondo Naggsibae Mich Minbak",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 368734721,
+  "lat": 36.1448797,
+  "lon": 126.5023272,
+  "tags": {
+    "name": "서천 해양박물관",
+    "name:en": "Seocheon Haeyang Museum",
+    "name:ko": "서천 해양박물관",
+    "name:ko-Latn": "Seocheon Haeyangbangmulgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368735579,
+  "lat": 36.8893210,
+  "lon": 126.8254290,
+  "tags": {
+    "name": "삽교호곤충박물관",
+    "name:en": "Sapgyoho Insect Museum",
+    "name:ko": "삽교호곤충박물관",
+    "name:ko-Latn": "Sapgyohogonchungbangmulgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368735792,
+  "lat": 36.3261276,
+  "lon": 126.6527305,
+  "tags": {
+    "name": "보령석탄박물관",
+    "name:en": "Boryeongseoktan Museum",
+    "name:ko": "보령석탄박물관",
+    "name:ko-Latn": "Boryeongseoktanbangmulgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368735980,
+  "lat": 36.3729367,
+  "lon": 127.2589713,
+  "tags": {
+    "name": "계룡산민속박물관",
+    "name:en": "Gyeryongsan Folk Museum",
+    "name:ko": "계룡산민속박물관",
+    "name:ko-Latn": "Gyeryongsanminsokbangmulgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368856641,
+  "lat": 36.4286200,
+  "lon": 127.2027880,
+  "tags": {
+    "name": "갑사황토숯찜질방",
+    "name:en": "Gapsahwangtosut Jjimjilbang",
+    "name:ko": "갑사황토숯찜질방",
+    "name:ko-Latn": "Gapsahwangtosutjjimjilbang",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "node",
+  "id": 368857028,
+  "lat": 36.2859400,
+  "lon": 126.9513540,
+  "tags": {
+    "name": "부여찜질방",
+    "name:en": "Buyeo Jjimjilbang",
+    "name:ko": "부여찜질방",
+    "name:ko-Latn": "Buyeojjimjilbang",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "node",
+  "id": 368859606,
+  "lat": 36.7707930,
+  "lon": 127.2065030,
+  "tags": {
+    "leisure": "sauna",
+    "name": "천안대중사우나",
+    "name:en": "Cheonandaejung Sauna",
+    "name:ko": "천안대중사우나",
+    "name:ko-Latn": "Cheonandaejungsauna"
+  }
+},
+{
+  "type": "node",
+  "id": 368859712,
+  "lat": 36.4594190,
+  "lon": 127.1255740,
+  "tags": {
+    "leisure": "sauna",
+    "name": "공주보석사우나",
+    "name:en": "Gongjuboseok Sauna",
+    "name:ko": "공주보석사우나",
+    "name:ko-Latn": "Gongjuboseoksauna"
+  }
+},
+{
+  "type": "node",
+  "id": 368860365,
+  "lat": 36.1010723,
+  "lon": 127.4959611,
+  "tags": {
+    "leisure": "sauna",
+    "name": "엑스포인삼불가마사우나",
+    "name:en": "Ekseupoinsambulgama Sauna",
+    "name:ko": "엑스포인삼불가마사우나",
+    "name:ko-Latn": "Ekseupoinsambulgamasauna"
+  }
+},
+{
+  "type": "node",
+  "id": 368866319,
+  "lat": 36.8128020,
+  "lon": 126.1586510,
+  "tags": {
+    "leisure": "garden",
+    "name": "천리포수목원",
+    "name:en": "Cheollipo Arboretum",
+    "name:ko": "천리포수목원",
+    "name:ko-Latn": "Cheolliposumokwon",
+    "tourism": "picnic_site"
+  }
+},
+{
+  "type": "node",
+  "id": 368866332,
+  "lat": 36.8128020,
+  "lon": 126.1586510,
+  "tags": {
+    "leisure": "garden",
+    "name": "(재단)천리포수목원 (Cheollipo Arboretum)",
+    "name:en": "Cheollipo Arboretum",
+    "name:ko": "(재단)천리포수목원 (Cheollipo Arboretum)",
+    "name:ko-Latn": "( Jaedan ) Cheolliposumokwon",
+    "tourism": "picnic_site"
+  }
+},
+{
+  "type": "node",
+  "id": 368867274,
+  "lat": 36.1325280,
+  "lon": 127.4757750,
+  "tags": {
+    "leisure": "swimming_pool",
+    "name": "금산학생수영장",
+    "name:en": "Geumsan Student Swimming Pool",
+    "name:ko": "금산학생수영장",
+    "name:ko-Latn": "Geumsanhaksaengsuyeongjang",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "node",
+  "id": 368867277,
+  "lat": 36.7984325,
+  "lon": 126.4377215,
+  "tags": {
+    "addr:city": "서산시",
+    "addr:housenumber": "661",
+    "addr:postcode": "31969",
+    "addr:province": "충청남도",
+    "addr:street": "안견로",
+    "addr:subdistrict": "갈산동",
+    "leisure": "swimming_pool",
+    "name": "서산실내수영장",
+    "name:en": "Seosan Inddor Swimming Pool",
+    "name:ko": "서산실내수영장",
+    "name:ko-Latn": "Seosansillaesuyeongjang",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "node",
+  "id": 368871242,
+  "lat": 36.1074020,
+  "lon": 126.8298588,
+  "tags": {
+    "name": "서천학생야영장",
+    "name:en": "Seocheon Student Camping Site",
+    "name:ko": "서천학생야영장",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "node",
+  "id": 368871293,
+  "lat": 36.8012488,
+  "lon": 127.2261511,
+  "tags": {
+    "name": "천안시용연청소년야영장",
+    "name:en": "Cheonansiyongyeon Youth Camping Site",
+    "name:ko": "천안시용연청소년야영장",
+    "name:ko-Latn": "Cheonansiyongyeoncheongsonyeonyayeongjang",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "node",
+  "id": 368874774,
+  "lat": 36.3653800,
+  "lon": 127.2525120,
+  "tags": {
+    "leisure": "sauna",
+    "name": "계룡산온천",
+    "name:en": "Gyeryongsan Hot Spring",
+    "name:ko": "계룡산온천",
+    "name:ko-Latn": "Gyeryongsanoncheon",
+    "natural": "spring"
+  }
+},
+{
+  "type": "node",
+  "id": 368874953,
+  "lat": 36.5989883,
+  "lon": 126.6636413,
+  "tags": {
+    "leisure": "sauna",
+    "name": "홍성온천관광호텔",
+    "name:en": "Hongseong-oncheon Hotel",
+    "name:ko": "홍성온천관광호텔",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368882075,
+  "lat": 36.1009140,
+  "lon": 127.5182250,
+  "tags": {
+    "leisure": "pitch",
+    "leisure_1": "sports_centre",
+    "name": "금산종합운동장",
+    "name:en": "Geumsan Sports Complex",
+    "name:ko": "금산종합운동장",
+    "name:ko-Latn": "Geumsanjonghapundongjang"
+  }
+},
+{
+  "type": "node",
+  "id": 368882233,
+  "lat": 36.6762538,
+  "lon": 126.8613968,
+  "tags": {
+    "leisure": "pitch",
+    "leisure_1": "sports_centre",
+    "name": "예산공설운동장",
+    "name:en": "Yesan Public Stadium",
+    "name:ko": "예산공설운동장",
+    "name:ko-Latn": "Yesangongseolundongjang"
+  }
+},
+{
+  "type": "node",
+  "id": 368882518,
+  "lat": 36.3995890,
+  "lon": 126.4271340,
+  "tags": {
+    "leisure": "marina",
+    "name": "안면도유람선",
+    "name:en": "Anmyeondo Cruise Ship",
+    "name:ko": "안면도유람선",
+    "name:ko-Latn": "Anmyeondoyuramseon"
+  }
+},
+{
+  "type": "node",
+  "id": 368882570,
+  "lat": 36.3330730,
+  "lon": 127.0465460,
+  "tags": {
+    "name": "공주유스호스텔",
+    "name:en": "Gongju Youth Hostel",
+    "name:ko": "공주유스호스텔",
+    "name:ko-Latn": "Gongjuyuseuhoseutel",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "node",
+  "id": 368882592,
+  "lat": 36.2873744,
+  "lon": 126.9090076,
+  "tags": {
+    "name": "삼정부여유스호스텔",
+    "name:en": "Samjeongbuyeo Youth Hostel",
+    "name:ko": "삼정부여유스호스텔",
+    "name:ko-Latn": "Samjeongbuyeoyuseuhoseutel",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "node",
+  "id": 368882624,
+  "lat": 36.3627236,
+  "lon": 127.1429132,
+  "tags": {
+    "name": "갑사 유스호스텔",
+    "name:en": "Gapsa Youth Hostel",
+    "name:ko": "갑사 유스호스텔",
+    "name:ko-Latn": "Gapsa Yuseuhoseutel",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "node",
+  "id": 368882663,
+  "lat": 36.5822680,
+  "lon": 126.3135720,
+  "tags": {
+    "name": "안면도유스호스텔",
+    "name:en": "Anmyeondo Youth Hostel",
+    "name:ko": "안면도유스호스텔",
+    "name:ko-Latn": "Anmyeondoyuseuhoseutel",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "node",
+  "id": 368882725,
+  "lat": 36.2848320,
+  "lon": 126.7172280,
+  "tags": {
+    "name": "자연부여유스호스텔",
+    "name:en": "Jayeonbuyeo Youth Hostel",
+    "name:ko": "자연부여유스호스텔",
+    "name:ko-Latn": "Jayeonbuyeoyuseuhoseutel",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "node",
+  "id": 368898274,
+  "lat": 36.0999807,
+  "lon": 127.5012072,
+  "tags": {
+    "name": "금산인삼종합전시관",
+    "name:en": "Geumsaninsamjonghap Exhibition Hall",
+    "name:ko": "금산인삼종합전시관",
+    "name:ko-Latn": "Geumsaninsamjonghapjeonsigwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368898471,
+  "lat": 36.8882580,
+  "lon": 126.6237650,
+  "tags": {
+    "name": "당진수석전시관",
+    "name:en": "Dangjinsuseok Exhibition Hall",
+    "name:ko": "당진수석전시관",
+    "name:ko-Latn": "Dangjinsuseokjeonsigwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368898586,
+  "lat": 36.1583059,
+  "lon": 127.0089446,
+  "tags": {
+    "name": "논산젓갈전시관",
+    "name:en": "Nonsanjeosgal Exhibition Hall",
+    "name:ko": "논산젓갈전시관",
+    "name:ko-Latn": "Nonsanjeosgaljeonsigwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368944337,
+  "lat": 36.3199870,
+  "lon": 126.5127850,
+  "tags": {
+    "name": "대천비치펜션",
+    "name:en": "Daecheon Beach Pension",
+    "name:ko": "대천비치펜션",
+    "name:ko-Latn": "Daecheonbichipensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368945576,
+  "lat": 36.5037660,
+  "lon": 126.3420890,
+  "tags": {
+    "name": "꽃지미리내펜션",
+    "name:en": "Ggocchimirinae Pansion",
+    "name:ko": "꽃지미리내펜션",
+    "name:ko-Latn": "Ggocchimirinaepensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368945585,
+  "lat": 36.4462420,
+  "lon": 126.3916360,
+  "tags": {
+    "name": "안면도가시버시펜션",
+    "name:en": "Anmyeondogasibeosi Pansion",
+    "name:ko": "안면도가시버시펜션",
+    "name:ko-Latn": "Anmyeondogasibeosipensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368945604,
+  "lat": 36.4292050,
+  "lon": 126.4176160,
+  "tags": {
+    "name": "안면도리멤버펜션",
+    "name:en": "Anmyeondorimembeo Pansion",
+    "name:ko": "안면도리멤버펜션",
+    "name:ko-Latn": "Anmyeondorimembeopensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368945735,
+  "lat": 36.7638970,
+  "lon": 126.1685900,
+  "tags": {
+    "name": "만리포한우리펜션",
+    "name:en": "Mallipohanuri Pansion",
+    "name:ko": "만리포한우리펜션",
+    "name:ko-Latn": "Mallipohanuripensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368945736,
+  "lat": 36.7763070,
+  "lon": 126.1506180,
+  "tags": {
+    "name": "만리포헛개나무펜션",
+    "name:en": "Mallipoheosgaenamu Pansion",
+    "name:ko": "만리포헛개나무펜션",
+    "name:ko-Latn": "Mallipoheosgaenamupensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368945816,
+  "lat": 36.5057070,
+  "lon": 126.3429740,
+  "tags": {
+    "name": "안면도펜션",
+    "name:en": "Anmyeondo Pansion",
+    "name:ko": "안면도펜션",
+    "name:ko-Latn": "Anmyeondopensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368945869,
+  "lat": 36.4904500,
+  "lon": 126.3372160,
+  "tags": {
+    "name": "여름향기와 꽃지펜션",
+    "name:en": "Yeoreumhyanggiwa Ggocchi Pansion",
+    "name:ko": "여름향기와 꽃지펜션",
+    "name:ko-Latn": "Yeoreumhyanggiwa Ggocchipensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368945892,
+  "lat": 36.4938930,
+  "lon": 126.3411270,
+  "tags": {
+    "name": "꽃지바다펜션",
+    "name:en": "Ggocchibada Pansion",
+    "name:ko": "꽃지바다펜션",
+    "name:ko-Latn": "Ggocchibadapensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368946144,
+  "lat": 36.8349060,
+  "lon": 126.1825610,
+  "tags": {
+    "name": "신두리 바다보금자리 펜션",
+    "name:en": "Sinduri Badabogeumjari Pansion",
+    "name:ko": "신두리 바다보금자리 펜션",
+    "name:ko-Latn": "Sinduri Badabogeumjari Pensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368946201,
+  "lat": 36.4136630,
+  "lon": 126.4010490,
+  "tags": {
+    "name": "안면도 시실리 낚시와 펜션",
+    "name:en": "Anmyeondo Sisilli Fishing Wa Pansion",
+    "name:ko": "안면도 시실리 낚시와 펜션",
+    "name:ko-Latn": "Anmyeondo Sisilli Naggsiwa Pensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368946207,
+  "lat": 36.7958700,
+  "lon": 126.1511120,
+  "tags": {
+    "name": "천리포펜션",
+    "name:en": "Cheollipo Pansion",
+    "name:ko": "천리포펜션",
+    "name:ko-Latn": "Cheollipopensyeon",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368950814,
+  "lat": 36.8407770,
+  "lon": 126.1911230,
+  "tags": {
+    "name": "신두리해수욕장",
+    "name:en": "Sinduri Beach",
+    "name:ko": "신두리해수욕장",
+    "name:ko-Latn": "Sindurihaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368950951,
+  "lat": 36.2447836,
+  "lon": 126.5360642,
+  "tags": {
+    "name": "무창포해수욕장",
+    "name:en": "Muchangpo Beach",
+    "name:ko": "무창포해수욕장",
+    "name:ko-Latn": "Muchangpohaesuyokjang",
+    "natural": "beach"
+  }
+},
+{
+  "type": "node",
+  "id": 368953176,
+  "lat": 36.8539940,
+  "lon": 126.9810790,
+  "tags": {
+    "name": "아산온천레져호텔",
+    "name:en": "Asan Hot Spring Leisure Hotel",
+    "name:ko": "아산온천레져호텔",
+    "name:ko-Latn": "Asanoncheollejyeohotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368953189,
+  "lat": 36.8104760,
+  "lon": 127.1477760,
+  "tags": {
+    "name": "천안메트로관광호텔",
+    "name:en": "Cheonan Metro Tourist Hotel",
+    "name:ko": "천안메트로관광호텔",
+    "name:ko-Latn": "Cheonanmeteurogwangwanghotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368953210,
+  "lat": 36.8273780,
+  "lon": 127.1444610,
+  "tags": {
+    "name": "천안센트럴관광호텔",
+    "name:en": "Cheonan Central Tourist Hotel",
+    "name:ko": "천안센트럴관광호텔",
+    "name:ko-Latn": "Cheonansenteureolgwangwanghotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368953305,
+  "lat": 36.3339650,
+  "lon": 126.6226310,
+  "tags": {
+    "name": "보령 힐 호텔",
+    "name:en": "Boryeong Hil Hotel",
+    "name:ko": "보령 힐 호텔",
+    "name:ko-Latn": "Boryeong Hil Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368953311,
+  "lat": 36.3771300,
+  "lon": 126.6283690,
+  "tags": {
+    "name": "보령산장호텔",
+    "name:en": "Boryeong Mountain Villa Hotel",
+    "name:ko": "보령산장호텔",
+    "name:ko-Latn": "Boryeongsanjanghotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368954343,
+  "lat": 36.9020262,
+  "lon": 126.7013887,
+  "tags": {
+    "name": "당진호텔 (Hotel Dangjin)",
+    "name:en": "Hotel Dangjin",
+    "name:ko": "당진호텔 (Hotel Dangjin)",
+    "source": "http://hoteldangjin.com",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368954449,
+  "lat": 36.2916650,
+  "lon": 126.9220180,
+  "tags": {
+    "name": "부여문화관광호텔",
+    "name:en": "Buyeomunhwa Tourist Hotel",
+    "name:ko": "부여문화관광호텔",
+    "name:ko-Latn": "Buyeomunhwagwangwanghotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368954497,
+  "lat": 36.1012950,
+  "lon": 127.4991180,
+  "tags": {
+    "name": "인삼호텔",
+    "name:en": "Insam Hotel",
+    "name:ko-Latn": "Insamhotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 368975265,
+  "lat": 36.4313395,
+  "lon": 126.8435281,
+  "tags": {
+    "name": "칠갑산 자연휴양림",
+    "name:en": "Chilgapsan Forest",
+    "name:ko": "칠갑산 자연휴양림",
+    "name:ko-Latn": "Chilgapsan Jayeonhyuyangnim",
+    "tourism": "picnic_site",
+    "tourism_1": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368975271,
+  "lat": 36.4947850,
+  "lon": 126.3646150,
+  "tags": {
+    "name": "안면도 자연휴양림",
+    "name:en": "Anmyeondo Forest",
+    "name:ko": "안면도 자연휴양림",
+    "name:ko-Latn": "Anmyeondo Jayeonhyuyangnim",
+    "tourism": "picnic_site",
+    "tourism_1": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 368975319,
+  "lat": 36.4527500,
+  "lon": 126.6734160,
+  "tags": {
+    "name": "오서산자연휴양림",
+    "name:en": "Oseosan Forest",
+    "name:ko": "오서산자연휴양림",
+    "name:ko-Latn": "Oseosanjayeonhyuyangnim",
+    "tourism": "picnic_site",
+    "tourism_1": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 415161789,
+  "lat": 36.2642515,
+  "lon": 127.0325887,
+  "tags": {
+    "name": "송국리",
+    "name:en": "Songguk-ri",
+    "name:ko": "송국리",
+    "name:ko-Latn": "Songguk-ri",
+    "place": "village",
+    "wikidata": "Q7561261"
+  }
+},
+{
+  "type": "node",
+  "id": 1696996287,
+  "lat": 36.4643127,
+  "lon": 127.1235547,
+  "tags": {
+    "information": "office",
+    "name": "공산성관광안내소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 1910937899,
+  "lat": 36.4582983,
+  "lon": 126.6593443,
+  "tags": {
+    "ele": "789.9",
+    "name": "오서산",
+    "name:ko": "오서산",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 2624472406,
+  "lat": 36.4619710,
+  "lon": 127.1135903,
+  "tags": {
+    "name": "무령왕릉 전시관",
+    "name:ja": "武寧王陵展示館",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 2625879302,
+  "lat": 36.1107604,
+  "lon": 127.4900726,
+  "tags": {
+    "name": "금산향교",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 3734593060,
+  "lat": 36.7584748,
+  "lon": 127.2790437,
+  "tags": {
+    "historic": "Historic_Site",
+    "name": "천안 김시민 장군 유허지",
+    "name:en": "Historic Site of Kim Si-min"
+  }
+},
+{
+  "type": "node",
+  "id": 4682643795,
+  "lat": 36.8861470,
+  "lon": 127.1590498,
+  "tags": {
+    "information": "guidepost",
+    "name": "충남테크노파크 천안밸리 표지석",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 4683327848,
+  "lat": 36.8171758,
+  "lon": 127.1241711,
+  "tags": {
+    "ele": "158",
+    "name": "봉서산",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 5008559623,
+  "lat": 36.1326675,
+  "lon": 126.5578803,
+  "tags": {
+    "internet_access": "wlan",
+    "name": "서천 공무원 연수원",
+    "name:en": "seocheon training institute for civil servant",
+    "name:ko": "서천 공무원 연수원",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5158430923,
+  "lat": 36.7490393,
+  "lon": 126.5854855,
+  "tags": {
+    "name": "개심사",
+    "name:ko": "개심사",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5359603671,
+  "lat": 36.4604300,
+  "lon": 127.1002920,
+  "tags": {
+    "checkpoint": "cycling",
+    "checkpoint:type": "stamp",
+    "name": "공주보 인증센터",
+    "name:en": "Gongjubo Certification Center",
+    "name:ko": "공주보 인증센터",
+    "opening_hours": "24/7",
+    "operator": "한국수자원공사",
+    "operator:en": "Korea Water Resources Corporation (K-Water)",
+    "self_service": "yes",
+    "source": "bike.go.kr",
+    "supervised": "no",
+    "tourism": "checkpoint",
+    "website": "https://www.bike.go.kr/content.do?key=2006176999425",
+    "wikimedia_commons": "Main menu hide Main page Welcome Community portal Village pump Help center Participate Upload file Recent changes Latest files Random file Contact us Special pages Print/export Download as PDF Printable version Contents hide Beginning Summary Licensing Fi"
+  }
+},
+{
+  "type": "node",
+  "id": 5377252847,
+  "lat": 36.4130234,
+  "lon": 126.8848823,
+  "tags": {
+    "ele": "560",
+    "name": "칠갑산",
+    "name:ko": "칠갑산",
+    "natural": "peak",
+    "wikidata": "Q5098908"
+  }
+},
+{
+  "type": "node",
+  "id": 5590170734,
+  "lat": 36.8185224,
+  "lon": 127.1161318,
+  "tags": {
+    "leisure": "bowling_alley",
+    "name": "천안종합운동장 볼링장",
+    "operator": "천안시시설관리공단"
+  }
+},
+{
+  "type": "node",
+  "id": 5614526152,
+  "lat": 36.4631426,
+  "lon": 127.1264411,
+  "tags": {
+    "addr:housenumber": "280",
+    "addr:street": "웅진로",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "공주 공산성",
+    "name:en": "Gongsanseong Fortress, Gongju",
+    "name:ko": "공주 공산성",
+    "website": "www.cha.go.kr/korea/heritage/search/Culresult_Db_View.jsp?mc=KS_01_02_01&VdkVgwKey=13,00120000,34",
+    "wikidata": "Q12584692",
+    "wikipedia": "ko:공주 공산성"
+  }
+},
+{
+  "type": "node",
+  "id": 5614532061,
+  "lat": 36.3205420,
+  "lon": 126.5066199,
+  "tags": {
+    "leisure": "playground",
+    "name": "대천해수욕장스카이바이크"
+  }
+},
+{
+  "type": "node",
+  "id": 5617186890,
+  "lat": 36.4455152,
+  "lon": 127.1362107,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "공주수원사지"
+  }
+},
+{
+  "type": "node",
+  "id": 5617203330,
+  "lat": 36.4365167,
+  "lon": 127.1263534,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "공주남혈사지"
+  }
+},
+{
+  "type": "node",
+  "id": 6546822856,
+  "lat": 36.7836654,
+  "lon": 126.1456847,
+  "tags": {
+    "name": "만리포황토펜션",
+    "name:ko": "만리포황토펜션",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "node",
+  "id": 7128171659,
+  "lat": 36.7988812,
+  "lon": 126.9794299,
+  "tags": {
+    "addr:city": "아산시",
+    "addr:housenumber": "216",
+    "addr:postcode": "31529",
+    "addr:province": "충청남도",
+    "addr:street": "실옥로",
+    "addr:subdistrict": "실옥동",
+    "name": "아산시생태곤충원",
+    "name:en": "Asan Ecological Environment Insect Museum",
+    "name:ko": "아산시생태곤충원",
+    "phone": "+82 41 538 1980",
+    "tourism": "museum",
+    "website": "https://www.asanfmc.or.kr/insect/"
+  }
+},
+{
+  "type": "node",
+  "id": 7589487877,
+  "lat": 36.0268036,
+  "lon": 126.7198758,
+  "tags": {
+    "garden:type": "botanical",
+    "leisure": "garden",
+    "name": "국립생태원 정문"
+  }
+},
+{
+  "type": "node",
+  "id": 7589487878,
+  "lat": 36.0390584,
+  "lon": 126.7165721,
+  "tags": {
+    "garden:type": "botanical",
+    "leisure": "garden",
+    "name": "국립생태원 후문"
+  }
+},
+{
+  "type": "node",
+  "id": 7609103069,
+  "lat": 36.3423624,
+  "lon": 127.2060396,
+  "tags": {
+    "ele": "846",
+    "name": "계룡산천황봉",
+    "name:ko": "계룡산천황봉",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 7649307797,
+  "lat": 36.7637613,
+  "lon": 127.1751133,
+  "tags": {
+    "historic": "memorial",
+    "inscription": "호남선 고속국도 제25호",
+    "material": "stone",
+    "memorial": "stone",
+    "name": "논산천안고속도로 표지석",
+    "name:ko": "논산천안고속도로 표지석"
+  }
+},
+{
+  "type": "node",
+  "id": 7649307798,
+  "lat": 36.7635103,
+  "lon": 127.1751364,
+  "tags": {
+    "historic": "memorial",
+    "inscription": "호남선 고속국도 제25호",
+    "material": "stone",
+    "memorial": "stone",
+    "name": "논산천안고속도로 표지석",
+    "name:ko": "논산천안고속도로 표지석"
+  }
+},
+{
+  "type": "node",
+  "id": 7655331518,
+  "lat": 36.7612601,
+  "lon": 127.0163865,
+  "tags": {
+    "historic": "monument",
+    "name": "아산읍내동당간지주",
+    "name:en": "Asan Eumnae-dong Flagpole Supports",
+    "name:ko": "아산읍내동당간지주",
+    "name:ko-Hani": "牙山邑內洞幢竿支柱",
+    "wikidata": "Q12605260",
+    "wikipedia": "ko:아산 읍내동 당간지주"
+  }
+},
+{
+  "type": "node",
+  "id": 8027117911,
+  "lat": 36.7135374,
+  "lon": 126.3302975,
+  "tags": {
+    "leisure": "pitch",
+    "name": "태안군 생활체육공원"
+  }
+},
+{
+  "type": "node",
+  "id": 8041928927,
+  "lat": 36.2731706,
+  "lon": 126.9403070,
+  "tags": {
+    "barrier": "city_wall",
+    "height": "5",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "historic": "castle",
+    "material": "stone",
+    "name": "부여 나성",
+    "name:en": "Naseong Fortress, Buyeo",
+    "name:ko": "부여 나성",
+    "ref:whc": "1477",
+    "whc:criteria": "(ii),(iii)",
+    "whc:inscription_date": "2015",
+    "wikidata": "Q16092526",
+    "wikipedia": "ko:부여 나성"
+  }
+},
+{
+  "type": "node",
+  "id": 8045785147,
+  "lat": 36.7121579,
+  "lon": 126.5482660,
+  "tags": {
+    "description": "이 회화나무는 '호야나무'라는 별칭이 있으며 19세기 조선의 가톨릭(천주교) 박해 시기에 가톨릭 신자를 철사로 박해 및 고문을 집행하기도 했으며 현재의 흔적이 고스란히 남아있습니다.",
+    "name": "해미읍성 회화나무",
+    "name:en": "Haemi Fortress Chinese Scholar Tree",
+    "name:ko": "해미읍성 회화나무",
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 8046892990,
+  "lat": 36.6307149,
+  "lon": 126.3784113,
+  "tags": {
+    "name": "서산버드랜드",
+    "name:en": "Seosan Birdland",
+    "name:ko": "서산버드랜드",
+    "tourism": "attraction",
+    "wikidata": "Q29935833",
+    "wikipedia": "ko:서산버드랜드"
+  }
+},
+{
+  "type": "node",
+  "id": 8049205985,
+  "lat": 36.2766206,
+  "lon": 126.9165758,
+  "tags": {
+    "historic": "monument",
+    "name": "부여 평화의 소녀상"
+  }
+},
+{
+  "type": "node",
+  "id": 8223583945,
+  "lat": 36.1023655,
+  "lon": 127.1065306,
+  "tags": {
+    "name": "논산선샤인랜드",
+    "name:en": "Nonsan Sunshine Land",
+    "name:ko": "논산선샤인랜드",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 8774822952,
+  "lat": 36.9923637,
+  "lon": 126.3300254,
+  "tags": {
+    "ele": "152.2",
+    "name": "황금산",
+    "name:en": "Hwanggeum Mountain",
+    "name:ko": "황금산",
+    "name:ko-Hani": "黃金山",
+    "natural": "peak",
+    "wikidata": "Q55736199"
+  }
+},
+{
+  "type": "node",
+  "id": 8815285473,
+  "lat": 36.8194138,
+  "lon": 127.1584550,
+  "tags": {
+    "artist_name": "김서경(Kim Seo-kyung), 김운성(Kim Eun-sung)",
+    "artwork_type": "statue",
+    "historic": "monument",
+    "material": "bronze",
+    "name": "천안 평화의 소녀상",
+    "name:de": "Friedensstatue",
+    "name:en": "Statue of Peace",
+    "name:fr": "Statue de la Paix",
+    "name:it": "Statua della Pace",
+    "name:ja": "平和の少女像",
+    "name:ko": "천안 평화의 소녀상",
+    "name:zh": "慰安婦少女銅像",
+    "name:zh-Hans": "慰安妇少女铜像",
+    "name:zh-Hant": "慰安婦少女銅像",
+    "tourism": "artwork",
+    "wikidata": "Q11482253",
+    "wikipedia": "en:Statue of Peace"
+  }
+},
+{
+  "type": "node",
+  "id": 8946093235,
+  "lat": 36.3000846,
+  "lon": 126.5291800,
+  "tags": {
+    "name": "국군대천콘도2관",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 9288052850,
+  "lat": 36.7988541,
+  "lon": 126.1495038,
+  "tags": {
+    "leisure": "garden",
+    "name": "천리포수목원"
+  }
+},
+{
+  "type": "node",
+  "id": 9336109945,
+  "lat": 36.6026788,
+  "lon": 127.1201928,
+  "tags": {
+    "leisure": "fishing",
+    "name": "공주자연농원낚시터"
+  }
+},
+{
+  "type": "node",
+  "id": 9397939075,
+  "lat": 36.9214573,
+  "lon": 126.7012932,
+  "tags": {
+    "ele": "110",
+    "name": "팔아산",
+    "name:ko": "팔아산",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 9816125821,
+  "lat": 36.8599830,
+  "lon": 126.9773541,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/CN-121",
+    "ele": "286",
+    "name": "금산",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 10066768375,
+  "lat": 36.6082201,
+  "lon": 126.6415402,
+  "tags": {
+    "leisure": "fitness_centre",
+    "name": "홍성문화체육센터"
+  }
+},
+{
+  "type": "node",
+  "id": 10111898150,
+  "lat": 36.5050753,
+  "lon": 126.3445590,
+  "tags": {
+    "addr:city": "태안군",
+    "addr:housenumber": "484",
+    "addr:province": "충청남도",
+    "addr:street": "꽃지해안로",
+    "addr:subdistrict": "승언리",
+    "addr:town": "안면읍",
+    "name": "꽃지화이트펜션",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 10111898211,
+  "lat": 36.5050114,
+  "lon": 126.3426801,
+  "tags": {
+    "addr:city": "태안군",
+    "addr:housenumber": "468",
+    "addr:province": "충청남도",
+    "addr:street": "꽃지해안로",
+    "addr:subdistrict": "승언리",
+    "addr:town": "안면읍",
+    "name": "꽃지해와달펜션",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 10201911267,
+  "lat": 36.7860024,
+  "lon": 126.4536222,
+  "tags": {
+    "castle_type": "tower",
+    "historic": "pillory",
+    "name": "서산동문동당간지주",
+    "name:en": "Flagpole Supports in Dongmun-dong, Seosan City",
+    "name:ko": "서산 동문동 당간지주",
+    "wikidata": "Q16726483",
+    "wikipedia": "ko:서산 동문동 당간지주"
+  }
+},
+{
+  "type": "node",
+  "id": 10251670603,
+  "lat": 36.4812100,
+  "lon": 126.8326400,
+  "tags": {
+    "ele": "209",
+    "name": "우금산",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 10252755450,
+  "lat": 36.7440100,
+  "lon": 126.3965500,
+  "tags": {
+    "ele": "126",
+    "name": "천금산",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 10252755536,
+  "lat": 36.7631194,
+  "lon": 126.4018444,
+  "tags": {
+    "ele": "203.5",
+    "name": "청금산",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 10252755627,
+  "lat": 36.7945972,
+  "lon": 126.2476083,
+  "tags": {
+    "ele": "90.3",
+    "name": "정금산",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 10252758167,
+  "lat": 36.8661820,
+  "lon": 126.9516700,
+  "tags": {
+    "ele": "63",
+    "name": "홍아산",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 10252758177,
+  "lat": 36.8648306,
+  "lon": 126.9950806,
+  "tags": {
+    "ele": "251",
+    "name": "금산",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 10666364155,
+  "lat": 36.8904835,
+  "lon": 127.2934502,
+  "tags": {
+    "name": "대천고개",
+    "natural": "saddle"
+  }
+},
+{
+  "type": "node",
+  "id": 10913218748,
+  "lat": 36.6251209,
+  "lon": 126.3592872,
+  "tags": {
+    "information": "marker",
+    "name": "서산 B지구 방조제",
+    "name:en": "Seosan B District Seawall",
+    "name:ko": "서산 B지구 방조제",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 10913218749,
+  "lat": 36.6008864,
+  "lon": 126.4407833,
+  "tags": {
+    "information": "marker",
+    "name": "서산 A지구 방조제",
+    "name:en": "Seosan A District Seawall",
+    "name:ko": "서산 A지구 방조제",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 10962870960,
+  "lat": 36.5695707,
+  "lon": 126.9855265,
+  "tags": {
+    "ele": "200",
+    "name": "마곡사고개",
+    "natural": "saddle"
+  }
+},
+{
+  "type": "node",
+  "id": 10992252586,
+  "lat": 36.6440434,
+  "lon": 126.7742696,
+  "tags": {
+    "name": "예산추모공원고개",
+    "natural": "saddle"
+  }
+},
+{
+  "type": "node",
+  "id": 11012420178,
+  "lat": 36.3925845,
+  "lon": 126.5011928,
+  "tags": {
+    "ele": "51",
+    "name": "구보령(오포리)고개",
+    "natural": "saddle"
+  }
+},
+{
+  "type": "node",
+  "id": 11161425109,
+  "lat": 36.4439327,
+  "lon": 126.6871476,
+  "tags": {
+    "name": "보령고개",
+    "natural": "saddle"
+  }
+},
+{
+  "type": "node",
+  "id": 11228638617,
+  "lat": 36.7985017,
+  "lon": 126.4394131,
+  "tags": {
+    "leisure": "pitch",
+    "name": "서산풋살축구센터",
+    "name:en": "Seosan Futsal & Football Center",
+    "name:ko": "서산풋살축구센터",
+    "sport": "futsal;soccer"
+  }
+},
+{
+  "type": "node",
+  "id": 11235550233,
+  "lat": 36.7738422,
+  "lon": 126.6052249,
+  "tags": {
+    "historic": "monument",
+    "memorial": "statue",
+    "name": "서산마애삼존불상"
+  }
+},
+{
+  "type": "node",
+  "id": 11469864348,
+  "lat": 36.4961377,
+  "lon": 126.3549861,
+  "tags": {
+    "leisure": "park",
+    "name": "아산정원"
+  }
+},
+{
+  "type": "node",
+  "id": 11469864415,
+  "lat": 36.4978895,
+  "lon": 126.3529735,
+  "tags": {
+    "leisure": "park",
+    "name": "안면도자생수원"
+  }
+},
+{
+  "type": "node",
+  "id": 11687099837,
+  "lat": 36.7910553,
+  "lon": 126.4566750,
+  "tags": {
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "name": "서산향교 은행나무",
+    "name:en": "Seosan Hyanggyo Ginkgo Tree",
+    "name:ko": "서산향교 은행나무",
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 11715709862,
+  "lat": 36.7306212,
+  "lon": 127.0906135,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "천안삼태리마애여래입상"
+  }
+},
+{
+  "type": "node",
+  "id": 11773865848,
+  "lat": 36.5180867,
+  "lon": 126.4840521,
+  "tags": {
+    "access": "yes",
+    "historic": "monument",
+    "name": "홍성보령방조제 준공탑"
+  }
+},
+{
+  "type": "node",
+  "id": 11902592339,
+  "lat": 36.4510494,
+  "lon": 126.8026540,
+  "tags": {
+    "historic": "memorial",
+    "name": "청양군 도로원표"
+  }
+},
+{
+  "type": "node",
+  "id": 11911992939,
+  "lat": 36.4383852,
+  "lon": 126.8844723,
+  "tags": {
+    "name": "칠갑산샬레호텔",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12040274778,
+  "lat": 36.7743401,
+  "lon": 127.2317366,
+  "tags": {
+    "leisure": "pitch",
+    "name": "천안정",
+    "sport": "archery"
+  }
+},
+{
+  "type": "node",
+  "id": 12040274806,
+  "lat": 36.8901373,
+  "lon": 126.9783770,
+  "tags": {
+    "leisure": "pitch",
+    "name": "아산정",
+    "sport": "archery"
+  }
+},
+{
+  "type": "node",
+  "id": 12040274858,
+  "lat": 36.3131265,
+  "lon": 126.6046698,
+  "tags": {
+    "leisure": "pitch",
+    "name": "보령종합경기장 보령정",
+    "sport": "archery"
+  }
+},
+{
+  "type": "node",
+  "id": 12042794860,
+  "lat": 36.3519725,
+  "lon": 126.7559453,
+  "tags": {
+    "name": "부여재",
+    "natural": "saddle"
+  }
+},
+{
+  "type": "node",
+  "id": 12167342543,
+  "lat": 36.1766934,
+  "lon": 127.1483769,
+  "tags": {
+    "historic": "monument",
+    "name": "논산탑정리석탑"
+  }
+},
+{
+  "type": "node",
+  "id": 12175856073,
+  "lat": 36.4543247,
+  "lon": 126.8083219,
+  "tags": {
+    "archaeological_site": "petroglyph",
+    "historic": "archaeological_site",
+    "historic:civilization": "고려",
+    "name": "청양 읍내리 석조여래삼존입상",
+    "name:en": "Stone Standing Buddha Triad in Eumnae-ri, Cheongyang",
+    "name:zh": "靑陽 邑內里 石造如來三尊立像"
+  }
+},
+{
+  "type": "node",
+  "id": 12175856074,
+  "lat": 36.4541675,
+  "lon": 126.8083216,
+  "tags": {
+    "historic": "archaeological_site",
+    "historic:civilization": "고려",
+    "name": "청양 삼층석탑",
+    "name:zh": "靑陽 三層石塔"
+  }
+},
+{
+  "type": "node",
+  "id": 12175884121,
+  "lat": 36.4522951,
+  "lon": 126.8033570,
+  "tags": {
+    "name": "청양터미널갤러리",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 12561171676,
+  "lat": 36.5757976,
+  "lon": 126.6542597,
+  "tags": {
+    "information": "office",
+    "name": "내포문화숲길홍성센터",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 12648825766,
+  "lat": 36.6364907,
+  "lon": 126.6483146,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "홍성상하리미륵불"
+  }
+},
+{
+  "type": "node",
+  "id": 12695909118,
+  "lat": 36.8933502,
+  "lon": 126.6282905,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "당진읍성 남벽"
+  }
+},
+{
+  "type": "node",
+  "id": 12721953507,
+  "lat": 36.4517113,
+  "lon": 127.1224272,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "공주 반죽동 당간지주"
+  }
+},
+{
+  "type": "node",
+  "id": 12721953509,
+  "lat": 36.4544460,
+  "lon": 127.1219661,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "구 공주읍사무소"
+  }
+},
+{
+  "type": "node",
+  "id": 12768178388,
+  "lat": 36.6252420,
+  "lon": 126.3594054,
+  "tags": {
+    "information": "office",
+    "name": "태안군 관광안내소",
+    "name:en": "Taean County Tourist Information Center",
+    "name:ko": "태안군 관광안내소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 12769422394,
+  "lat": 36.9704250,
+  "lon": 126.3358197,
+  "tags": {
+    "addr:city": "서산시",
+    "addr:housenumber": "93-25",
+    "addr:postcode": "31911",
+    "addr:province": "충청남도",
+    "addr:street": "벌천포길",
+    "addr:subdistrict": "오지리",
+    "addr:town": "대산읍",
+    "name": "서산오토캠핑장",
+    "name:en": "Seosan Auto Camping Site",
+    "name:ja": "瑞山オートキャンプ場",
+    "name:ja-Hira": "ソサンオートキャンプじょう",
+    "name:ko": "서산오토캠핑장",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "node",
+  "id": 12808935118,
+  "lat": 36.6641001,
+  "lon": 126.4053379,
+  "tags": {
+    "addr:city": "서산시",
+    "addr:housenumber": "49",
+    "addr:postcode": "32021",
+    "addr:province": "충청남도",
+    "addr:street": "숭덕사1길",
+    "addr:subdistrict": "강당리",
+    "addr:town": "부석면",
+    "name": "서산 숭덕사",
+    "name:en": "Seosan Sungdeoksa",
+    "name:ja": "瑞山崇德祠",
+    "name:ko": "서산 숭덕사",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 12832368594,
+  "lat": 36.2893103,
+  "lon": 126.9154442,
+  "tags": {
+    "access": "yes",
+    "alt_name": "부소산성",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "부소산성",
+    "name:zh": "扶蘇山城",
+    "note": "#BaekjeProject",
+    "project:baekje": "공인",
+    "ref:baekje": "bj-0008"
+  }
+},
+{
+  "type": "node",
+  "id": 12832368600,
+  "lat": 36.2924042,
+  "lon": 126.9121858,
+  "tags": {
+    "name": "낙화암",
+    "natural": "cliff"
+  }
+},
+{
+  "type": "node",
+  "id": 13014792056,
+  "lat": 36.2121308,
+  "lon": 127.2002549,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "논산연산역 급수탑"
+  }
+},
+{
+  "type": "node",
+  "id": 13176419660,
+  "lat": 36.4575367,
+  "lon": 126.8001512,
+  "tags": {
+    "leisure": "fitness_centre",
+    "name": "청양군게이트볼장"
+  }
+},
+{
+  "type": "node",
+  "id": 13183799001,
+  "lat": 36.4530470,
+  "lon": 126.7927666,
+  "tags": {
+    "leisure": "fitness_centre",
+    "name": "청양다목적체육관"
+  }
+},
+{
+  "type": "node",
+  "id": 13185872464,
+  "lat": 36.4535242,
+  "lon": 126.8115835,
+  "tags": {
+    "leisure": "park",
+    "name": "청양지천생태공원"
+  }
+},
+{
+  "type": "node",
+  "id": 13185872465,
+  "lat": 36.4530337,
+  "lon": 126.8099546,
+  "tags": {
+    "garden:type": "botanical",
+    "leisure": "garden",
+    "name": "청양지천생태공원식물관찰장"
+  }
+},
+{
+  "type": "node",
+  "id": 13185872467,
+  "lat": 36.4539027,
+  "lon": 126.8124111,
+  "tags": {
+    "leisure": "playground",
+    "name": "청양지천생태공원놀이터"
+  }
+},
+{
+  "type": "node",
+  "id": 13185876441,
+  "lat": 36.4550296,
+  "lon": 126.8157990,
+  "tags": {
+    "archaeological_site": "향교",
+    "historic": "archaeological_site",
+    "historic:civilization": "조선",
+    "name": "청양향교",
+    "wikidata": "Q18444689",
+    "wikipedia": "ko:청양향교"
+  }
+},
+{
+  "type": "node",
+  "id": 13185876469,
+  "lat": 36.4487936,
+  "lon": 126.8225359,
+  "tags": {
+    "historic": "monument",
+    "name": "청양푸드플랜홍보교육관"
+  }
+},
+{
+  "type": "node",
+  "id": 13185898673,
+  "lat": 36.4240543,
+  "lon": 126.8957407,
+  "tags": {
+    "name": "칠갑산냉천골캠핑장",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "node",
+  "id": 13208258049,
+  "lat": 36.4643449,
+  "lon": 126.9869699,
+  "tags": {
+    "name": "공주교육가족체험장",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "node",
+  "id": 13347813703,
+  "lat": 36.4160103,
+  "lon": 126.9444852,
+  "tags": {
+    "circumference": "6.2",
+    "height": "22",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "name": "청양군 보호수 8-56호",
+    "natural": "tree",
+    "species:wikidata": "Q43284",
+    "species:wikipedia": "ko:은행나무"
+  }
+},
+{
+  "type": "node",
+  "id": 13411773142,
+  "lat": 36.4394722,
+  "lon": 126.5229123,
+  "tags": {
+    "historic": "castle",
+    "name": "보령충청수영성"
+  }
+},
+{
+  "type": "node",
+  "id": 13414962380,
+  "lat": 36.3040646,
+  "lon": 126.9014094,
+  "tags": {
+    "leisure": "resort",
+    "name": "롯데리조트부여"
+  }
+},
+{
+  "type": "node",
+  "id": 13415146296,
+  "lat": 36.4691378,
+  "lon": 127.1175032,
+  "tags": {
+    "historic": "archaeological_site",
+    "name": "공주정지산유적"
+  }
+},
+{
+  "type": "node",
+  "id": 13415146300,
+  "lat": 36.4523325,
+  "lon": 127.1230535,
+  "tags": {
+    "name": "공주하숙마을",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "node",
+  "id": 14053093201,
+  "lat": 36.3574265,
+  "lon": 127.2374805,
+  "tags": {
+    "name": "계룡산콘도텔",
+    "name:ko": "계룡산콘도텔",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 14053093203,
+  "lat": 36.3574298,
+  "lon": 127.2378871,
+  "tags": {
+    "name": "계룡산의아침펜션",
+    "name:ko": "계룡산의아침펜션",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "node",
+  "id": 14134825066,
+  "lat": 36.3495595,
+  "lon": 126.6089886,
+  "tags": {
+    "addr:city": "보령시",
+    "addr:housenumber": "21-16",
+    "addr:postcode": "33433",
+    "addr:province": "충청남도",
+    "addr:street": "큰오랏7길",
+    "leisure": "fitness_centre",
+    "name": "대천엠트레이닝센터"
+  }
+},
+{
+  "type": "node",
+  "id": 14219899692,
+  "lat": 37.0406542,
+  "lon": 126.4548227,
+  "tags": {
+    "cemetery": "grave",
+    "description": "구한말 소난지도 항일의병전쟁에서 전사한 의병들의 합장묘",
+    "heritage": "2",
+    "heritage:operator": "cha",
+    "historic": "tomb",
+    "name": "당진 소난지도 의병총",
+    "name:en": "Dangjin Sonanjido Righteous Army Tomb",
+    "ref:kr:heritage": "79,06920000,34",
+    "tomb": "tumulus",
+    "wikipedia": "ko:소난지도 의병총"
+  }
+},
+{
+  "type": "node",
+  "id": 14349005343,
+  "lat": 36.7686139,
+  "lon": 126.4614381,
+  "tags": {
+    "leisure": "pitch",
+    "name": "서산브이아이피"
+  }
+},
+{
+  "type": "node",
+  "id": 14349006241,
+  "lat": 36.7666428,
+  "lon": 126.4597719,
+  "tags": {
+    "leisure": "pitch",
+    "name": "서산태권도체욱관"
+  }
+},
+{
+  "type": "node",
+  "id": 14355541873,
+  "lat": 36.4529873,
+  "lon": 126.8057764,
+  "tags": {
+    "addr:city": "청양군",
+    "addr:housenumber": "27",
+    "addr:postcode": "33324",
+    "addr:province": "충청남도",
+    "addr:street": "칠갑산로9길",
+    "addr:town": "청양읍",
+    "leisure": "fitness_centre",
+    "name": "청양읍게이트볼장"
+  }
+},
+{
+  "type": "node",
+  "id": 14365030280,
+  "lat": 36.7851069,
+  "lon": 126.4321176,
+  "tags": {
+    "name": "동서트레일 서산 대피소",
+    "tourism": "camp_pitch"
+  }
+},
+{
+  "type": "node",
+  "id": 14379774548,
+  "lat": 36.4223315,
+  "lon": 126.3610928,
+  "tags": {
+    "addr:city": "태안군",
+    "addr:housenumber": "283-31",
+    "addr:postcode": "32170",
+    "addr:province": "충청남도",
+    "addr:street": "큰장돌길",
+    "addr:town": "고남면",
+    "name": "안면도별장바다와모래",
+    "tourism": "chalet"
+  }
+},
+{
+  "type": "node",
+  "id": 14383050699,
+  "lat": 36.4600000,
+  "lon": 126.6587989,
+  "tags": {
+    "gpxicon": "Waypoint",
+    "information": "guidepost",
+    "name": "청소성연 4.0km/오서산 정상 0.2km",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14383050700,
+  "lat": 36.4567934,
+  "lon": 126.6594998,
+  "tags": {
+    "gpxicon": "Waypoint",
+    "information": "guidepost",
+    "name": "청소 성연주차장 3.5km/오서산 자연휴양림 1.6km",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14383050703,
+  "lat": 36.4583878,
+  "lon": 126.6593345,
+  "tags": {
+    "gpxicon": "Waypoint",
+    "historic": "memorial",
+    "name": "오서산 정상석"
+  }
+},
+{
+  "type": "node",
+  "id": 14383050704,
+  "lat": 36.4657967,
+  "lon": 126.6493664,
+  "tags": {
+    "gpxicon": "Waypoint",
+    "information": "guidepost",
+    "name": "오서산 정상 1.8km/문수골 1.6kn",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14383050705,
+  "lat": 36.4641822,
+  "lon": 126.6547667,
+  "tags": {
+    "gpxicon": "Waypoint",
+    "information": "guidepost",
+    "name": "오서산 정상 0.9km/오서정 0.3km/쉰질바위 1.5km",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14383050706,
+  "lat": 36.4648573,
+  "lon": 126.6544795,
+  "tags": {
+    "gpxicon": "Waypoint",
+    "information": "guidepost",
+    "name": "오서산 정상 0.8km/오서 전망대 0.2km/수골 3.5km",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14383050707,
+  "lat": 36.4600310,
+  "lon": 126.6588151,
+  "tags": {
+    "gpxicon": "Waypoint",
+    "information": "guidepost",
+    "name": "오서산 정상 0.2km/오서산 자연휴양림 2.5km/오서산 전망대 1.0km",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14383050708,
+  "lat": 36.4659140,
+  "lon": 126.6493070,
+  "tags": {
+    "gpxicon": "Waypoint",
+    "information": "guidepost",
+    "name": "오서산 전망대 0.5km/정암사 0.9km",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14383050721,
+  "lat": 36.4496908,
+  "lon": 126.6523387,
+  "tags": {
+    "gpxicon": "50",
+    "information": "guidepost",
+    "name": "성연주차장 1.3km/오서산 정상 1.4km",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14383050722,
+  "lat": 36.4584985,
+  "lon": 126.6593891,
+  "tags": {
+    "gpxicon": "50",
+    "information": "guidepost",
+    "name": "오서산 전망대 1.2km /오서산 자연휴양림 1.8km",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 15475481,
+  "center": {
+    "lat": 36.6250060,
+    "lon": 125.5594033
+  },
+  "tags": {
+    "name": "북격렬비도",
+    "name:el": "Μπούκιονγκνιολμπιντο",
+    "name:en": "Bokgyeongnyeolbi-do",
+    "name:ja": "北格列飛島",
+    "natural": "coastline",
+    "place": "islet",
+    "source": "PGS",
+    "wikidata": "Q12599040",
+    "wikipedia": "ko:북격렬비도"
+  }
+},
+{
+  "type": "way",
+  "id": 15475552,
+  "center": {
+    "lat": 36.6116024,
+    "lon": 125.5439248
+  },
+  "tags": {
+    "name": "서격렬비도",
+    "name:el": "Σόγκιονγκνιολμπιντο",
+    "name:en": "Seogyeongnyeolbi-do",
+    "name:ja": "西格列飛島",
+    "natural": "coastline",
+    "place": "islet",
+    "source": "PGS",
+    "wikidata": "Q27951747",
+    "wikipedia": "ko:서격렬비도"
+  }
+},
+{
+  "type": "way",
+  "id": 22782681,
+  "center": {
+    "lat": 36.2954289,
+    "lon": 126.2604899
+  },
+  "tags": {
+    "name": "호도",
+    "name:en": "Hodo",
+    "name:ko": "호도",
+    "name:ko-Hani": "狐島",
+    "name:zh": "狐島",
+    "name:zh-Hans": "狐岛",
+    "name:zh-Hant": "狐島",
+    "natural": "coastline",
+    "place": "island",
+    "wikidata": "Q27283676"
+  }
+},
+{
+  "type": "way",
+  "id": 22783364,
+  "center": {
+    "lat": 36.3952827,
+    "lon": 126.3433595
+  },
+  "tags": {
+    "name": "장고도",
+    "name:en": "Changgo-do",
+    "name:ko-Hani": "長古島",
+    "name:zh": "長古島",
+    "name:zh-Hans": "长古岛",
+    "name:zh-Hant": "長古島",
+    "natural": "coastline",
+    "place": "island",
+    "wikidata": "Q27273015"
+  }
+},
+{
+  "type": "way",
+  "id": 22784558,
+  "center": {
+    "lat": 36.3840588,
+    "lon": 126.4468275
+  },
+  "tags": {
+    "name": "효자도",
+    "name:en": "Hyoja-do",
+    "name:ko-Hani": "孝子島",
+    "name:zh": "孝子島",
+    "name:zh-Hans": "孝子岛",
+    "name:zh-Hant": "孝子島",
+    "natural": "coastline",
+    "place": "island",
+    "wikidata": "Q27283817"
+  }
+},
+{
+  "type": "way",
+  "id": 22784698,
+  "center": {
+    "lat": 36.9078144,
+    "lon": 126.3361604
+  },
+  "tags": {
+    "name": "고파도",
+    "name:en": "Gopa Island",
+    "name:ja": "古波島",
+    "name:ko": "고파도",
+    "name:ko-Hani": "古波島",
+    "name:ko-Kana": "ゴパド",
+    "name:ko-Latn": "Gopado",
+    "name:zh": "古波島",
+    "name:zh-Hans": "古波岛",
+    "name:zh-Hant": "古波島",
+    "natural": "coastline",
+    "place": "island",
+    "wikidata": "Q27280390"
+  }
+},
+{
+  "type": "way",
+  "id": 22785948,
+  "center": {
+    "lat": 36.3409487,
+    "lon": 126.3554543
+  },
+  "tags": {
+    "name": "삽시도",
+    "name:en": "Sapsi-do",
+    "name:ko": "삽시도",
+    "name:ko-Hani": "插矢島",
+    "name:zh": "插矢島",
+    "name:zh-Hans": "插矢岛",
+    "name:zh-Hant": "插矢島",
+    "natural": "coastline",
+    "place": "island",
+    "wikidata": "Q27267814"
+  }
+},
+{
+  "type": "way",
+  "id": 22785967,
+  "center": {
+    "lat": 36.9228012,
+    "lon": 126.3801084
+  },
+  "tags": {
+    "name": "웅도",
+    "name:en": "Ungdo Island",
+    "name:ko": "웅도",
+    "name:ko-Hani": "熊島",
+    "name:zh": "熊島",
+    "name:zh-Hans": "熊岛",
+    "name:zh-Hant": "熊島",
+    "natural": "coastline",
+    "place": "island",
+    "wikidata": "Q27266949",
+    "wikipedia": "ko:웅도 (서산시)"
+  }
+},
+{
+  "type": "way",
+  "id": 22786234,
+  "center": {
+    "lat": 36.5184954,
+    "lon": 126.4403650
+  },
+  "tags": {
+    "name": "죽도",
+    "name:ko": "죽도",
+    "name:ko-Hani": "竹島",
+    "name:zh": "竹島",
+    "name:zh-Hans": "竹岛",
+    "name:zh-Hant": "竹島",
+    "natural": "coastline",
+    "place": "islet",
+    "source": "PGS",
+    "wikidata": "Q12617485",
+    "wikipedia": "ko:죽도 (홍성군)"
+  }
+},
+{
+  "type": "way",
+  "id": 22786333,
+  "center": {
+    "lat": 36.9401268,
+    "lon": 126.3106946
+  },
+  "tags": {
+    "name": "피도",
+    "name:ko": "피도",
+    "natural": "coastline",
+    "place": "islet",
+    "wikidata": "Q27270292"
+  }
+},
+{
+  "type": "way",
+  "id": 22786861,
+  "center": {
+    "lat": 36.2727864,
+    "lon": 126.2661706
+  },
+  "tags": {
+    "name": "녹도",
+    "name:en": "Nokdo",
+    "name:ko": "녹도",
+    "name:ko-Hani": "鹿島",
+    "name:zh": "鹿島",
+    "name:zh-Hans": "鹿岛",
+    "name:zh-Hant": "鹿島",
+    "natural": "coastline",
+    "place": "island",
+    "wikidata": "Q12590488"
+  }
+},
+{
+  "type": "way",
+  "id": 29235469,
+  "center": {
+    "lat": 36.9448708,
+    "lon": 126.8082400
+  },
+  "tags": {
+    "name": "행담도",
+    "name:en": "Haengdam Island",
+    "name:ko": "행담도",
+    "name:ko-Latn": "Haengdamdo",
+    "natural": "coastline",
+    "place": "islet",
+    "wikidata": "Q16175415",
+    "wikipedia": "ko:행담도"
+  }
+},
+{
+  "type": "way",
+  "id": 35359148,
+  "center": {
+    "lat": 36.2543881,
+    "lon": 126.6644081
+  },
+  "tags": {
+    "name": "보령호",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 38023729,
+  "center": {
+    "lat": 36.2892116,
+    "lon": 126.9160746
+  },
+  "tags": {
+    "addr:city": "부여군",
+    "addr:housenumber": "31",
+    "addr:postcode": "33136",
+    "addr:province": "충청남도",
+    "addr:street": "부소로",
+    "addr:town": "부여읍",
+    "area": "yes",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/1477",
+    "historic:civilization": "modern",
+    "name": "부소산성",
+    "name:en": "Busosanseong Fortress",
+    "name:ja": "扶餘 扶蘇山城",
+    "name:ko": "부소산성",
+    "name:ko-Hani": "扶餘 扶蘇山城",
+    "ref:whc": "1477-003",
+    "tourism": "attraction",
+    "whc:criteria": "(ii)(iii)",
+    "whc:inscription_date": "2015"
+  }
+},
+{
+  "type": "way",
+  "id": 84330886,
+  "center": {
+    "lat": 36.8217241,
+    "lon": 127.1467747
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "천안축구센터",
+    "name:en": "Cheonan Football Center",
+    "name:ja": "天安サッカーセンター",
+    "name:ko": "천안축구센터",
+    "name:ko-Hani": "天安蹴球센터",
+    "wikidata": "Q16100070"
+  }
+},
+{
+  "type": "way",
+  "id": 85123447,
+  "center": {
+    "lat": 36.8187419,
+    "lon": 127.1151404
+  },
+  "tags": {
+    "addr:city": "천안시",
+    "addr:street": "번영로",
+    "leisure": "stadium",
+    "name": "천안운동장",
+    "name:en": "Cheonan Stadium",
+    "name:ko": "천안운동장",
+    "name:ko-Hani": "天安運動場",
+    "sport": "multi;soccer;running"
+  }
+},
+{
+  "type": "way",
+  "id": 95469920,
+  "center": {
+    "lat": 36.9897898,
+    "lon": 126.4457005
+  },
+  "tags": {
+    "leisure": "golf_course",
+    "name": "서산수컨트리클럽",
+    "name:en": "Winchest Country Club",
+    "name:ko": "서산수컨트리클럽",
+    "sport": "golf"
+  }
+},
+{
+  "type": "way",
+  "id": 95469925,
+  "center": {
+    "lat": 36.9875787,
+    "lon": 126.4427762
+  },
+  "tags": {
+    "building": "yes",
+    "internet_access": "yes",
+    "name": "서산수리조트 W1",
+    "name:ko": "Seosan Soo Resort W1",
+    "stars": "5",
+    "tourism": "hotel",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 95469937,
+  "center": {
+    "lat": 36.9921876,
+    "lon": 126.4433007
+  },
+  "tags": {
+    "building": "yes",
+    "internet_access": "yes",
+    "name": "서산수리조트",
+    "name:ko": "Seosan Soo Resort",
+    "stars": "5",
+    "tourism": "hotel",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 99653099,
+  "center": {
+    "lat": 36.7131608,
+    "lon": 126.5491280
+  },
+  "tags": {
+    "castle_type": "citadel",
+    "historic": "castle",
+    "historic:civilization": "Joseon",
+    "name": "해미읍성",
+    "name:en": "Haemieupseong Fortress",
+    "name:ko": "해미읍성",
+    "name:ko-Hani": "海美邑城",
+    "name:zh": "海美邑城",
+    "start_date": "1421",
+    "surface": "grass",
+    "tourism": "attraction",
+    "wikidata": "Q625268",
+    "wikipedia": "ko:서산 해미읍성"
+  }
+},
+{
+  "type": "way",
+  "id": 99654516,
+  "center": {
+    "lat": 36.6036740,
+    "lon": 126.4112138
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "간월암",
+    "name:en": "ganwolam (temple)",
+    "name:ko": "간월암",
+    "place": "islet",
+    "religion": "buddhist",
+    "source": "gpx",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 100011532,
+  "center": {
+    "lat": 36.7977803,
+    "lon": 126.4362105
+  },
+  "tags": {
+    "addr:city": "서산시",
+    "addr:housenumber": "661",
+    "addr:postcode": "31969",
+    "addr:province": "충청남도",
+    "addr:street": "안견로",
+    "addr:subdistrict": "갈산동",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "서산시민체육관",
+    "name:en": "Seosan Citizen Gymnasium",
+    "name:ko": "서산시민체육관",
+    "old_name": "서산농어민문화체육센터",
+    "old_name:en": "Seosan Farmers, Fishermen, Culture and Sports Center",
+    "old_name:ko": "서산농어민문화체육센터"
+  }
+},
+{
+  "type": "way",
+  "id": 100011545,
+  "center": {
+    "lat": 36.7978288,
+    "lon": 126.4343269
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "서산종합운동장 주경기장",
+    "name:en": "Seosan Stadium Main Stadium",
+    "name:ko": "서산종합운동장 주경기장",
+    "name:ko-Latn": "Seosanjonghapundongjang"
+  }
+},
+{
+  "type": "way",
+  "id": 100011556,
+  "center": {
+    "lat": 36.7982871,
+    "lon": 126.4377839
+  },
+  "tags": {
+    "addr:city": "서산시",
+    "addr:housenumber": "661",
+    "addr:postcode": "31969",
+    "addr:province": "충청남도",
+    "addr:street": "안견로",
+    "addr:subdistrict": "갈산동",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "서산국민체육센터",
+    "name:en": "Seosan National Sports Center",
+    "name:ko": "서산국민체육센터",
+    "phone": "+82 41-660-2757"
+  }
+},
+{
+  "type": "way",
+  "id": 100103630,
+  "center": {
+    "lat": 37.0446712,
+    "lon": 126.5290958
+  },
+  "tags": {
+    "name": "왜목마을해수욕장",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 119760349,
+  "center": {
+    "lat": 36.1941641,
+    "lon": 127.1034881
+  },
+  "tags": {
+    "leisure": "stadium",
+    "name": "논산시민운동장",
+    "name:en": "Nonsan Civic Stadium",
+    "name:ko": "논산시민운동장",
+    "name:ko-Latn": "Nonsansiminundongjang",
+    "old_name:en": "Nonsan Public Stadium",
+    "old_name:ko": "논산공설운동장",
+    "old_name:ko-Latn": "Nonsangongseolundongjang",
+    "sport": "multi",
+    "wikidata": "Q101445737",
+    "wikipedia": "ko:논산시민운동장"
+  }
+},
+{
+  "type": "way",
+  "id": 121513386,
+  "center": {
+    "lat": 36.6761627,
+    "lon": 126.8617827
+  },
+  "tags": {
+    "leisure": "stadium",
+    "name": "예산공설운동장",
+    "name:en": "Yesan Public Stadium",
+    "name:ko": "예산공설운동장",
+    "name:ko-Latn": "Yesangongseolundongjang",
+    "sport": "multi",
+    "wikidata": "Q77373413"
+  }
+},
+{
+  "type": "way",
+  "id": 134193744,
+  "center": {
+    "lat": 36.3663923,
+    "lon": 127.2447970
+  },
+  "tags": {
+    "name": "계룡산자연사박물관",
+    "name:en": "Gyeryongsan Museum of Natural History",
+    "name:ko": "계룡산자연사박물관",
+    "name:ko-Latn": "Gyeryongsanjayeonsabangmulgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 157482714,
+  "center": {
+    "lat": 36.4654991,
+    "lon": 127.1122089
+  },
+  "tags": {
+    "addr:city": "공주시",
+    "addr:housenumber": "34",
+    "addr:postcode": "32535",
+    "addr:province": "충청남도",
+    "addr:street": "관광단지길",
+    "addr:subdistrict": "웅진동",
+    "air_conditioning": "yes",
+    "building": "yes",
+    "level": "2",
+    "museum": "history",
+    "name": "국립공주박물관",
+    "name:en": "Gongju National Museum",
+    "name:ja": "国立公州博物館",
+    "name:ko-Latn": "Gungnipgongjubangmulgwan",
+    "opening_hours": "Tu-Su 09:00-18:00",
+    "operator": "대한민국 문화체육관광부",
+    "operator:type": "government",
+    "phone": "041-850-6300",
+    "source": "https://gongju.museum.go.kr/gongju/",
+    "tourism": "museum",
+    "website": "https://gongju.museum.go.kr/",
+    "wikidata": "Q626654",
+    "wikimedia_commons": "Category:Gongju National Museum",
+    "wikipedia": "ko:국립공주박물관"
+  }
+},
+{
+  "type": "way",
+  "id": 157482752,
+  "center": {
+    "lat": 36.4627304,
+    "lon": 127.1269579
+  },
+  "tags": {
+    "barrier": "wall",
+    "castle_type": "fortress",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/1477",
+    "historic": "castle",
+    "name": "공산성",
+    "name:en": "Gongsanseong Fortress",
+    "ref:whc": "1477-001",
+    "whc:criteria": "(ii)(iii)",
+    "whc:inscription_date": "2015",
+    "wikidata": "Q12584692",
+    "wikipedia": "en:Gongsanseong"
+  }
+},
+{
+  "type": "way",
+  "id": 170534255,
+  "center": {
+    "lat": 36.8557288,
+    "lon": 126.9807565
+  },
+  "tags": {
+    "name": "아산스파비스",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 199006563,
+  "center": {
+    "lat": 36.8136426,
+    "lon": 127.1524915
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "천안교육지원청 학생수영장",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "way",
+  "id": 218941488,
+  "center": {
+    "lat": 36.7851477,
+    "lon": 127.1683053
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "천안삼거리공원",
+    "name:ko": "천안삼거리공원",
+    "opening_date": "2024-12"
+  }
+},
+{
+  "type": "way",
+  "id": 254608266,
+  "center": {
+    "lat": 36.0821214,
+    "lon": 127.4911173
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "금산운동장"
+  }
+},
+{
+  "type": "way",
+  "id": 281776232,
+  "center": {
+    "lat": 36.2434554,
+    "lon": 126.5337321
+  },
+  "tags": {
+    "access": "yes",
+    "name": "무창포 해수욕장",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 302436405,
+  "center": {
+    "lat": 36.8895282,
+    "lon": 126.8260825
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "삽교호 함상공원",
+    "name:en": "Sapgyoho Hamsang Park",
+    "name:ko": "삽교호 함상공원",
+    "name:ko-Latn": "Sapgyoho Hamsanggongwon"
+  }
+},
+{
+  "type": "way",
+  "id": 366966600,
+  "center": {
+    "lat": 36.2793201,
+    "lon": 126.9148896
+  },
+  "tags": {
+    "access": "yes",
+    "archaeological_site": "temple",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/1477",
+    "historic": "archaeological_site",
+    "historic:civilization": "korean",
+    "leisure": "park",
+    "name": "부여 정림사지",
+    "name:en": "Buyeo Jeongnimsaji",
+    "name:ko": "부여 정림사지",
+    "name:zh": "扶餘 定林寺址",
+    "note": "#BaekjeProject",
+    "project:baekje": "공인",
+    "ref:baekje": "bj-0001",
+    "ref:whc": "1477-004",
+    "whc:criteria": "(ii)(iii)",
+    "whc:inscription_date": "2015",
+    "wikidata": "Q16094566",
+    "wikipedia": "ko:부여 정림사지"
+  }
+},
+{
+  "type": "way",
+  "id": 366966605,
+  "center": {
+    "lat": 36.2763146,
+    "lon": 126.9188707
+  },
+  "tags": {
+    "addr:city": "부여군",
+    "addr:housenumber": "5",
+    "addr:postcode": "33156",
+    "addr:province": "충청남도",
+    "addr:street": "금성로",
+    "addr:town": "부여읍",
+    "building": "yes",
+    "fee": "no",
+    "museum": "history",
+    "name": "국립부여박물관",
+    "name:en": "Buyeo National Museum",
+    "name:ja": "国立扶余博物館",
+    "name:ko": "국립부여박물관",
+    "name:zh": "国立扶余博物馆",
+    "opening_hours": "Tu-Su 09:00-19:00",
+    "phone": "+82 41-833-8562",
+    "tourism": "museum",
+    "website": "https://buyeo.museum.go.kr/",
+    "wikidata": "Q626550"
+  }
+},
+{
+  "type": "way",
+  "id": 366966610,
+  "center": {
+    "lat": 36.3075859,
+    "lon": 126.9071134
+  },
+  "tags": {
+    "name": "백제문화단지",
+    "name:en": "Baekje Cultural Land",
+    "name:ko": "백제문화단지",
+    "tourism": "theme_park",
+    "wikidata": "Q26721245"
+  }
+},
+{
+  "type": "way",
+  "id": 366966611,
+  "center": {
+    "lat": 36.3039721,
+    "lon": 126.9008443
+  },
+  "tags": {
+    "leisure": "resort",
+    "name": "롯데부여리조트",
+    "name:en": "Lotte Buyeo Resort"
+  }
+},
+{
+  "type": "way",
+  "id": 389309257,
+  "center": {
+    "lat": 36.7429511,
+    "lon": 127.2812763
+  },
+  "tags": {
+    "leisure": "golf_course",
+    "name": "천안상록CC",
+    "name:en": "Cheonan Sangnok Country Club",
+    "website": "https://www.sangnokresort.co.kr/main.do?skskType=cc&skskMenu=2_1"
+  }
+},
+{
+  "type": "way",
+  "id": 389322763,
+  "center": {
+    "lat": 36.8032682,
+    "lon": 127.3060956
+  },
+  "tags": {
+    "leisure": "golf_course",
+    "name": "골프존카운티 천안",
+    "name:en": "Golfzon County",
+    "website": "http://www.golfzoncounty.com/gcounty/info/main?cc_code=43"
+  }
+},
+{
+  "type": "way",
+  "id": 468979430,
+  "center": {
+    "lat": 36.7760411,
+    "lon": 126.4498617
+  },
+  "tags": {
+    "addr:city": "서산시",
+    "addr:postcode": "31989",
+    "addr:province": "충청남도",
+    "addr:subdistrict": "읍내동",
+    "leisure": "park",
+    "name": "서산 중앙호수공원",
+    "name:en": "Seosan Jungang Lake Park",
+    "name:ja": "瑞山中央湖水公園",
+    "name:ko": "서산중앙호수공원",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "way",
+  "id": 469417975,
+  "center": {
+    "lat": 36.1138819,
+    "lon": 127.4930840
+  },
+  "tags": {
+    "fountain": "분수",
+    "historic": "Molding",
+    "name": "인삼조형물"
+  }
+},
+{
+  "type": "way",
+  "id": 469652535,
+  "center": {
+    "lat": 36.2837438,
+    "lon": 126.9102987
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "부여구아리백제유적"
+  }
+},
+{
+  "type": "way",
+  "id": 469940286,
+  "center": {
+    "lat": 36.0192629,
+    "lon": 126.7003025
+  },
+  "tags": {
+    "leisure": "swimming_pool",
+    "name": "서천학생수영장"
+  }
+},
+{
+  "type": "way",
+  "id": 471045762,
+  "center": {
+    "lat": 36.8971061,
+    "lon": 126.6232198
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "당진탑동초등학교운동장",
+    "name:ko": "당진탑동초등학교운동장"
+  }
+},
+{
+  "type": "way",
+  "id": 471343622,
+  "center": {
+    "lat": 36.8996069,
+    "lon": 126.6256016
+  },
+  "tags": {
+    "name": "당진천",
+    "name:ko": "당진천",
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 471481021,
+  "center": {
+    "lat": 36.6905792,
+    "lon": 126.8332749
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "예산학생수영장",
+    "name:ko": "예산학생수영장",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "way",
+  "id": 471661178,
+  "center": {
+    "lat": 36.0772119,
+    "lon": 126.7698855
+  },
+  "tags": {
+    "name": "서천식물예술원",
+    "name:en": "Trees Art Garden",
+    "name:ko": "서천식물예술원",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 471835530,
+  "center": {
+    "lat": 36.7979974,
+    "lon": 127.1293709
+  },
+  "tags": {
+    "alt_name": "라마다앙코르호텔",
+    "building": "yes",
+    "building:levels": "21",
+    "name": "천안라마다앙코르호텔",
+    "name:en": "Cheonan Ramada Encore Hotel",
+    "name:ko": "천안라마다앙코르호텔",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 472265679,
+  "center": {
+    "lat": 36.2773695,
+    "lon": 126.9426584
+  },
+  "tags": {
+    "addr:city": "부여군",
+    "addr:housenumber": "61",
+    "addr:postcode": "33161",
+    "addr:province": "충청남도",
+    "addr:street": "왕릉로",
+    "addr:town": "부여읍",
+    "archaeological_site": "tomb",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/1477",
+    "historic": "archaeological_site",
+    "leisure": "park",
+    "name": "능산리고분군 (백제역사유적지구)",
+    "name:en": "Royal Tombs in Neungsan-ri, Buyeo (Baekje Historic Areas)",
+    "name:ja": "扶餘 陵山里 古墳群",
+    "name:ko": "능산리고분군 (백제역사유적지구)",
+    "name:zh": "扶餘 陵山里 古墳群",
+    "ref:whc": "1477-005",
+    "tourism": "attraction",
+    "whc:criteria": "(ii)(iii)",
+    "whc:inscription_date": "2015",
+    "wikidata": "Q12598929",
+    "wikipedia": "ko:부여 능산리 고분군"
+  }
+},
+{
+  "type": "way",
+  "id": 472265680,
+  "center": {
+    "lat": 36.2784879,
+    "lon": 126.9441241
+  },
+  "tags": {
+    "addr:city": "부여군",
+    "addr:housenumber": "61",
+    "addr:postcode": "33161",
+    "addr:province": "충청남도",
+    "addr:street": "왕릉로",
+    "addr:town": "부여읍",
+    "area": "yes",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "historic": "unesco_world_heritage",
+    "name": "능산리고분군 백제왕릉원",
+    "name:en": "Royal Tombs of Baekje (Ancient Tombs in Neungsan-ri, Buyeo)",
+    "name:ja": "扶餘 陵山里 古墳群 百済王陵園",
+    "name:ko": "능산리고분군 백제왕릉원",
+    "name:zh": "扶餘 陵山里 古墳群 百济王陵园",
+    "ref:whc": "1477",
+    "tourism": "attraction",
+    "whc:criteria": "(ii),(iii)",
+    "whc:inscription_date": "2015"
+  }
+},
+{
+  "type": "way",
+  "id": 475187542,
+  "center": {
+    "lat": 36.8202297,
+    "lon": 126.7862229
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "솔뫼성지",
+    "name:ko": "솔뫼성지"
+  }
+},
+{
+  "type": "way",
+  "id": 475282802,
+  "center": {
+    "lat": 36.7993530,
+    "lon": 127.1490335
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "천안남산공원",
+    "name:en": "Cheonan Namsan Park",
+    "name:ko": "천안남산공원",
+    "name:ko-Hani": "天安南山公園"
+  }
+},
+{
+  "type": "way",
+  "id": 475600304,
+  "center": {
+    "lat": 36.7794271,
+    "lon": 127.1634287
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "천안생활체육공원"
+  }
+},
+{
+  "type": "way",
+  "id": 478776067,
+  "center": {
+    "lat": 36.8203605,
+    "lon": 127.1132946
+  },
+  "tags": {
+    "building": "yes",
+    "height": "10",
+    "leisure": "sports_centre",
+    "name": "천안국민체육센터",
+    "name:ja": "天安国民体育センター",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "way",
+  "id": 481319581,
+  "center": {
+    "lat": 36.7866138,
+    "lon": 127.1633803
+  },
+  "tags": {
+    "building": "yes",
+    "name": "천안박물관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 495225199,
+  "center": {
+    "lat": 36.7883979,
+    "lon": 126.1395672
+  },
+  "tags": {
+    "name": "만리포해수욕장",
+    "name:en": "Mallipo Beach",
+    "name:ko": "만리포해수욕장",
+    "name:ko-Hani": "萬里浦海水浴場",
+    "natural": "beach",
+    "short_name": "만리포",
+    "wikidata": "Q97208472",
+    "wikipedia": "ko:만리포해수욕장"
+  }
+},
+{
+  "type": "way",
+  "id": 527389412,
+  "center": {
+    "lat": 36.6037848,
+    "lon": 126.6745702
+  },
+  "tags": {
+    "description": "천변 옆 녹지공원, 자전거 도로 및 산책로",
+    "leisure": "park",
+    "name": "홍성천변 공원",
+    "name:ko": "홍성천변 공원"
+  }
+},
+{
+  "type": "way",
+  "id": 530761831,
+  "center": {
+    "lat": 36.4570849,
+    "lon": 127.1229224
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "공주산성시장 문화공원"
+  }
+},
+{
+  "type": "way",
+  "id": 530824129,
+  "center": {
+    "lat": 36.4468817,
+    "lon": 127.1887799
+  },
+  "tags": {
+    "historic": "archaeological_site",
+    "leisure": "park",
+    "name": "공주 석장리 유적"
+  }
+},
+{
+  "type": "way",
+  "id": 530919730,
+  "center": {
+    "lat": 36.4615639,
+    "lon": 127.1091388
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "pitch",
+    "name": "공주공설운동장",
+    "name:ja": "公州公設運動場",
+    "sport": "multi",
+    "wikidata": "Q101273826"
+  }
+},
+{
+  "type": "way",
+  "id": 544474288,
+  "center": {
+    "lat": 36.1944350,
+    "lon": 127.1069295
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "논산시민공원",
+    "name:en": "Nonsan Simin Park",
+    "name:ko": "논산시민공원"
+  }
+},
+{
+  "type": "way",
+  "id": 545275987,
+  "center": {
+    "lat": 36.8177315,
+    "lon": 127.1728753
+  },
+  "tags": {
+    "historic": "school",
+    "name": "천안향교",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 545795927,
+  "center": {
+    "lat": 36.8235675,
+    "lon": 127.1908880
+  },
+  "tags": {
+    "historic": "monument",
+    "name": "PCC-772 천안함 모형"
+  }
+},
+{
+  "type": "way",
+  "id": 545795929,
+  "center": {
+    "lat": 36.8234890,
+    "lon": 127.1909230
+  },
+  "tags": {
+    "historic": "monument",
+    "name": "천안함 46용사 기념비"
+  }
+},
+{
+  "type": "way",
+  "id": 553187578,
+  "center": {
+    "lat": 36.4697931,
+    "lon": 127.1400815
+  },
+  "tags": {
+    "addr:city": "공주시",
+    "addr:postcode": "32588",
+    "addr:street": "공주대학로",
+    "addr:unit": "56",
+    "building": "school",
+    "level": "2",
+    "name": "공주대학교 박물관",
+    "name:en": "Museum of Kongju National University",
+    "name:zh": "公州大學校博物馆",
+    "opening_hours": "Mo-Fr 10:00-16:00",
+    "operator": "공주대학교",
+    "phone": "+82 418508733",
+    "tourism": "museum",
+    "website": "https://www.kongju.ac.kr/museum"
+  }
+},
+{
+  "type": "way",
+  "id": 553245396,
+  "center": {
+    "lat": 36.4726724,
+    "lon": 127.1425982
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "sauna",
+    "name": "공주건강랜드"
+  }
+},
+{
+  "type": "way",
+  "id": 553658494,
+  "center": {
+    "lat": 36.4656971,
+    "lon": 127.1370355
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "공주국민체육센터"
+  }
+},
+{
+  "type": "way",
+  "id": 557201451,
+  "center": {
+    "lat": 36.4654490,
+    "lon": 127.1419719
+  },
+  "tags": {
+    "name": "공주신관리석실고분",
+    "tourism": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 558646579,
+  "center": {
+    "lat": 36.4596669,
+    "lon": 127.1137478
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "공주보훈공원"
+  }
+},
+{
+  "type": "way",
+  "id": 558646580,
+  "center": {
+    "lat": 36.4622039,
+    "lon": 127.1138185
+  },
+  "tags": {
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/1477",
+    "historic": "archaeological_site",
+    "leisure": "park",
+    "name": "송산리 고분군",
+    "name:en": "Ancient Tombs in Songsan-ri",
+    "name:ko": "송산리 고분군",
+    "ref:whc": "1477-002",
+    "whc:criteria": "(ii)(iii)",
+    "whc:inscription_date": "2015",
+    "wikidata": "Q12584758",
+    "wikipedia": "ko:공주 송산리 고분군"
+  }
+},
+{
+  "type": "way",
+  "id": 558646582,
+  "center": {
+    "lat": 36.4614927,
+    "lon": 127.1118174
+  },
+  "tags": {
+    "building": "yes",
+    "information": "office",
+    "name": "공주관광안내소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 576354214,
+  "center": {
+    "lat": 36.3143944,
+    "lon": 126.6064722
+  },
+  "tags": {
+    "leisure": "stadium",
+    "name": "보령공설운동장",
+    "name:en": "Boryeong Public Stadium"
+  }
+},
+{
+  "type": "way",
+  "id": 585046096,
+  "center": {
+    "lat": 36.4647617,
+    "lon": 126.8150611
+  },
+  "tags": {
+    "leisure": "stadium",
+    "name": "청양군 공설운동장",
+    "name:ko": "청양군 공설운동장"
+  }
+},
+{
+  "type": "way",
+  "id": 589879643,
+  "center": {
+    "lat": 36.4840194,
+    "lon": 127.1306404
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "공주시립 박찬호야구장",
+    "sport": "baseball"
+  }
+},
+{
+  "type": "way",
+  "id": 591698660,
+  "center": {
+    "lat": 36.3112465,
+    "lon": 126.5113080
+  },
+  "tags": {
+    "name": "대천해수욕장",
+    "name:en": "Daecheon beach",
+    "name:ja": "大川海水浴場",
+    "name:ko": "대천해수욕장",
+    "name:ko-Latn": "Daecheonhaesuyokjang",
+    "natural": "beach",
+    "wikidata": "Q12591871",
+    "wikipedia": "en:Daecheon Beach"
+  }
+},
+{
+  "type": "way",
+  "id": 591698920,
+  "center": {
+    "lat": 36.3049026,
+    "lon": 126.5197098
+  },
+  "tags": {
+    "building": "yes",
+    "name": "한화리조트 대천파로스",
+    "name:en": "Hanhwa resort Daecheon Paros",
+    "name:ja": "ハンファリゾート 大川パロス",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 598484255,
+  "center": {
+    "lat": 36.7577681,
+    "lon": 127.2260943
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "천안온천중앙근린공원",
+    "name:ko": "천안온천중앙근린공원"
+  }
+},
+{
+  "type": "way",
+  "id": 598484256,
+  "center": {
+    "lat": 36.7573200,
+    "lon": 127.2236812
+  },
+  "tags": {
+    "addr:housenumber": "200",
+    "addr:street": "종합휴양지로",
+    "name": "대명리조트 천안",
+    "name:en": "Daemyung Resort Cheonan",
+    "name:ko": "대명리조트 천안",
+    "phone": "+82 1588 4888",
+    "tourism": "theme_park",
+    "website": "https://www.daemyungresort.com/ca"
+  }
+},
+{
+  "type": "way",
+  "id": 633128879,
+  "center": {
+    "lat": 36.8071566,
+    "lon": 127.0319435
+  },
+  "tags": {
+    "area": "yes",
+    "name": "현충사",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 636258842,
+  "center": {
+    "lat": 36.5018334,
+    "lon": 127.1477788
+  },
+  "tags": {
+    "building": "yes",
+    "name": "공주민속극박물관",
+    "name:en": "Gongju Folk Drama Museum",
+    "name:ko": "공주민속극박물관",
+    "opening_hours": "Tu-Su 10:00-17:00",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 641786578,
+  "center": {
+    "lat": 36.8432054,
+    "lon": 127.0149558
+  },
+  "tags": {
+    "leisure": "golf_course",
+    "name": "아산CC"
+  }
+},
+{
+  "type": "way",
+  "id": 646980680,
+  "center": {
+    "lat": 36.3306008,
+    "lon": 126.6188530
+  },
+  "tags": {
+    "leisure": "golf_course",
+    "name": "보령베이스CC",
+    "name:en": "Boryeong Base Country Club",
+    "website": "https://www.boryeongbase.co.kr/"
+  }
+},
+{
+  "type": "way",
+  "id": 668298785,
+  "center": {
+    "lat": 36.6907635,
+    "lon": 126.6594166
+  },
+  "tags": {
+    "addr:city": "예산군",
+    "addr:housenumber": "11",
+    "addr:province": "충청남도",
+    "addr:street": "온천단지2로",
+    "addr:subdistrict": "사동리",
+    "addr:town": "덕산면",
+    "building": "yes",
+    "information": "office",
+    "name": "예산군 관광안내소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 708200445,
+  "center": {
+    "lat": 36.4531869,
+    "lon": 126.2370997
+  },
+  "tags": {
+    "name": "내파수도",
+    "natural": "coastline",
+    "place": "islet",
+    "source": "PGS",
+    "wikidata": "Q97196666"
+  }
+},
+{
+  "type": "way",
+  "id": 729672092,
+  "center": {
+    "lat": 36.7844880,
+    "lon": 126.4384285
+  },
+  "tags": {
+    "building": "yes",
+    "level": "13",
+    "name": "베니키아호텔 서산",
+    "name:en": "Benikea Hotel Seosan",
+    "name:ko": "베니키아호텔 서산",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 762833932,
+  "center": {
+    "lat": 36.7981193,
+    "lon": 126.9779056
+  },
+  "tags": {
+    "addr:city": "아산시",
+    "addr:housenumber": "216",
+    "addr:postcode": "31529",
+    "addr:province": "충청남도",
+    "addr:street": "실옥로",
+    "addr:subdistrict": "배미동",
+    "leisure": "park",
+    "name": "아산환경과학공원",
+    "name:en": "Asan Environmental Science Park",
+    "name:ko": "아산환경과학공원"
+  }
+},
+{
+  "type": "way",
+  "id": 793349795,
+  "center": {
+    "lat": 36.8078492,
+    "lon": 127.0316665
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "building",
+    "name": "현충사 구본전"
+  }
+},
+{
+  "type": "way",
+  "id": 793349802,
+  "center": {
+    "lat": 36.8108999,
+    "lon": 127.0357212
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "name": "현충사 이면공묘소"
+  }
+},
+{
+  "type": "way",
+  "id": 793349809,
+  "center": {
+    "lat": 36.8070760,
+    "lon": 127.0330159
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "building",
+    "name": "현충사 정려"
+  }
+},
+{
+  "type": "way",
+  "id": 799263825,
+  "center": {
+    "lat": 36.8172240,
+    "lon": 127.1127779
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "3",
+    "leisure": "pitch",
+    "name": "천안종합운동장 실내테니스장",
+    "name:ko": "천안종합운동장 실내테니스장",
+    "roof:colour": "lightblue",
+    "sport": "tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 812554166,
+  "center": {
+    "lat": 36.0373715,
+    "lon": 126.7177412
+  },
+  "tags": {
+    "garden:type": "botanical",
+    "leisure": "garden",
+    "name": "서천농업생태원"
+  }
+},
+{
+  "type": "way",
+  "id": 812557708,
+  "center": {
+    "lat": 36.0349898,
+    "lon": 126.7216696
+  },
+  "tags": {
+    "garden:type": "botanical",
+    "leisure": "garden",
+    "name": "국립생태원",
+    "name:en": "National Institute of Ecology"
+  }
+},
+{
+  "type": "way",
+  "id": 812713301,
+  "center": {
+    "lat": 36.8321430,
+    "lon": 127.1068553
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "천안 국궁장"
+  }
+},
+{
+  "type": "way",
+  "id": 812713302,
+  "center": {
+    "lat": 36.8328469,
+    "lon": 127.1084695
+  },
+  "tags": {
+    "access": "yes",
+    "leisure": "pitch",
+    "lit": "yes",
+    "name": "천안제3공단 근린체육공원",
+    "sport": "tennis",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 815584375,
+  "center": {
+    "lat": 36.7746138,
+    "lon": 127.1663382
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "천안야구장",
+    "name:en": "Cheonan Baseball Park",
+    "name:ja": "天安野球場",
+    "name:ko": "천안야구장",
+    "sport": "baseball"
+  }
+},
+{
+  "type": "way",
+  "id": 818055836,
+  "center": {
+    "lat": 36.1044069,
+    "lon": 127.0720613
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "논산베이스볼파크"
+  }
+},
+{
+  "type": "way",
+  "id": 822220269,
+  "center": {
+    "lat": 36.4158469,
+    "lon": 126.5899457
+  },
+  "tags": {
+    "historic": "yes",
+    "name": "보령관아문"
+  }
+},
+{
+  "type": "way",
+  "id": 822597902,
+  "center": {
+    "lat": 36.4939879,
+    "lon": 127.1358197
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "공주론볼체육관",
+    "sport": "bowls"
+  }
+},
+{
+  "type": "way",
+  "id": 822597903,
+  "center": {
+    "lat": 36.4934594,
+    "lon": 127.1355278
+  },
+  "tags": {
+    "addr:city": "공주시",
+    "addr:housenumber": "257",
+    "addr:postcode": "32589",
+    "addr:province": "충청남도",
+    "addr:street": "의당로",
+    "addr:subdistrict": "청룡리",
+    "addr:town": "의당면",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "공주시립탁구체육관",
+    "sport": "table_tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 852965678,
+  "center": {
+    "lat": 37.0543294,
+    "lon": 126.4967388
+  },
+  "tags": {
+    "building": "yes",
+    "name": "당진전력문화홍보관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 856215883,
+  "center": {
+    "lat": 36.7781211,
+    "lon": 126.4686899
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "서산중앙고등학교 체육관",
+    "name:en": "Seosan Jungang High School Gymnasium",
+    "name:ko": "서산중앙고등학교 체육관"
+  }
+},
+{
+  "type": "way",
+  "id": 860910100,
+  "center": {
+    "lat": 36.2696836,
+    "lon": 126.9122192
+  },
+  "tags": {
+    "heritage": "yes",
+    "name": "부여 궁남지",
+    "name:en": "Buyeo Gungnamji Pond",
+    "name:ja": "扶餘 宮南池",
+    "name:ko": "부여 궁남지",
+    "name:zh": "扶餘 宮南池",
+    "natural": "water",
+    "tourism": "attraction",
+    "water": "reservoir",
+    "wikidata": "Q16092393",
+    "wikipedia": "ko:궁남지"
+  }
+},
+{
+  "type": "way",
+  "id": 860922352,
+  "center": {
+    "lat": 36.2798392,
+    "lon": 126.9132874
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "archaeological_site",
+    "name": "부여정림사지석불좌상",
+    "name:en": "Stone Seated Buddha at Jeongnimsa Temple Site, Buyeo",
+    "name:ja": "扶餘 定林寺址 石造如來坐像",
+    "name:ko": "부여정림사지석불좌상",
+    "name:zh": "扶餘 定林寺址 石造如來坐像"
+  }
+},
+{
+  "type": "way",
+  "id": 860922355,
+  "center": {
+    "lat": 36.2792103,
+    "lon": 126.9151940
+  },
+  "tags": {
+    "addr:city": "부여군",
+    "addr:housenumber": "83",
+    "addr:postcode": "33150",
+    "addr:province": "충청남도",
+    "addr:street": "정림로",
+    "addr:town": "부여읍",
+    "building": "yes",
+    "fee": "yes",
+    "museum": "history",
+    "name": "정림사지박물관",
+    "name:en": "Jeongnimsaji Museum",
+    "name:ja": "定林寺址博物館",
+    "name:ko": "정림사지박물관",
+    "name:zh": "定林寺址博物馆",
+    "opening_hours": "Mo-Su 09:00-17:00",
+    "phone": "+82 41-832-2721",
+    "tourism": "museum",
+    "website": "www.jeongnimsaji.or.kr"
+  }
+},
+{
+  "type": "way",
+  "id": 861322639,
+  "center": {
+    "lat": 36.2789315,
+    "lon": 126.9443105
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "name": "능산리고분군 7호분",
+    "name:en": "Ancient Tombs in Neungsan-ri, Buyeo No. 7",
+    "name:ko": "능산리고분군 7호분",
+    "tomb": "tumulus"
+  }
+},
+{
+  "type": "way",
+  "id": 862937786,
+  "center": {
+    "lat": 36.2727032,
+    "lon": 126.9399270
+  },
+  "tags": {
+    "barrier": "city_wall",
+    "height": "5",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/1477",
+    "historic": "unesco_world_heritage",
+    "material": "stone",
+    "name": "부여 나성",
+    "name:en": "Naseong Fortress, Buyeo",
+    "name:ko": "부여 나성",
+    "ref:whc": "1477-006",
+    "whc:criteria": "(ii)(iii)",
+    "whc:inscription_date": "2015"
+  }
+},
+{
+  "type": "way",
+  "id": 863270544,
+  "center": {
+    "lat": 36.2786206,
+    "lon": 126.9404099
+  },
+  "tags": {
+    "barrier": "city_wall",
+    "height": "5",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/1477",
+    "historic": "unesco_world_heritage",
+    "material": "stone",
+    "name": "부여 나성",
+    "name:en": "Naseong Fortress, Buyeo",
+    "name:ko": "부여 나성",
+    "ref:whc": "1477-006",
+    "whc:criteria": "(ii)(iii)",
+    "whc:inscription_date": "2015"
+  }
+},
+{
+  "type": "way",
+  "id": 863270545,
+  "center": {
+    "lat": 36.2785903,
+    "lon": 126.9443878
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "name": "능산리고분군 6호분",
+    "name:en": "Ancient Tombs in Neungsan-ri, Buyeo No. 6",
+    "name:ko": "능산리고분군 6호분",
+    "tomb": "tumulus"
+  }
+},
+{
+  "type": "way",
+  "id": 863270546,
+  "center": {
+    "lat": 36.2785598,
+    "lon": 126.9441427
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "name": "능산리고분군 5호분",
+    "name:en": "Ancient Tombs in Neungsan-ri, Buyeo No. 5",
+    "name:ko": "능산리고분군 5호분",
+    "tomb": "tumulus"
+  }
+},
+{
+  "type": "way",
+  "id": 863270547,
+  "center": {
+    "lat": 36.2784170,
+    "lon": 126.9437301
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "name": "능산리고분군 4호분",
+    "name:en": "Ancient Tombs in Neungsan-ri, Buyeo No. 4",
+    "name:ko": "능산리고분군 4호분",
+    "tomb": "tumulus"
+  }
+},
+{
+  "type": "way",
+  "id": 863270548,
+  "center": {
+    "lat": 36.2781789,
+    "lon": 126.9437066
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "name": "능산리고분군 3호분",
+    "name:en": "Ancient Tombs in Neungsan-ri, Buyeo No. 3Ancient Tombs in Neungsan-ri, Buyeo  No.3",
+    "name:ko": "능산리고분군 3호분",
+    "tomb": "tumulus"
+  }
+},
+{
+  "type": "way",
+  "id": 863270549,
+  "center": {
+    "lat": 36.2781881,
+    "lon": 126.9441209
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "name": "능산리고분군 2호분",
+    "name:en": "Ancient Tombs in Neungsan-ri, Buyeo No. 3Ancient Tombs in Neungsan-ri, Buyeo  No.2",
+    "name:ko": "능산리고분군 2호분",
+    "tomb": "tumulus"
+  }
+},
+{
+  "type": "way",
+  "id": 863270550,
+  "center": {
+    "lat": 36.2782478,
+    "lon": 126.9444757
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "name": "능산리고분군 1호분",
+    "name:en": "Ancient Tombs in Neungsan-ri, Buyeo No. 3Ancient Tombs in Neungsan-ri, Buyeo  No.1",
+    "name:ko": "능산리고분군 1호분",
+    "tomb": "tumulus"
+  }
+},
+{
+  "type": "way",
+  "id": 863478853,
+  "center": {
+    "lat": 36.8257690,
+    "lon": 126.4572784
+  },
+  "tags": {
+    "access": "permissive",
+    "leisure": "pitch",
+    "name": "서산야구장 제2구장",
+    "name:en": "Seosan Baseball Stadium Second Field",
+    "name:ko": "서산야구장 제2구장",
+    "sport": "baseball"
+  }
+},
+{
+  "type": "way",
+  "id": 867211384,
+  "center": {
+    "lat": 36.7925105,
+    "lon": 126.4629985
+  },
+  "tags": {
+    "addr:city": "서산시",
+    "addr:housenumber": "136",
+    "addr:postcode": "31967",
+    "addr:province": "충청남도",
+    "addr:street": "서령로",
+    "addr:subdistrict": "동문동",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "서산청소년수련관",
+    "name:en": "Seosan Youth Training Center",
+    "name:ko": "서산청소년수련관"
+  }
+},
+{
+  "type": "way",
+  "id": 892201623,
+  "center": {
+    "lat": 36.7541670,
+    "lon": 126.3115308
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "태안 국민체육센터"
+  }
+},
+{
+  "type": "way",
+  "id": 892305016,
+  "center": {
+    "lat": 36.0577183,
+    "lon": 126.6619531
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "서천종합운동장"
+  }
+},
+{
+  "type": "way",
+  "id": 892305043,
+  "center": {
+    "lat": 36.0594253,
+    "lon": 126.6646611
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "서천 국민체육센터"
+  }
+},
+{
+  "type": "way",
+  "id": 892305047,
+  "center": {
+    "lat": 36.0587793,
+    "lon": 126.6612916
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "서천군 생활체육센터"
+  }
+},
+{
+  "type": "way",
+  "id": 892874476,
+  "center": {
+    "lat": 36.7981417,
+    "lon": 126.1501305
+  },
+  "tags": {
+    "garden:type": "botanical",
+    "leisure": "garden",
+    "name": "천리포수목원",
+    "name:en": "Cheollipo Arboretum",
+    "name:ko": "천리포수목원",
+    "name:ko-Latn": "Cheolliposumokwon",
+    "wikidata": "Q12618857"
+  }
+},
+{
+  "type": "way",
+  "id": 910711579,
+  "center": {
+    "lat": 36.4099728,
+    "lon": 126.8510000
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "칠갑산 장승공원"
+  }
+},
+{
+  "type": "way",
+  "id": 919624575,
+  "center": {
+    "lat": 36.4536321,
+    "lon": 127.1199955
+  },
+  "tags": {
+    "building": "yes",
+    "name": "공주풀꽃문학관",
+    "tourism": "museum",
+    "website": "www.gjliterary.org"
+  }
+},
+{
+  "type": "way",
+  "id": 919624578,
+  "center": {
+    "lat": 36.4544453,
+    "lon": 127.1219731
+  },
+  "tags": {
+    "building": "yes",
+    "name": "공주역사영상관",
+    "name:ja": "公州歴史映像館",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 940888018,
+  "center": {
+    "lat": 36.4644093,
+    "lon": 126.9872832
+  },
+  "tags": {
+    "name": "공주교육가족체험장",
+    "tourism": "camp_pitch"
+  }
+},
+{
+  "type": "way",
+  "id": 975859601,
+  "center": {
+    "lat": 36.7934460,
+    "lon": 127.0520678
+  },
+  "tags": {
+    "addr:city": "아산시",
+    "addr:housenumber": "470-54",
+    "addr:postcode": "31457",
+    "addr:province": "충청남도",
+    "addr:street": "이순신대로",
+    "addr:town": "탕정면",
+    "leisure": "park",
+    "name": "아산신도시 물환경센터 체육공원",
+    "name:en": "Asan Newtown Water Environment Center Sports Park",
+    "name:ko": "아산신도시 물환경센터 체육공원"
+  }
+},
+{
+  "type": "way",
+  "id": 978761875,
+  "center": {
+    "lat": 36.8917790,
+    "lon": 126.8234607
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "삽교호바다공원"
+  }
+},
+{
+  "type": "way",
+  "id": 978805474,
+  "center": {
+    "lat": 36.8899208,
+    "lon": 126.8221671
+  },
+  "tags": {
+    "alt_name:ko": "삽교호놀이동산",
+    "name": "삽교호놀이공원",
+    "name:en": "Sapgyoho Amusement Park",
+    "name:ko": "삽교호놀이공원",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 988457451,
+  "center": {
+    "lat": 36.7569191,
+    "lon": 126.2968503
+  },
+  "tags": {
+    "addr:city": "태안군",
+    "addr:housenumber": "58-16",
+    "addr:province": "충청남도",
+    "addr:street": "경이정1길",
+    "addr:subdistrict": "남문리",
+    "addr:town": "태안읍",
+    "leisure": "park",
+    "name": "태안군 공원",
+    "opening_hours": "00:00-24:00",
+    "operator": "태안군"
+  }
+},
+{
+  "type": "way",
+  "id": 991884241,
+  "center": {
+    "lat": 36.7584888,
+    "lon": 126.2968664
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "1",
+    "historic": "building",
+    "name": "태안향교예절관"
+  }
+},
+{
+  "type": "way",
+  "id": 991884253,
+  "center": {
+    "lat": 36.7590360,
+    "lon": 126.2972611
+  },
+  "tags": {
+    "addr:city": "태안군",
+    "addr:housenumber": "7",
+    "addr:province": "충청남도",
+    "addr:street": "백화1길",
+    "addr:subdistrict": "동문리",
+    "addr:town": "태안읍",
+    "building": "yes",
+    "building:levels": "1",
+    "historic": "building",
+    "name": "태안향교",
+    "start_date": "1407"
+  }
+},
+{
+  "type": "way",
+  "id": 1019640347,
+  "center": {
+    "lat": 36.4703651,
+    "lon": 127.1287152
+  },
+  "tags": {
+    "addr:city": "공주시",
+    "addr:housenumber": "6-33",
+    "addr:postcode": "32573",
+    "addr:street": "전막1길",
+    "building": "yes",
+    "building:levels": "6",
+    "name": "공주 넘버25호텔",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1019739983,
+  "center": {
+    "lat": 36.4704478,
+    "lon": 127.1310794
+  },
+  "tags": {
+    "addr:city": "공주시",
+    "addr:housenumber": "16-11",
+    "addr:postcode": "32573",
+    "addr:street": "전막2길",
+    "building": "yes",
+    "name": "공주 금강호텔",
+    "name:ko": "공주 금강호텔",
+    "tourism": "hotel",
+    "website": "https://www.hotel-kumkang.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1020049843,
+  "center": {
+    "lat": 36.4699207,
+    "lon": 127.1298133
+  },
+  "tags": {
+    "addr:city": "공주시",
+    "addr:housenumber": "10-6",
+    "addr:postcode": "32573",
+    "addr:street": "전막2길",
+    "building": "yes",
+    "name": "호텔공주",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1020049848,
+  "center": {
+    "lat": 36.4698131,
+    "lon": 127.1301421
+  },
+  "tags": {
+    "addr:city": "공주시",
+    "addr:housenumber": "10-10",
+    "addr:postcode": "32573",
+    "addr:street": "전막2길",
+    "building": "yes",
+    "name": "공주INK관광호텔",
+    "name:en": "Gongju Ink Hotel",
+    "tourism": "hotel",
+    "website": "http://gongjuhotel.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1030739910,
+  "center": {
+    "lat": 36.4638597,
+    "lon": 127.1284502
+  },
+  "tags": {
+    "name": "공산성 연지",
+    "natural": "water",
+    "water": "pond",
+    "wikidata": "Q18013213",
+    "wikipedia": "ko:공주 공산성 연지"
+  }
+},
+{
+  "type": "way",
+  "id": 1055827260,
+  "center": {
+    "lat": 36.9933372,
+    "lon": 126.6842467
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "당진야구장",
+    "sport": "baseball"
+  }
+},
+{
+  "type": "way",
+  "id": 1077540470,
+  "center": {
+    "lat": 36.7698186,
+    "lon": 127.0749296
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "아산시 배방스포츠센터",
+    "name:en": "Asan-si Baebang Sports Center",
+    "sport": "swimming;badminton;table_tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 1079782643,
+  "center": {
+    "lat": 36.7123298,
+    "lon": 126.5526282
+  },
+  "tags": {
+    "name": "해미읍성역사캠핑장",
+    "name:en": "Haemieupseong Historic Campground",
+    "name:ko": "해미읍성역사캠핑장",
+    "name:zh": "海美邑城历史营地",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1104210968,
+  "center": {
+    "lat": 36.5599066,
+    "lon": 127.0106749
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "1",
+    "name": "마곡사 성보박물관",
+    "name:en": "Magoksa Temple Museum",
+    "name:ko": "마곡사 성보박물관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1107266517,
+  "center": {
+    "lat": 36.0164645,
+    "lon": 126.6854386
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "서천군민체육관"
+  }
+},
+{
+  "type": "way",
+  "id": 1107670571,
+  "center": {
+    "lat": 36.0227786,
+    "lon": 126.7426710
+  },
+  "tags": {
+    "building": "yes",
+    "museum": "nature",
+    "name": "서천군조류생태전시관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1113707438,
+  "center": {
+    "lat": 36.7864845,
+    "lon": 126.5208554
+  },
+  "tags": {
+    "area": "yes",
+    "historic": "tomb",
+    "name": "서산 부장리 고분군",
+    "name:ko": "서산 부장리 고분군"
+  }
+},
+{
+  "type": "way",
+  "id": 1120709180,
+  "center": {
+    "lat": 36.9226768,
+    "lon": 126.6004950
+  },
+  "tags": {
+    "addr:city": "당진시",
+    "addr:housenumber": "23",
+    "addr:postcode": "31793",
+    "addr:province": "충청남도",
+    "addr:street": "고대로",
+    "addr:subdistrict": "진관리",
+    "addr:town": "고대면",
+    "leisure": "sports_centre;pitch",
+    "name": "당진종합운동장",
+    "name:en": "Dangjin Stadium",
+    "name:ko": "당진종합운동장",
+    "phone": "+82 41 353 4922",
+    "wikidata": "Q18731266",
+    "wikipedia": "ko:당진종합운동장"
+  }
+},
+{
+  "type": "way",
+  "id": 1120709185,
+  "center": {
+    "lat": 36.9241644,
+    "lon": 126.5964663
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "pitch",
+    "name": "당진종합운동장 실내게이트볼장",
+    "name:en": "Dangjin Stadium Indoor Gateball Court",
+    "name:ko": "당진종합운동장 실내게이트볼장",
+    "sport": "gateball"
+  }
+},
+{
+  "type": "way",
+  "id": 1120709197,
+  "center": {
+    "lat": 36.9229142,
+    "lon": 126.5960987
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "당진트레이닝센터",
+    "name:en": "Dangjin Training Center",
+    "name:ko": "당진트레이닝센터",
+    "sport": "fitness"
+  }
+},
+{
+  "type": "way",
+  "id": 1120709198,
+  "center": {
+    "lat": 36.9240938,
+    "lon": 126.5958211
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "pitch",
+    "name": "당진종합운동장 다목적 씨름장",
+    "name:en": "Dangjin Stadium Multi-propose Ssireum Field",
+    "name:ko": "당진종합운동장 다목적 씨름장"
+  }
+},
+{
+  "type": "way",
+  "id": 1120709199,
+  "center": {
+    "lat": 36.9233480,
+    "lon": 126.5959518
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "pitch",
+    "name": "당진종합운동장 실내족구장",
+    "name:en": "Dangjin Stadium Inddor Foot Volleyball Field",
+    "name:ko": "당진종합운동장 실내족구장",
+    "sport": "volleyball"
+  }
+},
+{
+  "type": "way",
+  "id": 1120709201,
+  "center": {
+    "lat": 36.9233418,
+    "lon": 126.5966272
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "당진종합운동장 실외농구장",
+    "name:en": "Dangjin Stadium Outdoor Basketball Field",
+    "name:ko": "당진종합운동장 실외농구장",
+    "sport": "basketball"
+  }
+},
+{
+  "type": "way",
+  "id": 1120709205,
+  "center": {
+    "lat": 36.9225622,
+    "lon": 126.5971803
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "당진실내체육관",
+    "name:en": "Dangjin Indoor Gymnasium",
+    "name:ko": "당진실내체육관"
+  }
+},
+{
+  "type": "way",
+  "id": 1120709206,
+  "center": {
+    "lat": 36.9234600,
+    "lon": 126.6016128
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "당진종합운동장 축구장",
+    "name:en": "Dangjin Stadium Football Stadium",
+    "name:ko": "당진종합운동장 축구장",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 1120709207,
+  "center": {
+    "lat": 36.9235519,
+    "lon": 126.6003711
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "당진종합운동장 테니스장",
+    "name:en": "Dangjin Stadium Tennis Court",
+    "name:ko": "당진종합운동장 테니스장",
+    "sport": "tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 1120941661,
+  "center": {
+    "lat": 36.9012951,
+    "lon": 126.6791308
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "당진늘푸른테니스장",
+    "name:en": "Dangjun Neulrureun Tennis Court",
+    "name:ko": "당진늘푸른테니스장",
+    "sport": "tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 1120941662,
+  "center": {
+    "lat": 36.9009935,
+    "lon": 126.6792884
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "당진늘푸른테니스장",
+    "name:en": "Dangjun Neulrureun Tennis Court",
+    "name:ko": "당진늘푸른테니스장",
+    "sport": "tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 1121946805,
+  "center": {
+    "lat": 36.6876391,
+    "lon": 126.2961245
+  },
+  "tags": {
+    "addr:city": "태안군",
+    "addr:housenumber": "70",
+    "addr:postcode": "32153",
+    "addr:province": "충청남도",
+    "addr:street": "연꽃길",
+    "addr:town": "남면",
+    "fee": "yes",
+    "name": "청산수목원동물농장",
+    "tourism": "zoo"
+  }
+},
+{
+  "type": "way",
+  "id": 1121946948,
+  "center": {
+    "lat": 36.6880278,
+    "lon": 126.2962787
+  },
+  "tags": {
+    "addr:city": "태안군",
+    "addr:housenumber": "70",
+    "addr:postcode": "32153",
+    "addr:province": "충청남도",
+    "addr:street": "연꽃길",
+    "fee": "yes",
+    "name": "청산수목원동물농장",
+    "tourism": "zoo"
+  }
+},
+{
+  "type": "way",
+  "id": 1121948137,
+  "center": {
+    "lat": 36.6770576,
+    "lon": 126.1511679
+  },
+  "tags": {
+    "building": "yes",
+    "museum": "history",
+    "name": "태안해양유물전시관",
+    "name:en": "Taean National Maritime Museum",
+    "name:ko": "태안해양유물전시관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1132863019,
+  "center": {
+    "lat": 36.7982949,
+    "lon": 126.4359004
+  },
+  "tags": {
+    "leisure": "sports_centre;pitch",
+    "name": "서산종합운동장",
+    "name:en": "Seosan Stadium",
+    "name:ko": "서산종합운동장",
+    "name:ko-Hani": "瑞山綜合運動場",
+    "wikidata": "Q42316642",
+    "wikipedia": "ko:서산종합운동장"
+  }
+},
+{
+  "type": "way",
+  "id": 1134184397,
+  "center": {
+    "lat": 36.7994263,
+    "lon": 126.4382764
+  },
+  "tags": {
+    "addr:city": "서산시",
+    "addr:housenumber": "661",
+    "addr:postcode": "31969",
+    "addr:province": "충청남도",
+    "addr:street": "안견로",
+    "addr:subdistrict": "갈산동",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "서산어울림체육관",
+    "name:en": "Seosan Eoullim Gymnasium",
+    "name:ko": "서산어울림체육관",
+    "phone": "+81 41-660-2079"
+  }
+},
+{
+  "type": "way",
+  "id": 1136955607,
+  "center": {
+    "lat": 36.4876463,
+    "lon": 126.3342102
+  },
+  "tags": {
+    "name": "꽃지해수욕장",
+    "name:en": "Ggotji Beach",
+    "name:ko": "꽃지해수욕장",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1146876054,
+  "center": {
+    "lat": 36.7808857,
+    "lon": 127.0033066
+  },
+  "tags": {
+    "building": "yes",
+    "information": "office",
+    "name": "온양온천역 관광안내소",
+    "name:en": "Onyangoncheon Station Tourist Information Center",
+    "name:ko": "온양온천역 관광안내소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 1151438126,
+  "center": {
+    "lat": 36.7764148,
+    "lon": 127.0537983
+  },
+  "tags": {
+    "historic": "memorial",
+    "name": "아산 상징조형물",
+    "name:ko": "아산 상징조형물"
+  }
+},
+{
+  "type": "way",
+  "id": 1159801098,
+  "center": {
+    "lat": 36.5581242,
+    "lon": 127.0199695
+  },
+  "tags": {
+    "name": "공주계곡펜션캠핑",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1162039222,
+  "center": {
+    "lat": 36.4689534,
+    "lon": 127.1071652
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "공주고마나루"
+  }
+},
+{
+  "type": "way",
+  "id": 1162975093,
+  "center": {
+    "lat": 36.3684954,
+    "lon": 127.1808190
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "갑사수국공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1167116198,
+  "center": {
+    "lat": 36.8570414,
+    "lon": 126.9800298
+  },
+  "tags": {
+    "name": "아산스파포래(SPAFORE)",
+    "operator": "아산스파비스",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1187606867,
+  "center": {
+    "lat": 36.2852058,
+    "lon": 126.9121300
+  },
+  "tags": {
+    "archaeological_site": "settlement",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/1477",
+    "historic": "archaeological_site",
+    "name": "부여 관북리 유적",
+    "name:en": "Archaeological Site in Gwanbuk-ri",
+    "ref:whc": "1477-003",
+    "whc:criteria": "(ii)(iii)",
+    "whc:inscription_date": "2015",
+    "wikidata": "Q25378145",
+    "wikipedia": "en:Archaeological Site in Gwanbuk-ri"
+  }
+},
+{
+  "type": "way",
+  "id": 1187795585,
+  "center": {
+    "lat": 36.3968536,
+    "lon": 126.8515460
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "칠갑산 휴양랜드"
+  }
+},
+{
+  "type": "way",
+  "id": 1187795589,
+  "center": {
+    "lat": 36.8792810,
+    "lon": 126.8248343
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "삽교호야구장",
+    "sport": "baseball",
+    "surface": "artificial_turf"
+  }
+},
+{
+  "type": "way",
+  "id": 1187795590,
+  "center": {
+    "lat": 36.8810262,
+    "lon": 126.8251943
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "삽교호 호수공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1187795597,
+  "center": {
+    "lat": 36.2162687,
+    "lon": 127.0442779
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "논산시 성동산업단지 공원",
+    "name:ko": "논산시 성동산업단지 공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1189061076,
+  "center": {
+    "lat": 36.4532952,
+    "lon": 126.7946921
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "청양국민체육센터"
+  }
+},
+{
+  "type": "way",
+  "id": 1189061077,
+  "center": {
+    "lat": 36.4537027,
+    "lon": 126.7945507
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "청양군민체육관"
+  }
+},
+{
+  "type": "way",
+  "id": 1189061079,
+  "center": {
+    "lat": 36.4534604,
+    "lon": 126.7953754
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "청양수영장"
+  }
+},
+{
+  "type": "way",
+  "id": 1204236453,
+  "center": {
+    "lat": 36.4545606,
+    "lon": 126.6738331
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "오서산자연휴양림"
+  }
+},
+{
+  "type": "way",
+  "id": 1204236498,
+  "center": {
+    "lat": 36.3337506,
+    "lon": 126.6392487
+  },
+  "tags": {
+    "garden:type": "arboretum",
+    "leisure": "garden",
+    "name": "보령무궁화수목원"
+  }
+},
+{
+  "type": "way",
+  "id": 1204236518,
+  "center": {
+    "lat": 36.3442533,
+    "lon": 126.6557001
+  },
+  "tags": {
+    "historic": "ruins",
+    "name": "보령성주사지"
+  }
+},
+{
+  "type": "way",
+  "id": 1208333319,
+  "center": {
+    "lat": 36.6561769,
+    "lon": 126.9866947
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "name": "아산추모공원 휴온"
+  }
+},
+{
+  "type": "way",
+  "id": 1208333321,
+  "center": {
+    "lat": 36.6536380,
+    "lon": 126.9894678
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "name": "아산시공설봉안당 본관"
+  }
+},
+{
+  "type": "way",
+  "id": 1208333322,
+  "center": {
+    "lat": 36.6537991,
+    "lon": 126.9896722
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "name": "아산시공설봉안당 별관"
+  }
+},
+{
+  "type": "way",
+  "id": 1212675980,
+  "center": {
+    "lat": 36.8736945,
+    "lon": 126.9277391
+  },
+  "tags": {
+    "name": "피나클랜드",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1218777444,
+  "center": {
+    "lat": 36.4235475,
+    "lon": 127.1196029
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "공주산림휴양마을"
+  }
+},
+{
+  "type": "way",
+  "id": 1237405080,
+  "center": {
+    "lat": 36.3568033,
+    "lon": 127.2324858
+  },
+  "tags": {
+    "building": "yes",
+    "information": "office",
+    "name": "계룡산탐방안내소",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 1237405081,
+  "center": {
+    "lat": 36.3566418,
+    "lon": 127.2326310
+  },
+  "tags": {
+    "building": "yes",
+    "information": "office",
+    "name": "동학사탐방지원센터",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 1240702783,
+  "center": {
+    "lat": 36.6486173,
+    "lon": 126.6660062
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "홍성군 내포야구장",
+    "name:en": "Hongseong County Baseball Stadium",
+    "name:ko": "홍성군 내포야구장",
+    "sport": "baseball"
+  }
+},
+{
+  "type": "way",
+  "id": 1241326621,
+  "center": {
+    "lat": 36.7375851,
+    "lon": 126.3312463
+  },
+  "tags": {
+    "leisure": "sports_centre;pitch",
+    "name": "태안군종합운동장",
+    "name:en": "Taean Stadium",
+    "name:ko": "태안군종합운동장"
+  }
+},
+{
+  "type": "way",
+  "id": 1241326622,
+  "center": {
+    "lat": 36.7378406,
+    "lon": 126.3316956
+  },
+  "tags": {
+    "building": "stadium",
+    "leisure": "stadium",
+    "name": "태안군종합운동장 주경기장",
+    "name:en": "Taean Stadium Main Stadium",
+    "name:ko": "태안군종합운동장 주경기장",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "way",
+  "id": 1241326632,
+  "center": {
+    "lat": 36.7380252,
+    "lon": 126.3340257
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "태안군실내체육관",
+    "name:en": "Taean Indoor Gymnasium",
+    "name:ko": "태안군실내체육관"
+  }
+},
+{
+  "type": "way",
+  "id": 1249792215,
+  "center": {
+    "lat": 36.8248446,
+    "lon": 126.4562165
+  },
+  "tags": {
+    "leisure": "pitch",
+    "lit": "yes",
+    "name": "한화이글스 서산야구장",
+    "name:en": "Hanwha Eagles Seosan Baseball Staduim",
+    "name:ko": "한화이글스 서산야구장",
+    "official_name": "서산전용연습구장",
+    "official_name:en": "Seosan Baseball Training Center",
+    "official_name:ko": "서산전용연습구장",
+    "sport": "baseball"
+  }
+},
+{
+  "type": "way",
+  "id": 1253865461,
+  "center": {
+    "lat": 36.9217410,
+    "lon": 126.5970851
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "당진어린이교통공원",
+    "name:en": "Dangjin Children's Traffic Park",
+    "name:ko": "당진어린이교통공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1254314311,
+  "center": {
+    "lat": 36.7874379,
+    "lon": 126.4423416
+  },
+  "tags": {
+    "addr:city": "서산시",
+    "addr:housenumber": "118-12",
+    "addr:postcode": "31970",
+    "addr:province": "충청남도",
+    "addr:street": "문화로",
+    "addr:subdistrict": "읍내동",
+    "area": "yes",
+    "building": "yes",
+    "leisure": "swimming_pool",
+    "name": "서산학생수영장",
+    "name:en": "Seosan Student Swimming Pool",
+    "name:ko": "서산학생수영장",
+    "name:ko-Latn": "Seosanhaksaengsuyeongjang",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "way",
+  "id": 1256088087,
+  "center": {
+    "lat": 36.9233610,
+    "lon": 126.5966474
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "당진종합운동장 인라인장",
+    "name:en": "Dangjin Stadium Inline Skating Field",
+    "name:ko": "당진종합운동장 인라인장",
+    "sport": "skateboard"
+  }
+},
+{
+  "type": "way",
+  "id": 1257074855,
+  "center": {
+    "lat": 36.7910398,
+    "lon": 126.4566003
+  },
+  "tags": {
+    "addr:city": "서산시",
+    "addr:housenumber": "26",
+    "addr:postcode": "31969",
+    "addr:province": "충청남도",
+    "addr:street": "향교1로",
+    "addr:subdistrict": "동문동",
+    "area": "yes",
+    "barrier": "wall",
+    "name": "서산향교",
+    "name:en": "Seosan Hyanggyo",
+    "name:ko": "서산향교",
+    "tourism": "attraction",
+    "wikidata": "Q18444281",
+    "wikipedia": "ko:서산향교"
+  }
+},
+{
+  "type": "way",
+  "id": 1268342769,
+  "center": {
+    "lat": 36.6603589,
+    "lon": 126.6218813
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "1",
+    "name": "수덕사 미술관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1268348515,
+  "center": {
+    "lat": 36.5865080,
+    "lon": 126.6291840
+  },
+  "tags": {
+    "leisure": "miniature_golf",
+    "name": "홍성골프연습장"
+  }
+},
+{
+  "type": "way",
+  "id": 1268348517,
+  "center": {
+    "lat": 36.5859546,
+    "lon": 126.6320048
+  },
+  "tags": {
+    "building": "yes",
+    "name": "홍성민속테마박물관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1306511236,
+  "center": {
+    "lat": 36.8926776,
+    "lon": 126.6336426
+  },
+  "tags": {
+    "historic": "archaeological_site",
+    "historic:civilization": "korean",
+    "historic:period": "Goryeo",
+    "name": "당진향교",
+    "wikidata": "Q18444614",
+    "wikipedia": "ko:당진향교"
+  }
+},
+{
+  "type": "way",
+  "id": 1311415092,
+  "center": {
+    "lat": 36.6088362,
+    "lon": 126.7925913
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "예당호중앙생태공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1311647708,
+  "center": {
+    "lat": 36.7158989,
+    "lon": 126.8424851
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "예산동학농민혁명기념공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1314762093,
+  "center": {
+    "lat": 36.4125106,
+    "lon": 126.5966928
+  },
+  "tags": {
+    "name": "보령2제",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1314762094,
+  "center": {
+    "lat": 36.4107902,
+    "lon": 126.5941635
+  },
+  "tags": {
+    "name": "보령1제",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1333093415,
+  "center": {
+    "lat": 36.7723475,
+    "lon": 126.4666530
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "백제무도스쿨서산도장"
+  }
+},
+{
+  "type": "way",
+  "id": 1347898582,
+  "center": {
+    "lat": 36.8979937,
+    "lon": 126.2037615
+  },
+  "tags": {
+    "building": "yes",
+    "information": "office",
+    "name": "태안해변길탐방지원센터",
+    "tourism": "information"
+  }
+},
+{
+  "type": "way",
+  "id": 1359183487,
+  "center": {
+    "lat": 36.7588262,
+    "lon": 126.7023209
+  },
+  "tags": {
+    "name": "대천저수지",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1370092386,
+  "center": {
+    "lat": 37.0436440,
+    "lon": 126.5258880
+  },
+  "tags": {
+    "camp_site": "serviced",
+    "name": "당진왜목오토캠핑장",
+    "operator": "당진도시공사",
+    "tents": "yes",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1377622516,
+  "center": {
+    "lat": 36.0879810,
+    "lon": 127.5840891
+  },
+  "tags": {
+    "name": "인삼골오토캠핑장",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1386360277,
+  "center": {
+    "lat": 36.3394375,
+    "lon": 126.9785107
+  },
+  "tags": {
+    "name": "청양동강리오토캠핑장",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1388960040,
+  "center": {
+    "lat": 36.2628032,
+    "lon": 127.0408317
+  },
+  "tags": {
+    "name": "부여산직지",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1396173849,
+  "center": {
+    "lat": 36.8024232,
+    "lon": 126.4415458
+  },
+  "tags": {
+    "leisure": "golf_course",
+    "name": "서산VIP골프연습장",
+    "sport": "golf"
+  }
+},
+{
+  "type": "way",
+  "id": 1434587103,
+  "center": {
+    "lat": 36.4534806,
+    "lon": 126.8111942
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "청양지천생태공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1434587110,
+  "center": {
+    "lat": 36.4550934,
+    "lon": 126.8159703
+  },
+  "tags": {
+    "area": "yes",
+    "historic": "yes",
+    "name": "청양향교"
+  }
+},
+{
+  "type": "way",
+  "id": 1443028271,
+  "center": {
+    "lat": 36.2765885,
+    "lon": 126.9422833
+  },
+  "tags": {
+    "building": "yes",
+    "name": "부여왕릉원 아트뮤지엄",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1443028272,
+  "center": {
+    "lat": 36.2773908,
+    "lon": 126.9410705
+  },
+  "tags": {
+    "area": "yes",
+    "historic": "ruins",
+    "name": "능산리사지"
+  }
+},
+{
+  "type": "way",
+  "id": 1447618701,
+  "center": {
+    "lat": 36.7777614,
+    "lon": 127.2196412
+  },
+  "tags": {
+    "name": "독립기념관캠핑장",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1473474821,
+  "center": {
+    "lat": 36.5766914,
+    "lon": 126.4643352
+  },
+  "tags": {
+    "building": "yes",
+    "name": "홍성스카이타워",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "way",
+  "id": 1479628828,
+  "center": {
+    "lat": 36.8883096,
+    "lon": 126.7542438
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "아마존 아쿠아파크 당진"
+  }
+},
+{
+  "type": "way",
+  "id": 1510436893,
+  "center": {
+    "lat": 36.8955964,
+    "lon": 126.8183539
+  },
+  "tags": {
+    "name": "당진해양캠핑공원",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 1524835371,
+  "center": {
+    "lat": 36.5104457,
+    "lon": 126.3387297
+  },
+  "tags": {
+    "addr:city": "태안군",
+    "addr:housenumber": "98-6",
+    "addr:postcode": "32164",
+    "addr:province": "충청남도",
+    "addr:street": "방포로",
+    "addr:town": "안면읍",
+    "building": "yes",
+    "name": "꽃지모텔",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "way",
+  "id": 1529988268,
+  "center": {
+    "lat": 36.7613457,
+    "lon": 126.6027097
+  },
+  "tags": {
+    "historic": "archaeological_site",
+    "landuse": "grass",
+    "name": "서산보원사지"
+  }
+},
+{
+  "type": "way",
+  "id": 1529988269,
+  "center": {
+    "lat": 36.7616391,
+    "lon": 126.6013002
+  },
+  "tags": {
+    "historic": "archaeological_site",
+    "landuse": "grass",
+    "name": "서산보원사지"
+  }
+},
+{
+  "type": "way",
+  "id": 1540367493,
+  "center": {
+    "lat": 36.3187191,
+    "lon": 126.5197940
+  },
+  "tags": {
+    "addr:city": "보령시",
+    "addr:housenumber": "30",
+    "addr:postcode": "33491",
+    "addr:province": "충청남도",
+    "addr:street": "석서1길",
+    "addr:subdistrict": "신흑동",
+    "alt_name": "보령스포츠파크",
+    "alt_name:en": "Boryeong Sports Park",
+    "alt_name:ko": "보령스포츠파크",
+    "leisure": "sports_centre",
+    "name": "박지성 보령축구트레이닝센터",
+    "name:en": "Park Ji-sung Boryeong Football Training Center",
+    "name:ja": "朴智星保寧サッカートレーニングセンター",
+    "name:ja-Hira": "ぱくちそん ぽりょん さっかーとれーにんぐせんたー",
+    "name:ko": "박지성 보령축구트레이닝센터",
+    "name:zh": "朴智星保宁足球训练中心",
+    "name:zh-Hant": "朴智星保寧足球訓練中心",
+    "operator": "보령시",
+    "operator:type": "public",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 1540367497,
+  "center": {
+    "lat": 36.3179633,
+    "lon": 126.5188514
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "보령스포츠파크 제2구장",
+    "name:en": "Boryeong Sports Park Field 2",
+    "name:ja": "保寧スポーツパーク第2球場",
+    "name:ja-Hira": "ぽりょん すぽーつぱーく だい1きゅうじょう",
+    "name:ko": "보령스포츠파크 제2구장",
+    "name:zh": "保宁体育公园第2球场",
+    "name:zh-Hant": "保寧體育公園第2球場",
+    "operator": "보령시",
+    "operator:type": "public",
+    "sport": "soccer",
+    "surface": "artificial_turf"
+  }
+},
+{
+  "type": "way",
+  "id": 1540367498,
+  "center": {
+    "lat": 36.3181496,
+    "lon": 126.5197557
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "보령스포츠파크 보조경기장",
+    "name:en": "Boryeong Sports Park Auxiliary Field",
+    "name:ja": "保寧スポーツパーク補助競技場",
+    "name:ja-Hira": "ぽりょん すぽーつぱーく ほじょきょうぎじょう",
+    "name:ko": "보령스포츠파크 보조경기장",
+    "name:zh": "保宁体育公园辅助球场",
+    "name:zh-Hant": "保寧體育公園輔助球場",
+    "operator": "보령시",
+    "operator:type": "public",
+    "sport": "soccer",
+    "surface": "artificial_turf"
+  }
+},
+{
+  "type": "way",
+  "id": 1540367499,
+  "center": {
+    "lat": 36.3194232,
+    "lon": 126.5194326
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "보령스포츠파크 제1구장",
+    "name:en": "Boryeong Sports Park Field 1",
+    "name:ja": "保寧スポーツパーク第1球場",
+    "name:ja-Hira": "ぽりょん すぽーつぱーく だい1きゅうじょう",
+    "name:ko": "보령스포츠파크 제1구장",
+    "name:zh": "保宁体育公园第1球场",
+    "name:zh-Hant": "保寧體育公園第1球場",
+    "operator": "보령시",
+    "operator:type": "public",
+    "sport": "soccer",
+    "surface": "artificial_turf"
+  }
+},
+{
+  "type": "way",
+  "id": 1540367504,
+  "center": {
+    "lat": 36.3195670,
+    "lon": 126.5213429
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "보령스포츠파크 제3구장",
+    "name:en": "Boryeong Sports Park Field 3",
+    "name:ja": "保寧スポーツパーク第3球場",
+    "name:ja-Hira": "ぽりょん すぽーつぱーく だい3きゅうじょう",
+    "name:ko": "보령스포츠파크 제3구장",
+    "name:zh": "保宁体育公园第3球场",
+    "name:zh-Hant": "保寧體育公園第3球場",
+    "operator": "보령시",
+    "operator:type": "public",
+    "sport": "soccer",
+    "surface": "artificial_turf"
+  }
+},
+{
+  "type": "way",
+  "id": 1540367505,
+  "center": {
+    "lat": 36.3184830,
+    "lon": 126.5213351
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "보령스포츠파크 제4구장",
+    "name:en": "Boryeong Sports Park Field 4",
+    "name:ja": "保寧スポーツパーク第4球場",
+    "name:ja-Hira": "ぽりょん すぽーつぱーく だい4きゅうじょう",
+    "name:ko": "보령스포츠파크 제4구장",
+    "name:zh": "保宁体育公园第4球场",
+    "name:zh-Hant": "保寧體育公園第4球場",
+    "operator": "보령시",
+    "operator:type": "public",
+    "sport": "soccer",
+    "surface": "artificial_turf"
+  }
+},
+{
+  "type": "way",
+  "id": 1547242291,
+  "center": {
+    "lat": 36.3464977,
+    "lon": 126.6116656
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "보령동대근린공원"
+  }
+},
+{
+  "type": "way",
+  "id": 1547974774,
+  "center": {
+    "lat": 36.3441468,
+    "lon": 126.6099708
+  },
+  "tags": {
+    "addr:city": "보령시",
+    "addr:housenumber": "78-12",
+    "addr:postcode": "33430",
+    "addr:province": "충청남도",
+    "addr:street": "한내로",
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "보령배드민턴구장"
+  }
+},
+{
+  "type": "way",
+  "id": 1553604453,
+  "center": {
+    "lat": 36.3342292,
+    "lon": 126.6057995
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "보령해양경찰서풋살장",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 1562671528,
+  "center": {
+    "lat": 36.3057194,
+    "lon": 126.5190539
+  },
+  "tags": {
+    "addr:city": "보령시",
+    "addr:housenumber": "11-21",
+    "addr:postcode": "33487",
+    "addr:province": "충청남도",
+    "addr:street": "해수욕장3길",
+    "building": "yes",
+    "name": "더대천스토리펜션",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "way",
+  "id": 1562671548,
+  "center": {
+    "lat": 36.3040757,
+    "lon": 126.5199636
+  },
+  "tags": {
+    "addr:city": "보령시",
+    "addr:housenumber": "23",
+    "addr:postcode": "33487",
+    "addr:province": "충청남도",
+    "addr:street": "해수욕장3길",
+    "building": "yes",
+    "name": "KB국민은행 대천수련원",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1562671559,
+  "center": {
+    "lat": 36.3056214,
+    "lon": 126.5182305
+  },
+  "tags": {
+    "addr:city": "보령시",
+    "addr:housenumber": "6",
+    "addr:postcode": "33487",
+    "addr:province": "충청남도",
+    "addr:street": "해수욕장3길",
+    "building": "yes",
+    "name": "대천 샤인",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "relation",
+  "id": 50461,
+  "center": {
+    "lat": 36.8620446,
+    "lon": 126.8419365
+  },
+  "tags": {
+    "name": "삽교호",
+    "name:en": "Sapgyoho Lake",
+    "name:ko": "삽교호",
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "lake",
+    "wikidata": "Q55737247"
+  }
+},
+{
+  "type": "relation",
+  "id": 8556744,
+  "center": {
+    "lat": 36.5059972,
+    "lon": 126.3737410
+  },
+  "tags": {
+    "name": "안면도",
+    "name:en": "Anmyeon Island",
+    "name:ja": "安眠島",
+    "name:ko": "안면도",
+    "name:ko-Hani": "安眠島",
+    "name:zh": "安眠島",
+    "name:zh-Hans": "安眠岛",
+    "name:zh-Hant": "安眠島",
+    "place": "island",
+    "type": "multipolygon",
+    "wikidata": "Q496473",
+    "wikipedia": "ko:안면도"
+  }
+},
+{
+  "type": "relation",
+  "id": 11577309,
+  "center": {
+    "lat": 36.6772030,
+    "lon": 126.1401618
+  },
+  "tags": {
+    "name": "신진도",
+    "name:en": "Sinjin-do",
+    "name:ko": "신진도",
+    "name:ko-Hani": "新津島",
+    "name:zh": "新津島",
+    "name:zh-Hans": "新津岛",
+    "name:zh-Hant": "新津島",
+    "place": "island",
+    "type": "multipolygon",
+    "wikidata": "Q27267854"
+  }
+},
+{
+  "type": "relation",
+  "id": 11606247,
+  "center": {
+    "lat": 36.6796324,
+    "lon": 126.0687938
+  },
+  "tags": {
+    "name": "가의도",
+    "name:en": "Kaŭi-do",
+    "name:ko-Hani": "賈誼島",
+    "name:zh": "賈誼島",
+    "name:zh-Hans": "贾谊岛",
+    "name:zh-Hant": "賈誼島",
+    "place": "island",
+    "type": "multipolygon",
+    "wikidata": "Q12586344"
+  }
+},
+{
+  "type": "relation",
+  "id": 12300427,
+  "center": {
+    "lat": 36.8019873,
+    "lon": 126.1499038
+  },
+  "tags": {
+    "name": "천리포해수욕장",
+    "name:en": "Cheollipo Beach",
+    "name:ko": "천리포해수욕장",
+    "name:ko-Hani": "千里浦海水浴場",
+    "natural": "beach",
+    "short_name": "천리포",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 12324034,
+  "center": {
+    "lat": 35.9953603,
+    "lon": 126.6067354
+  },
+  "tags": {
+    "name": "유부도",
+    "place": "islet",
+    "type": "multipolygon",
+    "wikidata": "Q27264632"
+  }
+},
+{
+  "type": "relation",
+  "id": 13884328,
+  "center": {
+    "lat": 37.0188153,
+    "lon": 126.7148393
+  },
+  "tags": {
+    "name": "아산만",
+    "name:en": "Asan Bay",
+    "name:ko": "아산만",
+    "name:ko-Hani": "牙山灣",
+    "name:zh": "牙山灣",
+    "name:zh-Hans": "牙山湾",
+    "name:zh-Hant": "牙山灣",
+    "natural": "bay",
+    "type": "multipolygon",
+    "wikidata": "Q495506",
+    "wikipedia": "ko:아산만"
+  }
+},
+{
+  "type": "relation",
+  "id": 13922698,
+  "center": {
+    "lat": 36.5196706,
+    "lon": 126.5070128
+  },
+  "tags": {
+    "name": "홍성호",
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "relation",
+  "id": 17257082,
+  "center": {
+    "lat": 36.9220547,
+    "lon": 126.5997799
+  },
+  "tags": {
+    "barrier": "wall",
+    "leisure": "pitch",
+    "name": "당진종합운동장 주경기장",
+    "name:en": "Dangjin Stadium Main Stadium",
+    "name:ko": "당진종합운동장 주경기장",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 17271545,
+  "center": {
+    "lat": 36.7929097,
+    "lon": 127.0044332
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "아산문화공원",
+    "name:en": "Asan Culture Park",
+    "name:ko": "아산문화공원",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 17287600,
+  "center": {
+    "lat": 36.9240258,
+    "lon": 126.5968802
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "당진종합운동장 실외게이트볼장",
+    "name:en": "Dangjin Stadium Outdoor Gateball Court",
+    "name:ko": "당진종합운동장 실외게이트볼장",
+    "sport": "gateball",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 17336106,
+  "center": {
+    "lat": 36.6684756,
+    "lon": 126.2108459
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "태안해안국립공원",
+    "name:el": "Εθνικό Πάρκο Τέαν-Χέαν",
+    "name:en": "Taean Seashore National Park",
+    "name:ja": "泰安海岸国立公園",
+    "name:ko": "태안해안국립공원",
+    "name:ko-Hani": "泰安海岸國立公園",
+    "name:ko-Latn": "Taean Haean Gungnipgongwon",
+    "name:zh": "泰安海岸國立公園",
+    "name:zh-Hans": "泰安海岸国立公园",
+    "name:zh-Hant": "泰安海岸國立公園",
+    "operator": "국립공원공단",
+    "operator:en": "Korea National Park Service",
+    "operator:ko": "국립공원공단",
+    "operator:type": "public",
+    "operator:website": "https://www.knps.or.kr/",
+    "operator:wikidata": "Q12585691",
+    "operator:wikipedia": "ko:국립공원공단",
+    "type": "multipolygon",
+    "wikidata": "Q488639",
+    "wikipedia": "ko:태안해안국립공원"
+  }
+},
+{
+  "type": "relation",
+  "id": 17336263,
+  "center": {
+    "lat": 36.3478493,
+    "lon": 127.2354124
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "계룡산국립공원",
+    "name:el": "Εθνικό Πάρκο Γκιέριονγκσαν",
+    "name:en": "Gyeryongsan National Park",
+    "name:ja": "鶏龍山国立公園",
+    "name:ko": "계룡산국립공원",
+    "name:ko-Hani": "鷄龍山國立公園",
+    "name:zh": "鷄龍山國立公園",
+    "name:zh-Hans": "鸡笼山国立公园",
+    "name:zh-Hant": "鷄龍山國立公園",
+    "operator": "국립공원공단",
+    "operator:en": "Korea National Park Service",
+    "operator:ko": "국립공원공단",
+    "operator:type": "public",
+    "operator:website": "https://www.knps.or.kr/",
+    "operator:wikidata": "Q12585691",
+    "operator:wikipedia": "ko:국립공원공단",
+    "type": "multipolygon",
+    "wikidata": "Q5624093"
+  }
+},
+{
+  "type": "relation",
+  "id": 18345161,
+  "center": {
+    "lat": 36.2697922,
+    "lon": 126.9130123
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "부여 궁남지",
+    "name:en": "Buyeo Gungnamji Pond",
+    "name:ja": "扶餘 宮南池",
+    "name:ko": "부여 궁남지",
+    "name:zh": "扶餘 宮南池",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

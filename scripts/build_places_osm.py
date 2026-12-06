@@ -12,7 +12,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TAG = sys.argv[1] if len(sys.argv) > 1 else "20261206-47"
 SRC = os.path.join(ROOT, "data", "osm", TAG)
 AREA = TAG.split("-")[1]
-AREA_NAME = {"47": "경상북도", "46": "전라남도·광주", "41": "경기도", "11": "서울", "48": "부산·경상남도"}[AREA]
+AREA_NAME = {"47": "경상북도", "46": "전라남도·광주", "41": "경기도", "11": "서울", "48": "부산·경상남도", "51": "강원도", "44": "충청남도", "43": "충청북도"}[AREA]
 load = lambda n: json.load(open(os.path.join(SRC, n), encoding="utf8"))["elements"]
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 
@@ -130,11 +130,15 @@ def score(t, cat, sub, name):
     return round(s, 2)
 
 
+HANGUL = re.compile(r"[가-힣]")
 places, seen = [], set()
 for fn in ("pois.json", "nature.json"):
     for e in load(fn):
         t = e.get("tags", {})
         name = (t.get("name") or "").strip()
+        if not HANGUL.search(name) and HANGUL.search(t.get("name:ko") or ""):
+            name = t["name:ko"].strip()  # 영문 이름만 있으면 한국어 이름으로
+        name = re.sub(r"\s*\([A-Za-z][^)]*\)$", "", name)  # 「무릉계곡 (Mureung Valley)」 → 「무릉계곡」
         if not name:
             continue
         c = e.get("center") or e
@@ -144,6 +148,10 @@ for fn in ("pois.json", "nature.json"):
         if not k:
             continue
         cat, sub, dwell = k
+        if cat in ("sight", "culture") and not HANGUL.search(name):
+            continue  # 한국어 이름이 없는 관광지(대개 영문 중복 항목)는 뺀다
+        if cat == "sight" and re.search(r"축구|야구|체육|운동장|경기장|골프|테니스|게이트볼|족구|풋살|인조잔디", name):
+            continue  # 운동 시설은 관광지에서 뺀다
         if cat == "stay" and re.search(r"출장|뷔페|예식|웨딩|컨벤션|연수원|사우나|찜질", name):
             continue
         if cat == "sight" and sub == "temple" and t.get("religion") not in (None, "buddhist"):
@@ -201,7 +209,7 @@ if os.path.exists(whf):
     DW = {"tombs": 50, "villages": 120, "sansa": 80, "seowon": 60, "dolmen": 50, "getbol": 60}
     nk2 = lambda n: re.sub(r"\s|\(.*?\)", "", n)
     n_add = n_mark = 0
-    ANNEX = re.compile(r"박물관|전시관|기념관|문화관|역사관|비$|대종|안내소|매표소|주차장|휴게소|식당")
+    ANNEX = re.compile(r"박물관|전시관|기념관|문화관|역사관|뮤지엄|미술관|아트|비$|좌상|입상|석등|석탑|철솥|석련지|당간|승탑|부도|대종|안내소|매표소|주차장|휴게소|식당")
     ALIAS = {"seokguram": ["불국사"], "gyeongju": ["첨성대", "대릉원", "동궁과 월지", "황룡사지", "분황사", "남산"]}
     for pid, names in (ALIAS.items() if AREA == "47" else []):  # 경주 유산 묶음 — 경북에만
         for p in places:
@@ -269,7 +277,11 @@ from collections import Counter
 print(Counter((p[1], p[2]) for p in places))
 
 # ---------- 교통 거점 ----------
-STATIONS_BY_AREA = {"48": {"부산": "k", "구포": "k", "부전": "e", "센텀": "e", "신해운대": "e", "기장": "e", "사상": "i",
+STATIONS_BY_AREA = {"51": {"강릉": "k", "진부": "k", "진부(오대산)": "k", "평창": "k", "둔내": "k", "횡성": "k", "만종": "k", "서원주": "k", "원주": "e", "정동진": "k", "묵호": "k", "동해": "k",
+    "춘천": "i", "남춘천": "i", "강촌": "i", "김유정": "i", "삼척": "i", "정선": "i", "민둥산": "i", "사북": "i", "고한": "i", "태백": "i", "철암": "i", "도계": "i", "영월": "i"},
+  "44": {"천안아산": "k", "공주": "k", "논산": "k", "계룡": "k", "천안": "i", "아산": "i", "온양온천": "i", "신창": "i", "예산": "i", "삽교": "i", "홍성": "i", "광천": "i", "대천": "i", "웅천": "i", "서천": "i", "장항": "i", "합덕": "i", "연산": "i", "강경": "i"},
+  "43": {"오송": "k", "영동": "k", "충주": "e", "앙성온천": "e", "주덕": "e", "살미": "e", "수안보온천": "e", "제천": "e", "단양": "e", "청주": "i", "청주공항": "i", "오근장": "i", "증평": "i", "옥천": "i", "심천": "i", "황간": "i", "음성": "i"},
+  "48": {"부산": "k", "구포": "k", "부전": "e", "센텀": "e", "신해운대": "e", "기장": "e", "사상": "i",
     "밀양": "k", "진영": "k", "창원중앙": "k", "창원": "k", "마산": "k", "진주": "k", "물금": "k", "삼랑진": "i", "하동": "i", "북천": "i", "함안": "i"}, "11": {"서울": "k", "용산": "k", "수서": "k", "청량리": "e", "영등포": "i", "상봉": "e"}, "41": {
     "광명": "k", "수원": "k", "행신": "k", "평택지제": "k", "동탄": "k", "양평": "e", "용문": "e",
     "평택": "i", "오산": "i", "가평": "i", "청평": "i", "지평": "i", "연천": "i", "안성": "i",

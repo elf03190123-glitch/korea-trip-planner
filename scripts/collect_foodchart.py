@@ -14,7 +14,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 URL = "https://korean.visitkorea.or.kr/call"
 H = {"User-Agent": "Mozilla/5.0 (korea-trip-planner; monthly refresh)", "Referer": "https://korean.visitkorea.or.kr/main/area_chart.do",
      "X-Requested-With": "XMLHttpRequest"}
-CTPV = {"11": ["서울특별시"], "47": ["경상북도"], "46": ["전남광주통합특별시"], "41": ["경기도"], "48": ["부산광역시", "경상남도"]}  # 관광공사도 전남·광주를 통합특별시(시도코드 12)로 바꿈
+CTPV = {"11": ["서울특별시"], "47": ["경상북도"], "46": ["전남광주통합특별시"], "41": ["경기도"], "48": ["부산광역시", "경상남도"], "51": ["강원특별자치도"], "44": ["충청남도"], "43": ["충청북도"]}  # 관광공사도 전남·광주를 통합특별시(시도코드 12)로 바꿈
 CATS = [[], ["korean"], ["country"], ["bakery"], ["etc"]]
 
 

@@ -1,0 +1,879 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-06T22:55:15Z",
+    "timestamp_areas_base": "2026-12-06T20:39:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 444326662,
+  "lat": 36.9574928,
+  "lon": 128.4848972,
+  "tags": {
+    "ele": "1439.5",
+    "name": "소백산 비로봉",
+    "name:en": "Sobaeksan",
+    "name:ko": "비로봉",
+    "name:ko-Latn": "Birobong",
+    "natural": "peak",
+    "wikidata": "Q27290893"
+  }
+},
+{
+  "type": "node",
+  "id": 1345461074,
+  "lat": 36.8562636,
+  "lon": 128.3112796,
+  "tags": {
+    "ele": "959.754600",
+    "name": "도락산",
+    "name:ko": "도락산",
+    "natural": "peak",
+    "wikidata": "Q5297499",
+    "wpt_description": "도락산",
+    "wpt_symbol": "Waypoint"
+  }
+},
+{
+  "type": "node",
+  "id": 1451233898,
+  "lat": 36.5714238,
+  "lon": 127.8267008,
+  "tags": {
+    "ele": "874.8",
+    "name": "묘봉",
+    "name:ko": "묘봉",
+    "natural": "peak",
+    "wikidata": "Q27295747"
+  }
+},
+{
+  "type": "node",
+  "id": 1856167449,
+  "lat": 36.0226890,
+  "lon": 127.8767770,
+  "tags": {
+    "ele": "1177",
+    "name": "삼도봉",
+    "name:en": "samdobong",
+    "name:ko": "삼도봉",
+    "name:ko-Latn": "samdobong",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27267756"
+  }
+},
+{
+  "type": "node",
+  "id": 1859787923,
+  "lat": 36.1180490,
+  "lon": 127.9667960,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/CB-007",
+    "ele": "1111",
+    "name": "황악산",
+    "name:en": "Hwangaksan",
+    "name:ko": "황악산",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q5951990",
+    "wikipedia": "ko:황악산"
+  }
+},
+{
+  "type": "node",
+  "id": 1869662031,
+  "lat": 36.9942473,
+  "lon": 128.5041448,
+  "tags": {
+    "ele": "1375.9",
+    "name": "신선봉",
+    "name:en": "sinseonbong",
+    "name:ko": "신선봉",
+    "name:ko-Latn": "sinseonbong",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27337724"
+  }
+},
+{
+  "type": "node",
+  "id": 1869868325,
+  "lat": 36.9731710,
+  "lon": 128.5063889,
+  "tags": {
+    "ele": "1420.8",
+    "name": "국망봉",
+    "name:en": "Gukmangbong",
+    "name:ko": "국망봉",
+    "name:ko-Latn": "gukmangbong",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27279518"
+  }
+},
+{
+  "type": "node",
+  "id": 1869868413,
+  "lat": 36.9768370,
+  "lon": 128.5133970,
+  "tags": {
+    "ele": "1395",
+    "name": "상월봉",
+    "name:en": "Sangwolbong",
+    "name:ko": "상월봉",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q27337757"
+  }
+},
+{
+  "type": "node",
+  "id": 4418839493,
+  "lat": 36.6481627,
+  "lon": 127.5062368,
+  "tags": {
+    "ele": "353",
+    "name": "우암산",
+    "natural": "peak",
+    "wikidata": "Q12608934"
+  }
+},
+{
+  "type": "node",
+  "id": 4437126861,
+  "lat": 36.6632358,
+  "lon": 127.4891981,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "내덕자연시장"
+  }
+},
+{
+  "type": "node",
+  "id": 4494383859,
+  "lat": 36.6305490,
+  "lon": 127.5563476,
+  "tags": {
+    "ele": "547",
+    "name": "선도산",
+    "natural": "peak",
+    "wikidata": "Q27267389"
+  }
+},
+{
+  "type": "node",
+  "id": 4550469438,
+  "lat": 36.6625820,
+  "lon": 127.4893158,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "내덕자연시장"
+  }
+},
+{
+  "type": "node",
+  "id": 4643681222,
+  "lat": 36.1701661,
+  "lon": 127.7817269,
+  "tags": {
+    "ele": "198.1",
+    "name": "용두봉",
+    "name:ko": "용두봉",
+    "natural": "peak",
+    "wikidata": "Q27319059"
+  }
+},
+{
+  "type": "node",
+  "id": 4670663214,
+  "lat": 36.9822766,
+  "lon": 128.3691894,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "구경시장입구"
+  }
+},
+{
+  "type": "node",
+  "id": 5002416366,
+  "lat": 37.2030365,
+  "lon": 128.2107861,
+  "tags": {
+    "ele": "873",
+    "name": "용두산",
+    "name:en": "Yongdusan",
+    "name:ko": "용두산",
+    "natural": "peak",
+    "wikidata": "Q27307412"
+  }
+},
+{
+  "type": "node",
+  "id": 5187546525,
+  "lat": 36.2282400,
+  "lon": 127.8876300,
+  "tags": {
+    "ele": "400.2",
+    "name": "월류봉",
+    "name:ko": "월류봉",
+    "natural": "peak",
+    "peak": "yes",
+    "wikidata": "Q27322179"
+  }
+},
+{
+  "type": "node",
+  "id": 5255224531,
+  "lat": 36.4695827,
+  "lon": 127.8617468,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/CB-034",
+    "ele": "876.2",
+    "name": "구병산",
+    "name:en": "Mt. Gubyeong",
+    "name:ja": "九屛山",
+    "name:ko": "구병산",
+    "name:ko-Latn": "Gubyeongsan",
+    "natural": "peak",
+    "source": "gps",
+    "wikidata": "Q5614460"
+  }
+},
+{
+  "type": "node",
+  "id": 5395089718,
+  "lat": 37.1175851,
+  "lon": 128.4853782,
+  "tags": {
+    "ele": "1027.5",
+    "name": "태화산",
+    "name:ko": "태화산",
+    "natural": "peak",
+    "wikidata": "Q7674755"
+  }
+},
+{
+  "type": "node",
+  "id": 6212374417,
+  "lat": 36.0397937,
+  "lon": 127.8492728,
+  "tags": {
+    "communication:amateur_radio:sota": "HL/CB-002",
+    "ele": "1242",
+    "name": "민주지산",
+    "name:ja": "岷周之山",
+    "natural": "peak",
+    "wikidata": "Q8533668"
+  }
+},
+{
+  "type": "node",
+  "id": 7682180365,
+  "lat": 36.9377053,
+  "lon": 128.2470016,
+  "tags": {
+    "ele": "338",
+    "name": "구담봉",
+    "natural": "peak",
+    "wikidata": "Q5614526"
+  }
+},
+{
+  "type": "node",
+  "id": 7972716213,
+  "lat": 36.9437039,
+  "lon": 128.2371912,
+  "tags": {
+    "ele": "283",
+    "name": "옥순봉",
+    "natural": "peak",
+    "wikidata": "Q7082647"
+  }
+},
+{
+  "type": "node",
+  "id": 7972724254,
+  "lat": 36.7492872,
+  "lon": 127.8786987,
+  "tags": {
+    "ele": "948",
+    "name": "군자산",
+    "natural": "peak",
+    "wikidata": "Q27279524"
+  }
+},
+{
+  "type": "node",
+  "id": 8057486168,
+  "lat": 36.8501224,
+  "lon": 128.2136689,
+  "tags": {
+    "ele": "1162",
+    "name": "문수봉",
+    "natural": "peak",
+    "wikidata": "Q27275715"
+  }
+},
+{
+  "type": "node",
+  "id": 8120346908,
+  "lat": 36.9667637,
+  "lon": 127.7056243,
+  "tags": {
+    "ele": "710",
+    "name": "가섭산",
+    "natural": "peak",
+    "wikidata": "Q13610534"
+  }
+},
+{
+  "type": "node",
+  "id": 8120415834,
+  "lat": 37.0345152,
+  "lon": 128.5680440,
+  "tags": {
+    "ele": "1207",
+    "name": "형제봉",
+    "natural": "peak",
+    "wikidata": "Q27283833"
+  }
+},
+{
+  "type": "node",
+  "id": 8150285948,
+  "lat": 36.2807243,
+  "lon": 127.7451665,
+  "tags": {
+    "ele": "448",
+    "name": "국사봉",
+    "natural": "peak",
+    "wikidata": "Q27315492"
+  }
+},
+{
+  "type": "node",
+  "id": 8227215279,
+  "lat": 36.1715758,
+  "lon": 127.6519830,
+  "tags": {
+    "ele": "639.7",
+    "name": "마니산",
+    "natural": "peak",
+    "wikidata": "Q27319093"
+  }
+},
+{
+  "type": "node",
+  "id": 8227253319,
+  "lat": 36.1974367,
+  "lon": 127.6798853,
+  "tags": {
+    "ele": "502",
+    "name": "국사봉",
+    "natural": "peak",
+    "wikidata": "Q27279441"
+  }
+},
+{
+  "type": "node",
+  "id": 8476061445,
+  "lat": 36.9712275,
+  "lon": 127.8259562,
+  "tags": {
+    "ele": "150",
+    "name": "봉화산",
+    "name:ko": "봉화산",
+    "natural": "peak",
+    "wikidata": "Q27341627"
+  }
+},
+{
+  "type": "node",
+  "id": 8476061446,
+  "lat": 36.9670103,
+  "lon": 127.8197295,
+  "tags": {
+    "ele": "164",
+    "name": "국사봉",
+    "name:ko": "국사봉",
+    "natural": "peak",
+    "wikidata": "Q27341629"
+  }
+},
+{
+  "type": "node",
+  "id": 11782626096,
+  "lat": 36.4439440,
+  "lon": 127.5751072,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "회남면 녹색 장터",
+    "name:en": "Hoenam-myeon Green Market"
+  }
+},
+{
+  "type": "node",
+  "id": 12075521515,
+  "lat": 36.6641375,
+  "lon": 127.4648009,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "청주축산농협 가축시장"
+  }
+},
+{
+  "type": "node",
+  "id": 12422111697,
+  "lat": 36.6272383,
+  "lon": 127.4303863,
+  "tags": {
+    "addr:city": "청주시",
+    "addr:district": "흥덕구",
+    "addr:housenumber": "1225",
+    "addr:postcode": "28396",
+    "addr:province": "충청북도",
+    "addr:street": "2순환로",
+    "addr:subdistrict": "가경동",
+    "name": "커넥트현대 청주점",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 12422124835,
+  "lat": 36.6261063,
+  "lon": 127.4310024,
+  "tags": {
+    "addr:city": "청주시",
+    "addr:district": "흥덕구",
+    "addr:province": "충청북도",
+    "addr:street": "2순환로",
+    "name": "NC백화점 청주점",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 12458854065,
+  "lat": 36.6356915,
+  "lon": 127.4881545,
+  "tags": {
+    "name": "북문프라자",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 12458854066,
+  "lat": 36.6351652,
+  "lon": 127.4879775,
+  "tags": {
+    "name": "쥬네쓰",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 12458913936,
+  "lat": 36.6652429,
+  "lon": 127.4992899,
+  "tags": {
+    "name": "이안스퀘어",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 13752281441,
+  "lat": 36.6054573,
+  "lon": 127.4811059,
+  "tags": {
+    "name": "에버세이브",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 151686680,
+  "center": {
+    "lat": 36.6473901,
+    "lon": 127.4717245
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "운천공원",
+    "wikidata": "Q27340619"
+  }
+},
+{
+  "type": "way",
+  "id": 179562590,
+  "center": {
+    "lat": 36.9879989,
+    "lon": 127.8990047
+  },
+  "tags": {
+    "alt_name": "탄금대",
+    "alt_name:en": "Tangeumdae",
+    "alt_name:ko": "탄금대",
+    "alt_name:ko-Hani": "彈琴臺",
+    "leisure": "park",
+    "name": "탄금대공원",
+    "name:en": "Tangeumdae Park",
+    "name:ko": "탄금대공원",
+    "name:ko-Hani": "彈琴臺公園",
+    "wikidata": "Q486979",
+    "wikipedia": "ko:충주 탄금대 전투"
+  }
+},
+{
+  "type": "way",
+  "id": 446440339,
+  "center": {
+    "lat": 36.6155088,
+    "lon": 127.4422047
+  },
+  "tags": {
+    "addr:city": "청주시",
+    "addr:district": "흥덕구",
+    "addr:housenumber": "1291",
+    "addr:postcode": "28413",
+    "addr:province": "충청북도",
+    "addr:street": "서부로",
+    "branch": "청주점",
+    "brand": "홈플러스",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "yes",
+    "name": "홈플러스",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 452396081,
+  "center": {
+    "lat": 36.6417901,
+    "lon": 127.4953286
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "삼일공원",
+    "wikidata": "Q27340614"
+  }
+},
+{
+  "type": "way",
+  "id": 452421011,
+  "center": {
+    "lat": 36.6478133,
+    "lon": 127.4591111
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "백봉공원",
+    "wikidata": "Q27340623"
+  }
+},
+{
+  "type": "way",
+  "id": 468498914,
+  "center": {
+    "lat": 36.8699701,
+    "lon": 127.4129239
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "진천역사테마공원",
+    "name:en": "Jincheonyeoksa Theme Park",
+    "name:ko": "진천역사테마공원",
+    "name:ko-Latn": "Jincheonyeoksatemagongwon",
+    "wikidata": "Q81394801"
+  }
+},
+{
+  "type": "way",
+  "id": 468939698,
+  "center": {
+    "lat": 36.7113174,
+    "lon": 127.4232450
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "양청공원",
+    "wikidata": "Q27340630"
+  }
+},
+{
+  "type": "way",
+  "id": 469009862,
+  "center": {
+    "lat": 36.6447706,
+    "lon": 127.4266450
+  },
+  "tags": {
+    "branch": "충청점",
+    "brand": "현대백화점",
+    "brand:en": "Hyundai Department Store",
+    "brand:ko": "현대백화점",
+    "brand:wikidata": "Q624388",
+    "building": "yes",
+    "name": "현대",
+    "name:en": "Hyundai",
+    "name:ko": "현대",
+    "operator": "현대백화점그룹",
+    "operator:en": "Hyundai Department Store Group",
+    "operator:ko": "현대백화점그룹",
+    "operator:wikidata": "Q5962584",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 469688506,
+  "center": {
+    "lat": 36.1904026,
+    "lon": 127.9328034
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "매곡장"
+  }
+},
+{
+  "type": "way",
+  "id": 472298535,
+  "center": {
+    "lat": 36.6332412,
+    "lon": 127.4904346
+  },
+  "tags": {
+    "name": "롯데영플라자 청주점(폐업)",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 472874334,
+  "center": {
+    "lat": 36.9828008,
+    "lon": 128.3698955
+  },
+  "tags": {
+    "addr:city": "단양군",
+    "addr:housenumber": "31",
+    "addr:province": "충청북도",
+    "addr:street": "도전5길",
+    "addr:subdistrict": "도전리",
+    "addr:town": "단양읍",
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "단양구경시장"
+  }
+},
+{
+  "type": "way",
+  "id": 473538605,
+  "center": {
+    "lat": 36.6336240,
+    "lon": 127.4648352
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "사창시장"
+  }
+},
+{
+  "type": "way",
+  "id": 475068890,
+  "center": {
+    "lat": 36.6275670,
+    "lon": 127.4895102
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "육거리시장"
+  }
+},
+{
+  "type": "way",
+  "id": 477692542,
+  "center": {
+    "lat": 36.6363475,
+    "lon": 127.4776148
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "level": "1",
+    "name": "사직시장"
+  }
+},
+{
+  "type": "way",
+  "id": 539456832,
+  "center": {
+    "lat": 36.9738890,
+    "lon": 127.9280806
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "무학시장"
+  }
+},
+{
+  "type": "way",
+  "id": 815801352,
+  "center": {
+    "lat": 36.6134171,
+    "lon": 127.4147150
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "흥덕축구공원",
+    "name:en": "Heungdeok Football Park",
+    "name:ko": "흥덕축구공원",
+    "wikidata": "Q81136842",
+    "wikipedia": "ko:흥덕축구공원"
+  }
+},
+{
+  "type": "way",
+  "id": 880474059,
+  "center": {
+    "lat": 37.0050928,
+    "lon": 127.9236479
+  },
+  "tags": {
+    "addr:city": "충주시",
+    "addr:housenumber": "54",
+    "addr:postcode": "27333",
+    "addr:province": "충청북도",
+    "addr:street": "목행산단5로",
+    "addr:subdistrict": "목행동",
+    "amenity": "marketplace",
+    "name": "충주농수산물도매시장",
+    "name:en": "Chungju Agricultural and Marine Products Wholesale Market",
+    "name:ko": "충주농수산물도매시장"
+  }
+},
+{
+  "type": "way",
+  "id": 909237077,
+  "center": {
+    "lat": 36.6216437,
+    "lon": 127.4728363
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "매봉공원",
+    "wikidata": "Q27340620"
+  }
+},
+{
+  "type": "way",
+  "id": 911883064,
+  "center": {
+    "lat": 36.9614636,
+    "lon": 127.8981498
+  },
+  "tags": {
+    "addr:city": "충주시",
+    "addr:housenumber": "3683",
+    "addr:postcode": "27476",
+    "addr:province": "충청북도",
+    "addr:street": "중원대로",
+    "addr:subdistrict": "달천동",
+    "air_conditioning": "yes",
+    "alt_name": "모다아웃렛",
+    "alt_name:ko": "모다아웃렛",
+    "branch": "충주점",
+    "building": "yes",
+    "name": "모다아울렛",
+    "name:en": "Moda Outlet",
+    "name:ko": "모다아울렛",
+    "not:name": "모다아웃렛",
+    "operator": "모다",
+    "payment:cash": "yes",
+    "payment:credit_card": "yes",
+    "payment:credit_cards": "yes",
+    "phone": "+82-043-724-0002",
+    "shop": "mall",
+    "stroller": "yes",
+    "wikidata": "Q97211708",
+    "wikipedia": "ko:모다아울렛"
+  }
+},
+{
+  "type": "way",
+  "id": 923327239,
+  "center": {
+    "lat": 36.9736303,
+    "lon": 127.9315040
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "충주자유시장",
+    "name:ko": "충주자유시장"
+  }
+},
+{
+  "type": "way",
+  "id": 925460066,
+  "center": {
+    "lat": 36.4881684,
+    "lon": 127.7423695
+  },
+  "tags": {
+    "historic": "archaeological_site",
+    "leisure": "park",
+    "name": "보은 삼년산성",
+    "name:en": "Samnyeonsanseong (Samnyeon Sanseong Fortress)",
+    "name:ja": "三年山城",
+    "name:ko": "보은 삼년산성",
+    "wikidata": "Q4406617",
+    "wikipedia": "ko:보은 삼년산성"
+  }
+},
+{
+  "type": "way",
+  "id": 1177592149,
+  "center": {
+    "lat": 36.1501329,
+    "lon": 127.9149649
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "상촌면재래시장"
+  }
+},
+{
+  "type": "relation",
+  "id": 15430489,
+  "center": {
+    "lat": 36.9893778,
+    "lon": 127.9348602
+  },
+  "tags": {
+    "addr:city": "충주시",
+    "addr:province": "충청북도",
+    "addr:subdistrict": "연수동",
+    "amenity": "marketplace",
+    "name": "연원시장",
+    "name:en": "Yeonwon Market",
+    "name:ko": "연원시장",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}
