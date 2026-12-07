@@ -108,6 +108,11 @@ main{padding:24px clamp(16px,3vw,36px) 48px;min-width:0;display:flex;flex-direct
 .note.stale{background:var(--warn-bg,#fff4d6);border:1px solid #e9c46a;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
 .note.stale[hidden]{display:none}.chips .sgh{flex-basis:100%;font-size:12px;font-weight:700;color:var(--muted);margin:6px 0 0}.chips .sgh:first-child{margin-top:0}#stale{grid-column:1/-1;margin-bottom:12px}
 .thumb{display:block;width:100%;max-width:280px;aspect-ratio:4/3;object-fit:cover;border-radius:8px;margin:6px 0 2px;background:var(--sunk)}
+.ib{margin-bottom:14px}.icard{display:grid;grid-template-columns:minmax(0,240px) 1fr;gap:14px;padding:12px 0;border-top:1px solid var(--line)}.icard:first-of-type{border-top:0}
+.iph{aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--sunk);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px}.iph img{width:100%;height:100%;object-fit:cover;display:block}
+.itx{min-width:0}.itx .ov{margin:6px 0 2px;line-height:1.6;font-size:14px;color:var(--ink);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;white-space:pre-line}.itx .ov.open{display:block}.itx .ov.none{color:var(--muted);font-size:13px}
+.more{border:0;background:none;color:var(--accent);padding:0;cursor:pointer;font-size:13px}
+@media (max-width:640px){.icard{grid-template-columns:1fr}}
 .tag.wh{background:var(--accent-soft);color:var(--accent);font-weight:600}
 .tag.warn{background:var(--warm-soft);color:var(--warm)}
 .saved{display:flex;flex-direction:column;gap:4px}
@@ -176,7 +181,8 @@ footer.src{font-size:12px;color:var(--muted);line-height:1.5}
   <footer class="src">장소·지도 데이터 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> 기여자(ODbL). 맛집 순위: 한국관광공사 <a href="https://korean.visitkorea.or.kr/main/area_chart.do" target="_blank" rel="noopener">대한민국 구석구석 맛집차트</a>(티맵 내비게이션 데이터). 한옥스테이: 한국관광공사 TourAPI 숙박 정보(공공누리 제1유형). 이동시간은 거리로 추정한 값이라 실제와 다를 수 있습니다. 운영 시간·예약은 각 장소에서 확인하세요.<br>만든 사람 EJ</footer>
 </aside>
 <main id="main">
-  <nav class="mtabs" role="tablist" aria-label="화면"><button type="button" role="tab" data-mtab="plan" aria-selected="true">일정 만들기</button><button type="button" role="tab" data-mtab="mine" aria-selected="false">내 일정<span class="cnt" id="mineN">0</span></button></nav>
+  <nav class="mtabs" role="tablist" aria-label="화면"><button type="button" role="tab" data-mtab="plan" aria-selected="true">일정 만들기</button><button type="button" role="tab" data-mtab="info" aria-selected="false" id="infoTab" hidden>사진·소개</button><button type="button" role="tab" data-mtab="mine" aria-selected="false">내 일정<span class="cnt" id="mineN">0</span></button></nav>
+  <section id="info" hidden><div class="minehead"><h2 id="infoTitle">사진·소개</h2></div><p class="hint" style="margin:-4px 0 12px">짜 둔 일정의 장소를 순서대로 사진과 소개로 보여 줍니다. 사진·소개: 한국관광공사 TourAPI(공공누리). 내용이 실제와 다를 수 있으니 방문 전 확인하세요.</p><div id="infoBody"></div></section>
   <section id="mine" hidden>
     <div class="minehead"><h2>내 일정</h2><div class="acts"><button class="btn" id="expAll" type="button">전체 파일로 내보내기</button><button class="btn" id="impBtn" type="button">파일에서 불러오기</button><input type="file" id="impFile" accept=".json,application/json" hidden></div></div>
     <p class="hint" style="margin:-4px 0 12px">저장한 일정은 이 브라우저에만 남습니다. 다른 기기에서 보려면 ‘파일로 내보내기’ 한 파일을 그 기기에서 ‘파일에서 불러오기’ 하세요.</p>
@@ -416,7 +422,26 @@ function render(){const plan=PLAN,sch=plan.sched,data=plan.data,nD=plan.days.len
   const a=plan.there;
   $("#days").innerHTML=staysHTML()+`${S.mode!=="car"?`<div class="note">기차·버스 시간은 거리로 추정한 값입니다. 실제 시간표는 예매 사이트에서 확인하세요. 여행지 안 이동은 택시·시내버스 기준입니다.</div>`:""}`+H.join("")+
     `<div class="note">식당·카페는 한국관광공사 맛집차트(티맵 내비게이션 검색 순위${D[S.region].foodBase?`, ${D[S.region].foodBase.slice(0,4)}년 ${+D[S.region].foodBase.slice(4)}월 기준`:""}) 식당을 먼저 고르고, 근처에 없으면 OpenStreetMap에 등록된 곳으로 채웁니다. 영업시간·메뉴는 ‘네이버 지도’ 링크에서 확인하세요.</div>`;
-  $("#empty").hidden=true;$("#result").hidden=false;$("#shNative").hidden=!navigator.share;drawMap();writeHash()}
+  $("#empty").hidden=true;$("#result").hidden=false;$("#shNative").hidden=!navigator.share;drawMap();writeHash();refreshInfoTab()}
+/* ---------- 사진·소개 탭 (data/info/<파일>.json: 장소 id → 관광공사 사진·소개) ---------- */
+const INFOF={};let INFOM=new Map();
+async function loadInfo(){await Promise.all(regionFiles().map(async f=>{if(!(f in INFOF)){INFOF[f]={};try{const r=await fetch("data/info/"+f+".json");if(r.ok)INFOF[f]=await r.json()}catch{}}}));
+  INFOM=new Map();regionFiles().forEach(f=>Object.entries(INFOF[f]||{}).forEach(([k,v])=>INFOM.set(k,v)))}
+const infoOf=p=>p&&INFOM.get(p[0]);
+async function refreshInfoTab(){await loadInfo();const has=!!PLAN&&PLAN.sched.some(d=>d.some(it=>it.p&&infoOf(it.p)));$("#infoTab").hidden=!has;
+  if(!has&&$("#infoTab").getAttribute("aria-selected")==="true")showTab("plan");else if(has&&!$("#info").hidden)paintInfo()}
+function paintInfo(){if(!PLAN)return;const H=[];$("#infoTitle").textContent=$("#title").textContent+" · 사진·소개";
+  PLAN.sched.forEach((items,di)=>{const its=items.filter(it=>it.p);if(!its.length)return;
+    H.push(`<section class="card day ib" style="--dc:${dcol(di)}"><div class="dayhead"><span class="dnum">DAY ${di+1}</span><h3>${esc(dayName(PLAN,di))}</h3></div>`);
+    its.forEach(it=>{const p=it.p,f=infoOf(p)||{},img=f.img||p[9].img,ad=f.ad||p[9].ad||"";
+      H.push(`<article class="icard"><div class="iph">${img?`<img loading="lazy" src="${esc(img)}" alt="${esc(p[3])}">`:`<span>사진 없음</span>`}</div><div class="itx body">
+        <div class="nm"><span class="no">${it.kind==="stay"?"숙":it.no||""}</span>${esc(p[3])}${it.label?`<span class="tag">${esc(it.label)}</span>`:""}${p[9].wh?`<span class="tag wh">유네스코 세계유산</span>`:""}${p[2]==="hanok"?`<span class="tag wh">한옥스테이 · 관광공사</span>`:""}</div>
+        <div class="ty">${hm(it.t)} · ${esc(pTypeTxt(p))}</div>${ad?`<div class="ty">${esc(ad)}</div>`:""}
+        ${f.ov?`<p class="ov">${esc(f.ov)}</p><button type="button" class="more" data-more>더 보기</button>`:`<p class="ov none">관광공사 소개가 아직 없습니다.</p>`}
+        <div class="ln">${placeLinks(p)}<a href="https://korean.visitkorea.or.kr/search/search_list.do?keyword=${encodeURIComponent(p[3])}" target="_blank" rel="noopener">구석구석에서 찾기</a></div></div></article>`)});
+    H.push(`</section>`)});
+  $("#infoBody").innerHTML=H.join("")}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-more]");if(!b)return;const ov=b.previousElementSibling;ov.classList.toggle("open");b.textContent=ov.classList.contains("open")?"접기":"더 보기"});
 function drawMap(){if(!MAP){MAP=L.map("map",{zoomSnap:.5});L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 기여자'}).addTo(MAP);LAYER=L.layerGroup().addTo(MAP)}
   LAYER.clearLayers();const all=[];
   PLAN.sched.forEach((items,di)=>{const dc=dcol(di),pts=[];items.forEach(it=>{if(!it.p)return;const p=it.p,q=ll(p);pts.push(q);all.push(q);
@@ -563,7 +588,7 @@ async function openTrip(id){const t=loadSaved().find(x=>x.id===id);if(!t)return;
   try{await loadRegion(S.region)}catch{toast("데이터를 불러오지 못했습니다");return}paint();showTab("plan");CUR=id;
   if(t.plan&&t.plan.sched){PLAN={...t.plan,data:D[S.region]};render();$("#stale").hidden=true}else run(false);paintCur();window.scrollTo(0,0)}
 function paintCur(){const t=CUR&&loadSaved().find(x=>x.id===CUR),n=$("#curNote");if(!n)return;n.hidden=!t;if(t)n.textContent=`내 일정 「${t.name}」 · 바꾼 뒤 저장하면 이 일정에 덮어씁니다`;const sb=$("#save");if(sb)sb.textContent=t?"변경 저장":"저장"}
-function showTab(k){$$("[data-mtab]").forEach(b=>b.setAttribute("aria-selected",b.dataset.mtab===k));$("#mine").hidden=k!=="mine";$("#planView").hidden=k!=="plan";if(k==="mine")paintSaved();if(k==="plan"&&MAP)setTimeout(()=>MAP.invalidateSize(),50)}
+function showTab(k){$$("[data-mtab]").forEach(b=>b.setAttribute("aria-selected",b.dataset.mtab===k));$("#mine").hidden=k!=="mine";$("#info").hidden=k!=="info";$("#planView").hidden=k!=="plan";if(k==="mine")paintSaved();if(k==="info")paintInfo();if(k==="plan"&&MAP)setTimeout(()=>MAP.invalidateSize(),50)}
 function exportTrips(list,name){const blob=new Blob([JSON.stringify({app:"korea-trip-planner",v:1,trips:list})],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=String(name).replace(/[\\/:*?"<>|\s]+/g,"_")+".json";document.body.appendChild(a);a.click();a.remove();toast("일정 파일을 내려받았습니다")}
 $("#impFile").onchange=async e=>{const f=e.target.files[0];e.target.value="";if(!f)return;try{const j=JSON.parse(await f.text());const inc=(j.trips||[]).filter(x=>x&&x.s);if(!inc.length)throw 0;
   const L2=loadSaved();let n=0;inc.forEach(t=>{if(!t.id)t.id=tripUid();const i=L2.findIndex(x=>x.id===t.id);if(i>=0)L2[i]=t;else{L2.unshift(t);n++}});if(putSaved(L2.slice(0,60))){paintSaved();toast(`${inc.length}개 일정을 불러왔습니다${n<inc.length?` (같은 일정 ${inc.length-n}개는 덮어씀)`:""}`)}}catch{toast("이 앱에서 내보낸 일정 파일이 아닙니다")}};
