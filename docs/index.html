@@ -107,6 +107,7 @@ main{padding:24px clamp(16px,3vw,36px) 48px;min-width:0;display:flex;flex-direct
 .myres{display:flex;flex-direction:column;gap:4px}.myres button{text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:7px 10px;cursor:pointer;font-size:13.5px}.myres button small{display:block;color:var(--muted);font-size:12px}
 .note.stale{background:var(--warn-bg,#fff4d6);border:1px solid #e9c46a;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
 .note.stale[hidden]{display:none}.chips .sgh{flex-basis:100%;font-size:12px;font-weight:700;color:var(--muted);margin:6px 0 0}.chips .sgh:first-child{margin-top:0}#stale{grid-column:1/-1;margin-bottom:12px}
+.thumb{display:block;width:100%;max-width:280px;aspect-ratio:4/3;object-fit:cover;border-radius:8px;margin:6px 0 2px;background:var(--sunk)}
 .tag.wh{background:var(--accent-soft);color:var(--accent);font-weight:600}
 .tag.warn{background:var(--warm-soft);color:var(--warm)}
 .saved{display:flex;flex-direction:column;gap:4px}
@@ -169,10 +170,10 @@ footer.src{font-size:12px;color:var(--muted);line-height:1.5}
     <p class="hint" id="modeHint"></p></div>
   <div class="fld"><span class="lb">일정 밀도</span><div class="seg" id="pace" role="group" aria-label="일정 밀도"><button type="button" data-v="2">여유롭게</button><button type="button" data-v="3">보통</button><button type="button" data-v="4">알차게</button></div></div>
   <div class="fld"><span class="lb">여행 스타일 (여러 개)</span><div class="chips" id="styles"></div><p class="hint" id="styHint" style="margin:6px 0 0"></p></div>
-  <div class="fld"><span class="lb">숙소</span><div class="seg" id="stay" role="group" aria-label="숙소 기준"><button type="button" data-v="hotel">호텔·리조트</button><button type="button" data-v="all">게스트하우스·한옥 포함</button></div></div>
+  <div class="fld"><span class="lb">숙소</span><div class="seg" id="stay" role="group" aria-label="숙소 기준"><button type="button" data-v="hotel">호텔·리조트</button><button type="button" data-v="hanok">한옥스테이</button><button type="button" data-v="all">게스트하우스·한옥 포함</button></div></div>
   <button class="go" id="go" type="button">일정 만들기</button>
   <button class="btn" id="toMine" type="button" hidden style="justify-content:center">내 일정 보기</button>
-  <footer class="src">장소·지도 데이터 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> 기여자(ODbL). 맛집 순위: 한국관광공사 <a href="https://korean.visitkorea.or.kr/main/area_chart.do" target="_blank" rel="noopener">대한민국 구석구석 맛집차트</a>(티맵 내비게이션 데이터). 이동시간은 거리로 추정한 값이라 실제와 다를 수 있습니다. 운영 시간·예약은 각 장소에서 확인하세요.<br>만든 사람 EJ</footer>
+  <footer class="src">장소·지도 데이터 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> 기여자(ODbL). 맛집 순위: 한국관광공사 <a href="https://korean.visitkorea.or.kr/main/area_chart.do" target="_blank" rel="noopener">대한민국 구석구석 맛집차트</a>(티맵 내비게이션 데이터). 한옥스테이: 한국관광공사 TourAPI 숙박 정보(공공누리 제1유형). 이동시간은 거리로 추정한 값이라 실제와 다를 수 있습니다. 운영 시간·예약은 각 장소에서 확인하세요.<br>만든 사람 EJ</footer>
 </aside>
 <main id="main">
   <nav class="mtabs" role="tablist" aria-label="화면"><button type="button" role="tab" data-mtab="plan" aria-selected="true">일정 만들기</button><button type="button" role="tab" data-mtab="mine" aria-selected="false">내 일정<span class="cnt" id="mineN">0</span></button></nav>
@@ -228,7 +229,7 @@ const STYLE=[["heritage","세계유산"],["history","역사·유적"],["temple",
 const SUB_STYLE={heritage:["history","heritage"],history:["history"],temple:["temple","history"],view:["nature"],nature:["nature"],beach:["nature"],museum:["museum","history"],gallery:["museum"],theme:["theme"],attraction:["history","nature"],market:["market"],mall:[]};
 const CUI={korean:"한식",chinese:"중식",japanese:"일식",italian:"이탈리안",western:"양식",pizza:"피자",burger:"버거",chicken:"치킨",noodle:"국수",coffee_shop:"커피",regional:"향토음식",seafood:"해산물",barbecue:"고기구이",sushi:"초밥",bakery:"베이커리",cafe:"카페",dessert:"디저트",fish:"생선",soup:"탕·국밥",steak_house:"스테이크",asian:"아시안",french:"프렌치",ice_cream:"아이스크림",fast_food:"패스트푸드",kimbap:"김밥",tteokbokki:"떡볶이"};
 const CAT_KO={sight:"관광지",culture:"박물관·전시",food:"식당",cafe:"카페",stay:"숙소",shop:"시장·쇼핑"};
-const SUB_KO={my:"내 숙소",heritage:"세계유산",history:"유적·문화유산",temple:"사찰",view:"전망",nature:"자연",beach:"해변",museum:"박물관",gallery:"미술관",theme:"테마파크·체험",attraction:"명소",restaurant:"식당",cafe:"카페",hotel:"호텔",resort:"리조트",guest:"게스트하우스·한옥",market:"전통시장",mall:"쇼핑"};
+const SUB_KO={my:"내 숙소",heritage:"세계유산",history:"유적·문화유산",temple:"사찰",view:"전망",nature:"자연",beach:"해변",museum:"박물관",gallery:"미술관",theme:"테마파크·체험",attraction:"명소",restaurant:"식당",cafe:"카페",hotel:"호텔",resort:"리조트",guest:"게스트하우스·한옥",hanok:"한옥스테이",market:"전통시장",mall:"쇼핑"};
 const D={};const S={origin:"서울",region:"47,27a",sggs:[],date:"",dep:"08:00",n:2,a:2,k:0,mode:"car",pace:"3",styles:["history","food"],stay:"hotel",seed:0,my:[]};
 let PLAN=null,MAP=null,LAYER=null;
 
@@ -316,7 +317,7 @@ function generate(){const data=D[S.region],P=data.places,rand=rng(S.seed+1),jit=
   else{bases.forEach((b,i)=>{for(let j=0;j<Math.max(1,nightsOf[i]);j++)dayBase.push(b)});while(dayBase.length<nDays)dayBase.push(bases[bases.length-1])}
   // 2) 거점별 숙소
   const pickHotel=b=>{const top=P.filter(p=>p[6]===b&&sightOK(p)).sort((x,y)=>E(y)-E(x)).slice(0,6),c=top.length?[top.reduce((s,p)=>s+p[4],0)/top.length,top.reduce((s,p)=>s+p[5],0)/top.length]:data.sgg[b].c;
-    const ok=p=>p[1]==="stay"&&(S.stay==="all"||p[2]!=="guest");let pool=P.filter(p=>ok(p)&&km(ll(p),c)<25);if(!pool.length)pool=P.filter(ok).filter(p=>km(ll(p),c)<60);
+    let pool=[];if(S.stay==="hanok"){const hk=p=>p[1]==="stay"&&p[2]==="hanok";pool=P.filter(p=>hk(p)&&km(ll(p),c)<25)}if(!pool.length){const ok=p=>p[1]==="stay"&&(S.stay==="all"||(p[2]!=="guest"&&p[2]!=="hanok"));pool=P.filter(p=>ok(p)&&km(ll(p),c)<25);if(!pool.length)pool=P.filter(ok).filter(p=>km(ll(p),c)<60)}
     return pool.map(p=>[p[7]*1.2-km(ll(p),c)*0.25-(p[6]!==b?3:0)+jit(),p]).sort((x,y)=>y[0]-x[0]).map(x=>x[1])[0]||null};
   const hotels={};bases.forEach(b=>{hotels[b]=pickHotel(b)});const hotelOf=b=>b in hotels?hotels[b]:(hotels[b]=pickHotel(b));
   // 직접 정한 숙소(S.my[밤])가 있으면 그 밤의 거점을 숙소가 있는 시·군으로 바꾼다
@@ -382,7 +383,7 @@ function schedule(plan){const mode=S.mode==="car"?"car":"pt",nDays=plan.days.len
     if(!lunch&&t<14*60+30){const m=pickMeal(lastLL,"food",usedMeals,8,day.end)||pickMeal(lastLL,"food",usedMeals,20,day.end);if(m){const mv=localMin(lastLL,ll(m),mode);t+=mv;items.push({kind:"meal",t,p:m,label:"점심",mv,dwell:60});t+=60;lastLL=ll(m)}}
     if(di<nDays-1){const h=day.hotel;const dn=h?(pickMeal(lastLL,"food",usedMeals,6,ll(h))||pickMeal(lastLL,"food",usedMeals,12,ll(h))):pickMeal(lastLL,"food",usedMeals,8);
       t=Math.max(t,18*60);if(dn){const mv=localMin(lastLL,ll(dn),mode);items.push({kind:"meal",t,p:dn,label:"저녁",mv,dwell:75});t+=75;lastLL=ll(dn)}
-      if(h){const mv=localMin(lastLL,ll(h),mode);t+=mv;items.push({kind:"stay",t,p:h,mv})}
+      if(h){const mv=localMin(lastLL,ll(h),mode);t+=mv;items.push({kind:"stay",t,p:h,mv});if(S.stay==="hanok"&&h[2]!=="hanok"&&h[2]!=="my")items.push({kind:"note",t,txt:"이 근처(25km 안)에는 관광공사에 등록된 한옥스테이가 없어 호텔·리조트로 대신했습니다."})}
       else items.push({kind:"note",t,txt:"이 지역에서 조건에 맞는 숙소를 찾지 못했습니다. 숙소 기준을 ‘게스트하우스·한옥 포함’으로 바꿔 보세요."})}
     else{const b=plan.back,loc=b.kind==="local";const mv=loc?0:(b.hubLL?localMin(lastLL,b.hubLL,mode):0);t+=mv;const bm=loc?localMin(lastLL,b.hubLL,mode):b.min;
       items.push({kind:"move",t,txt:loc?`${S.origin}(으)로 귀가 · ${S.mode==="car"?"자가용":"지하철·버스"} 약 ${dur(bm)}`:b.kind==="flight"?`제주공항 → ${b.air} · 비행기 약 ${dur(b.fly)} → ${S.origin} (수속·이동 포함 약 ${dur(b.min)})`:b.kind==="car"?`${S.origin}(으)로 출발 · 약 ${dur(b.min)}`:`${b.hub}에서 ${S.origin}(으)로 · ${b.kind==="train"?"기차":"버스"} 약 ${dur(b.min)}`,links:b.links});
@@ -392,6 +393,7 @@ function schedule(plan){const mode=S.mode==="car"?"car":"pt",nDays=plan.days.len
 
 /* ---------- 화면 ---------- */
 function dcol(i){return cssv("--d"+((i%6)+1))}
+function stayOK(x,cur){return x[1]==="stay"&&(S.stay==="all"||(S.stay==="hanok"&&(!cur||cur[2]==="hanok")?x[2]==="hanok":x[2]!=="guest"&&x[2]!=="hanok"))}
 function pTypeTxt(p){return [SUB_KO[p[2]]||CAT_KO[p[1]],D[S.region].sgg[p[6]].n].join(" · ")}
 function fcTag(p){const f=p[9].fc;if(!f)return "";const [v,l]=f,b=D[S.region].foodBase||"";const m=b?` (${+b.slice(4)}월)`:"";return `<span class="tag warn" title="한국관광공사 맛집차트: 티맵 내비게이션 검색 순위">맛집차트 ${v?`외지인 ${v}위`:`현지인 ${l}위`}${m}</span>`}
 function placeLinks(p){const q=encodeURIComponent(p[3]),nq=encodeURIComponent(p[3]+" "+D[S.region].sgg[p[6]].n.replace(/^광주 /,"광주 "));const fd=p[1]==="food"||p[1]==="cafe";return `${fd?`<a href="https://map.naver.com/p/search/${nq}" target="_blank" rel="noopener">네이버 지도 (영업시간·메뉴)</a>`:""}<a href="https://map.kakao.com/link/map/${q},${p[4]},${p[5]}" target="_blank" rel="noopener">카카오맵</a>${fd?"":`<a href="${p[9].sid?`https://map.naver.com/p/entry/place/${p[9].sid}`:`https://map.naver.com/p/search/${nq}`}" target="_blank" rel="noopener">네이버 지도</a>`}${p[9].kto?`<a href="${esc(p[9].kto)}" target="_blank" rel="noopener">구석구석 소개</a>`:""}<a href="https://www.google.com/maps/search/?api=1&query=${p[4]},${p[5]}" target="_blank" rel="noopener">구글 지도</a>${p[9].w?`<a href="${esc(p[9].w)}" target="_blank" rel="noopener">웹사이트</a>`:""}`}
@@ -407,8 +409,8 @@ function render(){const plan=PLAN,sch=plan.sched,data=plan.data,nD=plan.days.len
     H.push(`<section class="card day" style="--dc:${dc}"><div class="dayhead"><span class="dnum">DAY ${di+1}</span><h3>${esc(dayName(plan,di))}</h3><span class="sub">${esc(date)}</span></div>`);
     items.forEach((it,ii)=>{if(it.kind==="move"||it.kind==="note"){H.push(`<div class="slot move"><div class="tm">${hm(it.t)}</div><div class="rail"><i class="dot"></i></div><div class="body">${esc(it.txt)}${(it.links||[]).length?`<div class="ln">${it.links.map(([l,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a>`).join("")}</div>`:""}</div></div>`);return}
       const p=it.p;no++;it.no=no;const cc=`var(--c-${p[1]})`;
-      H.push(`<div class="slot" style="--cc:${cc}"><div class="tm">${hm(it.t)}</div><div class="rail"><i class="dot"></i></div><div class="body"><div class="nm"><span class="no">${no}</span>${esc(p[3])}${it.label?`<span class="tag">${esc(it.label)}</span>`:""}${p[9].wh?`<span class="tag wh" title="유네스코 세계유산 「${esc(p[9].wh)}」">유네스코 세계유산 · ${p[9].wy}</span>`:p[7]>=5&&it.kind==="sight"&&(p[1]==="sight"||p[1]==="culture")&&p[2]!=="market"?`<span class="tag warn">대표 명소</span>`:""}${p[9].th?`<span class="tag" title="${p[9].th==="film"?"영화·드라마 촬영지":"문학기행"}">${p[9].th==="film"?"촬영지":"문학기행"}${p[9].tn?" · "+esc(p[9].tn):""}</span>`:""}${fcTag(p)}</div>
-        <div class="ty">${esc(pTypeTxt(p))}${it.kind==="stay"?"":` · ${it.kind==="sight"||it.kind==="cafe"?"머무는 시간 ":""}${it.dwell?dur(it.dwell):""}`}${it.mv?` · 이동 ${dur(it.mv)}`:""}${p[9].k?` · ${esc(p[9].k)}`:p[9].cu?` · ${esc(CUI[p[9].cu]||p[9].cu)}`:""}</div>
+      H.push(`<div class="slot" style="--cc:${cc}"><div class="tm">${hm(it.t)}</div><div class="rail"><i class="dot"></i></div><div class="body"><div class="nm"><span class="no">${no}</span>${esc(p[3])}${it.label?`<span class="tag">${esc(it.label)}</span>`:""}${p[9].wh?`<span class="tag wh" title="유네스코 세계유산 「${esc(p[9].wh)}」">유네스코 세계유산 · ${p[9].wy}</span>`:p[7]>=5&&it.kind==="sight"&&(p[1]==="sight"||p[1]==="culture")&&p[2]!=="market"?`<span class="tag warn">대표 명소</span>`:""}${p[9].th?`<span class="tag" title="${p[9].th==="film"?"영화·드라마 촬영지":"문학기행"}">${p[9].th==="film"?"촬영지":"문학기행"}${p[9].tn?" · "+esc(p[9].tn):""}</span>`:""}${fcTag(p)}${p[2]==="hanok"?`<span class="tag wh" title="한국관광공사 TourAPI 숙박 정보(한옥)">한옥스테이 · 관광공사</span>`:""}</div>${p[9].img?`<img class="thumb" loading="lazy" src="${esc(p[9].img)}" alt="">`:""}
+        <div class="ty">${esc(pTypeTxt(p))}${it.kind==="stay"?"":` · ${it.kind==="sight"||it.kind==="cafe"?"머무는 시간 ":""}${it.dwell?dur(it.dwell):""}`}${it.mv?` · 이동 ${dur(it.mv)}`:""}${p[9].tel?` · ☎ ${esc(p[9].tel)}`:""}${p[9].ad&&p[2]==="hanok"?`<br>${esc(p[9].ad)}`:""}${p[9].k?` · ${esc(p[9].k)}`:p[9].cu?` · ${esc(CUI[p[9].cu]||p[9].cu)}`:""}</div>
         <div class="ln">${placeLinks(p)}${p[2]==="my"?`<button type="button" data-mystay="${di}">숙소 바꾸기</button>`:it.kind==="stay"?`<button type="button" data-swap="${di}:${ii}">다른 추천 숙소</button><button type="button" data-mystay="${di}">내 숙소 입력</button>`:`<button type="button" data-swap="${di}:${ii}">다른 곳으로</button>`}</div></div></div>`)});
     H.push(`</section>`)});
   const a=plan.there;
@@ -455,7 +457,7 @@ document.addEventListener("keydown",e=>{if(e.target.id==="myQ"&&e.key==="Enter")
 
 /* 다른 곳으로 바꾸기 */
 function swap(di,ii){const it=PLAN.sched[di][ii],P=D[S.region].places,p=it.p;if(!p)return;const used=new Set(PLAN.sched.flat().filter(x=>x.p).map(x=>x.p[0]));
-  const same=x=>it.kind==="sight"?(p[2]==="market"?x[2]==="market":p[1]==="cafe"?x[1]==="cafe":p[1]==="food"?(x[1]==="food"&&!!x[9].fc):(x[1]==="sight"||x[1]==="culture")):x[1]===p[1]&&(it.kind!=="stay"||S.stay==="all"||x[2]!=="guest");
+  const same=x=>it.kind==="sight"?(p[2]==="market"?x[2]==="market":p[1]==="cafe"?x[1]==="cafe":p[1]==="food"?(x[1]==="food"&&!!x[9].fc):(x[1]==="sight"||x[1]==="culture")):x[1]===p[1]&&(it.kind!=="stay"||stayOK(x,p));
   const cand=P.filter(x=>same(x)&&!used.has(x[0])&&km(ll(x),ll(p))<(it.kind==="stay"?15:12)&&!(it.kind==="sight"&&PLAN.sched.flat().some(y=>y.p&&y.kind==="sight"&&km(ll(y.p),ll(x))<0.45)))
     .map(x=>[eff(x)-km(ll(x),ll(p))*0.3,x]).sort((a,b)=>b[0]-a[0]);
   if(!cand.length){toast("근처에 바꿀 만한 곳이 없습니다");return}

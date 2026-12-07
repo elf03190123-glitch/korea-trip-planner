@@ -4,7 +4,7 @@
 원자료 받는 법: README 「데이터 갱신」 참고(Overpass API 쿼리 4개: pois, sigungu, transit, nature).
 TourAPI 인증키가 생기면 같은 형식으로 TourAPI 빌더를 추가해 장소를 보강·교체한다.
 """
-import json, os, sys, re, math
+import json, os, sys, re, math, glob
 from shapely.geometry import shape, Point, Polygon, MultiPolygon, LineString
 from shapely.ops import polygonize, unary_union
 
@@ -265,6 +265,33 @@ if os.path.exists(thf):
                 nth[k] += 1
                 break
     print("테마 촬영지", nth["film"], "· 문학", nth["lit"])
+
+# ---------- 관광공사 한옥 숙소 (data/tourapi/stay/<날짜>/hanok.json, 가장 최근 것, collect_tourapi.py stay) ----------
+hk_files = sorted(glob.glob(os.path.join(ROOT, "data", "tourapi", "stay", "*", "hanok.json")))
+if hk_files:
+    HK = json.load(open(hk_files[-1], encoding="utf8"))
+    region = unary_union([g["geom"] for g in sgg]).buffer(0.003)
+    nkh = lambda n: re.sub(r"\s|\(.*?\)|\[.*?\]|한옥스테이|한옥|펜션|게스트하우스", "", n)
+    n_h = 0
+    for r in HK["rows"]:
+        la, ln = r["lat"], r["lng"]
+        if not region.contains(Point(ln, la)):
+            continue
+        si = sgg_of(la, ln)
+        if si < 0:
+            continue
+        # 같은 숙소의 OSM 항목은 지운다(200m 안, 이름이 겹치면)
+        places[:] = [p for p in places if not (p[1] == "stay" and abs(p[4] - la) < 0.002 and abs(p[5] - ln) < 0.0024
+                                                 and nkh(p[3]) and nkh(r["name"]) and (nkh(p[3]) in nkh(r["name"]) or nkh(r["name"]) in nkh(p[3])))]
+        ex = {"ad": r["addr"], "tid": r["id"]}
+        if r.get("tel"):
+            ex["tel"] = r["tel"][:40]
+        if r.get("img"):
+            ex["img"] = r["img"]
+        sc = 3 + (1 if r.get("img") else 0) + (0.5 if r.get("tel") else 0) + (0.5 if (r.get("mod") or "") >= "2024" else 0)
+        places.append([f"h{AREA}-{n_h}", "stay", "hanok", r["name"], la, ln, si, sc, 0, ex])
+        n_h += 1
+    print("관광공사 한옥", HK["base"], n_h, "곳")
 
 # ---------- 관광공사 맛집차트 (data/foodchart/<기준월>/<시도>.json, 가장 최근 것) ----------
 import glob
