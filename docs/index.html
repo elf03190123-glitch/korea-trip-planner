@@ -425,9 +425,11 @@ function render(){const plan=PLAN,sch=plan.sched,data=plan.data,nD=plan.days.len
   $("#empty").hidden=true;$("#result").hidden=false;$("#shNative").hidden=!navigator.share;drawMap();writeHash();refreshInfoTab()}
 /* ---------- 사진·소개 탭 (data/info/<파일>.json: 장소 id → 관광공사 사진·소개) ---------- */
 const INFOF={};let INFOM=new Map();
-async function loadInfo(){await Promise.all(regionFiles().map(async f=>{if(!(f in INFOF)){INFOF[f]={};try{const r=await fetch("data/info/"+f+".json");if(r.ok)INFOF[f]=await r.json()}catch{}}}));
-  INFOM=new Map();regionFiles().forEach(f=>Object.entries(INFOF[f]||{}).forEach(([k,v])=>INFOM.set(k,v)))}
-const infoOf=p=>p&&INFOM.get(p[0]);
+const infoKey=p=>{const g=PLAN&&PLAN.data.sgg[p[6]];return g?(g.f||regionFiles()[0])+"|"+g.n:""};
+async function loadInfo(){if(!PLAN)return;const ks=new Set(PLAN.sched.flat().filter(it=>it.p&&it.p[2]!=="my").map(it=>infoKey(it.p)).filter(Boolean));
+  await Promise.all([...ks].map(async k=>{if(k in INFOF)return;INFOF[k]={};const [f,n]=k.split("|");try{const r=await fetch("data/info/"+f+"/"+encodeURIComponent(n.replace(/[\/:*?"<>|]/g,"_"))+".json");if(r.ok)INFOF[k]=await r.json()}catch{}}));
+  INFOM=new Map();ks.forEach(k=>INFOM.set(k,INFOF[k]||{}))}
+const infoOf=p=>p&&p[2]!=="my"?((INFOM.get(infoKey(p))||{})[p[3]]):undefined;
 async function refreshInfoTab(){await loadInfo();const has=!!PLAN&&PLAN.sched.some(d=>d.some(it=>it.p&&infoOf(it.p)));$("#infoTab").hidden=!has;
   if(!has&&$("#infoTab").getAttribute("aria-selected")==="true")showTab("plan");else if(has&&!$("#info").hidden)paintInfo()}
 function paintInfo(){if(!PLAN)return;const H=[];$("#infoTitle").textContent=$("#title").textContent+" · 사진·소개";

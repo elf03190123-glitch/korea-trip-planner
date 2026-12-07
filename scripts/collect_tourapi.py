@@ -36,16 +36,27 @@ def key():
     return k
 
 
+CALLS = 0  # 이번 실행에서 부른 횟수(하루 한도 관리용)
+
+
+class QuotaError(RuntimeError):
+    pass
+
+
 def call(op, **params):
+    global CALLS
     p = {"serviceKey": key(), "MobileOS": "ETC", "MobileApp": "TripPlanner", "_type": "json"}
     p.update(params)
     for attempt in range(4):
+        CALLS += 1
         try:
             r = requests.get(BASE + op, params=p, timeout=60)
             if r.status_code == 200 and r.text.lstrip().startswith("{"):
                 j = r.json()
                 hdr = j.get("response", {}).get("header", {})
                 if hdr.get("resultCode") not in (None, "0000"):
+                    if str(hdr.get("resultCode")) in ("22", "LIMITED_NUMBER_OF_SERVICE_REQUESTS_EXCEEDS_ERROR"):
+                        raise QuotaError(f"{op} {hdr}")
                     raise RuntimeError(f"{op} {hdr}")
                 body = j["response"]["body"]
                 items = body.get("items") or {}
@@ -54,7 +65,11 @@ def call(op, **params):
                     items = [items]
                 return items, int(body.get("totalCount") or 0)
             raise RuntimeError(f"{op} HTTP {r.status_code}: {r.text[:200]}")
+        except QuotaError:
+            raise
         except Exception as e:
+            if "LIMITED_NUMBER" in str(e) or "EXCEEDS" in str(e):
+                raise QuotaError(str(e))
             if attempt == 3:
                 raise
             print("  재시도:", e)
