@@ -5,7 +5,7 @@
 
 사용:
   python scripts/collect_info.py daily [--budget 900] [--push]   # 우선순위대로 한도까지 받고(--push면 커밋·푸시)
-  python scripts/collect_info.py check                            # 남은 곳이 있으면 0, 다 끝났으면 1 (자동화 사전 점검)
+  python scripts/collect_info.py check                            # 오늘 아직 안 돌았고 남은 곳이 있으면 0, 아니면 1 (자동화 사전 점검)
   python scripts/collect_info.py status                           # 단계·지역별 진행 현황
   python scripts/collect_info.py ids 47 <장소 id…>                # 특정 장소만
 
@@ -24,6 +24,7 @@ EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 REGIONS = ["47", "27a", "46", "41", "11", "48", "31", "51", "44", "30", "43", "52", "28", "50"]  # 경북→대구→전남·광주→경기→서울→부산·경남→울산→강원→충남→대전·세종→충북→전북→인천→제주
 INFO_DIR = os.path.join(ROOT, "docs", "data", "info")
 MISS_FN = os.path.join(ROOT, "data", "tourapi", "info-miss.json")
+LAST_FN = os.path.join(ROOT, "data", "tourapi", "info-last.json")  # 마지막 실행 날짜(하루 한 번만)
 nk = lambda n: re.sub(r"\s|\(.*?\)|\[.*?\]|[·.,\-]", "", n or "")
 safe = lambda n: re.sub(r'[\\/:*?"<>|]', "_", n)
 
@@ -41,9 +42,19 @@ def clean(t):
     return t[:700] + ("…" if len(t) > 700 else "")
 
 
-def keywords(name):
+NATURE = re.compile(r"(산|봉|섬|도|습지|계곡|해변|해수욕장|폭포|공원|숲|호수|저수지|댐|오름|굴)$")
+
+
+def keywords(name, sgg=""):
     kw = re.sub(r"\(.*?\)|\[.*?\]", "", name).strip()
     out = [kw]
+    first = kw.split()[0] if kw.split() else kw
+    if first not in sgg and first not in ("서울", "경기", "강원", "충북", "충남", "전북", "전남", "경북", "경남", "제주"):
+        out.append(first)                                            # 순천만습지 갈대밭 → 순천만습지, 선릉 성종왕릉 → 선릉
+    base = re.sub(r"^(대구|울산|부산|광주|대전|인천) ", "", sgg)
+    base = re.sub(r"(특별자치)?(시|군|구)$", "", base) if len(base) > 2 else base
+    if base and kw.startswith(base) and len(kw) > len(base) + 1:
+        out.append(kw[len(base):].strip())                           # 김포장릉 → 장릉 (관광공사 「김포 장릉」)
     out.append(re.sub(r"\s*\S*(본점|지점|점)$", "", kw))            # 교리김밥 경주본점 → 교리김밥
     last = kw.split()[-1] if kw.split() else kw
     out += [last, re.sub(r"지구$", "", last)]                         # 경주역사유적지구 대릉원지구 → 대릉원
@@ -56,9 +67,10 @@ def keywords(name):
     return seen
 
 
-def best_match(p):
+def best_match(p, sgg=""):
     name, la, ln = p[3], p[4], p[5]
-    for kw in keywords(name):
+    lim = 5.0 if NATURE.search(re.sub(r"\(.*?\)", "", name).strip()) else 2.0  # 산·섬 등은 관광공사 좌표가 입구라 멀 수 있음
+    for kw in keywords(name, sgg):
         items, _ = T.call("searchKeyword2", numOfRows=30, pageNo=1, keyword=kw, arrange="A")
         best, bs = None, 0
         for it in items:
@@ -67,8 +79,9 @@ def best_match(p):
             except (KeyError, ValueError):
                 continue
             a, b = nk(kw), nk(it.get("title"))
-            sim = 3 if a == b else 2 if (a and b and ((a in b and (len(a) >= 3 or b.endswith(a))) or (b in a and len(b) >= 3))) else 0  # 두 글자는 끝이 맞을 때만(월성 ≠ 월성이랑)
-            if sim == 0 or d > 2.0:
+            short_ok = b.endswith(a) or re.search(re.escape(a) + "(과|와|및)", b)  # 두 글자는 끝이 맞거나 「선릉과 정릉」처럼 이어질 때만(월성 ≠ 월성이랑)
+            sim = 3 if a == b else 2 if (a and b and ((a in b and (len(a) >= 3 or short_ok)) or (b in a and len(b) >= 3))) else 0
+            if sim == 0 or d > lim:
                 continue
             sc = sim - d
             if sc > bs:
@@ -79,9 +92,9 @@ def best_match(p):
     return None
 
 
-def fetch(p):
+def fetch(p, sgg=""):
     """장소 하나 → 기록(dict) 또는 None(못 찾음)."""
-    it = best_match(p)
+    it = best_match(p, sgg)
     if not it:
         return None
     time.sleep(0.15)
@@ -176,7 +189,7 @@ def daily(budget, push):
             if T.CALLS + 6 > budget:
                 stop = f"오늘 한도({budget}회) 도달"
                 break
-            rec = fetch(p)
+            rec = fetch(p, sgg)
             st.put(c, sgg, p[3], rec)
             got += bool(rec)
             miss += not rec
@@ -190,6 +203,8 @@ def daily(budget, push):
         stop = f"관광공사 하루 한도 초과: {e}"
     finally:
         st.save()
+        json.dump({"date": datetime.date.today().isoformat(), "got": got, "miss": miss, "calls": T.CALLS, "stop": stop},
+                  open(LAST_FN, "w", encoding="utf8"), ensure_ascii=False)
     print(f"오늘: 찾음 {got} · 못 찾음 {miss} · 호출 {T.CALLS} · {int(time.time() - start)}초 · 멈춘 이유: {stop}")
     status()
     if push and (got or miss):
@@ -200,7 +215,7 @@ def git_push(got, miss):
     os.chdir(ROOT)
     run = lambda *a: subprocess.run(a, check=True)
     run("git", "pull", "--ff-only", "-q")
-    run("git", "add", "docs/data/info", "data/tourapi/info-miss.json")
+    run("git", "add", "docs/data/info", "data/tourapi/info-miss.json", "data/tourapi/info-last.json")
     if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
         print("바뀐 것 없음")
         return
@@ -240,7 +255,7 @@ def ids(code, pids):
         if not p:
             continue
         sgg = d["sgg"][p[6]]["n"]
-        rec = fetch(p)
+        rec = fetch(p, sgg)
         st.put(code, sgg, p[3], rec)
         print("  ", "찾음" if rec else "없음", p[3], "→", rec and rec["tt"])
     st.save()
@@ -253,6 +268,10 @@ if __name__ == "__main__":
         b = int(a[a.index("--budget") + 1]) if "--budget" in a else 900
         daily(b, "--push" in a)
     elif cmd == "check":
+        last = json.load(open(LAST_FN, encoding="utf8")) if os.path.exists(LAST_FN) else {}
+        if last.get("date") == datetime.date.today().isoformat():
+            print("오늘은 이미 받았습니다(한도는 매일 0시에 초기화)")
+            sys.exit(1)
         st = Store()
         sys.exit(0 if any(not st.has(c, s, p[3]) for _, c, s, p in queue()) else 1)
     elif cmd == "status":
