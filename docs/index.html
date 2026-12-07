@@ -106,7 +106,7 @@ main{padding:24px clamp(16px,3vw,36px) 48px;min-width:0;display:flex;flex-direct
 .mypanel .row{display:flex;gap:6px;flex-wrap:wrap}.mypanel input[type=text]{flex:1 1 200px;min-width:0;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:8px 10px}
 .myres{display:flex;flex-direction:column;gap:4px}.myres button{text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:7px 10px;cursor:pointer;font-size:13.5px}.myres button small{display:block;color:var(--muted);font-size:12px}
 .note.stale{background:var(--warn-bg,#fff4d6);border:1px solid #e9c46a;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
-.note.stale[hidden]{display:none}#stale{grid-column:1/-1;margin-bottom:12px}
+.note.stale[hidden]{display:none}.chips .sgh{flex-basis:100%;font-size:12px;font-weight:700;color:var(--muted);margin:6px 0 0}.chips .sgh:first-child{margin-top:0}#stale{grid-column:1/-1;margin-bottom:12px}
 .tag.wh{background:var(--accent-soft);color:var(--accent);font-weight:600}
 .tag.warn{background:var(--warm-soft);color:var(--warm)}
 .saved{display:flex;flex-direction:column;gap:4px}
@@ -152,7 +152,9 @@ footer.src{font-size:12px;color:var(--muted);line-height:1.5}
   <div class="brand"><h1>국내여행 플래너</h1><p>조건을 고르면 관광지·식당·숙소를 이어 일정을 짜 드립니다.</p></div>
   <div class="row2">
     <div class="fld"><label for="origin">출발지</label><select id="origin"></select></div>
-    <div class="fld"><label for="region">여행 지역</label><select id="region"><option value="11">서울</option><option value="47">경상북도</option><option value="48">부산·경상남도</option><option value="46">전라남도·광주</option><option value="41">경기도</option><option value="51">강원도</option><option value="44">충청남도</option><option value="43">충청북도</option><option value="52">전라북도</option><option value="27">대구·울산</option><option value="30">대전·세종</option><option value="28">인천</option><option value="50">제주</option></select></div>
+  </div>
+  <div class="row1">
+    <div class="fld"><span class="lb">여행 지역 <span style="font-weight:400">(여러 개 가능)</span></span><div class="chips" id="regions"></div></div>
   </div>
   <div class="fld"><span class="lb">가고 싶은 시·군 <span style="font-weight:400">(비우면 자동 추천)</span></span><div class="chips" id="sggs"></div></div>
   <div class="row2">
@@ -227,14 +229,14 @@ const SUB_STYLE={heritage:["history","heritage"],history:["history"],temple:["te
 const CUI={korean:"한식",chinese:"중식",japanese:"일식",italian:"이탈리안",western:"양식",pizza:"피자",burger:"버거",chicken:"치킨",noodle:"국수",coffee_shop:"커피",regional:"향토음식",seafood:"해산물",barbecue:"고기구이",sushi:"초밥",bakery:"베이커리",cafe:"카페",dessert:"디저트",fish:"생선",soup:"탕·국밥",steak_house:"스테이크",asian:"아시안",french:"프렌치",ice_cream:"아이스크림",fast_food:"패스트푸드",kimbap:"김밥",tteokbokki:"떡볶이"};
 const CAT_KO={sight:"관광지",culture:"박물관·전시",food:"식당",cafe:"카페",stay:"숙소",shop:"시장·쇼핑"};
 const SUB_KO={my:"내 숙소",heritage:"세계유산",history:"유적·문화유산",temple:"사찰",view:"전망",nature:"자연",beach:"해변",museum:"박물관",gallery:"미술관",theme:"테마파크·체험",attraction:"명소",restaurant:"식당",cafe:"카페",hotel:"호텔",resort:"리조트",guest:"게스트하우스·한옥",market:"전통시장",mall:"쇼핑"};
-const D={};const S={origin:"서울",region:"47",sggs:[],date:"",dep:"08:00",n:2,a:2,k:0,mode:"car",pace:"3",styles:["history","food"],stay:"hotel",seed:0,my:[]};
+const D={};const S={origin:"서울",region:"47,27a",sggs:[],date:"",dep:"08:00",n:2,a:2,k:0,mode:"car",pace:"3",styles:["history","food"],stay:"hotel",seed:0,my:[]};
 let PLAN=null,MAP=null,LAYER=null;
 
 /* ---------- 거리·시간 ---------- */
 const R2=Math.PI/180;
 function km(a,b){const dl=(b[0]-a[0])*R2,dn=(b[1]-a[1])*R2,x=Math.sin(dl/2)**2+Math.cos(a[0]*R2)*Math.cos(b[0]*R2)*Math.sin(dn/2)**2;return 12742*Math.asin(Math.sqrt(x))}
 const ll=p=>[p[4],p[5]];
-function localMin(a,b,mode){const d=km(a,b);if(d<0.6)return 5;const metro=["11","28","41"].includes(S.region),jeju=S.region==="50";return r5(mode==="car"?d*1.35/42*60+6:d*1.35/(metro&&d>15?40:metro&&d>6?30:jeju&&d>15?32:24)*60+12)}  // 서울·인천 긴 구간은 지하철 속도
+function localMin(a,b,mode){const d=km(a,b);if(d<0.6)return 5;const inCap=q=>q[0]>36.9&&q[0]<38.05&&q[1]>126.3&&q[1]<127.75,metro=inCap(a)&&inCap(b),jeju=a[0]<34&&b[0]<34;return r5(mode==="car"?d*1.35/42*60+6:d*1.35/(metro&&d>15?40:metro&&d>6?30:jeju&&d>15?32:24)*60+12)}  // 서울·인천 긴 구간은 지하철 속도
 const r5=m=>Math.max(5,Math.round(m/5)*5);
 const hm=m=>{m=((m%1440)+1440)%1440;return String(Math.floor(m/60)).padStart(2,"0")+":"+String(m%60).padStart(2,"0")};
 const toMin=s=>{const [h,m]=String(s||"08:00").split(":").map(Number);return h*60+(m||0)};
@@ -295,7 +297,10 @@ function generate(){const data=D[S.region],P=data.places,rand=rng(S.seed+1),jit=
   // 1) 숙박 거점 시군 정하기
   let bases=S.sggs.map(n=>data.sgg.findIndex(s=>s.n===n)).filter(i=>i>=0);
   if(!bases.length){const rank=data.sgg.map((s,i)=>[sgScore(i)+jit()*3,i]).sort((a,b)=>b[0]-a[0]);bases=[rank[0][1]];
-    if(S.n>=3){const c0=data.sgg[bases[0]].c;const nb=rank.slice(1).find(([,i])=>km(c0,data.sgg[i].c)<75);if(nb)bases.push(nb[1])}}
+    if(S.n>=3){const c0=data.sgg[bases[0]].c;const nb=rank.slice(1).find(([,i])=>km(c0,data.sgg[i].c)<75);if(nb)bases.push(nb[1])}
+    // 큰 지역을 여러 개 골랐으면 지역마다 가장 좋은 시·군 하나씩(날 수까지)
+    const rf=regionFiles(),grs=GROUPS.filter(g=>g[2].some(f=>rf.includes(f)));
+    if(grs.length>1)bases=grs.map(g=>rank.find(([,i])=>g[2].includes(data.sgg[i].f))).filter(Boolean).sort((x,y)=>y[0]-x[0]).slice(0,Math.max(1,nDays)).map(x=>x[1])}
   const O=ORIGINS[S.origin],chosen=new Set(bases);
   // 고른 시·군은 출발지에서 가까운 곳부터 이어지는 순서로
   {const rest=bases.slice(),ord=[];let cur=O;while(rest.length){rest.sort((a,b)=>km(cur,data.sgg[a].c)-km(cur,data.sgg[b].c));const x=rest.shift();ord.push(x);cur=data.sgg[x].c}bases=ord}
@@ -467,7 +472,8 @@ function paint(){
   $$("#mode button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===S.mode));$$("#pace button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===S.pace));$$("#stay button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===S.stay));
   $("#styles").innerHTML=STYLE.map(([k,l])=>`<button type="button" class="chip" data-sty="${k}" aria-pressed="${S.styles.includes(k)}">${l}</button>`).join("");
   $("#styHint").textContent=!S.styles.length?"하나 이상 골라 주세요.":isFoodMode()?`먹거리 여행: ${[S.styles.includes("market")?"전통시장":"",S.styles.includes("cafe")?"카페":"",S.styles.includes("food")&&!S.styles.includes("cafe")&&!S.styles.includes("market")?"맛집차트 식당":""].filter(Boolean).join("·")}만 들릅니다(점심·저녁은 맛집차트 식당).`:["food","cafe","market"].some(x=>S.styles.includes(x))?"관광지 중심 + 고른 먹거리. 먹거리만 원하면 맛집·카페·전통시장만 남겨 두세요.":"관광지 중심으로 짭니다.";
-  const data=D[S.region];$("#sggs").innerHTML=data?data.sgg.map(s=>`<button type="button" class="chip" data-sgg="${esc(s.n)}" aria-pressed="${S.sggs.includes(s.n)}">${esc(s.n.replace(/(시|군)$/,""))}</button>`).join(""):"불러오는 중…";
+  const data=D[S.region];const rf=regionFiles();$("#regions").innerHTML=GROUPS.map(([k,l,fs])=>`<button type="button" class="chip" data-grp="${k}" aria-pressed="${fs.some(f=>rf.includes(f))}">${l}</button>`).join("");
+  $("#sggs").innerHTML=data?data.sgg.map((s,i)=>`${rf.length>1&&(i===0||data.sgg[i-1].f!==s.f)?`<span class="sgh">${esc(FILE_NAME[s.f]||"")}</span>`:""}<button type="button" class="chip" data-sgg="${esc(s.n)}" aria-pressed="${S.sggs.includes(s.n)}">${esc(s.n.replace(/(시|군)$/,""))}</button>`).join(""):"불러오는 중…";
   $("#date").value=S.date;$("#dep").value=S.dep;
   $("#modeHint").textContent={car:"출발 도시에서 바로 운전해 가는 일정입니다.",train:"가까운 KTX·기차역에 내려 택시·버스로 다니는 일정입니다.",bus:"가까운 고속·시외버스 터미널에 내려 택시·버스로 다니는 일정입니다."}[S.mode];
   paintSaved()}
@@ -478,6 +484,11 @@ document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)r
   if(b.dataset.st){if(b.dataset.st.startsWith("n:"))dropMy();const [k,d]=b.dataset.st.split(":");const lim={n:[0,6],a:[1,20],k:[0,10]}[k];S[k]=Math.min(lim[1],Math.max(lim[0],S[k]+ +d));paint();return}
   if(b.closest("#mode")){S.mode=b.dataset.v;paint();return}if(b.closest("#pace")){S.pace=b.dataset.v;paint();return}if(b.closest("#stay")){S.stay=b.dataset.v;paint();return}
   if(b.dataset.sty){const s=new Set(S.styles);s.has(b.dataset.sty)?s.delete(b.dataset.sty):s.add(b.dataset.sty);S.styles=STYLE.map(x=>x[0]).filter(x=>s.has(x));paint();return}
+  if(b.dataset.grp){const g=GROUPS.find(x=>x[0]===b.dataset.grp);let fs=regionFiles();const on=g[2].some(f=>fs.includes(f));
+    if(on){fs=fs.filter(f=>!g[2].includes(f));if(!fs.length){toast("여행 지역을 하나 이상 골라 주세요");return}}
+    else if(g[0]==="50"){fs=["50"];if(regionFiles().some(f=>f!=="50"))toast("제주는 비행기로 가는 일정이라 다른 지역과 함께 고를 수 없습니다")}
+    else{if(fs.includes("50")){fs=[];toast("제주는 다른 지역과 함께 고를 수 없어 제주를 뺐습니다")}fs=fs.concat(g[2])}
+    markStale();setRegion(fs);return}
   if(b.dataset.sgg){dropMy();const s=new Set(S.sggs);s.has(b.dataset.sgg)?s.delete(b.dataset.sgg):s.add(b.dataset.sgg);S.sggs=D[S.region].sgg.map(x=>x.n).filter(x=>s.has(x));paint();return}
   if(b.dataset.mystay!=null){const i=+b.dataset.mystay;ED={i,q:(S.my||[])[i]?S.my[i][0]:"",res:null,busy:false,all:i<S.n-1&&!(S.my||[]).slice(i+1).some(Boolean)};render();const q=$("#myQ");if(q){q.scrollIntoView({block:"center"});q.focus()}return}
   if(b.dataset.myclear!=null){const i=+b.dataset.myclear;S.my[i]=null;ED=null;PLAN=generate();PLAN.sched=schedule(PLAN);render();toast("추천 숙소로 되돌렸습니다");return}
@@ -518,7 +529,7 @@ async function openShared(v){const raw=v[0]==="z"?await z(unb64u(v.slice(1)),tru
   const days=o.b.map(([b,h,ss])=>({b,hotel:idx.get(h)||null,sights:ss.map(x=>idx.get(x)).filter(Boolean)})),hotels={};days.forEach(d=>{if(d.hotel)hotels[d.b]=d.hotel});
   PLAN={data:D[S.region],days,hotels,there:o.th,back:o.bk,bases:[...new Set(days.map(d=>d.b))],
     sched:o.i.map(day=>day.map(a=>a[1]?{kind:a[0],p:idx.get(a[1]),t:a[2],mv:a[3],dwell:a[4],label:a[5]}:{kind:a[0],t:a[2],txt:a[3],links:a[4]}).filter(x=>!("p" in x)||x.p))};
-  $("#region").value=S.region;paint();render();$("#stale").hidden=true}
+  paint();render();$("#stale").hidden=true}
 /* ---------- Word 받기 ---------- */
 function loadJs(u){return new Promise((ok,no)=>{if(document.querySelector(`script[src="${u}"]`)&&window.docx)return ok();const sc=document.createElement("script");sc.src=u;sc.onload=ok;sc.onerror=()=>no(new Error("load"));document.head.appendChild(sc)})}
 async function downloadWord(){toast("Word 파일을 만드는 중…");try{await loadJs("https://cdn.jsdelivr.net/npm/docx@8.5.0/build/index.umd.js")}catch{toast("Word 도구를 불러오지 못했습니다");return}
@@ -547,7 +558,7 @@ function saveTrip(){if(!PLAN)return;const L2=loadSaved(),now=new Date().toISOStr
   if(i>=0)Object.assign(L2[i],rec);else{CUR=tripUid();L2.unshift({id:CUR,name:$("#title").textContent,at:now,...rec})}
   if(putSaved(L2.slice(0,60))){paintSaved();paintCur();toast(i>=0?"내 일정을 업데이트했습니다":"내 일정에 저장했습니다")}}
 async function openTrip(id){const t=loadSaved().find(x=>x.id===id);if(!t)return;Object.assign(S,JSON.parse(JSON.stringify(t.s)));
-  try{await loadRegion(S.region)}catch{toast("데이터를 불러오지 못했습니다");return}$("#region").value=S.region;paint();showTab("plan");CUR=id;
+  try{await loadRegion(S.region)}catch{toast("데이터를 불러오지 못했습니다");return}paint();showTab("plan");CUR=id;
   if(t.plan&&t.plan.sched){PLAN={...t.plan,data:D[S.region]};render();$("#stale").hidden=true}else run(false);paintCur();window.scrollTo(0,0)}
 function paintCur(){const t=CUR&&loadSaved().find(x=>x.id===CUR),n=$("#curNote");if(!n)return;n.hidden=!t;if(t)n.textContent=`내 일정 「${t.name}」 · 바꾼 뒤 저장하면 이 일정에 덮어씁니다`;const sb=$("#save");if(sb)sb.textContent=t?"변경 저장":"저장"}
 function showTab(k){$$("[data-mtab]").forEach(b=>b.setAttribute("aria-selected",b.dataset.mtab===k));$("#mine").hidden=k!=="mine";$("#planView").hidden=k!=="plan";if(k==="mine")paintSaved();if(k==="plan"&&MAP)setTimeout(()=>MAP.invalidateSize(),50)}
@@ -556,8 +567,17 @@ $("#impFile").onchange=async e=>{const f=e.target.files[0];e.target.value="";if(
   const L2=loadSaved();let n=0;inc.forEach(t=>{if(!t.id)t.id=tripUid();const i=L2.findIndex(x=>x.id===t.id);if(i>=0)L2[i]=t;else{L2.unshift(t);n++}});if(putSaved(L2.slice(0,60))){paintSaved();toast(`${inc.length}개 일정을 불러왔습니다${n<inc.length?` (같은 일정 ${inc.length-n}개는 덮어씀)`:""}`)}}catch{toast("이 앱에서 내보낸 일정 파일이 아닙니다")}};
 document.addEventListener("change",e=>{const i=e.target.closest("input[data-tname]");if(!i)return;const L2=loadSaved(),t=L2.find(x=>x.id===i.dataset.tname);if(!t)return;t.name=i.value.trim()||t.name;putSaved(L2);paintCur();toast("이름을 바꿨습니다")});
 $("#origin").onchange=e=>{S.origin=e.target.value;markStale()};document.querySelector("aside.form").addEventListener("change",()=>markStale());
-async function loadRegion(r){if(!D[r]){const res=await fetch("data/"+r+".json");D[r]=await res.json()}const ri=$("#regionInfo");if(ri)ri.textContent=`${REGION_INFO[r]||D[r].name}의 관광지·식당·숙소 ${D[r].places.length.toLocaleString()}곳으로 일정을 짭니다.`}
-$("#region").onchange=async e=>{S.region=e.target.value;S.sggs=[];S.my=[];$("#sggs").textContent="불러오는 중…";try{await loadRegion(S.region)}catch{toast("데이터를 불러오지 못했습니다");return}paint();$("#result").hidden=true;$("#empty").hidden=false};$("#date").onchange=e=>{S.date=e.target.value};$("#dep").onchange=e=>{S.dep=e.target.value||"08:00"};
+const GROUPS=[["11","서울",["11"]],["g41","인천·경기",["41","28"]],["51","강원",["51"]],["g44","대전·세종·충남",["44","30"]],["43","충북",["43"]],["52","전북",["52"]],["46","광주·전남",["46"]],["g47","대구·경북",["47","27a"]],["g48","부산·울산·경남",["48","31"]],["50","제주",["50"]]];
+const FILE_NAME={"11":"서울","41":"경기","28":"인천","51":"강원","44":"충남","30":"대전·세종","43":"충북","52":"전북","46":"광주·전남","47":"경북","27a":"대구","48":"부산·경남","31":"울산","50":"제주","27":"대구·울산"};
+const FILES={};const regionFiles=()=>S.region.split(",").filter(Boolean);
+function regionKey(files){const order=GROUPS.flatMap(g=>g[2]);return [...new Set(files)].sort((a,b)=>(order.indexOf(a)+1||99)-(order.indexOf(b)+1||99)).join(",")}
+function mergeData(files){const parts=files.map(f=>FILES[f]);if(parts.length===1){parts[0].sgg.forEach(x=>x.f=files[0]);return parts[0]}
+  const M={name:files.map(f=>FILE_NAME[f]||f).join("·"),foodBase:parts[0].foodBase,sgg:[],stations:[],terminals:[],places:[]},seen=new Set();
+  parts.forEach((p,k)=>{const off=M.sgg.length;p.sgg.forEach(x=>M.sgg.push({...x,f:files[k]}));
+    p.stations.forEach(x=>{if(!M.stations.some(y=>y[0]===x[0]))M.stations.push(x)});p.terminals.forEach(x=>{if(!M.terminals.some(y=>y[0]===x[0]))M.terminals.push(x)});
+    p.places.forEach(x=>{if(seen.has(x[0]))return;seen.add(x[0]);const y=x.slice();y[6]=x[6]+off;M.places.push(y)})});return M}
+async function loadRegion(r){if(!D[r]){const fs=r.split(",");await Promise.all(fs.map(async f=>{if(!FILES[f]){const res=await fetch("data/"+f+".json");if(!res.ok)throw new Error(f);FILES[f]=await res.json()}}));D[r]=mergeData(fs)}const ri=$("#regionInfo");if(ri)ri.textContent=`${D[r].name}의 관광지·식당·숙소 ${D[r].places.length.toLocaleString()}곳으로 일정을 짭니다.`}
+async function setRegion(files){S.region=regionKey(files);S.sggs=[];S.my=[];$("#sggs").textContent="불러오는 중…";paint();try{await loadRegion(S.region)}catch{toast("데이터를 불러오지 못했습니다");return}paint();$("#result").hidden=true;$("#empty").hidden=false}$("#date").onchange=e=>{S.date=e.target.value};$("#dep").onchange=e=>{S.dep=e.target.value||"08:00"};
 async function run(scroll){if(!D[S.region]){toast("데이터를 불러오는 중입니다");return}if(!S.styles.length)S.styles=["history"];
   PLAN=generate();PLAN.sched=schedule(PLAN);PLAN.sig=planSig();PLAN.styleSig=S.styles.join(",")+"|"+S.pace;render();$("#stale").hidden=true;if(scroll&&innerWidth<820)$("#result").scrollIntoView({behavior:"smooth"})}
 function loadSaved(){try{return JSON.parse(localStorage.getItem("ktp-saved")||"[]")}catch{return []}}
@@ -580,7 +600,7 @@ function downloadKml(){const x=s=>String(s).replace(/[<>&'"]/g,c=>({"<":"&lt;","
   const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([kml],{type:"application/vnd.google-earth.kml+xml"}));a.download=($("#title").textContent||"일정").replace(/\s+/g,"_")+".kml";document.body.appendChild(a);a.click();a.remove();toast("KML을 내려받았습니다. Google 내 지도에서 ‘가져오기’로 여세요.")}
 (async function init(){const hv=new URLSearchParams(location.hash.slice(1)).get("v");if(hv){if(!S.date)S.date=new Date().toISOString().slice(0,10);paint();try{await openShared(hv);paintSaved();toast("공유받은 일정입니다. ‘저장’을 누르면 내 일정에 담깁니다.");return}catch(e){console.error(e);toast("공유 링크를 열지 못했습니다")}}
   const fromHash=readHash();if(!S.date){const d=new Date();d.setDate(d.getDate()+14);S.date=d.toISOString().slice(0,10)}paint();
-  $("#region").value=S.region;try{await loadRegion(S.region)}catch(e){$("#empty").innerHTML="<b>데이터를 불러오지 못했습니다</b>새로고침해 보세요.";return}
+  try{await loadRegion(S.region)}catch(e){$("#empty").innerHTML="<b>데이터를 불러오지 못했습니다</b>새로고침해 보세요.";return}
   paint();if(fromHash)run(false)})();
 </script>
 </body>

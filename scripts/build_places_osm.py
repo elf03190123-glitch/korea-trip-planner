@@ -361,3 +361,16 @@ txt = json.dumps(out, ensure_ascii=False, separators=(",", ":"))
 assert not EMAIL_RE.search(txt), "메일 주소 형식 문자열이 있습니다"
 open(dst, "w", encoding="utf8").write(txt)
 print(dst, len(txt) // 1024, "KB")
+
+# 대구·울산(27)은 앱에서 대구→「대구·경북」, 울산→「부산·울산·경남」으로 묶으므로 따로도 저장한다(27a 대구, 31 울산). 27.json은 예전 링크용으로 둔다.
+if AREA == "27":
+    for pre, code, nm in (("대구 ", "27a", "대구"), ("울산 ", "31", "울산")):
+        keep = [i for i, s in enumerate(sgg) if s["name"].startswith(pre)]
+        remap = {o: n for n, o in enumerate(keep)}
+        sub = dict(out, area=code, name=nm, sgg=[out["sgg"][i] for i in keep],
+                   places=[p[:6] + [remap[p[6]]] + p[7:] for p in places if p[6] in remap],
+                   stations=[x for x in st if sgg_of(x[2], x[3]) in remap], terminals=[x for x in tm if sgg_of(x[1], x[2]) in remap])
+        t2 = json.dumps(sub, ensure_ascii=False, separators=(",", ":"))
+        assert not EMAIL_RE.search(t2)
+        open(os.path.join(ROOT, "docs", "data", f"{code}.json"), "w", encoding="utf8").write(t2)
+        print(code, nm, len(sub["sgg"]), "시군구", len(sub["places"]), "곳", "역", [x[0] for x in sub["stations"]])
