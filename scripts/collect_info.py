@@ -4,7 +4,7 @@
 시·군별로 나눠 두어 앱은 일정에 나온 시·군 파일만 받는다. 열쇠는 장소 이름(빌드를 다시 해도 바뀌지 않음).
 
 사용:
-  python scripts/collect_info.py daily [--budget 900] [--push]   # 우선순위대로 한도까지 받고(--push면 커밋·푸시)
+  python scripts/collect_info.py daily [--budget 500] [--push]   # 우선순위대로 한도까지 받고(--push면 커밋·푸시)
   python scripts/collect_info.py check                            # 오늘 아직 안 돌았고 남은 곳이 있으면 0, 아니면 1 (자동화 사전 점검)
   python scripts/collect_info.py status                           # 단계·지역별 진행 현황
   python scripts/collect_info.py ids 47 <장소 id…>                # 특정 장소만
@@ -14,6 +14,11 @@
   2단계 맛집차트 식당·카페 — 지역 순서대로, 지역 안에서는 순위 높은 곳부터
   3단계 그 밖의 관광지(점수 3 이상)·관광공사 한옥 숙소
 못 찾은 곳은 data/tourapi/info-miss.json에 적어 다시 묻지 않는다.
+
+범위 (2026-12-08 EJ: 「한도 다 쓰면 곤란해. 경남, 경북, 전라 지역만 우선. 나머지는 물어보면 그때 결정」):
+  SCOPE의 도(경남 → 경북 → 전남 → 전북)만 받는다. 광역시(부산·대구·광주·울산)와 그 밖의 지역은 EJ 결정 전까지 받지 않는다.
+  하루 호출은 기본 500회(관광공사 한도 약 1,000회의 절반)로 다른 작업 몫을 남긴다.
+  SCOPE를 다 채우면 그 실행이 「선택 지역 모두 완료」로 멈추고 결과 보고에서 다음 지역을 EJ에게 묻는다.
 """
 import json, os, re, sys, math, time, datetime, subprocess
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -22,6 +27,14 @@ import collect_tourapi as T
 ROOT = T.ROOT
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 REGIONS = ["47", "27a", "46", "41", "11", "48", "31", "51", "44", "30", "43", "52", "28", "50"]  # 경북→대구→전남·광주→경기→서울→부산·경남→울산→강원→충남→대전·세종→충북→전북→인천→제주
+# 지금 받는 범위: (파일 코드, 시·군 이름 조건). 지역을 늘릴 때는 EJ 결정 뒤 여기만 고친다.
+SCOPE = [
+    ("48", lambda n: not n.startswith("부산")),   # 경남(부산 제외)
+    ("47", lambda n: True),                        # 경북
+    ("46", lambda n: not n.startswith("광주")),   # 전남(광주 제외)
+    ("52", lambda n: True),                        # 전북
+]
+DEFAULT_BUDGET = 500
 INFO_DIR = os.path.join(ROOT, "docs", "data", "info")
 MISS_FN = os.path.join(ROOT, "data", "tourapi", "info-miss.json")
 LAST_FN = os.path.join(ROOT, "data", "tourapi", "info-last.json")  # 마지막 실행 날짜(하루 한 번만)
@@ -158,7 +171,7 @@ def load(code):
 
 def queue():
     """(단계, 지역, 시·군 이름, 장소) 우선순위 순서. 같은 이름은 시·군마다 한 번."""
-    data = {c: load(c) for c in REGIONS}
+    data = {c: load(c) for c, _ in SCOPE}
     phases = [
         ("대표 명소", lambda p: p[1] in ("sight", "culture") and (p[7] >= 5 or p[9].get("wh")), lambda p: -p[7]),
         ("맛집차트", lambda p: bool(p[9].get("fc")), lambda p: -p[7]),
@@ -166,10 +179,12 @@ def queue():
     ]
     seen = set()
     for ph, ok, key in phases:
-        for c in REGIONS:
+        for c, inside in SCOPE:
             d = data[c]
             for p in sorted((p for p in d["places"] if ok(p)), key=key):
                 sgg = d["sgg"][p[6]]["n"]
+                if not inside(sgg):
+                    continue
                 k = (c, sgg, p[3])
                 if k in seen:
                     continue
@@ -198,7 +213,7 @@ def daily(budget, push):
                 print(f"  {ph} {c} {sgg} … 찾음 {got} · 못 찾음 {miss} · 호출 {T.CALLS}")
             time.sleep(0.15)
         else:
-            stop = "모든 대상 완료"
+            stop = "선택 지역 모두 완료 — 다음 지역은 EJ 결정 필요"
     except T.QuotaError as e:
         stop = f"관광공사 하루 한도 초과: {e}"
     finally:
@@ -265,7 +280,7 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     cmd = a[0] if a else "status"
     if cmd == "daily":
-        b = int(a[a.index("--budget") + 1]) if "--budget" in a else 900
+        b = int(a[a.index("--budget") + 1]) if "--budget" in a else DEFAULT_BUDGET
         daily(b, "--push" in a)
     elif cmd == "check":
         last = json.load(open(LAST_FN, encoding="utf8")) if os.path.exists(LAST_FN) else {}
@@ -273,7 +288,10 @@ if __name__ == "__main__":
             print("오늘은 이미 받았습니다(한도는 매일 0시에 초기화)")
             sys.exit(1)
         st = Store()
-        sys.exit(0 if any(not st.has(c, s, p[3]) for _, c, s, p in queue()) else 1)
+        if any(not st.has(c, s, p[3]) for _, c, s, p in queue()):
+            sys.exit(0)
+        # 다 채웠지만 아직 「완료」를 보고하지 않았으면 한 번 더 돌려 보고하게 한다(호출 0회).
+        sys.exit(0 if "완료" not in last.get("stop", "") else 1)
     elif cmd == "status":
         status()
     elif cmd == "ids":
