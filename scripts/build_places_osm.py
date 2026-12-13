@@ -251,6 +251,10 @@ thf = os.path.join(ROOT, "data", "curated", "themes.json")
 if os.path.exists(thf):
     TH = json.load(open(thf, encoding="utf8"))
     nth = {"film": 0, "lit": 0}
+    for p in places:  # OSM에 카페로 올라간 문학관(경남문학관·추리문학관 등)은 문화시설로 (2026-12-13)
+        if p[1] in ("cafe", "food") and re.search(r"문학관$|문학기념관$", p[3]):
+            p[1], p[2] = "culture", "museum"
+            p[9].pop("ch", None)
     for p in places:
         if p[1] not in ("sight", "culture"):
             continue

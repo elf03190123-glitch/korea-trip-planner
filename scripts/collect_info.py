@@ -10,6 +10,7 @@
   python scripts/collect_info.py ids 47 <장소 id…>                # 특정 장소만
 
 우선순위 (2026-12-08 EJ: 「대표 명소·맛집차트 식당부터 지역 순서대로 매일 조금씩」):
+  0단계 문학기행·촬영지 장소(테마 th) — 2026-12-13 EJ: 문학기행 정보가 적어 먼저 받음
   1단계 대표 명소(점수 5 이상·세계유산) — 지역 순서대로 전국
   2단계 맛집차트 식당·카페 — 지역 순서대로, 지역 안에서는 순위 높은 곳부터
   3단계 그 밖의 관광지(점수 3 이상)·관광공사 한옥 숙소
@@ -174,6 +175,7 @@ def queue():
     """(단계, 지역, 시·군 이름, 장소) 우선순위 순서. 같은 이름은 시·군마다 한 번."""
     data = {c: load(c) for c, _ in SCOPE}
     phases = [
+        ("문학·촬영지", lambda p: p[1] in ("sight", "culture") and p[9].get("th") in ("lit", "film"), lambda p: -p[7]),  # 2026-12-13 EJ
         ("대표 명소", lambda p: p[1] in ("sight", "culture") and (p[7] >= 5 or p[9].get("wh")), lambda p: -p[7]),
         ("맛집차트", lambda p: bool(p[9].get("fc")), lambda p: -p[7]),
         ("관광지·한옥", lambda p: (p[1] in ("sight", "culture") and p[7] >= 3) or p[2] == "hanok", lambda p: -p[7]),
