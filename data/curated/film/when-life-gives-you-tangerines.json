@@ -1,0 +1,252 @@
+{
+ "slug": "when-life-gives-you-tangerines",
+ "work": "폭싹 속았수다",
+ "type": "drama",
+ "year": 2025,
+ "by": "Netflix",
+ "note": "배경은 제주지만 촬영은 제주·육지에 나뉨. 도동리 어촌 마을은 안동 세트(철거).",
+ "places": [
+  {
+   "name": "김녕해변",
+   "region": "50",
+   "sgg": "제주시",
+   "kind": "film",
+   "grade": "A",
+   "scene": "광례와 해녀들이 물질하던 바다, 불턱",
+   "visit": "물때에 따라 길이 잠김",
+   "match": "김녕해변",
+   "sources": [
+    "https://www.elle.co.kr/article/1879556",
+    "https://economist.co.kr/article/view/ecn202503160005"
+   ]
+  },
+  {
+   "name": "제주목관아",
+   "region": "50",
+   "sgg": "제주시",
+   "kind": "film",
+   "grade": "A",
+   "scene": "관식과 애순이 시를 써 내려가던 곳",
+   "visit": "국가유산, 유료",
+   "match": "제주목관아",
+   "sources": [
+    "https://www.elle.co.kr/article/1879556",
+    "https://www.koreajoongangdaily.com/lifestyle/visit-jeju-heritage-year-2025-kicks-off/10713406"
+   ]
+  },
+  {
+   "name": "성산일출봉",
+   "region": "50",
+   "sgg": "서귀포시",
+   "kind": "film",
+   "grade": "A",
+   "scene": "어린 애순·관식 장면의 배경",
+   "visit": "유료",
+   "match": "성산일출봉",
+   "sources": [
+    "https://travelmapjourney.com/poksak-filming-location-travel/",
+    "https://economist.co.kr/article/view/ecn202503160005"
+   ]
+  },
+  {
+   "name": "오라동 청보리·메밀밭",
+   "region": "50",
+   "sgg": "제주시",
+   "kind": "film",
+   "grade": "A",
+   "scene": "최종화 마지막 장면: 시집을 낸 애순의 회상",
+   "visit": "실제 농사짓는 밭, 입장료 4,000원(2025-06)",
+   "match": null,
+   "sources": [
+    "https://v.daum.net/v/0XGgrAsdLP",
+    "https://economist.co.kr/article/view/ecn202503160005"
+   ]
+  },
+  {
+   "name": "고창 학원농장",
+   "region": "52",
+   "sgg": "고창군",
+   "kind": "film",
+   "grade": "A",
+   "scene": "애순·관식의 첫 키스(제주 바다는 CG)",
+   "addr": "고창군 공음면 학원농장길 158-6",
+   "match": null,
+   "sources": [
+    "https://www.wikitree.co.kr/articles/1037412",
+    "https://www.elle.co.kr/article/1879556"
+   ]
+  },
+  {
+   "name": "광주극장",
+   "region": "46",
+   "sgg": "광주 동구",
+   "kind": "film",
+   "grade": "A",
+   "scene": "9~10화 「깐느극장」: 금명의 매표 아르바이트, 간판 그리는 충섭, 영범과의 재회",
+   "addr": "광주 동구 충장로 46",
+   "visit": "1935년 개관 단관극장, 영업 중",
+   "match": null,
+   "sources": [
+    "https://www.elle.co.kr/article/1879556",
+    "https://www.wikitree.co.kr/articles/1037412"
+   ]
+  },
+  {
+   "name": "가실성당",
+   "region": "47",
+   "sgg": "칠곡군",
+   "kind": "film",
+   "grade": "A",
+   "scene": "금명의 결혼식 입장 장면",
+   "addr": "칠곡군 왜관읍 가실1길 1",
+   "visit": "1923년 건립",
+   "match": null,
+   "sources": [
+    "https://www.imaeil.com/page/view/2025032411324609634",
+    "https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20250407/the-church-from-ius-wedding-scene-in-when-life-gives-you-tangerines-draws-growing-crowds"
+   ]
+  },
+  {
+   "name": "계산성당",
+   "region": "27a",
+   "sgg": "대구 중구",
+   "kind": "film",
+   "grade": "A",
+   "scene": "금명의 결혼식 성당 안 예식 장면",
+   "addr": "대구 중구 서성로 10",
+   "match": "대구 근대골목(청라언덕·계산성당)",
+   "sources": [
+    "https://www.imaeil.com/page/view/2025032411324609634",
+    "https://travelmapjourney.com/poksak-filming-location-travel/"
+   ]
+  },
+  {
+   "name": "전주 구도심(진북광장·팔달로·충경로)",
+   "region": "52",
+   "sgg": "전주시",
+   "kind": "film",
+   "grade": "A",
+   "scene": "1990년대 서울 거리(간판·CG), 12화 버스정류장",
+   "caution": "일반 도로라 볼거리로 넣지 않고 표시만",
+   "match": null,
+   "sources": [
+    "https://www.wikitree.co.kr/articles/1040744",
+    "https://www.wikitree.co.kr/articles/1040970"
+   ]
+  },
+  {
+   "name": "송악산 둘레길·부남코지",
+   "region": "50",
+   "sgg": "서귀포시",
+   "kind": "film",
+   "grade": "B",
+   "scene": "15화: 「학씨 아저씨」 부부의 커플 자전거",
+   "match": "송악산",
+   "sources": [
+    "https://v.daum.net/v/0XGgrAsdLP"
+   ]
+  },
+  {
+   "name": "군산오름",
+   "region": "50",
+   "sgg": "서귀포시",
+   "kind": "film",
+   "grade": "B",
+   "scene": "15화: 중년의 관식·애순이 오른 오름",
+   "match": null,
+   "sources": [
+    "https://v.daum.net/v/0XGgrAsdLP"
+   ]
+  },
+  {
+   "name": "여수 청심국제해양수련원 잔디마당",
+   "region": "46",
+   "sgg": "여수시",
+   "kind": "film",
+   "grade": "B",
+   "scene": "1화 첫머리: 요양원 백일장",
+   "match": null,
+   "sources": [
+    "https://travelmapjourney.com/poksak-filming-location-travel/",
+    "https://brunch.co.kr/@leh9242/352"
+   ]
+  },
+  {
+   "name": "순천드라마촬영장",
+   "region": "46",
+   "sgg": "순천시",
+   "kind": "film",
+   "grade": "B",
+   "scene": "촬영했다는 기사, 장면 불명",
+   "addr": "순천시 비례골길 24",
+   "match": null,
+   "sources": [
+    "https://v.daum.net/v/6NZtEwrN7F"
+   ]
+  },
+  {
+   "name": "합천영상테마파크",
+   "region": "48",
+   "sgg": "합천군",
+   "kind": "film",
+   "grade": "B",
+   "scene": "촬영했다는 기사, 장면 불명",
+   "match": null,
+   "sources": []
+  },
+  {
+   "name": "제주돌문화공원",
+   "region": "50",
+   "sgg": "제주시",
+   "kind": "film",
+   "grade": "B",
+   "scene": "어린 애순이 돌담 따라 달리는 장면, 10화 초가마을",
+   "match": "제주돌문화공원",
+   "sources": [
+    "https://travelmapjourney.com/poksak-filming-location-travel/"
+   ]
+  },
+  {
+   "name": "섭지코지·광치기해변·금능포구·매일올레시장",
+   "region": "50",
+   "sgg": "제주",
+   "kind": "film",
+   "grade": "B",
+   "scene": "목록에 이름만, 장면 불명",
+   "match": null,
+   "sources": [
+    "https://travelmapjourney.com/poksak-filming-location-travel/",
+    "https://www.seoul.co.kr/news/life/travel-news/2025/03/28/20250328500100"
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "name": "도동리 어촌 마을 세트(안동 도청신도시)",
+   "reason": "세트 철거"
+  },
+  {
+   "name": "연천 세트, 대구 계산동 시장 세트",
+   "reason": "세트 철거"
+  },
+  {
+   "name": "가시리, 씨에스호텔 초가, 성읍민속마을",
+   "reason": "기사 제목에서만 연결, 촬영지 아님"
+  },
+  {
+   "name": "제주공항 유채꽃 포토존",
+   "reason": "홍보용 설치물"
+  },
+  {
+   "name": "함덕·월정리·신창 풍차해안도로·도두 무지개해안도로",
+   "reason": "해외 블로그 목록뿐, 다른 드라마와 섞임"
+  },
+  {
+   "name": "군산·부안",
+   "reason": "촬영 언급만, 장소 없음"
+  }
+ ],
+ "status": "조사 완료 · 반영 전",
+ "checked": "2026-12-15",
+ "_": "조사 기록. 아직 빌드에 쓰지 않음(EJ 승인 대기). 좌표는 반영할 때 TourAPI·플래너 데이터로 채운다."
+}

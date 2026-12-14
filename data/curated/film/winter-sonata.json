@@ -1,0 +1,135 @@
+{
+ "slug": "winter-sonata",
+ "work": "겨울연가",
+ "type": "drama",
+ "year": 2002,
+ "by": "KBS",
+ "places": [
+  {
+   "name": "남이섬",
+   "region": "51",
+   "sgg": "춘천시",
+   "kind": "film",
+   "grade": "A",
+   "scene": "자작나무길 자전거 데이트, 메타세쿼이아길, 첫 키스, 눈사람",
+   "visit": "배는 가평 선착장. 연가상 동상",
+   "caution": "플래너에서 경기(가평) 일정에도 나오게 할 것",
+   "match": "남이섬",
+   "sources": [
+    "https://english.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?crsSn=610915",
+    "https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20071101/tour-to-filming-sets"
+   ]
+  },
+  {
+   "name": "중앙고등학교",
+   "region": "11",
+   "sgg": "종로구",
+   "kind": "film",
+   "grade": "A",
+   "scene": "준상과 유진의 모교",
+   "addr": "서울 종로구 창덕궁길 164",
+   "visit": "본관·동관·서관 사적. 정문 옆 중앙상회(겨울연가 기념품)",
+   "caution": "학교라 수업 시간 출입 제한될 수 있음",
+   "match": null,
+   "sources": [
+    "https://korean.visitseoul.net/attractions/ChoongAngHighSchool/KOPgcblme",
+    "https://v.daum.net/v/npL3vahP1M"
+   ]
+  },
+  {
+   "name": "춘천 명동거리",
+   "region": "51",
+   "sgg": "춘천시",
+   "kind": "film",
+   "grade": "A",
+   "scene": "촬영 배경 거리, 겨울연가 기념 조형물",
+   "addr": "춘천시 중앙로 55 일대",
+   "visit": "늘 개방, 무료",
+   "match": "춘천명동거리",
+   "sources": [
+    "https://www.ktriptips.com/kor/tourspot/264434",
+    "https://www.khan.co.kr/article/200507121606481"
+   ]
+  },
+  {
+   "name": "용평리조트·발왕산",
+   "region": "51",
+   "sgg": "평창군",
+   "kind": "film",
+   "grade": "A",
+   "scene": "스키장 장면, 준상과 유진이 마음을 다시 확인하는 장면",
+   "visit": "발왕산 곤돌라 약 20분",
+   "match": "발왕산",
+   "sources": [
+    "https://www.koreatravelpost.com/?p=5413",
+    "https://www.khan.co.kr/article/200507121606481"
+   ]
+  },
+  {
+   "name": "외도 보타니아",
+   "region": "48",
+   "sgg": "거제시",
+   "kind": "film",
+   "grade": "A",
+   "scene": "마지막 회: 두 사람이 다시 만나는 바닷가 집(리 하우스)",
+   "visit": "섬 입장료·배 요금 별도",
+   "caution": "리 하우스는 개인 별장, 전망대에서만",
+   "match": "외도보타니아",
+   "sources": [
+    "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=110753",
+    "https://www.whatmytrip.com/en/travel/264203"
+   ]
+  },
+  {
+   "name": "준상이네 집",
+   "region": "51",
+   "sgg": "춘천시",
+   "kind": "film",
+   "grade": "B",
+   "scene": "준상의 고등학생 시절 집",
+   "addr": "춘천시 소양로",
+   "caution": "2005년 유료 공개 기록뿐. 관광공사 데이터에 없음(2026-12-15 조회). 확인 전 일정 제외",
+   "match": null,
+   "sources": [
+    "https://lady.khan.co.kr/entertainment/article/6052"
+   ]
+  },
+  {
+   "name": "드래곤밸리호텔 샬레 레스토랑",
+   "region": "51",
+   "sgg": "평창군",
+   "kind": "film",
+   "grade": "B",
+   "scene": "재회 식당",
+   "match": null,
+   "sources": [
+    "https://www.koreatravelpost.com/?p=5413"
+   ]
+  },
+  {
+   "name": "카페 처음(용평)",
+   "region": "51",
+   "sgg": "평창군",
+   "kind": "film",
+   "grade": "B",
+   "scene": "주인공 사진·포스터가 걸린 카페",
+   "match": null,
+   "sources": [
+    "https://www.koreatravelpost.com/?p=5413"
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "name": "춘천역",
+   "reason": "드라마 속 옛 역은 2010년 새 역으로 바뀐 것으로 앎(이번 출처로 재확인 못 함)"
+  },
+  {
+   "name": "공지천, 제이드가든, 해피초원목장",
+   "reason": "다른 작품 촬영지"
+  }
+ ],
+ "status": "조사 완료 · 반영 전",
+ "checked": "2026-12-15",
+ "_": "조사 기록. 아직 빌드에 쓰지 않음(EJ 승인 대기). 좌표는 반영할 때 TourAPI·플래너 데이터로 채운다."
+}

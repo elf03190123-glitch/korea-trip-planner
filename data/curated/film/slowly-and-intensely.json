@@ -1,0 +1,40 @@
+{
+ "slug": "slowly-and-intensely",
+ "work": "천천히 강렬하게",
+ "type": "drama",
+ "year": 2026,
+ "by": "Netflix",
+ "status": "재조사 대기",
+ "recheck": "2027-01-15",
+ "note": "2026-12-11 공개(마지막 파트 12-25). 명동 거리·하주 마을은 세트, 위치 비공개. 확인된 촬영지 없음.",
+ "places": [
+  {
+   "name": "창원 중앙동 골목",
+   "region": "48",
+   "sgg": "창원시",
+   "kind": "film",
+   "grade": "B",
+   "scene": "동네 장면(주장)",
+   "match": null,
+   "sources": [
+    "https://fanmaum.com/community/freeboard/137856738"
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "name": "홍성 옛 홍성여고",
+   "reason": "넷플릭스 「기리고」 촬영지와 섞인 것으로 보임(세계일보 2026-08)"
+  },
+  {
+   "name": "홍성 홍주읍성 조양문",
+   "reason": "유튜브 설명뿐"
+  },
+  {
+   "name": "창원 마산 해양드라마세트장",
+   "reason": "별개 세트장"
+  }
+ ],
+ "checked": "2026-12-15",
+ "_": "조사 기록. 아직 빌드에 쓰지 않음(EJ 승인 대기). 좌표는 반영할 때 TourAPI·플래너 데이터로 채운다."
+}

@@ -1,0 +1,294 @@
+{
+ "slug": "goblin",
+ "work": "도깨비",
+ "full": "쓸쓸하고 찬란하神 - 도깨비",
+ "type": "drama",
+ "year": 2016,
+ "by": "tvN",
+ "places": [
+  {
+   "name": "주문진 영진해변 방사제",
+   "region": "51",
+   "sgg": "강릉시",
+   "kind": "film",
+   "grade": "A",
+   "scene": "1화: 은탁이 생일 촛불을 불어 김신을 처음 불러낸 방파제. 3화 우산 장면",
+   "addr": "강릉시 주문진읍 교항리",
+   "visit": "늘 개방, 무료",
+   "match": "주문진 방사제 (도깨비 촬영지)",
+   "sources": [
+    "https://www.trazy.com/ko/theme/goblin-scenes",
+    "https://hype.my/2017/130129/travel-7-goblin-filming-locations-in-south-korea-that-every-k-drama-fan-should-visit"
+   ]
+  },
+  {
+   "name": "자유공원",
+   "region": "28",
+   "sgg": "제물포구",
+   "kind": "film",
+   "grade": "A",
+   "scene": "1화: 은탁이 김신을 불러낸 장면(G마트 앞)",
+   "addr": "인천 제물포구 자유공원남로 25",
+   "visit": "늘 개방",
+   "match": "자유공원",
+   "sources": [
+    "https://eng-itour.incheon.go.kr/cmn/board/BBSMSTR_000000000080/2513bbsDetail.do",
+    "https://www.trazy.com/ko/theme/goblin-scenes"
+   ]
+  },
+  {
+   "name": "한미서점·배다리 헌책방 골목",
+   "region": "28",
+   "sgg": "제물포구",
+   "kind": "film",
+   "grade": "A",
+   "scene": "「생이 나에게로 걸어온다」, 김신이 은탁의 머리를 쓰다듬는 장면, 삼신할매의 경고",
+   "addr": "인천 제물포구 금곡로 9",
+   "visit": "10~18시, 가게 사정으로 쉬는 날 있음",
+   "match": null,
+   "sources": [
+    "https://eng-itour.incheon.go.kr/cmn/board/BBSMSTR_000000000080/2513bbsDetail.do",
+    "https://www.xportsnews.com/article/814790"
+   ]
+  },
+  {
+   "name": "송현근린공원",
+   "region": "28",
+   "sgg": "제물포구",
+   "kind": "film",
+   "grade": "A",
+   "scene": "은탁이 김신을 불러낸 장면(성냥불)",
+   "addr": "인천 제물포구 송현공원로 75-22",
+   "visit": "입구에 촬영지 입간판",
+   "caution": "옆 담장은 개인 집이라 조용히",
+   "match": null,
+   "sources": [
+    "https://eng-itour.incheon.go.kr/cmn/board/BBSMSTR_000000000080/2513bbsDetail.do",
+    "https://www.xportsnews.com/article/814790"
+   ]
+  },
+  {
+   "name": "청라호수공원",
+   "region": "28",
+   "sgg": "서해구",
+   "kind": "film",
+   "grade": "A",
+   "scene": "4·13화: 김신이 가슴의 검을 보여 주고 은탁이 첫눈 오는 날 뽑아 주겠다고 약속",
+   "addr": "인천 서해구 청라대로 204",
+   "visit": "늘 개방",
+   "match": null,
+   "sources": [
+    "https://eng-itour.incheon.go.kr/cmn/board/BBSMSTR_000000000080/2513bbsDetail.do",
+    "https://www.trazy.com/ko/theme/goblin-scenes"
+   ]
+  },
+  {
+   "name": "고창 학원농장",
+   "region": "52",
+   "sgg": "고창군",
+   "kind": "film",
+   "grade": "A",
+   "scene": "메밀꽃밭 키스·작은 결혼식(실제 첫 촬영)",
+   "addr": "고창군 공음면 학원농장길 158-6",
+   "visit": "메밀꽃 9월 전후, 봄 청보리밭",
+   "match": null,
+   "sources": [
+    "https://www.elle.co.kr/article/1900924",
+    "https://www.insight.co.kr/news/561567"
+   ]
+  },
+  {
+   "name": "운현궁 양관",
+   "region": "11",
+   "sgg": "종로구",
+   "kind": "film",
+   "grade": "A",
+   "scene": "김신의 집(외관)",
+   "addr": "서울 종로구 삼일대로 464",
+   "caution": "덕성여대 건물이라 들어갈 수 없음. 운현궁 담장 밖에서 외관만",
+   "match": "운현궁 양관",
+   "sources": [
+    "https://mobile.newsis.com/view/NISX20260510_0003623410",
+    "https://hype.my/2017/130129/travel-7-goblin-filming-locations-in-south-korea-that-every-k-drama-fan-should-visit"
+   ]
+  },
+  {
+   "name": "덕수궁 돌담길",
+   "region": "11",
+   "sgg": "중구",
+   "kind": "film",
+   "grade": "A",
+   "scene": "1·14화 대화 장면(출처마다 설명이 조금 다름)",
+   "visit": "늘 개방",
+   "match": "덕수궁",
+   "sources": [
+    "https://www.haniseoul.com/ko/korea/routes/goblin-seoul",
+    "https://sportskeeda.com/us/k-pop/from-goblin-s-deoksugung-palace-stonewall-lovestruck-city-s-cheonggyecheon-stream-8-iconic-k-drama-filming-locations"
+   ]
+  },
+  {
+   "name": "용평리조트·발왕산 곤돌라",
+   "region": "51",
+   "sgg": "평창군",
+   "kind": "film",
+   "grade": "A",
+   "scene": "9화: 은탁이 아르바이트하는 스키장, 슬로프 위 포옹",
+   "visit": "곤돌라 유료",
+   "match": "발왕산",
+   "sources": [
+    "https://www.trazy.com/ko/theme/goblin-scenes",
+    "https://uk.news.yahoo.com/goblin-filming-locations-to-visit-if-youre-a-die-hard-fan-062248373.html"
+   ]
+  },
+  {
+   "name": "석남사(안성)",
+   "region": "41",
+   "sgg": "안성시",
+   "kind": "film",
+   "grade": "A",
+   "scene": "김신이 동생(고려 왕)의 위패를 모신 절, 가파른 돌계단",
+   "addr": "경기 안성시 금광면",
+   "visit": "경내 촬영지 팻말 기록 있음",
+   "match": null,
+   "sources": [
+    "https://www.reportera.co.kr/travel/anseong-seoknamsa-temple-goblin/",
+    "https://www.wegive.co.kr/wezine/detail/1124"
+   ]
+  },
+  {
+   "name": "제물포구락부",
+   "region": "28",
+   "sgg": "제물포구",
+   "kind": "film",
+   "grade": "B",
+   "scene": "김신이 가슴에 박힌 검의 쓰임을 깨닫는 곳",
+   "match": "제물포구락부",
+   "sources": [
+    "https://www.xportsnews.com/article/814790"
+   ]
+  },
+  {
+   "name": "용답역 육교",
+   "region": "11",
+   "sgg": "성동구",
+   "kind": "film",
+   "grade": "B",
+   "scene": "저승사자와 써니가 만나는 곳",
+   "match": null,
+   "sources": [
+    "https://hype.my/2017/130129/travel-7-goblin-filming-locations-in-south-korea-that-every-k-drama-fan-should-visit"
+   ]
+  },
+  {
+   "name": "쇼콜라티에 지노",
+   "region": "41",
+   "sgg": "파주시",
+   "kind": "film",
+   "grade": "B",
+   "scene": "극 중 퀘벡 스테이크 식당 장면",
+   "caution": "영업 여부 미확인",
+   "match": null,
+   "sources": [
+    "https://hype.my/2017/130129/travel-7-goblin-filming-locations-in-south-korea-that-every-k-drama-fan-should-visit"
+   ]
+  },
+  {
+   "name": "하버파크호텔",
+   "region": "28",
+   "sgg": "제물포구",
+   "kind": "film",
+   "grade": "B",
+   "scene": "김신이 「내 회사」라며 가리킨 건물",
+   "match": null,
+   "sources": [
+    "https://www.xportsnews.com/article/814790"
+   ]
+  },
+  {
+   "name": "송도 한옥호텔 경원재",
+   "region": "28",
+   "sgg": "연수구",
+   "kind": "film",
+   "grade": "B",
+   "scene": "김신과 은탁이 여행 간 한옥(촬영 여부 불분명)",
+   "match": null,
+   "sources": [
+    "https://www.xportsnews.com/article/814790"
+   ]
+  },
+  {
+   "name": "수도권매립지 메타세쿼이아길",
+   "region": "28",
+   "sgg": "서해구",
+   "kind": "film",
+   "grade": "B",
+   "scene": "공유·이동욱의 「런웨이」 장면",
+   "match": null,
+   "sources": [
+    "https://www.xportsnews.com/article/814790"
+   ]
+  },
+  {
+   "name": "삼청동",
+   "region": "11",
+   "sgg": "종로구",
+   "kind": "film",
+   "grade": "B",
+   "scene": "저승사자와 써니의 첫 키스(정확한 지점 없음)",
+   "match": null,
+   "sources": [
+    "https://www.xportsnews.com/article/814790"
+   ]
+  },
+  {
+   "name": "미리내성지",
+   "region": "41",
+   "sgg": "안성시",
+   "kind": "film",
+   "grade": "B",
+   "scene": "사진 설명에만 이름이 나옴, 장면 불명",
+   "match": null,
+   "sources": [
+    "https://www.reportera.co.kr/travel/anseong-seoknamsa-temple-goblin/"
+   ]
+  },
+  {
+   "name": "중앙고등학교",
+   "region": "11",
+   "sgg": "종로구",
+   "kind": "film",
+   "grade": "B",
+   "scene": "학교 장면(겨울연가 학교와 같은 곳이라는 기사)",
+   "addr": "서울 종로구 창덕궁길 164",
+   "match": null,
+   "sources": [
+    "https://v.daum.net/v/npL3vahP1M"
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "name": "석남사(울주)",
+   "reason": "관광 안내 1곳만 촬영지로 적음. 안성 석남사와 이름이 같아 혼동으로 보임. 플래너 울산 데이터의 울주 석남사에 태그가 붙지 않게 막을 것"
+  },
+  {
+   "name": "나주영상테마파크, 김제 메밀밭",
+   "reason": "블로그 1곳 주장, 근거 없음(메밀밭은 고창)"
+  },
+  {
+   "name": "경포호, 안목해변",
+   "reason": "10주년 여행 코스일 뿐 촬영지 아님"
+  },
+  {
+   "name": "캐나다 퀘벡",
+   "reason": "국외"
+  },
+  {
+   "name": "써니 치킨집(강남 일원동)",
+   "reason": "2017년 자료 1곳, 영업 여부 미확인"
+  }
+ ],
+ "status": "조사 완료 · 반영 전",
+ "checked": "2026-12-15",
+ "_": "조사 기록. 아직 빌드에 쓰지 않음(EJ 승인 대기). 좌표는 반영할 때 TourAPI·플래너 데이터로 채운다."
+}

@@ -246,6 +246,33 @@ if os.path.exists(whf):
             n_add += 1
     print("세계유산", n_mark, "곳 표시 ·", n_add, "곳 추가")
 
+# ---------- 문학 작품 배경지 (data/curated/literature.json, 작품 중심, 2026-12-15 EJ 「ABC로」) ----------
+# 작품마다 장소 목록. status "ok"만 빌드에 넣는다("review" = EJ 확인 대기, "no" = 뺌).
+# 장소에 add([위도, 경도, 분류, 세부, 점수, 머무는 분])가 있으면 새로 넣고, 없으면 key(기본 = name)가 이름에 든 기존 장소에 표시.
+LIT_TAGS = []  # [key, 표시 글, [지역]] — themes.json 작가 키보다 먼저 맞춘다
+lf = os.path.join(ROOT, "data", "curated", "literature.json")
+if os.path.exists(lf):
+    LIT = json.load(open(lf, encoding="utf8"))
+    n_la = n_lt = 0
+    for w in LIT["works"]:
+        for j, x in enumerate(w["places"]):
+            if x.get("status") != "ok" or x["area"] != AREA:
+                continue
+            note = f"{w['author']} 「{w['title']}」" + (f" · {x['tag']}" if x.get("tag") else "")
+            if x.get("add"):
+                la, ln, cat, sub, sc, dwell = x["add"]
+                si = sgg_of(la, ln)
+                if si >= 0:
+                    places.append([f"l{AREA}-{w['id']}-{j}", cat, sub, x["name"], la, ln, si, sc, dwell, {"cur": 1}])
+                    n_la += 1
+            LIT_TAGS.append([x.get("key", x["name"]), note, [AREA]])
+            if x.get("boost"):
+                for p in places:
+                    if p[1] in ("sight", "culture") and x.get("key", x["name"]) in p[3]:
+                        p[7] = round(p[7] + x["boost"], 2)
+            n_lt += 1
+    print("작품 배경지", n_lt, "곳 (새로", n_la, ")")
+
 # ---------- 테마: 영화·드라마 촬영지, 문학기행 (data/curated/themes.json) ----------
 thf = os.path.join(ROOT, "data", "curated", "themes.json")
 if os.path.exists(thf):
@@ -260,7 +287,8 @@ if os.path.exists(thf):
             continue
         for k in ("film", "lit"):
             # 항목 = [key, 작품·작가] 또는 [key, 작품·작가, [지역 코드…]] (흔한 이름은 지역을 묶음, 2026-12-15)
-            note = next((e[1] for e in sorted(TH[k], key=lambda x: -len(x[0])) if e[0] in p[3] and (len(e) < 3 or AREA in e[2])), None)
+            cand = (sorted(LIT_TAGS, key=lambda x: -len(x[0])) if k == "lit" else []) + sorted(TH[k], key=lambda x: -len(x[0]))
+            note = next((e[1] for e in cand if e[0] in p[3] and (len(e) < 3 or AREA in e[2])), None)
             if note is None and re.search(TH[k + "_re"], p[3]) and not re.search(TH[k + "_not"], p[3]):
                 note = ""
             if note is not None and not re.search(TH[k + "_not"], p[3]):

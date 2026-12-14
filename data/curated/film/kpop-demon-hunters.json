@@ -1,0 +1,194 @@
+{
+ "slug": "kpop-demon-hunters",
+ "work": "케이팝 데몬 헌터스",
+ "type": "animation",
+ "year": 2025,
+ "by": "Netflix",
+ "note": "애니메이션이라 촬영지 대신 넷플릭스 공식 가이드(Tudum 2025-12)가 밝힌 배경 모델 장소. kind=model",
+ "places": [
+  {
+   "name": "북촌한옥마을",
+   "region": "11",
+   "sgg": "종로구",
+   "kind": "model",
+   "grade": "A",
+   "scene": "루미와 진우가 한옥 지붕 위에서 처음 만나는 장면, 「Free」",
+   "visit": "관광 허용 10~17시",
+   "caution": "주민이 사는 동네, 지붕 출입 불가",
+   "match": "북촌한옥마을",
+   "sources": [
+    "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide",
+    "https://www.koreatimes.co.kr/lifestyle/travel-food/20250911/traveling-korea-with-kpop-demon-hunters"
+   ]
+  },
+  {
+   "name": "낙산공원·한양도성 성곽길",
+   "region": "11",
+   "sgg": "종로구",
+   "kind": "model",
+   "grade": "A",
+   "scene": "루미와 진우의 두 번째 만남(코리아타임스는 「Free」를 여기로 봄)",
+   "match": null,
+   "sources": [
+    "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide",
+    "https://www.koreatimes.co.kr/lifestyle/travel-food/20250911/traveling-korea-with-kpop-demon-hunters"
+   ]
+  },
+  {
+   "name": "N서울타워",
+   "region": "11",
+   "sgg": "용산구",
+   "kind": "model",
+   "grade": "A",
+   "scene": "사자보이즈 「Your Idol」, 클라이맥스 「What It Sounds Like」(타워 아래 공연장은 가상)",
+   "visit": "케이블카·버스",
+   "match": "남산서울타워",
+   "sources": [
+    "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide",
+    "https://www.koreatimes.co.kr/lifestyle/travel-food/20250911/traveling-korea-with-kpop-demon-hunters"
+   ]
+  },
+  {
+   "name": "명동(명동성당·명동예술극장 앞)",
+   "region": "11",
+   "sgg": "중구",
+   "kind": "model",
+   "grade": "A",
+   "scene": "사자보이즈 「Soda Pop」, 극장 앞 둥근 타일 무늬",
+   "match": null,
+   "sources": [
+    "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide",
+    "https://en.wikivoyage.org/wiki/KPop_Demon_Hunters_tour"
+   ]
+  },
+  {
+   "name": "청담대교(자양역·뚝섬한강공원에서 보기)",
+   "region": "11",
+   "sgg": "광진구",
+   "kind": "model",
+   "grade": "A",
+   "scene": "지하철 지붕 위 전투, 「Takedown」",
+   "match": null,
+   "sources": [
+    "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide",
+    "https://www.koreatimes.co.kr/lifestyle/travel-food/20250911/traveling-korea-with-kpop-demon-hunters"
+   ]
+  },
+  {
+   "name": "코엑스 K팝스퀘어(삼성역 전광판)",
+   "region": "11",
+   "sgg": "강남구",
+   "kind": "model",
+   "grade": "A",
+   "scene": "「Golden」 첫 공개 전광판, 사자보이즈 공연 발표",
+   "match": null,
+   "sources": [
+    "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide",
+    "https://blog.trazy.com/real-seoul-locations-from-kpop-demon-hunters/"
+   ]
+  },
+  {
+   "name": "롯데월드타워",
+   "region": "11",
+   "sgg": "송파구",
+   "kind": "model",
+   "grade": "A",
+   "scene": "헌트릭스 펜트하우스 건물의 모델(영화 속은 더 높음)",
+   "match": "롯데월드타워",
+   "sources": [
+    "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide",
+    "https://www.koreatimes.co.kr/lifestyle/travel-food/20250911/traveling-korea-with-kpop-demon-hunters"
+   ]
+  },
+  {
+   "name": "경복궁",
+   "region": "11",
+   "sgg": "종로구",
+   "kind": "model",
+   "grade": "A",
+   "scene": "진우의 과거: 가족이 궁으로 들어가는 장면",
+   "visit": "화요일 휴궁, 한복 무료",
+   "match": "경복궁",
+   "sources": [
+    "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide",
+    "https://en.wikivoyage.org/wiki/KPop_Demon_Hunters_tour"
+   ]
+  },
+  {
+   "name": "서울올림픽주경기장",
+   "region": "11",
+   "sgg": "송파구",
+   "kind": "model",
+   "grade": "A",
+   "scene": "오프닝 공연 「How It's Done」",
+   "caution": "리모델링 공사 중일 수 있음, 방문 전 확인",
+   "match": null,
+   "sources": [
+    "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide",
+    "https://blog.trazy.com/real-seoul-locations-from-kpop-demon-hunters/"
+   ]
+  },
+  {
+   "name": "국립중앙박물관",
+   "region": "11",
+   "sgg": "용산구",
+   "kind": "related",
+   "grade": "A",
+   "scene": "더피·수지의 모티프 「호작도」, 주인공 의상의 노리개(상설전시관 2층 기증3실), 까치호랑이 배지",
+   "match": "국립중앙박물관",
+   "sources": [
+    "https://mediahub.seoul.go.kr/archives/2015241",
+    "https://www.vogue.co.kr/?p=697193"
+   ]
+  },
+  {
+   "name": "KSPO돔",
+   "region": "11",
+   "sgg": "송파구",
+   "kind": "model",
+   "grade": "B",
+   "scene": "오프닝 공연의 모델(넷플릭스는 주경기장으로 봄)",
+   "match": null,
+   "sources": [
+    "https://www.koreatimes.co.kr/lifestyle/travel-food/20250911/traveling-korea-with-kpop-demon-hunters"
+   ]
+  },
+  {
+   "name": "뚝섬한강공원",
+   "region": "11",
+   "sgg": "광진구",
+   "kind": "model",
+   "grade": "B",
+   "scene": "자양역 주변 장면",
+   "match": null,
+   "sources": [
+    "https://en.wikivoyage.org/wiki/KPop_Demon_Hunters_tour"
+   ]
+  },
+  {
+   "name": "제주민속촌 서낭당",
+   "region": "50",
+   "sgg": "서귀포시",
+   "kind": "model",
+   "grade": "B",
+   "scene": "오프닝 퇴마사 계보 장면의 모티프",
+   "match": "제주민속촌",
+   "sources": [
+    "https://www.koreatimes.co.kr/lifestyle/travel-food/20250911/traveling-korea-with-kpop-demon-hunters"
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "name": "안동 하회마을",
+   "reason": "블로그 목록에 이름만, 근거 없음"
+  },
+  {
+   "name": "서울 도보해설 「K-팝 성지」 코스",
+   "reason": "케데헌과 무관"
+  }
+ ],
+ "status": "조사 완료 · 반영 전",
+ "checked": "2026-12-15",
+ "_": "조사 기록. 아직 빌드에 쓰지 않음(EJ 승인 대기). 좌표는 반영할 때 TourAPI·플래너 데이터로 채운다."
+}
