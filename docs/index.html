@@ -118,7 +118,7 @@ main{padding:24px clamp(16px,3vw,36px) 48px;min-width:0;display:flex;flex-direct
 .tag.warn{background:var(--warm-soft);color:var(--warm)}
 .tag.film{background:var(--film-soft);color:var(--film);font-weight:600}.tag.model{background:var(--model-soft);color:var(--model);font-weight:600}.tag.rel{background:var(--sunk);color:var(--ink);font-weight:600}
 .scene{font-size:13px;background:var(--accent-soft);border-radius:8px;padding:5px 9px;margin:5px 0 3px;line-height:1.45}.scene b{color:var(--accent)}.caution{font-size:12.5px;color:var(--warm);background:var(--warm-soft);border-radius:8px;padding:4px 9px;margin:3px 0}
-.works .oth{font-size:12.5px;color:var(--muted);margin:8px 0 0}.works .oth .lnk{border:0;background:none;padding:0;color:var(--accent);font-weight:600;font-size:inherit;cursor:pointer}
+.works .chip small.pop{opacity:1;color:var(--film,#7c3aed);font-weight:700}.works .oth small.pop{color:var(--film,#7c3aed);font-weight:700;font-size:11.5px}.works .chips.nat .chip{padding:4px 10px;font-size:13px}.works .oth{font-size:12.5px;color:var(--muted);margin:8px 0 0}.works .oth .lnk{border:0;background:none;padding:0;color:var(--accent);font-weight:600;font-size:inherit;cursor:pointer}
 .saved{display:flex;flex-direction:column;gap:4px}
 .saved button{display:flex;justify-content:space-between;gap:8px;text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:7px 10px;cursor:pointer;font-size:13.5px}
 .saved button span:last-child{color:var(--muted);font-size:12px;white-space:nowrap}
@@ -240,7 +240,7 @@ const SUB_STYLE={heritage:["history","heritage"],history:["history"],temple:["te
 const CUI={korean:"한식",chinese:"중식",japanese:"일식",italian:"이탈리안",western:"양식",pizza:"피자",burger:"버거",chicken:"치킨",noodle:"국수",coffee_shop:"커피",regional:"향토음식",seafood:"해산물",barbecue:"고기구이",sushi:"초밥",bakery:"베이커리",cafe:"카페",dessert:"디저트",fish:"생선",soup:"탕·국밥",steak_house:"스테이크",asian:"아시안",french:"프렌치",ice_cream:"아이스크림",fast_food:"패스트푸드",kimbap:"김밥",tteokbokki:"떡볶이"};
 const CAT_KO={sight:"관광지",culture:"박물관·전시",food:"식당",cafe:"카페",stay:"숙소",shop:"시장·쇼핑"};
 const SUB_KO={my:"내 숙소",heritage:"세계유산",history:"유적·문화유산",temple:"사찰",view:"전망",nature:"자연",beach:"해변",museum:"박물관",gallery:"미술관",theme:"테마파크·체험",attraction:"명소",restaurant:"식당",cafe:"카페",hotel:"호텔",resort:"리조트",guest:"게스트하우스·한옥",hanok:"한옥스테이",market:"전통시장",mall:"쇼핑"};
-const D={};const S={origin:"서울",region:"47,27a",sggs:[],date:"",dep:"08:00",n:2,a:2,k:0,mode:"car",pace:"3",styles:["history","food"],stay:"hotel",seed:0,my:[],works:[]};
+const D={};const S={origin:"서울",region:"47,27a",sggs:[],date:"",dep:"08:00",n:2,a:2,k:0,mode:"car",pace:"3",styles:["history","food"],stay:"hotel",seed:0,my:[],works:[],nat:""};
 let PLAN=null,MAP=null,LAYER=null;
 
 /* ---------- 거리·시간 ---------- */
@@ -519,6 +519,7 @@ function paint(){
 function markStale(){if(PLAN&&!$("#result").hidden)$("#stale").hidden=false}
 function dropMy(){if((S.my||[]).some(Boolean)){S.my=[];toast("직접 넣은 숙소는 지웠습니다. 일정을 만든 뒤 다시 넣어 주세요")}}
 document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.nat!==undefined){S.nat=b.dataset.nat;paint();return}
   if(b.closest("aside.form")&&b.id!=="go")markStale();
   if(b.dataset.st){if(b.dataset.st.startsWith("n:"))dropMy();const [k,d]=b.dataset.st.split(":");const lim={n:[0,6],a:[1,20],k:[0,10]}[k];S[k]=Math.min(lim[1],Math.max(lim[0],S[k]+ +d));paint();return}
   if(b.closest("#mode")){S.mode=b.dataset.v;paint();return}if(b.closest("#pace")){S.pace=b.dataset.v;paint();return}if(b.closest("#stay")){S.stay=b.dataset.v;paint();return}
@@ -627,19 +628,25 @@ function paintWorks(){const box=$("#worksBox");if(!box)return;const WL=WORKS.fil
     `<p class="hint" style="margin-top:8px">${sel.length?`${sel.map(w=>"「"+esc(w.t)+"」").join("·")} 배경지가 있는 시·군(${esc(sg.join("·"))})을 일정에 넣고 배경지를 먼저 들릅니다.`:"작품을 고르면 그 배경지가 있는 시·군을 일정에 넣고 배경지를 먼저 들릅니다."}</p>`}
 // 촬영지 작품 고르기(2026-12-15 EJ 시안 v2 승인) — works.json의 k:"film". 이 지역에 촬영지가 있는 작품만 버튼으로, 다른 지역 작품은 링크(누르면 지역 전환)
 const isFilmId=id=>/^[ft]-/.test(id);
+// 시청 국가(2026-12-15 EJ 승인): 고른 나라의 넷플릭스 주간 Top 10에 든 주 수(works.json pop) 순서로 작품 버튼을 놓고 배지. 일정 점수는 바꾸지 않는다
+const NAT=[["","전체"],["JP","일본"],["TW","대만"],["HK","홍콩"],["TH","태국"],["VN","베트남"],["PH","필리핀"],["ID","인도네시아"],["MY","말레이시아"],["SG","싱가포르"],["US","미국"]];
+const popOf=w=>S.nat&&w.pop?(w.pop[S.nat]||0):0;
 const FK={film:["film","촬영지"],model:["model","배경 모델"],related:["rel","연관 명소"]};
 function filmTags(p){return p[9].fx.map(e=>{const k=FK[e[1]]||FK.film;return `<span class="tag ${k[0]}" title="${esc(k[1])} · ${esc(e[0])}">${k[1]} · ${esc(e[0])}</span>`}).join("")}
 function filmScene(p){const fx=p[9].fx;let h="";if(fx&&S.styles.includes("film")&&fx.some(e=>e[2]))h=`<div class="scene">${fx.filter(e=>e[2]).map(e=>{const m=e[2].match(/^([\d·~]+화):\s*/);return `${e[3]||"🎬"} <b>${esc(e[0])}${m?" "+esc(m[1]):""}</b> · ${esc(m?e[2].slice(m[0].length):e[2])}`}).join("<br>")}</div>`;
   if(p[9].fz)h+=`<div class="caution">⚠ ${esc(p[9].fz)}</div>`;return h}
 function paintFilmWorks(){const box=$("#fworksBox");if(!box)return;const FW=WORKS.filter(w=>w.k==="film"),on=S.styles.includes("film")&&FW.length>0;box.hidden=!on;if(!on)return;
   const rf=regionFiles(),cnt=w=>w.at.filter(a=>rf.includes(a[0])).reduce((x,a)=>x+a[2],0),all=w=>w.at.reduce((x,a)=>x+a[2],0);
-  const here=FW.filter(w=>cnt(w)>0).sort((a,b)=>cnt(b)-cnt(a)),others=FW.filter(w=>!here.includes(w)&&w.id.startsWith("f-"));
+  const here=FW.filter(w=>cnt(w)>0).sort((a,b)=>popOf(b)-popOf(a)||cnt(b)-cnt(a)),others=FW.filter(w=>!here.includes(w)&&w.id.startsWith("f-")).sort((a,b)=>popOf(b)-popOf(a));
   const sel=(S.works||[]).map(id=>FW.find(w=>w.id===id)).filter(Boolean),sh=n=>n.replace(/(시|군)$/,"");
-  const chip=w=>`<button type="button" class="chip" data-work="${esc(w.id)}" aria-pressed="${S.works.includes(w.id)}" title="${esc([w.g,w.a].filter(Boolean).join(" · "))}${w.g||w.a?" · ":""}${esc(w.at.filter(a=>rf.includes(a[0])).map(a=>a[1]).join(", "))}">${esc(w.t)}<small>${cnt(w)}곳</small></button>`;
+  const chip=w=>`<button type="button" class="chip" data-work="${esc(w.id)}" aria-pressed="${S.works.includes(w.id)}" title="${esc([w.g,w.a].filter(Boolean).join(" · "))}${w.g||w.a?" · ":""}${esc(w.at.filter(a=>rf.includes(a[0])).map(a=>a[1]).join(", "))}">${esc(w.t)}<small>${cnt(w)}곳</small>${popOf(w)?`<small class="pop">TOP10 ${popOf(w)}주</small>`:""}</button>`;
   const hint=sel.length?sel.map(w=>{const n=cnt(w),o=all(w)-n,sg=[...new Set(w.at.filter(a=>rf.includes(a[0])).map(a=>sh(a[1])))];return `「${esc(w.t)}」 — 이 지역 ${n}곳(${esc(sg.join("·"))})${o?`, 다른 지역 ${o}곳`:""}`}).join(" / ")+". 촬영지가 있는 시·군을 일정에 넣고 촬영지를 먼저 들릅니다."
     :"작품을 고르면 그 촬영지가 있는 시·군을 일정에 넣고 촬영지를 먼저 들릅니다.";
-  box.innerHTML=`<p class="wl">이 지역 작품 <span>(선택)</span></p><div class="chips">${here.length?`<button type="button" class="chip" data-wall="film" aria-pressed="${!sel.length}">전체</button>`+here.map(chip).join(""):'<span class="hint">이 지역에는 아직 작품별 촬영지가 없습니다. 아래 작품을 누르면 여행 지역이 바뀝니다.</span>'}</div><p class="hint" style="margin-top:8px">${hint}</p>`+
-    (others.length?`<p class="oth">다른 지역 작품: ${others.map(w=>`<button type="button" class="lnk" data-work="${esc(w.id)}" data-wother="1">${esc(w.t)}</button>`).join(" · ")} — 누르면 여행 지역이 그 작품 쪽으로 바뀝니다</p>`:"")}
+  const nl=(NAT.find(x=>x[0]===S.nat)||NAT[0])[1];
+  box.innerHTML=`<p class="wl">시청 국가 <span>(그 나라에서 인기 있던 작품 순서로)</span></p><div class="chips nat">${NAT.map(([c,n])=>`<button type="button" class="chip" data-nat="${c}" aria-pressed="${S.nat===c}">${n}</button>`).join("")}</div>`+
+    (S.nat?`<p class="hint" style="margin:6px 0 10px">${esc(nl)} 넷플릭스 주간 TOP 10에 든 주 수 순서입니다. 2021년 7월부터 집계해 그 전 작품·넷플릭스에 없는 작품은 기록이 없습니다. 출처: Netflix Top 10</p>`:'<p class="hint" style="margin:6px 0 10px"></p>')+
+    `<p class="wl">이 지역 작품 <span>(선택)</span></p><div class="chips">${here.length?`<button type="button" class="chip" data-wall="film" aria-pressed="${!sel.length}">전체</button>`+here.map(chip).join(""):'<span class="hint">이 지역에는 아직 작품별 촬영지가 없습니다. 아래 작품을 누르면 여행 지역이 바뀝니다.</span>'}</div><p class="hint" style="margin-top:8px">${hint}</p>`+
+    (others.length?`<p class="oth">다른 지역 작품: ${others.map(w=>`<button type="button" class="lnk" data-work="${esc(w.id)}" data-wother="1">${esc(w.t)}</button>${popOf(w)?` <small class="pop">TOP10 ${popOf(w)}주</small>`:""}`).join(" · ")} — 누르면 여행 지역이 그 작품 쪽으로 바뀝니다</p>`:"")}
 function regionKey(files){const order=GROUPS.flatMap(g=>g[2]);return [...new Set(files)].sort((a,b)=>(order.indexOf(a)+1||99)-(order.indexOf(b)+1||99)).join(",")}
 function mergeData(files){const parts=files.map(f=>FILES[f]);if(parts.length===1){parts[0].sgg.forEach(x=>x.f=files[0]);return parts[0]}
   const M={name:files.map(f=>FILE_NAME[f]||f).join("·"),foodBase:parts[0].foodBase,sgg:[],stations:[],terminals:[],places:[]},seen=new Set();
@@ -661,9 +668,9 @@ function paintSaved(){let L2=loadSaved();if(L2.some(x=>!x.id)){L2.forEach(x=>{if
      <div class="meta" style="font-size:12px">저장 ${new Date(x.updated||x.at).toLocaleString("ko-KR",{dateStyle:"medium",timeStyle:"short"})}${x.plan?"":" · 조건만 저장됨(열면 다시 만듦)"}</div>
      <div class="acts"><button class="btn pri" type="button" data-open="${esc(x.id)}">열기</button><button class="btn" type="button" data-tfile="${esc(x.id)}">파일로</button><button class="btn del" type="button" data-tdel="${esc(x.id)}">삭제</button></div></article>`}).join("")
     :`<div class="empty" style="grid-column:1/-1"><b>저장한 일정이 없습니다</b>일정을 만든 뒤 위쪽 ‘저장’을 누르면 여기에 모입니다.</div>`}
-function writeHash(){const q=new URLSearchParams({o:S.origin,r:S.region,g:S.sggs.join(","),d:S.date,t:S.dep,n:S.n,a:S.a,k:S.k,m:S.mode,p:S.pace,s:S.styles.join(","),h:S.stay,x:S.seed,...((S.my||[]).some(Boolean)?{y:JSON.stringify(S.my)}:{}),...((S.works||[]).length?{w:S.works.join(",")}:{})});history.replaceState(null,"","#"+q.toString())}
+function writeHash(){const q=new URLSearchParams({o:S.origin,r:S.region,g:S.sggs.join(","),d:S.date,t:S.dep,n:S.n,a:S.a,k:S.k,m:S.mode,p:S.pace,s:S.styles.join(","),h:S.stay,x:S.seed,...((S.my||[]).some(Boolean)?{y:JSON.stringify(S.my)}:{}),...((S.works||[]).length?{w:S.works.join(",")}:{}),...(S.nat?{c:S.nat}:{})});history.replaceState(null,"","#"+q.toString())}
 function readHash(){const h=location.hash.slice(1);if(!h)return false;const q=new URLSearchParams(h);if(!q.get("o"))return false;
-  Object.assign(S,{origin:q.get("o")||S.origin,region:q.get("r")||"47",sggs:(q.get("g")||"").split(",").filter(Boolean),date:q.get("d")||"",dep:q.get("t")||"08:00",n:+q.get("n")||0,a:+q.get("a")||2,k:+q.get("k")||0,mode:q.get("m")||"car",pace:q.get("p")||"3",styles:(q.get("s")||"history").split(",").filter(Boolean),stay:q.get("h")||"hotel",seed:+q.get("x")||0,my:(()=>{try{return JSON.parse(q.get("y")||"[]")}catch{return []}})(),works:(q.get("w")||"").split(",").filter(Boolean)});return true}
+  Object.assign(S,{origin:q.get("o")||S.origin,region:q.get("r")||"47",sggs:(q.get("g")||"").split(",").filter(Boolean),date:q.get("d")||"",dep:q.get("t")||"08:00",n:+q.get("n")||0,a:+q.get("a")||2,k:+q.get("k")||0,mode:q.get("m")||"car",pace:q.get("p")||"3",styles:(q.get("s")||"history").split(",").filter(Boolean),stay:q.get("h")||"hotel",seed:+q.get("x")||0,my:(()=>{try{return JSON.parse(q.get("y")||"[]")}catch{return []}})(),works:(q.get("w")||"").split(",").filter(Boolean),nat:NAT.some(x=>x[0]===q.get("c"))?q.get("c"):""});return true}
 function downloadKml(){const x=s=>String(s).replace(/[<>&'"]/g,c=>({"<":"&lt;",">":"&gt;","&":"&amp;","'":"&apos;",'"':"&quot;"}[c]));
   let body="";PLAN.sched.forEach((items,di)=>{const pts=items.filter(i=>i.p);body+=`<Folder><name>DAY ${di+1}</name>${pts.map(i=>`<Placemark><name>${x((i.kind==="stay"?"숙소 ":i.no+". ")+i.p[3])}</name><description>${x(hm(i.t)+" · "+pTypeTxt(i.p))}</description><Point><coordinates>${i.p[5]},${i.p[4]},0</coordinates></Point></Placemark>`).join("")}${pts.length>1?`<Placemark><name>DAY ${di+1} 경로</name><LineString><tessellate>1</tessellate><coordinates>${pts.map(i=>i.p[5]+","+i.p[4]+",0").join(" ")}</coordinates></LineString></Placemark>`:""}</Folder>`});
   const kml=`<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>${x($("#title").textContent)}</name>${body}</Document></kml>`;

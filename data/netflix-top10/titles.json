@@ -1,0 +1,168 @@
+{
+ "_": "작품(data/curated/film/<slug>.json) → 넷플릭스 Top 10 제목 대응. [제목, 시즌 정규식(null=전부)]. 이름이 같은 다른 작품(일본 「Kingdom」 애니·영화, 2022·2026 「The Call」·「Alive」 등)은 넣지 않는다. 2026-12-15 키가 t-로 시작하면 themes.json 이름 표시 작품(id 그대로).",
+ "when-life-gives-you-tangerines": [
+  [
+   "When Life Gives You Tangerines",
+   null
+  ]
+ ],
+ "kpop-demon-hunters": [
+  [
+   "KPop Demon Hunters",
+   null
+  ]
+ ],
+ "hometown-cha-cha-cha": [
+  [
+   "Hometown Cha-Cha-Cha",
+   null
+  ]
+ ],
+ "goblin": [],
+ "winter-sonata": [],
+ "slowly-and-intensely": [],
+ "crash-landing-on-you": [
+  [
+   "Crash Landing on You",
+   null
+  ]
+ ],
+ "itaewon-class": [
+  [
+   "Itaewon Class",
+   null
+  ]
+ ],
+ "kingdom": [
+  [
+   "Kingdom",
+   "^Kingdom: Season"
+  ],
+  [
+   "Kingdom: Ashin of the North",
+   null
+  ]
+ ],
+ "squid-game": [
+  [
+   "Squid Game",
+   null
+  ]
+ ],
+ "sweet-home": [
+  [
+   "Sweet Home",
+   "^Sweet Home: Season"
+  ]
+ ],
+ "the-glory": [
+  [
+   "The Glory",
+   null
+  ]
+ ],
+ "extraordinary-attorney-woo": [
+  [
+   "Extraordinary Attorney Woo",
+   null
+  ]
+ ],
+ "king-the-land": [
+  [
+   "King the Land",
+   null
+  ]
+ ],
+ "business-proposal": [
+  [
+   "Business Proposal",
+   null
+  ]
+ ],
+ "twenty-five-twenty-one": [
+  [
+   "Twenty Five Twenty One",
+   null
+  ]
+ ],
+ "queen-of-tears": [
+  [
+   "Queen of Tears",
+   null
+  ]
+ ],
+ "bon-appetit-your-majesty": [
+  [
+   "Bon Appétit, Your Majesty",
+   null
+  ]
+ ],
+ "vincenzo": [
+  [
+   "Vincenzo",
+   null
+  ]
+ ],
+ "when-the-phone-rings": [
+  [
+   "When the Phone Rings",
+   null
+  ]
+ ],
+ "the-trauma-code": [
+  [
+   "The Trauma Code: Heroes on Call",
+   null
+  ]
+ ],
+ "weak-hero": [
+  [
+   "Weak Hero",
+   null
+  ]
+ ],
+ "all-of-us-are-dead": [
+  [
+   "All of Us Are Dead",
+   null
+  ]
+ ],
+ "space-sweepers": [
+  [
+   "Space Sweepers",
+   null
+  ]
+ ],
+ "alive": [],
+ "the-call": [],
+ "kill-boksoon": [
+  [
+   "Kill Boksoon",
+   null
+  ]
+ ],
+ "jung-e": [
+  [
+   "JUNG_E",
+   null
+  ]
+ ],
+ "t-태양의 후예": [
+  [
+   "Descendants of the Sun",
+   null
+  ]
+ ],
+ "t-부산행": [
+  [
+   "Train to Busan",
+   null
+  ]
+ ],
+ "t-기생충": [
+  [
+   "Parasite",
+   null
+  ]
+ ]
+}

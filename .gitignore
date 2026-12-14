@@ -3,3 +3,4 @@ __pycache__/
 data/tourapi/raw/
 CLAUDE.md
 README.md
+data/netflix-top10/*.tsv
