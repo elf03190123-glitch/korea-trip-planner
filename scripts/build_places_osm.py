@@ -249,7 +249,7 @@ if os.path.exists(whf):
 # ---------- 문학 작품 배경지 (data/curated/literature.json, 작품 중심, 2026-12-15 EJ 「ABC로」) ----------
 # 작품마다 장소 목록. status "ok"만 빌드에 넣는다("review" = EJ 확인 대기, "no" = 뺌).
 # 장소에 add([위도, 경도, 분류, 세부, 점수, 머무는 분])가 있으면 새로 넣고, 없으면 key(기본 = name)가 이름에 든 기존 장소에 표시.
-LIT_TAGS = []  # [key, 표시 글, [지역]] — themes.json 작가 키보다 먼저 맞춘다
+LIT_TAGS = []  # [key, 표시 글, [지역], 작품 id] — themes.json 작가 키보다 먼저 맞춘다
 lf = os.path.join(ROOT, "data", "curated", "literature.json")
 if os.path.exists(lf):
     LIT = json.load(open(lf, encoding="utf8"))
@@ -258,14 +258,14 @@ if os.path.exists(lf):
         for j, x in enumerate(w["places"]):
             if x.get("status") != "ok" or x["area"] != AREA:
                 continue
-            note = f"{w['author']} 「{w['title']}」" + (f" · {x['tag']}" if x.get("tag") else "")
+            note = f"{w['genre'] if w['author'] == '작자 미상' else w['author']} 「{w['title']}」" + (f" · {x['tag']}" if x.get("tag") else "")
             if x.get("add"):
                 la, ln, cat, sub, sc, dwell = x["add"]
                 si = sgg_of(la, ln)
                 if si >= 0:
                     places.append([f"l{AREA}-{w['id']}-{j}", cat, sub, x["name"], la, ln, si, sc, dwell, {"cur": 1}])
                     n_la += 1
-            LIT_TAGS.append([x.get("key", x["name"]), note, [AREA]])
+            LIT_TAGS.append([x.get("key", x["name"]), note, [AREA], w["id"]])
             if x.get("boost"):
                 for p in places:
                     if p[1] in ("sight", "culture") and x.get("key", x["name"]) in p[3]:
@@ -288,13 +288,16 @@ if os.path.exists(thf):
         for k in ("film", "lit"):
             # 항목 = [key, 작품·작가] 또는 [key, 작품·작가, [지역 코드…]] (흔한 이름은 지역을 묶음, 2026-12-15)
             cand = (sorted(LIT_TAGS, key=lambda x: -len(x[0])) if k == "lit" else []) + sorted(TH[k], key=lambda x: -len(x[0]))
-            note = next((e[1] for e in cand if e[0] in p[3] and (len(e) < 3 or AREA in e[2])), None)
+            hit = next((e for e in cand if e[0] in p[3] and (len(e) < 3 or AREA in e[2])), None)
+            note = hit[1] if hit else None
             if note is None and re.search(TH[k + "_re"], p[3]) and not re.search(TH[k + "_not"], p[3]):
                 note = ""
             if note is not None and not re.search(TH[k + "_not"], p[3]):
                 p[9]["th"] = k
                 if note:
                     p[9]["tn"] = note
+                if hit and len(hit) > 3:
+                    p[9]["lw"] = hit[3]  # 작품 id → 앱 「문학 작품」 고르기(docs/data/works.json, build_works.py)
                 nth[k] += 1
                 break
     print("테마 촬영지", nth["film"], "· 문학", nth["lit"])
