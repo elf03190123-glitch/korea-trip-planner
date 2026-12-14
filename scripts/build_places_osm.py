@@ -259,7 +259,8 @@ if os.path.exists(thf):
         if p[1] not in ("sight", "culture"):
             continue
         for k in ("film", "lit"):
-            note = next((n for key, n in sorted(TH[k], key=lambda x: -len(x[0])) if key in p[3]), None)
+            # 항목 = [key, 작품·작가] 또는 [key, 작품·작가, [지역 코드…]] (흔한 이름은 지역을 묶음, 2026-12-15)
+            note = next((e[1] for e in sorted(TH[k], key=lambda x: -len(x[0])) if e[0] in p[3] and (len(e) < 3 or AREA in e[2])), None)
             if note is None and re.search(TH[k + "_re"], p[3]) and not re.search(TH[k + "_not"], p[3]):
                 note = ""
             if note is not None and not re.search(TH[k + "_not"], p[3]):
