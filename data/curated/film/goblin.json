@@ -49,7 +49,17 @@
    "sources": [
     "https://eng-itour.incheon.go.kr/cmn/board/BBSMSTR_000000000080/2513bbsDetail.do",
     "https://www.xportsnews.com/article/814790"
-   ]
+   ],
+   "at": [
+    37.47267,
+    126.63665,
+    "culture",
+    "attraction",
+    5,
+    40,
+    "Nominatim 금곡로 9"
+   ],
+   "display": "한미서점·배다리 헌책방 골목"
   },
   {
    "name": "송현근린공원",
@@ -60,11 +70,20 @@
    "scene": "은탁이 김신을 불러낸 장면(성냥불)",
    "addr": "인천 제물포구 송현공원로 75-22",
    "visit": "입구에 촬영지 입간판",
-   "caution": "옆 담장은 개인 집이라 조용히",
+   "caution": "옆 담장은 개인 집이에요. 조용히 둘러봐 주세요.",
    "match": null,
    "sources": [
     "https://eng-itour.incheon.go.kr/cmn/board/BBSMSTR_000000000080/2513bbsDetail.do",
     "https://www.xportsnews.com/article/814790"
+   ],
+   "at": [
+    37.479,
+    126.63948,
+    "sight",
+    "attraction",
+    4,
+    40,
+    "관광공사 1114598"
    ]
   },
   {
@@ -80,6 +99,15 @@
    "sources": [
     "https://eng-itour.incheon.go.kr/cmn/board/BBSMSTR_000000000080/2513bbsDetail.do",
     "https://www.trazy.com/ko/theme/goblin-scenes"
+   ],
+   "at": [
+    37.53054,
+    126.63627,
+    "sight",
+    "attraction",
+    5,
+    60,
+    "관광공사 2465152"
    ]
   },
   {
@@ -95,6 +123,15 @@
    "sources": [
     "https://www.elle.co.kr/article/1900924",
     "https://www.insight.co.kr/news/561567"
+   ],
+   "at": [
+    35.37535,
+    126.5433,
+    "sight",
+    "nature",
+    6,
+    60,
+    "관광공사 125447"
    ]
   },
   {
@@ -105,7 +142,7 @@
    "grade": "A",
    "scene": "김신의 집(외관)",
    "addr": "서울 종로구 삼일대로 464",
-   "caution": "덕성여대 건물이라 들어갈 수 없음. 운현궁 담장 밖에서 외관만",
+   "caution": "덕성여대 건물이라 안에 들어갈 수 없어요. 운현궁 담장 밖에서 외관만 볼 수 있습니다.",
    "match": "운현궁 양관",
    "sources": [
     "https://mobile.newsis.com/view/NISX20260510_0003623410",
@@ -118,7 +155,7 @@
    "sgg": "중구",
    "kind": "film",
    "grade": "A",
-   "scene": "1·14화 대화 장면(출처마다 설명이 조금 다름)",
+   "scene": "1·14화 대화 장면",
    "visit": "늘 개방",
    "match": "덕수궁",
    "sources": [
@@ -153,7 +190,17 @@
    "sources": [
     "https://www.reportera.co.kr/travel/anseong-seoknamsa-temple-goblin/",
     "https://www.wegive.co.kr/wezine/detail/1124"
-   ]
+   ],
+   "at": [
+    36.93919,
+    127.30706,
+    "sight",
+    "temple",
+    6,
+    60,
+    "관광공사 127453"
+   ],
+   "display": "석남사"
   },
   {
    "name": "제물포구락부",
@@ -290,5 +337,5 @@
  ],
  "status": "조사 완료 · 반영 전",
  "checked": "2026-12-15",
- "_": "조사 기록. 아직 빌드에 쓰지 않음(EJ 승인 대기). 좌표는 반영할 때 TourAPI·플래너 데이터로 채운다."
+ "_": "작품별 촬영지·배경지 조사 기록. 빌드(build_places_osm.py)는 grade A이고 skip이 없는 장소만 쓴다. match = 이미 있는 장소 이름, 없으면 at 좌표로 새로 넣는다."
 }

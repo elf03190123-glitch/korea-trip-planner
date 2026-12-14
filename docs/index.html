@@ -14,7 +14,7 @@
 /* 왼쪽 입력 패널 + 오른쪽 결과(요약 → 교통 → Day 타임라인) / 지도는 결과 위에 고정. 청자색(celadon) 강조, 먹색 본문 */
 :root{
   --bg:#F4F6F3;--surface:#FFFFFF;--sunk:#E9EEEA;--ink:#1C2521;--muted:#5D6B64;--line:#D7DFDA;
-  --accent:#2F7A6A;--accent-ink:#FFFFFF;--accent-soft:#DDEDE8;--warm:#C8662B;--warm-soft:#F8E6D9;--danger:#B42318;
+  --accent:#2F7A6A;--accent-ink:#FFFFFF;--accent-soft:#DDEDE8;--warm:#C8662B;--warm-soft:#F8E6D9;--danger:#B42318;--film:#6A3FB5;--film-soft:#EFE7FB;--model:#2B62A8;--model-soft:#E6F0FB;
   --d1:#2F7A6A;--d2:#3D63B8;--d3:#B5527A;--d4:#C8662B;--d5:#6E58B5;--d6:#3F8A3A;--on-mark:#FFFFFF;
   --c-sight:#2F7A6A;--c-culture:#3D63B8;--c-food:#C8662B;--c-cafe:#8A6A3E;--c-stay:#6E58B5;--c-shop:#B5527A;--c-move:#5D6B64;
   --f-body:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
@@ -23,12 +23,12 @@
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#111715;--surface:#18201D;--sunk:#202A26;--ink:#E5ECE8;--muted:#9AABA3;--line:#2C3833;
-  --accent:#6CC2AE;--accent-ink:#0F1513;--accent-soft:#1E3530;--warm:#F09A62;--warm-soft:#3A2618;--danger:#F97066;
+  --accent:#6CC2AE;--accent-ink:#0F1513;--accent-soft:#1E3530;--warm:#F09A62;--warm-soft:#3A2618;--danger:#F97066;--film:#C4A8F0;--film-soft:#2C2240;--model:#8DB8EC;--model-soft:#1C2A3D;
   --d1:#6CC2AE;--d2:#86A6F0;--d3:#E58BB0;--d4:#F09A62;--d5:#A894EC;--d6:#86C97F;--on-mark:#0F1513;
   --c-sight:#6CC2AE;--c-culture:#86A6F0;--c-food:#F09A62;--c-cafe:#CDAA79;--c-stay:#A894EC;--c-shop:#E58BB0;--c-move:#9AABA3;color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#111715;--surface:#18201D;--sunk:#202A26;--ink:#E5ECE8;--muted:#9AABA3;--line:#2C3833;
-  --accent:#6CC2AE;--accent-ink:#0F1513;--accent-soft:#1E3530;--warm:#F09A62;--warm-soft:#3A2618;--danger:#F97066;
+  --accent:#6CC2AE;--accent-ink:#0F1513;--accent-soft:#1E3530;--warm:#F09A62;--warm-soft:#3A2618;--danger:#F97066;--film:#C4A8F0;--film-soft:#2C2240;--model:#8DB8EC;--model-soft:#1C2A3D;
   --d1:#6CC2AE;--d2:#86A6F0;--d3:#E58BB0;--d4:#F09A62;--d5:#A894EC;--d6:#86C97F;--on-mark:#0F1513;
   --c-sight:#6CC2AE;--c-culture:#86A6F0;--c-food:#F09A62;--c-cafe:#CDAA79;--c-stay:#A894EC;--c-shop:#E58BB0;--c-move:#9AABA3;color-scheme:dark}
 *{box-sizing:border-box}
@@ -116,6 +116,9 @@ main{padding:24px clamp(16px,3vw,36px) 48px;min-width:0;display:flex;flex-direct
 @media (max-width:640px){.icard{grid-template-columns:1fr}}
 .tag.wh{background:var(--accent-soft);color:var(--accent);font-weight:600}
 .tag.warn{background:var(--warm-soft);color:var(--warm)}
+.tag.film{background:var(--film-soft);color:var(--film);font-weight:600}.tag.model{background:var(--model-soft);color:var(--model);font-weight:600}.tag.rel{background:var(--sunk);color:var(--ink);font-weight:600}
+.scene{font-size:13px;background:var(--accent-soft);border-radius:8px;padding:5px 9px;margin:5px 0 3px;line-height:1.45}.scene b{color:var(--accent)}.caution{font-size:12.5px;color:var(--warm);background:var(--warm-soft);border-radius:8px;padding:4px 9px;margin:3px 0}
+.works .oth{font-size:12.5px;color:var(--muted);margin:8px 0 0}.works .oth .lnk{border:0;background:none;padding:0;color:var(--accent);font-weight:600;font-size:inherit;cursor:pointer}
 .saved{display:flex;flex-direction:column;gap:4px}
 .saved button{display:flex;justify-content:space-between;gap:8px;text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:7px 10px;cursor:pointer;font-size:13.5px}
 .saved button span:last-child{color:var(--muted);font-size:12px;white-space:nowrap}
@@ -175,7 +178,7 @@ footer.src{font-size:12px;color:var(--muted);line-height:1.5}
   <div class="fld"><span class="lb">교통편</span><div class="seg" id="mode" role="group" aria-label="교통편"><button type="button" data-v="car">자가용</button><button type="button" data-v="train">KTX·기차</button><button type="button" data-v="bus">고속·시외버스</button></div>
     <p class="hint" id="modeHint"></p></div>
   <div class="fld"><span class="lb">일정 밀도</span><div class="seg" id="pace" role="group" aria-label="일정 밀도"><button type="button" data-v="2">여유롭게</button><button type="button" data-v="3">보통</button><button type="button" data-v="4">알차게</button></div></div>
-  <div class="fld"><span class="lb">여행 스타일 (여러 개)</span><div class="chips" id="styles"></div><p class="hint" id="styHint" style="margin:6px 0 0"></p><div class="works" id="worksBox" hidden></div></div>
+  <div class="fld"><span class="lb">여행 스타일 (여러 개)</span><div class="chips" id="styles"></div><p class="hint" id="styHint" style="margin:6px 0 0"></p><div class="works" id="worksBox" hidden></div><div class="works" id="fworksBox" hidden></div></div>
   <div class="fld"><span class="lb">숙소</span><div class="seg" id="stay" role="group" aria-label="숙소 기준"><button type="button" data-v="hotel">호텔·리조트</button><button type="button" data-v="hanok">한옥스테이</button><button type="button" data-v="all">게스트하우스·한옥 포함</button></div></div>
   <button class="go" id="go" type="button">일정 만들기</button>
   <button class="btn" id="toMine" type="button" hidden style="justify-content:center">내 일정 보기</button>
@@ -272,7 +275,7 @@ function access(origin,target,mode){const O=ORIGINS[origin],data=D[S.region];
   const d=km(O,bt.ll);return {kind:"bus",from:origin,hub:bt.nm,hubLL:bt.ll,min:r5(d*1.3/80*60+25),km:Math.round(d*1.3),links:[["고속버스 예매","https://www.kobus.co.kr/"],["시외버스 예매","https://txbus.t-money.co.kr/"]],fallback:mode!=="bus"}}
 
 /* ---------- 점수 ---------- */
-function eff(p){const st=new Set(S.styles);let s=p[7];if(p[9].wh){s+=1.5;if(st.has("heritage"))s+=5}if(p[9].th&&st.has(p[9].th))s+=12;if(p[9].lw&&st.has("lit")&&(S.works||[]).includes(p[9].lw))s+=40;
+function eff(p){const st=new Set(S.styles);let s=p[7];if(p[9].wh){s+=1.5;if(st.has("heritage"))s+=5}if(p[9].th&&st.has(p[9].th))s+=12;if(p[9].lw&&st.has("lit")&&(S.works||[]).includes(p[9].lw))s+=40;if(p[9].fw&&st.has("film")&&p[9].fw.some(x=>(S.works||[]).includes(x)))s+=40;
   if(p[1]==="sight"||p[1]==="culture"||p[2]==="market"){if((SUB_STYLE[p[2]]||[]).some(x=>st.has(x)))s+=3.5;
     if(S.k>0){if(p[2]==="theme")s+=3;if(["beach","museum"].includes(p[2]))s+=1;if(p[2]==="temple")s-=1}}
   return s}
@@ -305,7 +308,7 @@ function generate(){const data=D[S.region],P=data.places,rand=rng(S.seed+1),jit=
   // 1) 숙박 거점 시군 정하기
   let bases=S.sggs.map(n=>data.sgg.findIndex(s=>s.n===n)).filter(i=>i>=0);
   // 고른 문학 작품: 배경지가 있는 시·군을 고른 시·군에 더하고, 배경지는 가까워도(0.45km 안) 따로 들른다
-  const wsel=new Set(S.styles.includes("lit")?(S.works||[]):[]),isW=p=>!!(p[9].lw&&wsel.has(p[9].lw));
+  const wsel=new Set((S.works||[]).filter(id=>S.styles.includes(isFilmId(id)?"film":"lit"))),isW=p=>!!((p[9].lw&&wsel.has(p[9].lw))||(p[9].fw&&p[9].fw.some(x=>wsel.has(x))));
   if(wsel.size)P.forEach(p=>{if(isW(p)&&!bases.includes(p[6]))bases.push(p[6])});
   if(!bases.length){const rank=data.sgg.map((s,i)=>[sgScore(i)+jit()*3,i]).sort((a,b)=>b[0]-a[0]);bases=[rank[0][1]];
     if(S.n>=3){const c0=data.sgg[bases[0]].c;const nb=rank.slice(1).find(([,i])=>km(c0,data.sgg[i].c)<75);if(nb)bases.push(nb[1])}
@@ -421,8 +424,8 @@ function render(){const plan=PLAN,sch=plan.sched,data=plan.data,nD=plan.days.len
     H.push(`<section class="card day" style="--dc:${dc}"><div class="dayhead"><span class="dnum">DAY ${di+1}</span><h3>${esc(dayName(plan,di))}</h3><span class="sub">${esc(date)}</span></div>`);
     items.forEach((it,ii)=>{if(it.kind==="move"||it.kind==="note"){H.push(`<div class="slot move"><div class="tm">${hm(it.t)}</div><div class="rail"><i class="dot"></i></div><div class="body">${esc(it.txt)}${(it.links||[]).length?`<div class="ln">${it.links.map(([l,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a>`).join("")}</div>`:""}</div></div>`);return}
       const p=it.p;no++;it.no=no;const cc=`var(--c-${p[1]})`;
-      H.push(`<div class="slot" style="--cc:${cc}"><div class="tm">${hm(it.t)}</div><div class="rail"><i class="dot"></i></div><div class="body"><div class="nm"><span class="no">${no}</span>${esc(p[3])}${it.label?`<span class="tag">${esc(it.label)}</span>`:""}${p[9].wh?`<span class="tag wh" title="유네스코 세계유산 「${esc(p[9].wh)}」">유네스코 세계유산 · ${p[9].wy}</span>`:p[7]>=5&&it.kind==="sight"&&(p[1]==="sight"||p[1]==="culture")&&p[2]!=="market"?`<span class="tag warn">대표 명소</span>`:""}${p[9].th?`<span class="tag" title="${p[9].th==="film"?"영화·드라마 촬영지":"문학기행"}">${p[9].th==="film"?"촬영지":"문학기행"}${p[9].tn?" · "+esc(p[9].tn):""}</span>`:""}${fcTag(p)}${p[2]==="hanok"?`<span class="tag wh" title="한국관광공사 TourAPI 숙박 정보(한옥)">한옥스테이 · 관광공사</span>`:""}</div>${p[9].img?`<img class="thumb" loading="lazy" src="${esc(p[9].img)}" alt="">`:""}
-        <div class="ty">${esc(pTypeTxt(p))}${it.kind==="stay"?"":` · ${it.kind==="sight"||it.kind==="cafe"?"머무는 시간 ":""}${it.dwell?dur(it.dwell):""}`}${it.mv?` · 이동 ${dur(it.mv)}`:""}${p[9].tel?` · ☎ ${esc(p[9].tel)}`:""}${p[9].ad&&p[2]==="hanok"?`<br>${esc(p[9].ad)}`:""}${p[9].k?` · ${esc(p[9].k)}`:p[9].cu?` · ${esc(CUI[p[9].cu]||p[9].cu)}`:""}</div>
+      H.push(`<div class="slot" style="--cc:${cc}"><div class="tm">${hm(it.t)}</div><div class="rail"><i class="dot"></i></div><div class="body"><div class="nm"><span class="no">${no}</span>${esc(p[3])}${it.label?`<span class="tag">${esc(it.label)}</span>`:""}${p[9].wh?`<span class="tag wh" title="유네스코 세계유산 「${esc(p[9].wh)}」">유네스코 세계유산 · ${p[9].wy}</span>`:p[7]>=5&&it.kind==="sight"&&(p[1]==="sight"||p[1]==="culture")&&p[2]!=="market"?`<span class="tag warn">대표 명소</span>`:""}${p[9].fx?filmTags(p):p[9].th?`<span class="tag" title="${p[9].th==="film"?"영화·드라마 촬영지":"문학기행"}">${p[9].th==="film"?"촬영지":"문학기행"}${p[9].tn?" · "+esc(p[9].tn):""}</span>`:""}${fcTag(p)}${p[2]==="hanok"?`<span class="tag wh" title="한국관광공사 TourAPI 숙박 정보(한옥)">한옥스테이 · 관광공사</span>`:""}</div>${p[9].img?`<img class="thumb" loading="lazy" src="${esc(p[9].img)}" alt="">`:""}
+        <div class="ty">${esc(pTypeTxt(p))}${it.kind==="stay"?"":` · ${it.kind==="sight"||it.kind==="cafe"?"머무는 시간 ":""}${it.dwell?dur(it.dwell):""}`}${it.mv?` · 이동 ${dur(it.mv)}`:""}${p[9].tel?` · ☎ ${esc(p[9].tel)}`:""}${p[9].ad&&p[2]==="hanok"?`<br>${esc(p[9].ad)}`:""}${p[9].k?` · ${esc(p[9].k)}`:p[9].cu?` · ${esc(CUI[p[9].cu]||p[9].cu)}`:""}</div>${filmScene(p)}
         <div class="ln">${placeLinks(p)}${p[2]==="my"?`<button type="button" data-mystay="${di}">숙소 바꾸기</button>`:it.kind==="stay"?`<button type="button" data-swap="${di}:${ii}">다른 추천 숙소</button><button type="button" data-mystay="${di}">내 숙소 입력</button>`:`<button type="button" data-swap="${di}:${ii}">다른 곳으로</button>`}</div></div></div>`)});
     H.push(`</section>`)});
   const a=plan.there;
@@ -445,7 +448,7 @@ function paintInfo(){if(!PLAN)return;const H=[];$("#infoTitle").textContent=$("#
       H.push(`<article class="icard"><div class="iph">${img?`<img loading="lazy" src="${esc(img)}" alt="${esc(p[3])}">`:`<span>사진 없음</span>`}</div><div class="itx body">
         <div class="nm"><span class="no">${it.kind==="stay"?"숙":it.no||""}</span>${esc(p[3])}${it.label?`<span class="tag">${esc(it.label)}</span>`:""}${p[9].wh?`<span class="tag wh">유네스코 세계유산</span>`:""}${p[2]==="hanok"?`<span class="tag wh">한옥스테이 · 관광공사</span>`:""}</div>
         <div class="ty">${hm(it.t)} · ${esc(pTypeTxt(p))}</div>${ad?`<div class="ty">${esc(ad)}</div>`:""}
-        ${f.ov?`<p class="ov">${esc(f.ov)}</p><button type="button" class="more" data-more>더 보기</button>`:`<p class="ov none">관광공사 소개가 아직 없습니다.</p>`}
+        ${f.ov?`<p class="ov">${esc(f.ov)}</p><button type="button" class="more" data-more>더 보기</button>`:`<p class="ov none">관광공사 소개가 아직 없습니다.</p>`}${filmScene(p)}
         <div class="ln">${placeLinks(p)}<a href="https://korean.visitkorea.or.kr/search/search_list.do?keyword=${encodeURIComponent(p[3])}" target="_blank" rel="noopener">구석구석에서 찾기</a></div></div></article>`)});
     H.push(`</section>`)});
   $("#infoBody").innerHTML=H.join("")}
@@ -507,7 +510,7 @@ function paint(){
   $$("#mode button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===S.mode));$$("#pace button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===S.pace));$$("#stay button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===S.stay));
   $("#styles").innerHTML=STYLE.map(([k,l])=>`<button type="button" class="chip" data-sty="${k}" aria-pressed="${S.styles.includes(k)}">${l}</button>`).join("");
   $("#styHint").textContent=!S.styles.length?"하나 이상 골라 주세요.":isFoodMode()?`먹거리 여행: ${[S.styles.includes("market")?"전통시장":"",S.styles.includes("cafe")?"카페":"",S.styles.includes("food")&&!S.styles.includes("cafe")&&!S.styles.includes("market")?"맛집차트 식당":""].filter(Boolean).join("·")}만 들릅니다(점심·저녁은 맛집차트 식당).`:["food","cafe","market"].some(x=>S.styles.includes(x))?"관광지 중심 + 고른 먹거리. 먹거리만 원하면 맛집·카페·전통시장만 남겨 두세요.":"관광지 중심으로 짭니다.";
-  paintWorks();
+  paintWorks();paintFilmWorks();
   const data=D[S.region];const rf=regionFiles();$("#regions").innerHTML=GROUPS.map(([k,l,fs])=>`<button type="button" class="chip" data-grp="${k}" aria-pressed="${fs.some(f=>rf.includes(f))}">${l}</button>`).join("");
   $("#sggs").innerHTML=data?data.sgg.map((s,i)=>`${rf.length>1&&(i===0||data.sgg[i-1].f!==s.f)?`<span class="sgh">${esc(FILE_NAME[s.f]||"")}</span>`:""}<button type="button" class="chip" data-sgg="${esc(s.n)}" aria-pressed="${S.sggs.includes(s.n)}">${esc(s.n.replace(/(시|군)$/,""))}</button>`).join(""):"불러오는 중…";
   $("#date").value=S.date;$("#dep").value=S.dep;
@@ -519,10 +522,11 @@ document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)r
   if(b.closest("aside.form")&&b.id!=="go")markStale();
   if(b.dataset.st){if(b.dataset.st.startsWith("n:"))dropMy();const [k,d]=b.dataset.st.split(":");const lim={n:[0,6],a:[1,20],k:[0,10]}[k];S[k]=Math.min(lim[1],Math.max(lim[0],S[k]+ +d));paint();return}
   if(b.closest("#mode")){S.mode=b.dataset.v;paint();return}if(b.closest("#pace")){S.pace=b.dataset.v;paint();return}if(b.closest("#stay")){S.stay=b.dataset.v;paint();return}
+  if(b.dataset.wall){S.works=(S.works||[]).filter(id=>!isFilmId(id));markStale();paint();return}
   if(b.dataset.work){const id=b.dataset.work,w=WORKS.find(x=>x.id===id);if(!w)return;
     if(b.dataset.wother){const g=GROUPS.find(g=>g[2].includes(w.at[0][0]));markStale();setRegion(g[2]).then(()=>{S.works=[id];paint()});toast(`「${w.t}」을(를) 골라 여행 지역을 ${g[1]}(으)로 바꿨습니다`);return}
     const s=new Set(S.works);s.has(id)?s.delete(id):s.add(id);S.works=WORKS.map(x=>x.id).filter(x=>s.has(x));markStale();paint();return}
-  if(b.dataset.sty){const s=new Set(S.styles);s.has(b.dataset.sty)?s.delete(b.dataset.sty):s.add(b.dataset.sty);S.styles=STYLE.map(x=>x[0]).filter(x=>s.has(x));if(!S.styles.includes("lit"))S.works=[];paint();return}
+  if(b.dataset.sty){const s=new Set(S.styles);s.has(b.dataset.sty)?s.delete(b.dataset.sty):s.add(b.dataset.sty);S.styles=STYLE.map(x=>x[0]).filter(x=>s.has(x));S.works=(S.works||[]).filter(id=>S.styles.includes(isFilmId(id)?"film":"lit"));paint();return}
   if(b.dataset.grp){const g=GROUPS.find(x=>x[0]===b.dataset.grp);let fs=regionFiles();const on=g[2].some(f=>fs.includes(f));
     if(on){fs=fs.filter(f=>!g[2].includes(f));if(!fs.length){toast("여행 지역을 하나 이상 골라 주세요");return}}
     else if(g[0]==="50"){fs=["50"];if(regionFiles().some(f=>f!=="50"))toast("제주는 비행기로 가는 일정이라 다른 지역과 함께 고를 수 없습니다")}
@@ -579,7 +583,7 @@ async function downloadWord(){toast("Word 파일을 만드는 중…");try{await
     K.push(new d.Paragraph({spacing:{before:280,after:100},children:[T(`DAY ${di+1}  ${dt}  ${dayName(PLAN,di)}`,{bold:true,size:26})]}));
     const rows=[new d.TableRow({tableHeader:true,children:[cell([T("시간",{bold:true})],12,1),cell([T("일정",{bold:true})],38,1),cell([T("구분·메모",{bold:true})],32,1),cell([T("지도",{bold:true})],18,1)]})];
     items.forEach(it=>{if(!it.p){rows.push(new d.TableRow({children:[cell([T(hm(it.t))],12),cell([T(it.txt,{color:"5D6B64"})],38),cell([T("")],32),cell([T("")],18)]}));return}
-      const p=it.p,f=p[9].fc,memo=[pTypeTxt(p),it.label,f?`맛집차트 ${f[0]?"외지인 "+f[0]:"현지인 "+f[1]}위`:"",it.dwell?`${dur(it.dwell)}`:""].filter(Boolean).join(" · ");
+      const p=it.p,f=p[9].fc,memo=[pTypeTxt(p),it.label,f?`맛집차트 ${f[0]?"외지인 "+f[0]:"현지인 "+f[1]}위`:"",it.dwell?`${dur(it.dwell)}`:"",p[9].fx?p[9].fx.map(e=>(FK[e[1]]||FK.film)[1]+" · "+e[0]+(e[2]?": "+e[2]:"")).join(" / "):"",p[9].fz?"주의: "+p[9].fz:""].filter(Boolean).join(" · ");
       const nq=encodeURIComponent(p[3]+" "+D[S.region].sgg[p[6]].n);
       rows.push(new d.TableRow({children:[cell([T(hm(it.t))],12),cell([T(p[3],{bold:true})],38),cell([T(memo)],32),cell([new d.ExternalHyperlink({link:`https://map.naver.com/p/search/${nq}`,children:[T("네이버 지도",{color:"2F7A6A",underline:{}})]})],18)]}))});
     K.push(new d.Table({width:{size:100,type:d.WidthType.PERCENTAGE},rows}))});
@@ -613,14 +617,29 @@ const FILES={};const regionFiles=()=>S.region.split(",").filter(Boolean);
 let WORKS=[],WOPEN=false;fetch("data/works.json").then(r=>r.ok?r.json():[]).then(j=>{WORKS=j;paint()}).catch(()=>{});
 document.addEventListener("toggle",e=>{if(e.target.id==="wOther")WOPEN=e.target.open},true);
 const worksIn=fs=>WORKS.filter(w=>w.at.some(a=>fs.includes(a[0])));
-function paintWorks(){const box=$("#worksBox");if(!box)return;const on=S.styles.includes("lit")&&WORKS.length>0;box.hidden=!on;if(!on)return;
-  const rf=regionFiles(),here=worksIn(rf),sh=n=>n.replace(/(시|군)$/,"");
+function paintWorks(){const box=$("#worksBox");if(!box)return;const WL=WORKS.filter(w=>w.k!=="film"),on=S.styles.includes("lit")&&WL.length>0;box.hidden=!on;if(!on)return;
+  const rf=regionFiles(),here=WL.filter(w=>w.at.some(a=>rf.includes(a[0]))),sh=n=>n.replace(/(시|군)$/,"");
   const chip=(w,fs,other)=>{const at=w.at.filter(a=>fs.includes(a[0])),n=at.reduce((x,a)=>x+a[2],0);return `<button type="button" class="chip" data-work="${esc(w.id)}"${other?' data-wother="1"':""} aria-pressed="${S.works.includes(w.id)}" title="${esc(w.a)} 「${esc(w.t)}」(${esc(w.g)}) · ${esc(at.map(a=>a[1]).join(", "))}">${esc(w.t)} · ${esc(sh(at[0][1]))}${n>1?`<small>${n}곳</small>`:""}</button>`};
-  const others=GROUPS.filter(g=>!g[2].some(f=>rf.includes(f))).map(g=>[g,WORKS.filter(w=>!here.includes(w)&&w.at.some(a=>g[2].includes(a[0])))]).filter(x=>x[1].length);
-  const sel=S.works.map(id=>WORKS.find(w=>w.id===id)).filter(Boolean),sg=[...new Set(sel.flatMap(w=>w.at.filter(a=>rf.includes(a[0])).map(a=>a[1])))];
+  const others=GROUPS.filter(g=>!g[2].some(f=>rf.includes(f))).map(g=>[g,WL.filter(w=>!here.includes(w)&&w.at.some(a=>g[2].includes(a[0])))]).filter(x=>x[1].length);
+  const sel=S.works.map(id=>WL.find(w=>w.id===id)).filter(Boolean),sg=[...new Set(sel.flatMap(w=>w.at.filter(a=>rf.includes(a[0])).map(a=>a[1])))];
   box.innerHTML=`<p class="wl">문학 작품 <span>(고르지 않아도 됩니다)</span></p><div class="chips">${here.length?here.map(w=>chip(w,rf)).join(""):'<span class="hint">이 지역에는 아직 작품 배경지가 없습니다. 아래에서 다른 지역 작품을 고르면 여행 지역이 바뀝니다.</span>'}</div>`+
     (others.length?`<details id="wOther"${WOPEN||!here.length?" open":""}><summary>다른 지역 작품 보기</summary>${others.map(([g,ws])=>`<p class="sub">${esc(g[1])}</p><div class="chips">${ws.map(w=>chip(w,g[2],1)).join("")}</div>`).join("")}</details>`:"")+
     `<p class="hint" style="margin-top:8px">${sel.length?`${sel.map(w=>"「"+esc(w.t)+"」").join("·")} 배경지가 있는 시·군(${esc(sg.join("·"))})을 일정에 넣고 배경지를 먼저 들릅니다.`:"작품을 고르면 그 배경지가 있는 시·군을 일정에 넣고 배경지를 먼저 들릅니다."}</p>`}
+// 촬영지 작품 고르기(2026-12-15 EJ 시안 v2 승인) — works.json의 k:"film". 이 지역에 촬영지가 있는 작품만 버튼으로, 다른 지역 작품은 링크(누르면 지역 전환)
+const isFilmId=id=>/^[ft]-/.test(id);
+const FK={film:["film","촬영지"],model:["model","배경 모델"],related:["rel","연관 명소"]};
+function filmTags(p){return p[9].fx.map(e=>{const k=FK[e[1]]||FK.film;return `<span class="tag ${k[0]}" title="${esc(k[1])} · ${esc(e[0])}">${k[1]} · ${esc(e[0])}</span>`}).join("")}
+function filmScene(p){const fx=p[9].fx;let h="";if(fx&&S.styles.includes("film")&&fx.some(e=>e[2]))h=`<div class="scene">${fx.filter(e=>e[2]).map(e=>{const m=e[2].match(/^([\d·~]+화):\s*/);return `${e[3]||"🎬"} <b>${esc(e[0])}${m?" "+esc(m[1]):""}</b> · ${esc(m?e[2].slice(m[0].length):e[2])}`}).join("<br>")}</div>`;
+  if(p[9].fz)h+=`<div class="caution">⚠ ${esc(p[9].fz)}</div>`;return h}
+function paintFilmWorks(){const box=$("#fworksBox");if(!box)return;const FW=WORKS.filter(w=>w.k==="film"),on=S.styles.includes("film")&&FW.length>0;box.hidden=!on;if(!on)return;
+  const rf=regionFiles(),cnt=w=>w.at.filter(a=>rf.includes(a[0])).reduce((x,a)=>x+a[2],0),all=w=>w.at.reduce((x,a)=>x+a[2],0);
+  const here=FW.filter(w=>cnt(w)>0).sort((a,b)=>cnt(b)-cnt(a)),others=FW.filter(w=>!here.includes(w)&&w.id.startsWith("f-"));
+  const sel=(S.works||[]).map(id=>FW.find(w=>w.id===id)).filter(Boolean),sh=n=>n.replace(/(시|군)$/,"");
+  const chip=w=>`<button type="button" class="chip" data-work="${esc(w.id)}" aria-pressed="${S.works.includes(w.id)}" title="${esc([w.g,w.a].filter(Boolean).join(" · "))}${w.g||w.a?" · ":""}${esc(w.at.filter(a=>rf.includes(a[0])).map(a=>a[1]).join(", "))}">${esc(w.t)}<small>${cnt(w)}곳</small></button>`;
+  const hint=sel.length?sel.map(w=>{const n=cnt(w),o=all(w)-n,sg=[...new Set(w.at.filter(a=>rf.includes(a[0])).map(a=>sh(a[1])))];return `「${esc(w.t)}」 — 이 지역 ${n}곳(${esc(sg.join("·"))})${o?`, 다른 지역 ${o}곳`:""}`}).join(" / ")+". 촬영지가 있는 시·군을 일정에 넣고 촬영지를 먼저 들릅니다."
+    :"작품을 고르면 그 촬영지가 있는 시·군을 일정에 넣고 촬영지를 먼저 들릅니다.";
+  box.innerHTML=`<p class="wl">이 지역 작품 <span>(선택)</span></p><div class="chips">${here.length?`<button type="button" class="chip" data-wall="film" aria-pressed="${!sel.length}">전체</button>`+here.map(chip).join(""):'<span class="hint">이 지역에는 아직 작품별 촬영지가 없습니다. 아래 작품을 누르면 여행 지역이 바뀝니다.</span>'}</div><p class="hint" style="margin-top:8px">${hint}</p>`+
+    (others.length?`<p class="oth">다른 지역 작품: ${others.map(w=>`<button type="button" class="lnk" data-work="${esc(w.id)}" data-wother="1">${esc(w.t)}</button>`).join(" · ")} — 누르면 여행 지역이 그 작품 쪽으로 바뀝니다</p>`:"")}
 function regionKey(files){const order=GROUPS.flatMap(g=>g[2]);return [...new Set(files)].sort((a,b)=>(order.indexOf(a)+1||99)-(order.indexOf(b)+1||99)).join(",")}
 function mergeData(files){const parts=files.map(f=>FILES[f]);if(parts.length===1){parts[0].sgg.forEach(x=>x.f=files[0]);return parts[0]}
   const M={name:files.map(f=>FILE_NAME[f]||f).join("·"),foodBase:parts[0].foodBase,sgg:[],stations:[],terminals:[],places:[]},seen=new Set();

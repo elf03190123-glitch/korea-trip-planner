@@ -273,6 +273,58 @@ if os.path.exists(lf):
             n_lt += 1
     print("작품 배경지", n_lt, "곳 (새로", n_la, ")")
 
+# ---------- 작품별 촬영지 (data/curated/film/*.json, 작품마다 파일 하나, 2026-12-15 EJ 시안 v2 승인) ----------
+# grade "A"이고 skip이 없는 장소만 넣는다(B = 출처 1곳·장면 불명, 기록만). match = 이미 있는 장소 이름(그 장소에 표시),
+# 없으면 at([위도, 경도, 분류, 세부, 점수, 머무는 분, 좌표 출처])로 새로 넣는다. also = [[지역 코드, 시·군 이름]] 다른 지역 일정에도 같은 id로.
+# 장소에 붙는 값: fw 작품 id 목록(f-<slug>), fx [[작품, 종류 film/model/related, 장면, (아이콘)]], fz 방문 주의(fc는 맛집차트 순위라 다른 이름).
+FILM_IDS = {}  # 작품 제목 → id. themes.json 촬영지 표시(이름만)도 같은 작품이면 같은 id로 묶는다.
+FILM_GENERIC = re.compile(r"세트장|촬영소|영화제")  # 작품이 아닌 표시는 작품 고르기에 넣지 않는다
+n_fa = n_ft = 0
+for ff in sorted(glob.glob(os.path.join(ROOT, "data", "curated", "film", "*.json"))):
+    FW = json.load(open(ff, encoding="utf8"))
+    wid = "f-" + FW["slug"]
+    FILM_IDS[FW["work"]] = wid
+    for j, x in enumerate(FW["places"]):
+        if x.get("grade") != "A" or x.get("skip"):
+            continue
+        for reg, sgn in [(x["region"], None)] + [tuple(a) for a in x.get("also", [])]:
+            if {"27a": "27", "31": "27"}.get(reg, reg) != AREA:
+                continue
+            nm = x.get("display", x["name"])
+            tgt = None
+            if x.get("match") and sgn is None:
+                tgt = next((p for p in places if p[3] == x["match"]), None)
+                if tgt is None:
+                    print("  촬영지 연결 실패:", FW["work"], x["match"])
+                    continue
+                if "촬영" in tgt[3]:  # 「주문진 방사제 (도깨비 촬영지)」 같은 이름은 실제 이름으로
+                    tgt[3] = nm
+            elif x.get("at"):
+                la, ln, cat, sub, sc, dwell = x["at"][:6]
+                tgt = next((p for p in places if p[3] == nm and abs(p[4] - la) < 0.003 and abs(p[5] - ln) < 0.003), None)
+                if tgt is None:
+                    si = next((i for i, g in enumerate(sgg) if g["name"] == sgn), -1) if sgn else sgg_of(la, ln)
+                    if si < 0:
+                        print("  촬영지 지역 밖:", nm)
+                        continue
+                    tgt = [x.get("id") or f"f{AREA}-{FW['slug']}-{j}", cat, sub, nm, la, ln, si, sc, dwell, {"cur": 1}]
+                    places.append(tgt)
+                    n_fa += 1
+            if tgt is None:
+                continue
+            fx = tgt[9].setdefault("fx", [])
+            if not any(e[0] == FW["work"] for e in fx):
+                fx.append([FW["work"], x.get("kind", "film"), x.get("scene", "")] + ([x["icon"]] if x.get("icon") else []))
+            fwl = tgt[9].setdefault("fw", [])
+            if wid not in fwl:
+                fwl.append(wid)
+            if x.get("caution"):
+                tgt[9]["fz"] = x["caution"]
+            tgt[9]["th"], tgt[9]["tn"] = "film", "·".join(e[0] for e in fx)
+            tgt[7] = max(tgt[7], 4.5)
+            n_ft += 1
+print("작품 촬영지", n_ft, "곳 (새로", n_fa, ")")
+
 # ---------- 테마: 영화·드라마 촬영지, 문학기행 (data/curated/themes.json) ----------
 thf = os.path.join(ROOT, "data", "curated", "themes.json")
 if os.path.exists(thf):
@@ -285,6 +337,8 @@ if os.path.exists(thf):
     for p in places:
         if p[1] not in ("sight", "culture"):
             continue
+        if p[9].get("fw"):  # 작품별 촬영지 기록(data/curated/film)이 먼저
+            continue
         for k in ("film", "lit"):
             # 항목 = [key, 작품·작가] 또는 [key, 작품·작가, [지역 코드…]] (흔한 이름은 지역을 묶음, 2026-12-15)
             cand = (sorted(LIT_TAGS, key=lambda x: -len(x[0])) if k == "lit" else []) + sorted(TH[k], key=lambda x: -len(x[0]))
@@ -296,6 +350,8 @@ if os.path.exists(thf):
                 p[9]["th"] = k
                 if note:
                     p[9]["tn"] = note
+                if k == "film" and note and not FILM_GENERIC.search(note):
+                    p[9]["fw"] = [FILM_IDS.get(note, "t-" + note)]  # 이름만으로 표시한 작품도 작품 고르기에(조사 전)
                 if hit and len(hit) > 3:
                     p[9]["lw"] = hit[3]  # 작품 id → 앱 「문학 작품」 고르기(docs/data/works.json, build_works.py)
                 nth[k] += 1

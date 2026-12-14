@@ -13,12 +13,27 @@
    "grade": "A",
    "scene": "자작나무길 자전거 데이트, 메타세쿼이아길, 첫 키스, 눈사람",
    "visit": "배는 가평 선착장. 연가상 동상",
-   "caution": "플래너에서 경기(가평) 일정에도 나오게 할 것",
    "match": "남이섬",
    "sources": [
     "https://english.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?crsSn=610915",
     "https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20071101/tour-to-filming-sets"
-   ]
+   ],
+   "also": [
+    [
+     "41",
+     "가평군"
+    ]
+   ],
+   "at": [
+    37.79178,
+    127.52555,
+    "sight",
+    "attraction",
+    12,
+    120,
+    "플래너 강원 데이터(OSM w238212575)"
+   ],
+   "id": "w238212575"
   },
   {
    "name": "중앙고등학교",
@@ -29,11 +44,20 @@
    "scene": "준상과 유진의 모교",
    "addr": "서울 종로구 창덕궁길 164",
    "visit": "본관·동관·서관 사적. 정문 옆 중앙상회(겨울연가 기념품)",
-   "caution": "학교라 수업 시간 출입 제한될 수 있음",
+   "caution": "학교라 수업 시간에는 출입이 제한될 수 있어요.",
    "match": null,
    "sources": [
     "https://korean.visitseoul.net/attractions/ChoongAngHighSchool/KOPgcblme",
     "https://v.daum.net/v/npL3vahP1M"
+   ],
+   "at": [
+    37.58409,
+    126.98683,
+    "sight",
+    "history",
+    5,
+    30,
+    "관광공사 252529"
    ]
   },
   {
@@ -73,7 +97,7 @@
    "grade": "A",
    "scene": "마지막 회: 두 사람이 다시 만나는 바닷가 집(리 하우스)",
    "visit": "섬 입장료·배 요금 별도",
-   "caution": "리 하우스는 개인 별장, 전망대에서만",
+   "caution": "리 하우스는 개인 별장이라 전망대에서만 볼 수 있어요.",
    "match": "외도보타니아",
    "sources": [
     "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=110753",
@@ -131,5 +155,5 @@
  ],
  "status": "조사 완료 · 반영 전",
  "checked": "2026-12-15",
- "_": "조사 기록. 아직 빌드에 쓰지 않음(EJ 승인 대기). 좌표는 반영할 때 TourAPI·플래너 데이터로 채운다."
+ "_": "작품별 촬영지·배경지 조사 기록. 빌드(build_places_osm.py)는 grade A이고 skip이 없는 장소만 쓴다. match = 이미 있는 장소 이름, 없으면 at 좌표로 새로 넣는다."
 }

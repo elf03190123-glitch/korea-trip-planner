@@ -60,7 +60,8 @@
    "sources": [
     "https://v.daum.net/v/0XGgrAsdLP",
     "https://economist.co.kr/article/view/ecn202503160005"
-   ]
+   ],
+   "skip": "정확한 위치(좌표)를 아직 못 찾아 장소로 넣지 않음"
   },
   {
    "name": "고창 학원농장",
@@ -74,6 +75,15 @@
    "sources": [
     "https://www.wikitree.co.kr/articles/1037412",
     "https://www.elle.co.kr/article/1879556"
+   ],
+   "at": [
+    35.37535,
+    126.5433,
+    "sight",
+    "nature",
+    6,
+    60,
+    "관광공사 125447"
    ]
   },
   {
@@ -89,6 +99,15 @@
    "sources": [
     "https://www.elle.co.kr/article/1879556",
     "https://www.wikitree.co.kr/articles/1037412"
+   ],
+   "at": [
+    35.14982,
+    126.91246,
+    "culture",
+    "attraction",
+    5,
+    60,
+    "관광공사 3380156"
    ]
   },
   {
@@ -104,6 +123,15 @@
    "sources": [
     "https://www.imaeil.com/page/view/2025032411324609634",
     "https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20250407/the-church-from-ius-wedding-scene-in-when-life-gives-you-tangerines-draws-growing-crowds"
+   ],
+   "at": [
+    35.93635,
+    128.40485,
+    "sight",
+    "history",
+    5,
+    40,
+    "관광공사 2513971"
    ]
   },
   {
@@ -127,12 +155,12 @@
    "kind": "film",
    "grade": "A",
    "scene": "1990년대 서울 거리(간판·CG), 12화 버스정류장",
-   "caution": "일반 도로라 볼거리로 넣지 않고 표시만",
    "match": null,
    "sources": [
     "https://www.wikitree.co.kr/articles/1040744",
     "https://www.wikitree.co.kr/articles/1040970"
-   ]
+   ],
+   "skip": "일반 도로라 장소로 넣지 않음"
   },
   {
    "name": "송악산 둘레길·부남코지",
@@ -248,5 +276,5 @@
  ],
  "status": "조사 완료 · 반영 전",
  "checked": "2026-12-15",
- "_": "조사 기록. 아직 빌드에 쓰지 않음(EJ 승인 대기). 좌표는 반영할 때 TourAPI·플래너 데이터로 채운다."
+ "_": "작품별 촬영지·배경지 조사 기록. 빌드(build_places_osm.py)는 grade A이고 skip이 없는 장소만 쓴다. match = 이미 있는 장소 이름, 없으면 at 좌표로 새로 넣는다."
 }

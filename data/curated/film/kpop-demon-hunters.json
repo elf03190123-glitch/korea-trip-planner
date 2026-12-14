@@ -13,8 +13,7 @@
    "kind": "model",
    "grade": "A",
    "scene": "루미와 진우가 한옥 지붕 위에서 처음 만나는 장면, 「Free」",
-   "visit": "관광 허용 10~17시",
-   "caution": "주민이 사는 동네, 지붕 출입 불가",
+   "caution": "주민이 사는 동네예요. 관광 허용 시간(10~17시)에 조용히 둘러봐 주세요.",
    "match": "북촌한옥마을",
    "sources": [
     "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide",
@@ -27,12 +26,22 @@
    "sgg": "종로구",
    "kind": "model",
    "grade": "A",
-   "scene": "루미와 진우의 두 번째 만남(코리아타임스는 「Free」를 여기로 봄)",
+   "scene": "루미와 진우가 다시 만나는 성곽길 장면",
    "match": null,
    "sources": [
     "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide",
     "https://www.koreatimes.co.kr/lifestyle/travel-food/20250911/traveling-korea-with-kpop-demon-hunters"
-   ]
+   ],
+   "at": [
+    37.58052,
+    127.0065,
+    "sight",
+    "view",
+    5,
+    60,
+    "관광공사 129501"
+   ],
+   "display": "낙산공원·한양도성 성곽길"
   },
   {
    "name": "N서울타워",
@@ -40,7 +49,7 @@
    "sgg": "용산구",
    "kind": "model",
    "grade": "A",
-   "scene": "사자보이즈 「Your Idol」, 클라이맥스 「What It Sounds Like」(타워 아래 공연장은 가상)",
+   "scene": "사자보이즈 「Your Idol」, 클라이맥스 「What It Sounds Like」 무대(타워 아래 공연장은 상상으로 그린 곳)",
    "visit": "케이블카·버스",
    "match": "남산서울타워",
    "sources": [
@@ -54,12 +63,23 @@
    "sgg": "중구",
    "kind": "model",
    "grade": "A",
-   "scene": "사자보이즈 「Soda Pop」, 극장 앞 둥근 타일 무늬",
+   "scene": "사자보이즈 「Soda Pop」 무대 · 명동예술극장 앞 둥근 타일 무늬 그대로",
    "match": null,
    "sources": [
     "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide",
     "https://en.wikivoyage.org/wiki/KPop_Demon_Hunters_tour"
-   ]
+   ],
+   "at": [
+    37.56404,
+    126.9842,
+    "sight",
+    "attraction",
+    5,
+    60,
+    "관광공사 748186(명동예술극장)"
+   ],
+   "display": "명동 거리(명동예술극장 앞)",
+   "icon": "🎤"
   },
   {
    "name": "청담대교(자양역·뚝섬한강공원에서 보기)",
@@ -72,7 +92,17 @@
    "sources": [
     "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide",
     "https://www.koreatimes.co.kr/lifestyle/travel-food/20250911/traveling-korea-with-kpop-demon-hunters"
-   ]
+   ],
+   "at": [
+    37.52936,
+    127.07398,
+    "sight",
+    "nature",
+    4,
+    60,
+    "관광공사 1030763"
+   ],
+   "display": "뚝섬한강공원(청담대교 보기)"
   },
   {
    "name": "코엑스 K팝스퀘어(삼성역 전광판)",
@@ -85,7 +115,17 @@
    "sources": [
     "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide",
     "https://blog.trazy.com/real-seoul-locations-from-kpop-demon-hunters/"
-   ]
+   ],
+   "at": [
+    37.51182,
+    127.05916,
+    "sight",
+    "attraction",
+    4,
+    30,
+    "관광공사(스타필드 코엑스몰)"
+   ],
+   "display": "코엑스 K팝스퀘어(삼성역 전광판)"
   },
   {
    "name": "롯데월드타워",
@@ -93,7 +133,7 @@
    "sgg": "송파구",
    "kind": "model",
    "grade": "A",
-   "scene": "헌트릭스 펜트하우스 건물의 모델(영화 속은 더 높음)",
+   "scene": "헌트릭스가 사는 펜트하우스 건물의 모델(영화 속은 더 높음)",
    "match": "롯데월드타워",
    "sources": [
     "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide",
@@ -121,11 +161,20 @@
    "kind": "model",
    "grade": "A",
    "scene": "오프닝 공연 「How It's Done」",
-   "caution": "리모델링 공사 중일 수 있음, 방문 전 확인",
+   "caution": "리모델링 공사 중일 수 있어요. 가기 전에 확인하세요.",
    "match": null,
    "sources": [
     "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide",
     "https://blog.trazy.com/real-seoul-locations-from-kpop-demon-hunters/"
+   ],
+   "at": [
+    37.5148,
+    127.07362,
+    "sight",
+    "attraction",
+    3,
+    30,
+    "관광공사 1093200"
    ]
   },
   {
@@ -134,12 +183,13 @@
    "sgg": "용산구",
    "kind": "related",
    "grade": "A",
-   "scene": "더피·수지의 모티프 「호작도」, 주인공 의상의 노리개(상설전시관 2층 기증3실), 까치호랑이 배지",
+   "scene": "호랑이 더피·까치 수지의 모티프 「호작도」, 주인공 의상의 노리개(상설전시관 2층 기증3실)",
    "match": "국립중앙박물관",
    "sources": [
     "https://mediahub.seoul.go.kr/archives/2015241",
     "https://www.vogue.co.kr/?p=697193"
-   ]
+   ],
+   "icon": "🐯"
   },
   {
    "name": "KSPO돔",
@@ -190,5 +240,5 @@
  ],
  "status": "조사 완료 · 반영 전",
  "checked": "2026-12-15",
- "_": "조사 기록. 아직 빌드에 쓰지 않음(EJ 승인 대기). 좌표는 반영할 때 TourAPI·플래너 데이터로 채운다."
+ "_": "작품별 촬영지·배경지 조사 기록. 빌드(build_places_osm.py)는 grade A이고 skip이 없는 장소만 쓴다. match = 이미 있는 장소 이름, 없으면 at 좌표로 새로 넣는다."
 }

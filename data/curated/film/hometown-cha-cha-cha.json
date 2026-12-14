@@ -29,13 +29,23 @@
    "kind": "film",
    "grade": "A",
    "scene": "혜진의 치과",
-   "caution": "마을회관을 세트로 쓴 곳, 2024년 기준 지금은 식당",
+   "caution": "세트였던 마을회관은 지금 식당으로 쓰여요(2024년 기준).",
    "match": null,
    "sources": [
     "https://www.esquirekorea.co.kr/article/58660",
     "https://www.kbmaeil.com/911811",
     "https://v.daum.net/v/6hcpH0YcgI"
-   ]
+   ],
+   "at": [
+    36.17137,
+    129.39511,
+    "sight",
+    "attraction",
+    3,
+    30,
+    "Nominatim 청진3리(대략값)"
+   ],
+   "display": "윤치과 촬영지(청진3리 어민복지회관)"
   },
   {
    "name": "사방기념공원(묵은봉)",
@@ -46,12 +56,21 @@
    "scene": "두식이 산꼭대기에서 배를 고치고 혜진이 지켜보는 장면",
    "addr": "포항 북구 흥해읍 오도리",
    "visit": "주차장에서 언덕길",
-   "caution": "촬영에 쓴 배가 지금도 있는지 미확인",
-   "match": "사방기념공원 박정희대통령순시기념비",
+   "caution": "촬영에 쓴 배가 지금도 있는지는 확인되지 않았어요.",
    "sources": [
     "https://www.esquirekorea.co.kr/article/58660",
     "https://www.kbmaeil.com/911811"
-   ]
+   ],
+   "at": [
+    36.16475,
+    129.39564,
+    "sight",
+    "nature",
+    5,
+    60,
+    "관광공사 2406101"
+   ],
+   "display": "사방기념공원"
   },
   {
    "name": "월포해수욕장",
@@ -122,5 +141,5 @@
  ],
  "status": "조사 완료 · 반영 전",
  "checked": "2026-12-15",
- "_": "조사 기록. 아직 빌드에 쓰지 않음(EJ 승인 대기). 좌표는 반영할 때 TourAPI·플래너 데이터로 채운다."
+ "_": "작품별 촬영지·배경지 조사 기록. 빌드(build_places_osm.py)는 grade A이고 skip이 없는 장소만 쓴다. match = 이미 있는 장소 이름, 없으면 at 좌표로 새로 넣는다."
 }
