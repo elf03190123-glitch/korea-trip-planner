@@ -616,7 +616,7 @@ function saveTrip(){if(!PLAN)return;const L2=loadSaved(),now=new Date().toISOStr
   if(putSaved(L2.slice(0,60))){paintSaved();paintCur();toast(i>=0?"내 일정을 업데이트했습니다":"내 일정에 저장했습니다")}}
 async function openTrip(id){const t=loadSaved().find(x=>x.id===id);if(!t)return;Object.assign(S,JSON.parse(JSON.stringify(t.s)));
   try{await loadRegion(S.region)}catch{toast("데이터를 불러오지 못했습니다");return}paint();showTab("plan");CUR=id;
-  if(t.plan&&t.plan.sched){PLAN={...t.plan,data:D[S.region]};render();$("#stale").hidden=true}else run(false);paintCur();window.scrollTo(0,0)}
+  if(t.plan&&t.plan.sched){PLAN={...t.plan,data:D[S.region]};render();$("#stale").hidden=true}else run(false);paintCur();toast(`「${t.name}」 일정을 열었습니다`);const tb=document.querySelector(".mtabs");if(tb)tb.scrollIntoView({block:"start"});else window.scrollTo(0,0)}
 function paintCur(){const t=CUR&&loadSaved().find(x=>x.id===CUR),n=$("#curNote");if(!n)return;n.hidden=!t;if(t)n.textContent=`내 일정 「${t.name}」 · 바꾼 뒤 저장하면 이 일정에 덮어씁니다`;const sb=$("#save");if(sb)sb.textContent=t?"변경 저장":"저장"}
 function showTab(k){$$("[data-mtab]").forEach(b=>b.setAttribute("aria-selected",b.dataset.mtab===k));$("#mine").hidden=k!=="mine";$("#info").hidden=k!=="info";$("#planView").hidden=k!=="plan";if(k==="mine")paintSaved();if(k==="info")paintInfo();if(k==="plan"&&MAP)setTimeout(()=>MAP.invalidateSize(),50)}
 function exportTrips(list,name){const blob=new Blob([JSON.stringify({app:"korea-trip-planner",v:1,trips:list})],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=String(name).replace(/[\\/:*?"<>|\s]+/g,"_")+".json";document.body.appendChild(a);a.click();a.remove();toast("일정 파일을 내려받았습니다")}
