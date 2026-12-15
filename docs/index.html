@@ -6,6 +6,8 @@
 <title>국내여행 플래너</title>
 <meta name="description" content="인원·기간·교통편을 넣으면 국내여행 일정을 자동으로 짜 주는 플래너">
 <meta name="author" content="EJ">
+<meta name="robots" content="noai, noimageai">
+<meta name="copyright" content="© 2026 EJ">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -182,7 +184,7 @@ footer.src{font-size:12px;color:var(--muted);line-height:1.5}
   <div class="fld"><span class="lb">숙소</span><div class="seg" id="stay" role="group" aria-label="숙소 기준"><button type="button" data-v="hotel">호텔·리조트</button><button type="button" data-v="hanok">한옥스테이</button><button type="button" data-v="all">게스트하우스·한옥 포함</button></div></div>
   <button class="go" id="go" type="button">일정 만들기</button>
   <button class="btn" id="toMine" type="button" hidden style="justify-content:center">내 일정 보기</button>
-  <footer class="src">장소·지도 데이터 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> 기여자(ODbL). 맛집 순위: 한국관광공사 <a href="https://korean.visitkorea.or.kr/main/area_chart.do" target="_blank" rel="noopener">대한민국 구석구석 맛집차트</a>(티맵 내비게이션 데이터). 한옥스테이: 한국관광공사 TourAPI 숙박 정보(공공누리 제1유형). 이동시간은 거리로 추정한 값이라 실제와 다를 수 있습니다. 운영 시간·예약은 각 장소에서 확인하세요.<br>만든 사람 EJ</footer>
+  <footer class="src">장소·지도 데이터 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> 기여자(ODbL). 맛집 순위: 한국관광공사 <a href="https://korean.visitkorea.or.kr/main/area_chart.do" target="_blank" rel="noopener">대한민국 구석구석 맛집차트</a>(티맵 내비게이션 데이터). 한옥스테이: 한국관광공사 TourAPI 숙박 정보(공공누리 제1유형). 이동시간은 거리로 추정한 값이라 실제와 다를 수 있습니다. 운영 시간·예약은 각 장소에서 확인하세요.<br>© 2026 EJ. 일정 생성 방식, 촬영지·문학 배경지 정리 자료, 화면 구성은 EJ의 저작물입니다. 허락 없이 복제·재배포하거나 자동으로 수집(크롤링·AI 학습 포함)할 수 없습니다. 위 출처의 데이터는 각 출처의 이용 조건을 따릅니다.</footer>
 </aside>
 <main id="main">
   <nav class="mtabs" role="tablist" aria-label="화면"><button type="button" role="tab" data-mtab="plan" aria-selected="true">일정 만들기</button><button type="button" role="tab" data-mtab="info" aria-selected="false" id="infoTab" hidden>사진·소개</button><button type="button" role="tab" data-mtab="mine" aria-selected="false">내 일정<span class="cnt" id="mineN">0</span></button></nav>

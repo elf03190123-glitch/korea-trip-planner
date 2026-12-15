@@ -293,7 +293,9 @@ for ff in sorted(glob.glob(os.path.join(ROOT, "data", "curated", "film", "*.json
             nm = x.get("display", x["name"])
             tgt = None
             if x.get("match") and sgn is None:
-                tgt = next((p for p in places if p[3] == x["match"]), None)
+                # 이름이 같은 식당·카페(서울 식당 「경복궁」 등)보다 관광지·숙소를 먼저, 같으면 점수 높은 곳 (2026-12-15)
+                cand = sorted((p for p in places if p[3] == x["match"]), key=lambda p: (p[1] in ("food", "cafe"), -p[7]))
+                tgt = cand[0] if cand else None
                 if tgt is None:
                     print("  촬영지 연결 실패:", FW["work"], x["match"])
                     continue
@@ -471,6 +473,8 @@ for e in load("transit.json"):
         tm.append([nm.replace(" ", ""), round(c["lat"], 4), round(c["lon"], 4), 1 if "고속" in nm else 0])
 print("역", len(st), "터미널", len(tm))
 
+import watermark
+print("표식", watermark.mark(places), "곳")
 out = {"area": AREA, "name": AREA_NAME, "source": "OpenStreetMap", "built": TAG.split("-")[0], "foodBase": food_base,
        "sgg": [{"n": s["name"], "c": s["c"]} for s in sgg], "stations": st, "terminals": tm,
        "places": places}
