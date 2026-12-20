@@ -441,8 +441,10 @@ function dayName(plan,di){const data=plan.data,c={};(plan.sched&&plan.sched[di]|
   const ks=Object.keys(c).sort((a,b)=>c[b]-c[a]);return ks.length?ks.slice(0,2).join(" · "):data.sgg[plan.days[di].b].n}
 function render(){const plan=PLAN,sch=plan.sched,data=plan.data,nD=plan.days.length;
   const bn=[...new Set(plan.days.flatMap((d,di)=>dayName(plan,di).split(" · ")))].slice(0,4);
-  $("#title").textContent=`${bn.join(" · ")} ${S.n?`${S.n}박 ${nD}일`:"당일치기"}`;
-  $("#meta").textContent=[`${S.origin} 출발`,S.date?new Date(S.date+"T00:00").toLocaleDateString("ko-KR",{month:"long",day:"numeric",weekday:"short"}):"",`성인 ${S.a}${S.k?` · 아동 ${S.k}`:""}`,{car:"자가용",train:"KTX·기차",metro:"전철",bus:"고속·시외버스"}[S.mode],S.styles.map(s=>STYLE.find(x=>x[0]===s)[1]).join("·")].filter(Boolean).join(" · ");
+  // 내 일정에서 연 일정은 저장한 이름이 큰 제목, 자동 제목(지역·기간)은 아랫줄로(2026-12-20 EJ)
+  const autoT=`${bn.join(" · ")} ${S.n?`${S.n}박 ${nD}일`:"당일치기"}`,ct=CUR&&loadSaved().find(x=>x.id===CUR);
+  $("#title").textContent=ct?ct.name:autoT;
+  $("#meta").textContent=[ct?autoT:"",`${S.origin} 출발`,S.date?new Date(S.date+"T00:00").toLocaleDateString("ko-KR",{month:"long",day:"numeric",weekday:"short"}):"",`성인 ${S.a}${S.k?` · 아동 ${S.k}`:""}`,{car:"자가용",train:"KTX·기차",metro:"전철",bus:"고속·시외버스"}[S.mode],S.styles.map(s=>STYLE.find(x=>x[0]===s)[1]).join("·")].filter(Boolean).join(" · ");
   let no=0;const H=[];
   sch.forEach((items,di)=>{const dc=dcol(di),date=S.date?new Date(new Date(S.date+"T00:00").getTime()+di*864e5).toLocaleDateString("ko-KR",{month:"numeric",day:"numeric",weekday:"short"}):"";
     H.push(`<section class="card day" style="--dc:${dc}"><div class="dayhead"><span class="dnum">DAY ${di+1}</span><h3>${esc(dayName(plan,di))}</h3><span class="sub">${esc(date)}</span></div>`);
@@ -632,12 +634,12 @@ function saveTrip(){if(!PLAN)return;const L2=loadSaved(),now=new Date().toISOStr
 async function openTrip(id){const t=loadSaved().find(x=>x.id===id);if(!t)return;Object.assign(S,JSON.parse(JSON.stringify(t.s)));
   try{await loadRegion(S.region)}catch{toast("데이터를 불러오지 못했습니다");return}paint();showTab("plan");CUR=id;
   if(t.plan&&t.plan.sched){PLAN={...t.plan,data:D[S.region]};render();$("#stale").hidden=true}else run(false);paintCur();toast(`「${t.name}」 일정을 열었습니다`);const tb=document.querySelector(".mtabs");if(tb)tb.scrollIntoView({block:"start"});else window.scrollTo(0,0)}
-function paintCur(){const t=CUR&&loadSaved().find(x=>x.id===CUR),n=$("#curNote");if(!n)return;n.hidden=!t;if(t)n.textContent=`내 일정 「${t.name}」 · 바꾼 뒤 저장하면 이 일정에 덮어씁니다`;const sb=$("#save");if(sb)sb.textContent=t?"변경 저장":"저장"}
+function paintCur(){const t=CUR&&loadSaved().find(x=>x.id===CUR),n=$("#curNote");if(!n)return;n.hidden=!t;if(t)n.textContent="내 일정 · 바꾼 뒤 저장하면 이 일정에 덮어씁니다";const sb=$("#save");if(sb)sb.textContent=t?"변경 저장":"저장"}
 function showTab(k){$$("[data-mtab]").forEach(b=>b.setAttribute("aria-selected",b.dataset.mtab===k));$("#mine").hidden=k!=="mine";$("#info").hidden=k!=="info";$("#planView").hidden=k!=="plan";if(k==="mine")paintSaved();if(k==="info")paintInfo();if(k==="plan"&&MAP)setTimeout(()=>MAP.invalidateSize(),50)}
 function exportTrips(list,name){const blob=new Blob([JSON.stringify({app:"korea-trip-planner",v:1,trips:list})],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=String(name).replace(/[\\/:*?"<>|\s]+/g,"_")+".json";document.body.appendChild(a);a.click();a.remove();toast("일정 파일을 내려받았습니다")}
 $("#impFile").onchange=async e=>{const f=e.target.files[0];e.target.value="";if(!f)return;try{const j=JSON.parse(await f.text());const inc=(j.trips||[]).filter(x=>x&&x.s);if(!inc.length)throw 0;
   const L2=loadSaved();let n=0;inc.forEach(t=>{if(!t.id)t.id=tripUid();const i=L2.findIndex(x=>x.id===t.id);if(i>=0)L2[i]=t;else{L2.unshift(t);n++}});if(putSaved(L2.slice(0,60))){paintSaved();toast(`${inc.length}개 일정을 불러왔습니다${n<inc.length?` (같은 일정 ${inc.length-n}개는 덮어씀)`:""}`)}}catch{toast("이 앱에서 내보낸 일정 파일이 아닙니다")}};
-document.addEventListener("change",e=>{const i=e.target.closest("input[data-tname]");if(!i)return;const L2=loadSaved(),t=L2.find(x=>x.id===i.dataset.tname);if(!t)return;t.name=i.value.trim()||t.name;putSaved(L2);paintCur();toast("이름을 바꿨습니다")});
+document.addEventListener("change",e=>{const i=e.target.closest("input[data-tname]");if(!i)return;const L2=loadSaved(),t=L2.find(x=>x.id===i.dataset.tname);if(!t)return;t.name=i.value.trim()||t.name;putSaved(L2);paintCur();if(CUR===t.id&&PLAN){$("#title").textContent=t.name;const it=$("#infoTitle");if(it)it.textContent=t.name+" · 사진·소개"}toast("이름을 바꿨습니다")});
 $("#origin").onchange=e=>{S.origin=e.target.value;markStale()};document.querySelector("aside.form").addEventListener("change",()=>markStale());
 const GROUPS=[["11","서울",["11"]],["g41","인천·경기",["41","28"]],["51","강원",["51"]],["g44","대전·세종·충남",["44","30"]],["43","충북",["43"]],["52","전북",["52"]],["46","광주·전남",["46"]],["g47","대구·경북",["47","27a"]],["g48","부산·울산·경남",["48","31"]],["50","제주",["50"]]];
 const FILE_NAME={"11":"서울","41":"경기","28":"인천","51":"강원","44":"충남","30":"대전·세종","43":"충북","52":"전북","46":"광주·전남","47":"경북","27a":"대구","48":"부산·경남","31":"울산","50":"제주","27":"대구·울산"};
