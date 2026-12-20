@@ -163,10 +163,20 @@ footer.src{font-size:12px;color:var(--muted);line-height:1.5}
 @media (max-width:1100px){.grid{grid-template-columns:1fr}.mapbox{position:relative;top:0;height:48vh;min-height:320px}}
 @media (max-width:820px){.app{grid-template-columns:1fr}aside.form{position:relative;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:20px 16px}main{padding:20px 16px 40px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+#photoDoc{display:none}
+#photoDoc h1{font-size:22px;margin:0 0 4px}#photoDoc .pm{color:#555;font-size:12px;margin:0 0 14px}
+#photoDoc h2{font-size:15px;margin:16px 0 6px;padding:5px 8px;background:#DDEDE8;border-radius:4px;break-after:avoid}
+#photoDoc table{width:100%;border-collapse:collapse;font-size:11.5px;line-height:1.5}
+#photoDoc td{border-bottom:1px solid #ddd;padding:6px 6px;vertical-align:top}#photoDoc tr{break-inside:avoid}
+#photoDoc td.t{width:44px;white-space:nowrap;font-weight:700}#photoDoc td.ph{width:46mm}
+#photoDoc td.ph img{width:44mm;height:30mm;object-fit:cover;border-radius:4px;display:block}#photoDoc td.ph .no{width:44mm;height:8mm;background:#f1f1ef;border-radius:4px;color:#999;display:flex;align-items:center;justify-content:center;font-size:10px}
+#photoDoc .nm{font-weight:700;font-size:13px}#photoDoc .sm{color:#555}#photoDoc .mv td{color:#666;font-size:10.5px;padding:3px 6px}#photoDoc .src{margin-top:14px;font-size:9.5px;color:#666}
+@media print{body.printPhoto .app{display:none!important}body.printPhoto #photoDoc{display:block}@page{margin:12mm}}
 @media print{aside.form,.mapbox,.acts,.body .ln,.mtabs,.note,.curnote{display:none!important}.app,.grid{display:block}main{padding:0}.card{break-inside:avoid;border-color:#ccc}body{background:#fff;color:#000}.printhead{display:block;font-size:11px;color:#555;margin-top:6px}}
 </style>
 </head>
 <body>
+<div id="photoDoc" aria-hidden="true"></div>
 <div class="app">
 <aside class="form" aria-label="여행 조건">
   <div class="brand"><h1>국내여행 플래너</h1><p>조건을 고르면 관광지·식당·숙소를 이어 일정을 짜 드립니다.</p></div>
@@ -208,7 +218,7 @@ footer.src{font-size:12px;color:var(--muted);line-height:1.5}
     <div class="sumbar"><div style="flex:1 1 320px;min-width:0"><h2 id="title"></h2><div class="meta" id="meta"></div><div class="curnote" id="curNote" hidden></div><div class="printhead">국내여행 플래너 · 장소 © OpenStreetMap 기여자 · 맛집 순위 한국관광공사 맛집차트 · 이동시간은 추정치</div></div>
       <div class="acts"><button class="btn" id="again" type="button">다시 만들기</button>
         <details class="dd"><summary class="btn">공유</summary><div class="menu" id="shareMenu"><button type="button" id="shNative" hidden>휴대폰으로 공유하기 (카카오톡·문자 등)</button><button type="button" id="shCopy">링크 복사</button><button type="button" data-sns="naver">네이버 블로그·카페</button><button type="button" data-sns="band">밴드</button><button type="button" data-sns="fb">페이스북</button><button type="button" data-sns="x">X (트위터)</button><p class="hint">링크를 연 사람은 바꾼 장소까지 똑같은 일정을 봅니다.</p></div></details>
-        <details class="dd"><summary class="btn">받기</summary><div class="menu"><button type="button" id="dlWord">Word 파일 (.docx)</button><button type="button" id="dlPdf">PDF로 저장 (인쇄 창)</button><button type="button" id="kml">구글 지도용 KML</button></div></details>
+        <details class="dd"><summary class="btn">받기</summary><div class="menu"><button type="button" id="dlWord">Word 파일 (.docx)</button><button type="button" id="dlPhoto">사진 넣은 일정표 PDF (인쇄 창)</button><button type="button" id="dlPdf">PDF로 저장 (인쇄 창)</button><button type="button" id="kml">구글 지도용 KML</button></div></details>
         <button class="btn pri" id="save" type="button">저장</button></div></div>
     <div class="grid" style="margin-top:14px">
       <div class="note stale" id="stale" hidden>왼쪽 조건이 바뀌었습니다. 아래 일정은 바꾸기 전 조건입니다. <button type="button" class="btn pri" id="go2">이 조건으로 일정 다시 만들기</button></div>
@@ -582,6 +592,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)r
     const href={naver:`https://share.naver.com/web/shareView?url=${e}&title=${t}`,band:`https://band.us/plugin/share?body=${t}%0A${e}&route=${encodeURIComponent(location.host)}`,fb:`https://www.facebook.com/sharer/sharer.php?u=${e}`,x:`https://twitter.com/intent/tweet?text=${t}&url=${e}`}[sns];
     window.open(href,"_blank","noopener,width=620,height=640")});closeMenus();return}
   if(b.id==="dlWord"){closeMenus();track("plan_export",{type:"word"});downloadWord();return}
+  if(b.id==="dlPhoto"){closeMenus();track("plan_export",{type:"pdf_photo"});printPhotoDoc();return}
   if(b.id==="dlPdf"){closeMenus();track("plan_export",{type:"pdf"});setTimeout(()=>window.print(),100);return}
   if(b.id==="kml"){closeMenus();track("plan_export",{type:"kml"});downloadKml();return}
   if(b.id==="save"){track("plan_save",{region:regionName()});saveTrip();return}});
@@ -604,6 +615,23 @@ async function openShared(v){const raw=v[0]==="z"?await z(unb64u(v.slice(1)),tru
   PLAN={data:D[S.region],days,hotels,there:o.th,back:o.bk,bases:[...new Set(days.map(d=>d.b))],
     sched:o.i.map(day=>day.map(a=>a[1]?{kind:a[0],p:idx.get(a[1]),t:a[2],mv:a[3],dwell:a[4],label:a[5]}:{kind:a[0],t:a[2],txt:a[3],links:a[4]}).filter(x=>!("p" in x)||x.p))};
   paint();render();$("#stale").hidden=true}
+/* ---------- 사진 넣은 일정표(인쇄 → PDF). 관광공사 사진은 다른 사이트에서 내려받기를 막아 Word에 못 넣으므로 인쇄 창으로 만든다(2026-12-20 EJ) ---------- */
+async function printPhotoDoc(){if(!PLAN)return;toast("사진 넣은 일정표를 만드는 중…");await loadInfo();const H=[];
+  H.push(`<h1>${esc($("#title").textContent)}</h1><p class="pm">${esc($("#meta").textContent)}</p>`);
+  PLAN.sched.forEach((items,di)=>{const dt=S.date?new Date(new Date(S.date+"T00:00").getTime()+di*864e5).toLocaleDateString("ko-KR",{month:"long",day:"numeric",weekday:"short"}):"";
+    H.push(`<h2>DAY ${di+1}${dt?" · "+esc(dt):""} · ${esc(dayName(PLAN,di))}</h2><table>`);
+    items.forEach(it=>{if(!it.p){H.push(`<tr class="mv"><td class="t">${hm(it.t)}</td><td colspan="2">${esc(it.txt)}</td></tr>`);return}
+      const p=it.p,f=infoOf(p)||{},img=f.img||p[9].img,ad=f.ad||p[9].ad||"",fc=p[9].fc;
+      const memo=[it.label,fc?`맛집차트 ${fc[0]?"외지인 "+fc[0]:"현지인 "+fc[1]}위`:"",it.dwell?dur(it.dwell)+" 머묾":""].filter(Boolean).join(" · ");
+      const fx=p[9].fx?p[9].fx.map(e=>(FK[e[1]]||FK.film)[1]+" · "+e[0]+(e[2]?": "+e[2]:"")).join(" / "):"";
+      const ov=f.ov?(f.ov.length>150?f.ov.slice(0,150)+"…":f.ov):"";
+      H.push(`<tr><td class="t">${hm(it.t)}</td><td class="ph">${img?`<img src="${esc(img)}" alt="">`:`<div class="no">사진 없음</div>`}</td><td><div class="nm">${esc(p[3])}</div><div class="sm">${esc(pTypeTxt(p))}${memo?" · "+esc(memo):""}</div>${fx?`<div>🎬 ${esc(fx)}</div>`:""}${p[9].fz?`<div>⚠ ${esc(p[9].fz)}</div>`:""}${ad?`<div class="sm">${esc(ad)}</div>`:""}${ov?`<div>${esc(ov)}</div>`:""}</td></tr>`)});
+    H.push(`</table>`)});
+  H.push(`<p class="src">국내여행 플래너 · 작성 EJ · 사진·소개 한국관광공사 TourAPI(공공누리) · 장소 © OpenStreetMap 기여자 · 맛집 순위 한국관광공사 맛집차트 · 이동시간은 거리로 추정한 값입니다. 방문 전 운영 여부를 확인하세요.</p>`);
+  const box=$("#photoDoc");box.innerHTML=H.join("");
+  await Promise.race([Promise.all([...box.querySelectorAll("img")].map(im=>im.complete?0:new Promise(r=>{im.onload=im.onerror=r}))),new Promise(r=>setTimeout(r,8000))]);
+  document.body.classList.add("printPhoto");const done=()=>{document.body.classList.remove("printPhoto");removeEventListener("afterprint",done)};addEventListener("afterprint",done);
+  window.print()}
 /* ---------- Word 받기 ---------- */
 function loadJs(u){return new Promise((ok,no)=>{if(document.querySelector(`script[src="${u}"]`)&&window.docx)return ok();const sc=document.createElement("script");sc.src=u;sc.onload=ok;sc.onerror=()=>no(new Error("load"));document.head.appendChild(sc)})}
 async function downloadWord(){toast("Word 파일을 만드는 중…");try{await loadJs("https://cdn.jsdelivr.net/npm/docx@8.5.0/build/index.umd.js")}catch{toast("Word 도구를 불러오지 못했습니다");return}
@@ -639,7 +667,7 @@ function showTab(k){$$("[data-mtab]").forEach(b=>b.setAttribute("aria-selected",
 function exportTrips(list,name){const blob=new Blob([JSON.stringify({app:"korea-trip-planner",v:1,trips:list})],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=String(name).replace(/[\\/:*?"<>|\s]+/g,"_")+".json";document.body.appendChild(a);a.click();a.remove();toast("일정 파일을 내려받았습니다")}
 $("#impFile").onchange=async e=>{const f=e.target.files[0];e.target.value="";if(!f)return;try{const j=JSON.parse(await f.text());const inc=(j.trips||[]).filter(x=>x&&x.s);if(!inc.length)throw 0;
   const L2=loadSaved();let n=0;inc.forEach(t=>{if(!t.id)t.id=tripUid();const i=L2.findIndex(x=>x.id===t.id);if(i>=0)L2[i]=t;else{L2.unshift(t);n++}});if(putSaved(L2.slice(0,60))){paintSaved();toast(`${inc.length}개 일정을 불러왔습니다${n<inc.length?` (같은 일정 ${inc.length-n}개는 덮어씀)`:""}`)}}catch{toast("이 앱에서 내보낸 일정 파일이 아닙니다")}};
-document.addEventListener("change",e=>{const i=e.target.closest("input[data-tname]");if(!i)return;const L2=loadSaved(),t=L2.find(x=>x.id===i.dataset.tname);if(!t)return;t.name=i.value.trim()||t.name;putSaved(L2);paintCur();if(CUR===t.id&&PLAN){$("#title").textContent=t.name;const it=$("#infoTitle");if(it)it.textContent=t.name+" · 사진·소개"}toast("이름을 바꿨습니다")});
+document.addEventListener("change",e=>{const i=e.target.closest("input[data-tname]");if(!i)return;const L2=loadSaved(),t=L2.find(x=>x.id===i.dataset.tname);if(!t)return;t.name=i.value.trim()||t.name;putSaved(L2);paintCur();if(CUR===t.id&&PLAN)render();toast("이름을 바꿨습니다")});
 $("#origin").onchange=e=>{S.origin=e.target.value;markStale()};document.querySelector("aside.form").addEventListener("change",()=>markStale());
 const GROUPS=[["11","서울",["11"]],["g41","인천·경기",["41","28"]],["51","강원",["51"]],["g44","대전·세종·충남",["44","30"]],["43","충북",["43"]],["52","전북",["52"]],["46","광주·전남",["46"]],["g47","대구·경북",["47","27a"]],["g48","부산·울산·경남",["48","31"]],["50","제주",["50"]]];
 const FILE_NAME={"11":"서울","41":"경기","28":"인천","51":"강원","44":"충남","30":"대전·세종","43":"충북","52":"전북","46":"광주·전남","47":"경북","27a":"대구","48":"부산·경남","31":"울산","50":"제주","27":"대구·울산"};
