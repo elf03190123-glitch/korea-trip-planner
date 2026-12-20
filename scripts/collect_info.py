@@ -233,7 +233,9 @@ def git_push(got, miss):
     os.chdir(ROOT)
     run = lambda *a: subprocess.run(a, check=True)
     run("git", "pull", "--ff-only", "-q")
-    run("git", "add", "docs/data/info", "data/tourapi/info-miss.json", "data/tourapi/info-last.json")
+    import build_thumbs  # Word 일정표용 작은 사진(관광공사 image3 그대로) — 새 사진만 받음(2026-12-20 EJ)
+    build_thumbs.main()
+    run("git", "add", "docs/data/info", "docs/data/thumb", "data/tourapi/info-miss.json", "data/tourapi/info-last.json", "data/tourapi/thumb-miss.json")
     if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
         print("바뀐 것 없음")
         return

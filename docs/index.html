@@ -633,20 +633,25 @@ async function printPhotoDoc(){if(!PLAN)return;toast("사진 넣은 일정표를
   document.body.classList.add("printPhoto");const done=()=>{document.body.classList.remove("printPhoto");removeEventListener("afterprint",done)};addEventListener("afterprint",done);
   window.print()}
 /* ---------- Word 받기 ---------- */
+const thumbOf=u=>{const m=/^https?:\/\/tong\.visitkorea\.or\.kr\/cms\/(resource|resource_photo)\/\d+\/(\d+)_image2_1\.(\w+)$/i.exec(u||"");return m?`data/thumb/${m[1]==="resource_photo"?"p":""}${m[2]}.${m[3].toLowerCase()}`:""};
 function loadJs(u){return new Promise((ok,no)=>{if(document.querySelector(`script[src="${u}"]`)&&window.docx)return ok();const sc=document.createElement("script");sc.src=u;sc.onload=ok;sc.onerror=()=>no(new Error("load"));document.head.appendChild(sc)})}
 async function downloadWord(){toast("Word 파일을 만드는 중…");try{await loadJs("https://cdn.jsdelivr.net/npm/docx@8.5.0/build/index.umd.js")}catch{toast("Word 도구를 불러오지 못했습니다");return}
   const d=window.docx,F={ascii:"Malgun Gothic",hAnsi:"Malgun Gothic",eastAsia:"Malgun Gothic"},T=(t,o={})=>new d.TextRun({text:String(t??""),font:F,size:20,...o});
   const cell=(kids,w,head)=>new d.TableCell({width:{size:w,type:d.WidthType.PERCENTAGE},shading:head?{fill:"DDEDE8"}:undefined,margins:{top:60,bottom:60,left:90,right:90},children:[new d.Paragraph({children:kids})]});
+  // 사진: 관광공사 사진은 다른 사이트에서 못 받으므로 저장소에 둔 작은 사진(data/thumb, scripts/build_thumbs.py)을 넣는다(2026-12-20 EJ)
+  await loadInfo();const IMG=new Map(),PS=[...new Set(PLAN.sched.flat().filter(it=>it.p).map(it=>it.p))];
+  await Promise.all(PS.map(async p=>{const f=infoOf(p)||{},u=thumbOf(f.img||p[9].img);if(!u)return;try{const r=await fetch(u);if(!r.ok)return;const b=await r.blob(),bm=await createImageBitmap(b);IMG.set(p[0],{data:await b.arrayBuffer(),w:bm.width,h:bm.height})}catch{}}));
+  const pic=p=>{const m=IMG.get(p[0]);if(!m)return [T("")];const W=104;return [new d.ImageRun({data:m.data,transformation:{width:W,height:Math.round(W*m.h/m.w)}})]};
   const K=[new d.Paragraph({heading:d.HeadingLevel.TITLE,children:[T($("#title").textContent,{size:36,bold:true})]}),new d.Paragraph({spacing:{after:200},children:[T($("#meta").textContent,{color:"5D6B64"})]})];
   PLAN.sched.forEach((items,di)=>{const dt=S.date?new Date(new Date(S.date+"T00:00").getTime()+di*864e5).toLocaleDateString("ko-KR",{month:"long",day:"numeric",weekday:"short"}):"";
     K.push(new d.Paragraph({spacing:{before:280,after:100},children:[T(`DAY ${di+1}  ${dt}  ${dayName(PLAN,di)}`,{bold:true,size:26})]}));
-    const rows=[new d.TableRow({tableHeader:true,children:[cell([T("시간",{bold:true})],12,1),cell([T("일정",{bold:true})],38,1),cell([T("구분·메모",{bold:true})],32,1),cell([T("지도",{bold:true})],18,1)]})];
-    items.forEach(it=>{if(!it.p){rows.push(new d.TableRow({children:[cell([T(hm(it.t))],12),cell([T(it.txt,{color:"5D6B64"})],38),cell([T("")],32),cell([T("")],18)]}));return}
+    const rows=[new d.TableRow({tableHeader:true,children:[cell([T("시간",{bold:true})],9,1),cell([T("사진",{bold:true})],21,1),cell([T("일정",{bold:true})],27,1),cell([T("구분·메모",{bold:true})],31,1),cell([T("지도",{bold:true})],12,1)]})];
+    items.forEach(it=>{if(!it.p){rows.push(new d.TableRow({children:[cell([T(hm(it.t))],9),cell([T("")],21),cell([T(it.txt,{color:"5D6B64"})],27),cell([T("")],31),cell([T("")],12)]}));return}
       const p=it.p,f=p[9].fc,memo=[pTypeTxt(p),it.label,f?`맛집차트 ${f[0]?"외지인 "+f[0]:"현지인 "+f[1]}위`:"",it.dwell?`${dur(it.dwell)}`:"",p[9].fx?p[9].fx.map(e=>(FK[e[1]]||FK.film)[1]+" · "+e[0]+(e[2]?": "+e[2]:"")).join(" / "):"",p[9].fz?"주의: "+p[9].fz:""].filter(Boolean).join(" · ");
       const nq=encodeURIComponent(p[3]+" "+D[S.region].sgg[p[6]].n);
-      rows.push(new d.TableRow({children:[cell([T(hm(it.t))],12),cell([T(p[3],{bold:true})],38),cell([T(memo)],32),cell([new d.ExternalHyperlink({link:`https://map.naver.com/p/search/${nq}`,children:[T("네이버 지도",{color:"2F7A6A",underline:{}})]})],18)]}))});
+      rows.push(new d.TableRow({children:[cell([T(hm(it.t))],9),cell(pic(p),21),cell([T(p[3],{bold:true})],27),cell([T(memo)],31),cell([new d.ExternalHyperlink({link:`https://map.naver.com/p/search/${nq}`,children:[T("네이버 지도",{color:"2F7A6A",underline:{}})]})],12)]}))});
     K.push(new d.Table({width:{size:100,type:d.WidthType.PERCENTAGE},rows}))});
-  K.push(new d.Paragraph({spacing:{before:300},children:[T("장소 © OpenStreetMap 기여자 · 맛집 순위 한국관광공사 대한민국 구석구석 맛집차트(티맵 내비게이션 데이터) · 이동시간은 거리로 추정한 값입니다.",{size:16,color:"5D6B64"})]}));
+  K.push(new d.Paragraph({spacing:{before:300},children:[T("사진 한국관광공사 TourAPI(공공누리) · 장소 © OpenStreetMap 기여자 · 맛집 순위 한국관광공사 대한민국 구석구석 맛집차트(티맵 내비게이션 데이터) · 이동시간은 거리로 추정한 값입니다.",{size:16,color:"5D6B64"})]}));
   const doc=new d.Document({creator:"EJ",title:$("#title").textContent,sections:[{properties:{page:{margin:{top:900,bottom:900,left:900,right:900}}},children:K}]});
   const blob=await d.Packer.toBlob(doc);const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=($("#title").textContent||"일정").replace(/[\\/:*?"<>|\s]+/g,"_")+".docx";document.body.appendChild(a);a.click();a.remove();toast("Word 파일을 내려받았습니다")}
 /* ---------- 내 일정 ---------- */
