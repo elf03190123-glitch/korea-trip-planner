@@ -58,7 +58,7 @@ aside.form{background:var(--surface);border-right:1px solid var(--line);padding:
 select,input[type=date],input[type=time]{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:9px 11px;width:100%;min-width:0}
 .seg{display:flex;background:var(--sunk);border-radius:12px;padding:3px;gap:3px}
 .seg button{flex:1;border:0;background:none;border-radius:9px;padding:8px 6px;cursor:pointer;font-size:14px;color:var(--muted);white-space:nowrap}
-.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.seg button[aria-disabled="true"]{opacity:.4}.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.1)}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 12px;font-size:13.5px;cursor:pointer}
 .chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
@@ -185,7 +185,7 @@ footer.src{font-size:12px;color:var(--muted);line-height:1.5}
     <div class="fld"><span class="lb">기간</span><div class="step"><button type="button" data-st="n:-1" aria-label="하루 줄이기">−</button><output id="nOut"></output><button type="button" data-st="n:1" aria-label="하루 늘리기">+</button></div></div>
     <div class="fld"><span class="lb">인원 (성인 / 아동)</span><div class="row2" style="gap:6px"><div class="step"><button type="button" data-st="a:-1" aria-label="성인 줄이기">−</button><output id="aOut"></output><button type="button" data-st="a:1" aria-label="성인 늘리기">+</button></div><div class="step"><button type="button" data-st="k:-1" aria-label="아동 줄이기">−</button><output id="kOut"></output><button type="button" data-st="k:1" aria-label="아동 늘리기">+</button></div></div></div>
   </div>
-  <div class="fld"><span class="lb">교통편</span><div class="seg" id="mode" role="group" aria-label="교통편"><button type="button" data-v="car">자가용</button><button type="button" data-v="train">KTX·기차</button><button type="button" data-v="bus">고속·시외버스</button></div>
+  <div class="fld"><span class="lb">교통편</span><div class="seg" id="mode" role="group" aria-label="교통편"><button type="button" data-v="car">자가용</button><button type="button" data-v="train">KTX·기차</button><button type="button" data-v="metro">전철</button><button type="button" data-v="bus">고속·시외버스</button></div>
     <p class="hint" id="modeHint"></p></div>
   <div class="fld"><span class="lb">일정 밀도</span><div class="seg" id="pace" role="group" aria-label="일정 밀도"><button type="button" data-v="2">여유롭게</button><button type="button" data-v="3">보통</button><button type="button" data-v="4">알차게</button></div></div>
   <div class="fld"><span class="lb">여행 스타일 (여러 개)</span><div class="chips" id="styles"></div><p class="hint" id="styHint" style="margin:6px 0 0"></p><div class="works" id="worksBox" hidden></div><div class="works" id="fworksBox" hidden></div></div>
@@ -269,9 +269,22 @@ const JEJU_AP=[33.5066,126.4929];
 const AIR={서울:["김포공항",[37.5583,126.7906],65],인천:["김포공항",[37.5583,126.7906],65],수원:["김포공항",[37.5583,126.7906],65],청주:["청주공항",[36.7166,127.4991],60],대전:["청주공항",[36.7166,127.4991],60],
   대구:["대구공항",[35.8941,128.6588],55],부산:["김해공항",[35.1795,128.9382],55],창원:["김해공항",[35.1795,128.9382],55],울산:["울산공항",[35.5935,129.3518],55],포항:["포항경주공항",[35.9879,129.4204],60],
   광주:["광주공항",[35.1264,126.8089],50],전주:["군산공항",[35.9038,126.6158],50],강릉:["양양공항",[38.0613,128.6692],65]};
+// 전철(2026-12-20 EJ 요청 「전철만 추가」): 출발 도시와 같은 전철권의 시·군·구만 일정에 넣는다. 시간은 거리로 추정
+const METRO=[{n:"수도권 전철",o:["서울","인천","수원"],s:{"11":"*","28":["검단구","계양구","남동구","미추홀구","부평구","서해구","연수구","영종구","제물포구"],
+    "41":["가평군","고양시","과천시","광명시","광주시","구리시","군포시","김포시","남양주시","동두천시","부천시","성남시","수원시","시흥시","안산시","안양시","양주시","양평군","여주시","연천군","오산시","용인시","의왕시","의정부시","이천시","파주시","평택시","하남시","화성시"],
+    "51":["춘천시"],"44":["천안시","아산시"]}},
+  {n:"부산 도시철도·동해선",o:["부산","울산"],s:{"48":["부산 강서구","부산 금정구","부산 기장군","부산 남구","부산 동구","부산 동래구","부산 부산진구","부산 북구","부산 사상구","부산 사하구","부산 서구","부산 수영구","부산 연제구","부산 영도구","부산 중구","부산 해운대구","김해시","양산시"],"31":["울산 남구","울산 울주군"]}},
+  {n:"대구 도시철도·대경선",o:["대구"],s:{"27a":["대구 남구","대구 달서구","대구 달성군","대구 동구","대구 북구","대구 서구","대구 수성구","대구 중구"],"47":["경산시","구미시","칠곡군"]}},
+  {n:"대전 도시철도",o:["대전"],s:{"30":["대전 동구","대전 중구","대전 서구","대전 유성구"]}},
+  {n:"광주 도시철도",o:["광주"],s:{"46":["광주 동구","광주 서구","광주 남구","광주 광산구"]}}];
+const metroNet=o=>METRO.find(m=>m.o.includes(o)),metroOK=(o,sg)=>{const m=metroNet(o),l=m&&m.s[sg.f];return !!l&&(l==="*"||l.includes(sg.n))};
+const metroMin=(a,b)=>{const d=km(a,b);return r5(d*1.3/(d>60?50:d>40?45:d>15?38:28)*60+15)};
+function metroWhy(){const data=D[S.region];if(!metroNet(S.origin))return `${S.origin}에는 전철이 없어요. 전철은 서울·인천·수원·부산·울산·대구·대전·광주에서 출발할 때 고를 수 있어요.`;
+  if(data&&!data.sgg.some(sg=>metroOK(S.origin,sg)))return `${S.origin}에서 ${regionName()} 쪽은 전철로 갈 수 없어요. KTX·기차나 버스를 골라 주세요.`;return ""}
 function access(origin,target,mode){const O=ORIGINS[origin],data=D[S.region];
   if(S.region==="50"){const A=AIR[origin]||AIR.서울;const toAir=localMin(O,A[1],mode==="car"?"car":"pt");  // 제주: 출발 도시 공항 → 제주공항
     return {kind:"flight",from:origin,hub:"제주공항",hubLL:JEJU_AP,air:A[0],fly:A[2],min:r5(toAir+60+A[2]),links:[["항공권 검색","https://flight.naver.com/"],...(mode==="car"?[["제주 렌터카 검색",`https://search.naver.com/search.naver?query=${encodeURIComponent("제주 렌터카")}`]]:[])]}}
+  if(mode==="metro"){const net=metroNet(origin);return {kind:"metro",from:origin,net:net?net.n:"전철",hub:null,hubLL:target,min:metroMin(O,target),km:Math.round(km(O,target)*1.3),links:[["카카오맵 대중교통 길찾기",`https://map.kakao.com/link/by/traffic/${encodeURIComponent(origin)},${O[0]},${O[1]}/${encodeURIComponent("도착지")},${target[0]},${target[1]}`]]}}
   const near50=km(O,target)<(mode==="car"?28:50);let trainFaster=false;
   if(near50&&mode==="train"){const [tb,add]=trainTable(origin);const lm=localMin(O,target,"pt");for(const [nm,lv,la,ln] of data.stations){const t=tb[nm];if(t!=null&&t+add+localMin([la,ln],target,"pt")+15<lm)trainFaster=true}}
   if(near50&&!trainFaster){const m=localMin(O,target,mode==="car"?"car":"pt");return {kind:"local",from:origin,hub:null,hubLL:O,min:m,km:Math.round(km(O,target)*1.3),links:mode==="car"?[["카카오맵 길찾기",`https://map.kakao.com/link/to/${encodeURIComponent("도착지")},${target[0]},${target[1]}`]]:[]}}
@@ -320,7 +333,8 @@ function generate(){const data=D[S.region],P=data.places,rand=rng(S.seed+1),jit=
   // 고른 문학 작품: 배경지가 있는 시·군을 고른 시·군에 더하고, 배경지는 가까워도(0.45km 안) 따로 들른다
   const wsel=new Set((S.works||[]).filter(id=>S.styles.includes(isFilmId(id)?"film":"lit"))),isW=p=>!!((p[9].lw&&wsel.has(p[9].lw))||(p[9].fw&&p[9].fw.some(x=>wsel.has(x))));
   if(wsel.size)P.forEach(p=>{if(isW(p)&&!bases.includes(p[6]))bases.push(p[6])});
-  if(!bases.length){const rank=data.sgg.map((s,i)=>[sgScore(i)+jit()*3,i]).sort((a,b)=>b[0]-a[0]);bases=[rank[0][1]];
+  const mOK=i=>S.mode!=="metro"||metroOK(S.origin,data.sgg[i]);bases=bases.filter(mOK);  // 전철: 닿지 않는 시·군은 뺀다
+  if(!bases.length){const rank=data.sgg.map((s,i)=>[sgScore(i)+jit()*3,i]).filter(([,i])=>mOK(i)).sort((a,b)=>b[0]-a[0]);bases=[rank[0][1]];
     if(S.n>=3){const c0=data.sgg[bases[0]].c;const nb=rank.slice(1).find(([,i])=>km(c0,data.sgg[i].c)<75);if(nb)bases.push(nb[1])}
     // 큰 지역을 여러 개 골랐으면 지역마다 가장 좋은 시·군 하나씩(날 수까지)
     const rf=regionFiles(),grs=GROUPS.filter(g=>g[2].some(f=>rf.includes(f)));
@@ -358,7 +372,7 @@ function generate(){const data=D[S.region],P=data.places,rand=rng(S.seed+1),jit=
     let nW=0;if(wsel.size){let t=dEnd-arr-(arr<15*60?60:0);for(const p of P.filter(p=>isW(p)&&!used.has(p[0])&&(gset.size?gset.has(p[6]):p[6]===b)).sort((x,y)=>eff(y)-eff(x))){t-=(p[8]||45)+15;if(t<0||nW>=8)break;nW++}}
     const cnt=Math.max(Math.min(pace,fit),grp.length,nW);
     const radius=(pub?18:38)*(foodMode?1.6:1),anchorC=hotel?ll(hotel):data.sgg[b].c;
-    const endLL=d<S.n?anchorC:(back.kind==="local"?ORIGINS[S.origin]:(back.hubLL||ORIGINS[S.origin]));
+    const endLL=d<S.n?anchorC:(back.kind==="local"||back.kind==="metro"?ORIGINS[S.origin]:(back.hubLL||ORIGINS[S.origin]));
     // 고른 시·군이 있으면 그 안에서만(그날 거점 우선). 모자랄 때만 주변으로
     const inB=p=>sightOK(p)&&!used.has(p[0])&&!near(p);
     let pool=chosen.size?P.filter(p=>inB(p)&&gset.has(p[6])).map(p=>[E(p)+jit(),p]):[];
@@ -393,7 +407,7 @@ function pickMeal(at,cat,usedMeals,radius,next){const P=D[S.region].places,food=
 function schedule(plan){const mode=S.mode==="car"?"car":"pt",nDays=plan.days.length,usedMeals=new Set(plan.days.flatMap(d=>d.sights.flatMap(p=>[p[0],"b:"+p[3].split(/\s/)[0]])));
   const dw=p=>p[2]==="market"?75:p[1]==="cafe"?45:p[1]==="food"?50:(p[8]||60),lb=p=>p[2]==="market"?"전통시장":p[1]==="cafe"?"카페":p[1]==="food"?"맛집":"";const out=[];
   plan.days.forEach((day,di)=>{const items=[];let t,cur;
-    if(di===0){t=toMin(S.dep);const a=plan.there;items.push({kind:"move",t,txt:a.kind==="flight"?`${S.origin} → ${a.air} → 제주공항 · 비행기 약 ${dur(a.fly)} (공항 이동·탑승 수속 포함 약 ${dur(a.min)})${S.mode==="car"?" · 제주공항에서 렌터카":" · 제주 안에서는 버스·택시"}`:a.kind==="local"?`${S.origin} 출발 · ${S.mode==="car"?"자가용":"지하철·버스"}`:a.kind==="car"?`${S.origin}에서 자가용 출발 · 약 ${dur(a.min)} (${a.km}km)`:a.kind==="train"?`${S.origin}${a.via?" ("+a.via+" 경유)":""} → ${a.hub} · 기차 약 ${dur(a.min)}`:`${S.origin} → ${a.hub} · 버스 약 ${dur(a.min)}${a.fallback?" (기차 직행이 없어 버스로 안내)":""}`,links:a.links});
+    if(di===0){t=toMin(S.dep);const a=plan.there;items.push({kind:"move",t,txt:a.kind==="flight"?`${S.origin} → ${a.air} → 제주공항 · 비행기 약 ${dur(a.fly)} (공항 이동·탑승 수속 포함 약 ${dur(a.min)})${S.mode==="car"?" · 제주공항에서 렌터카":" · 제주 안에서는 버스·택시"}`:a.kind==="local"?`${S.origin} 출발 · ${S.mode==="car"?"자가용":"지하철·버스"}`:a.kind==="metro"?`${S.origin}에서 전철 출발 · 약 ${dur(a.min)} (${a.net}, 갈아타기 포함 추정)`:a.kind==="car"?`${S.origin}에서 자가용 출발 · 약 ${dur(a.min)} (${a.km}km)`:a.kind==="train"?`${S.origin}${a.via?" ("+a.via+" 경유)":""} → ${a.hub} · 기차 약 ${dur(a.min)}`:`${S.origin} → ${a.hub} · 버스 약 ${dur(a.min)}${a.fallback?" (기차 직행이 없어 버스로 안내)":""}`,links:a.links});
       t+=a.kind==="local"?0:a.min+(a.kind==="car"?0:15);cur=a.kind==="local"?day.start:(a.hubLL||day.start)}
     else{t=9*60+30;cur=day.start}
     let lunch=false,lastLL=cur;const dropped=[];const end=di===nDays-1?Math.max(toMin("15:00"),Math.min(toMin("17:00"),24*60-plan.back.min-60)):toMin("18:00");
@@ -410,9 +424,9 @@ function schedule(plan){const mode=S.mode==="car"?"car":"pt",nDays=plan.days.len
       t=Math.max(t,18*60);if(dn){const mv=localMin(lastLL,ll(dn),mode);items.push({kind:"meal",t,p:dn,label:"저녁",mv,dwell:75});t+=75;lastLL=ll(dn)}
       if(h){const mv=localMin(lastLL,ll(h),mode);t+=mv;items.push({kind:"stay",t,p:h,mv});if(S.stay==="hanok"&&h[2]!=="hanok"&&h[2]!=="my")items.push({kind:"note",t,txt:"이 근처(25km 안)에는 관광공사에 등록된 한옥스테이가 없어 호텔·리조트로 대신했습니다."})}
       else items.push({kind:"note",t,txt:"이 지역에서 조건에 맞는 숙소를 찾지 못했습니다. 숙소 기준을 ‘게스트하우스·한옥 포함’으로 바꿔 보세요."})}
-    else{const b=plan.back,loc=b.kind==="local";const mv=loc?0:(b.hubLL?localMin(lastLL,b.hubLL,mode):0);t+=mv;const bm=loc?localMin(lastLL,b.hubLL,mode):b.min;
-      items.push({kind:"move",t,txt:loc?`${S.origin}(으)로 귀가 · ${S.mode==="car"?"자가용":"지하철·버스"} 약 ${dur(bm)}`:b.kind==="flight"?`제주공항 → ${b.air} · 비행기 약 ${dur(b.fly)} → ${S.origin} (수속·이동 포함 약 ${dur(b.min)})`:b.kind==="car"?`${S.origin}(으)로 출발 · 약 ${dur(b.min)}`:`${b.hub}에서 ${S.origin}(으)로 · ${b.kind==="train"?"기차":"버스"} 약 ${dur(b.min)}`,links:b.links});
-      items.push({kind:"move",t:t+bm+(b.kind==="car"||loc?0:15),txt:`${S.origin} 도착 (예상)`})}
+    else{const b=plan.back,met=b.kind==="metro",loc=b.kind==="local";const mv=loc||met?0:(b.hubLL?localMin(lastLL,b.hubLL,mode):0);t+=mv;const bm=loc?localMin(lastLL,b.hubLL,mode):met?metroMin(lastLL,ORIGINS[S.origin]):b.min;
+      items.push({kind:"move",t,txt:met?`${S.origin}(으)로 귀가 · 전철 약 ${dur(bm)}`:loc?`${S.origin}(으)로 귀가 · ${S.mode==="car"?"자가용":"지하철·버스"} 약 ${dur(bm)}`:b.kind==="flight"?`제주공항 → ${b.air} · 비행기 약 ${dur(b.fly)} → ${S.origin} (수속·이동 포함 약 ${dur(b.min)})`:b.kind==="car"?`${S.origin}(으)로 출발 · 약 ${dur(b.min)}`:`${b.hub}에서 ${S.origin}(으)로 · ${b.kind==="train"?"기차":"버스"} 약 ${dur(b.min)}`,links:b.links});
+      items.push({kind:"move",t:t+bm+(b.kind==="car"||loc||met?0:15),txt:`${S.origin} 도착 (예상)`})}
     out.push(items)});
   return out}
 
@@ -428,7 +442,7 @@ function dayName(plan,di){const data=plan.data,c={};(plan.sched&&plan.sched[di]|
 function render(){const plan=PLAN,sch=plan.sched,data=plan.data,nD=plan.days.length;
   const bn=[...new Set(plan.days.flatMap((d,di)=>dayName(plan,di).split(" · ")))].slice(0,4);
   $("#title").textContent=`${bn.join(" · ")} ${S.n?`${S.n}박 ${nD}일`:"당일치기"}`;
-  $("#meta").textContent=[`${S.origin} 출발`,S.date?new Date(S.date+"T00:00").toLocaleDateString("ko-KR",{month:"long",day:"numeric",weekday:"short"}):"",`성인 ${S.a}${S.k?` · 아동 ${S.k}`:""}`,{car:"자가용",train:"KTX·기차",bus:"고속·시외버스"}[S.mode],S.styles.map(s=>STYLE.find(x=>x[0]===s)[1]).join("·")].filter(Boolean).join(" · ");
+  $("#meta").textContent=[`${S.origin} 출발`,S.date?new Date(S.date+"T00:00").toLocaleDateString("ko-KR",{month:"long",day:"numeric",weekday:"short"}):"",`성인 ${S.a}${S.k?` · 아동 ${S.k}`:""}`,{car:"자가용",train:"KTX·기차",metro:"전철",bus:"고속·시외버스"}[S.mode],S.styles.map(s=>STYLE.find(x=>x[0]===s)[1]).join("·")].filter(Boolean).join(" · ");
   let no=0;const H=[];
   sch.forEach((items,di)=>{const dc=dcol(di),date=S.date?new Date(new Date(S.date+"T00:00").getTime()+di*864e5).toLocaleDateString("ko-KR",{month:"numeric",day:"numeric",weekday:"short"}):"";
     H.push(`<section class="card day" style="--dc:${dc}"><div class="dayhead"><span class="dnum">DAY ${di+1}</span><h3>${esc(dayName(plan,di))}</h3><span class="sub">${esc(date)}</span></div>`);
@@ -439,7 +453,7 @@ function render(){const plan=PLAN,sch=plan.sched,data=plan.data,nD=plan.days.len
         <div class="ln">${placeLinks(p)}${p[2]==="my"?`<button type="button" data-mystay="${di}">숙소 바꾸기</button>`:it.kind==="stay"?`<button type="button" data-swap="${di}:${ii}">다른 추천 숙소</button><button type="button" data-mystay="${di}">내 숙소 입력</button>`:`<button type="button" data-swap="${di}:${ii}">다른 곳으로</button>`}</div></div></div>`)});
     H.push(`</section>`)});
   const a=plan.there;
-  $("#days").innerHTML=staysHTML()+`${S.mode!=="car"?`<div class="note">기차·버스 시간은 거리로 추정한 값입니다. 실제 시간표는 예매 사이트에서 확인하세요. 여행지 안 이동은 택시·시내버스 기준입니다.</div>`:""}`+H.join("")+
+  $("#days").innerHTML=staysHTML()+`${S.mode!=="car"?`<div class="note">${S.mode==="metro"?"전철 시간은 거리로 추정한 값입니다. 실제 경로는 카카오맵 대중교통 길찾기에서 확인하세요.":"기차·버스 시간은 거리로 추정한 값입니다. 실제 시간표는 예매 사이트에서 확인하세요."} 여행지 안 이동은 택시·시내버스 기준입니다.</div>`:""}`+H.join("")+
     `<div class="note">식당·카페는 한국관광공사 맛집차트(티맵 내비게이션 검색 순위${D[S.region].foodBase?`, ${D[S.region].foodBase.slice(0,4)}년 ${+D[S.region].foodBase.slice(4)}월 기준`:""}) 식당을 먼저 고르고, 근처에 없으면 OpenStreetMap에 등록된 곳으로 채웁니다. 영업시간·메뉴는 ‘네이버 지도’ 링크에서 확인하세요.</div>`;
   $("#empty").hidden=true;$("#result").hidden=false;$("#shNative").hidden=!navigator.share;drawMap();writeHash();refreshInfoTab()}
 /* ---------- 사진·소개 탭 (data/info/<파일>.json: 장소 id → 관광공사 사진·소개) ---------- */
@@ -517,14 +531,15 @@ function swap(di,ii){const it=PLAN.sched[di][ii],P=D[S.region].places,p=it.p;if(
 function paint(){
   $("#origin").innerHTML=Object.keys(ORIGINS).map(o=>`<option ${S.origin===o?"selected":""}>${o}</option>`).join("");
   $("#nOut").textContent=S.n?`${S.n}박 ${S.n+1}일`:"당일치기";$("#aOut").textContent=`성인 ${S.a}`;$("#kOut").textContent=`아동 ${S.k}`;
-  $$("#mode button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===S.mode));$$("#pace button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===S.pace));$$("#stay button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===S.stay));
+  if(S.mode==="metro"&&D[S.region]&&metroWhy()){S.mode="train";toast("전철로 갈 수 없는 지역이라 교통편을 KTX·기차로 바꿨습니다")}
+  $$("#mode button").forEach(b=>{b.setAttribute("aria-pressed",b.dataset.v===S.mode);if(b.dataset.v==="metro"){const w=metroWhy();b.setAttribute("aria-disabled",!!w);b.title=w||"출발 도시와 같은 전철권의 시·군만 넣습니다"}});$$("#pace button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===S.pace));$$("#stay button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===S.stay));
   $("#styles").innerHTML=STYLE.map(([k,l])=>`<button type="button" class="chip" data-sty="${k}" aria-pressed="${S.styles.includes(k)}">${l}</button>`).join("");
   $("#styHint").textContent=!S.styles.length?"하나 이상 골라 주세요.":isFoodMode()?`먹거리 여행: ${[S.styles.includes("market")?"전통시장":"",S.styles.includes("cafe")?"카페":"",S.styles.includes("food")&&!S.styles.includes("cafe")&&!S.styles.includes("market")?"맛집차트 식당":""].filter(Boolean).join("·")}만 들릅니다(점심·저녁은 맛집차트 식당).`:["food","cafe","market"].some(x=>S.styles.includes(x))?"관광지 중심 + 고른 먹거리. 먹거리만 원하면 맛집·카페·전통시장만 남겨 두세요.":"관광지 중심으로 짭니다.";
   paintWorks();paintFilmWorks();
   const data=D[S.region];const rf=regionFiles();$("#regions").innerHTML=GROUPS.map(([k,l,fs])=>`<button type="button" class="chip" data-grp="${k}" aria-pressed="${fs.some(f=>rf.includes(f))}">${l}</button>`).join("");
   $("#sggs").innerHTML=data?data.sgg.map((s,i)=>`${rf.length>1&&(i===0||data.sgg[i-1].f!==s.f)?`<span class="sgh">${esc(FILE_NAME[s.f]||"")}</span>`:""}<button type="button" class="chip" data-sgg="${esc(s.n)}" aria-pressed="${S.sggs.includes(s.n)}">${esc(s.n.replace(/(시|군)$/,""))}</button>`).join(""):"불러오는 중…";
   $("#date").value=S.date;$("#dep").value=S.dep;
-  $("#modeHint").textContent={car:"출발 도시에서 바로 운전해 가는 일정입니다.",train:"가까운 KTX·기차역에 내려 택시·버스로 다니는 일정입니다.",bus:"가까운 고속·시외버스 터미널에 내려 택시·버스로 다니는 일정입니다."}[S.mode];
+  $("#modeHint").textContent={car:"출발 도시에서 바로 운전해 가는 일정입니다.",train:"가까운 KTX·기차역에 내려 택시·버스로 다니는 일정입니다.",metro:"전철로 오가는 일정입니다. 출발 도시와 같은 전철권(수도권·부산·대구·대전·광주)의 시·군만 넣습니다.",bus:"가까운 고속·시외버스 터미널에 내려 택시·버스로 다니는 일정입니다."}[S.mode]+(S.mode==="metro"&&D[S.region]?(()=>{const no=S.sggs.filter(n=>{const sg=D[S.region].sgg.find(x=>x.n===n);return sg&&!metroOK(S.origin,sg)});return no.length?` 고른 시·군 중 ${no.join("·")}에는 전철이 닿지 않아 일정에서 빠집니다.`:""})():"");
   paintSaved()}
 function markStale(){if(PLAN&&!$("#result").hidden)$("#stale").hidden=false}
 function dropMy(){if((S.my||[]).some(Boolean)){S.my=[];toast("직접 넣은 숙소는 지웠습니다. 일정을 만든 뒤 다시 넣어 주세요")}}
@@ -532,7 +547,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)r
   if(b.dataset.nat!==undefined){S.nat=b.dataset.nat;paint();return}
   if(b.closest("aside.form")&&b.id!=="go")markStale();
   if(b.dataset.st){if(b.dataset.st.startsWith("n:"))dropMy();const [k,d]=b.dataset.st.split(":");const lim={n:[0,6],a:[1,20],k:[0,10]}[k];S[k]=Math.min(lim[1],Math.max(lim[0],S[k]+ +d));paint();return}
-  if(b.closest("#mode")){S.mode=b.dataset.v;paint();return}if(b.closest("#pace")){S.pace=b.dataset.v;paint();return}if(b.closest("#stay")){S.stay=b.dataset.v;paint();return}
+  if(b.closest("#mode")){if(b.dataset.v==="metro"&&metroWhy()){toast(metroWhy());return}S.mode=b.dataset.v;paint();return}if(b.closest("#pace")){S.pace=b.dataset.v;paint();return}if(b.closest("#stay")){S.stay=b.dataset.v;paint();return}
   if(b.dataset.wall){S.works=(S.works||[]).filter(id=>!isFilmId(id));markStale();paint();return}
   if(b.dataset.work){const id=b.dataset.work,w=WORKS.find(x=>x.id===id);if(!w)return;
     if(b.dataset.wother){const g=GROUPS.find(g=>g[2].includes(w.at[0][0]));markStale();setRegion(g[2]).then(()=>{S.works=[id];paint()});toast(`「${w.t}」을(를) 골라 여행 지역을 ${g[1]}(으)로 바꿨습니다`);return}
@@ -673,7 +688,7 @@ async function run(scroll){if(!D[S.region]){toast("데이터를 불러오는 중
 function loadSaved(){try{return JSON.parse(localStorage.getItem("ktp-saved")||"[]")}catch{return []}}
 function paintSaved(){let L2=loadSaved();if(L2.some(x=>!x.id)){L2.forEach(x=>{if(!x.id)x.id=tripUid()});putSaved(L2)}
   $("#mineN").textContent=L2.length;$("#toMine").hidden=!L2.length;$("#toMine").textContent=`내 일정 ${L2.length}개 보기`;
-  const RN={"47":"경상북도","46":"전라남도·광주","41":"경기도"},MO={car:"자가용",train:"KTX·기차",bus:"고속·시외버스"};
+  const RN={"47":"경상북도","46":"전라남도·광주","41":"경기도"},MO={car:"자가용",train:"KTX·기차",metro:"전철",bus:"고속·시외버스"};
   $("#trips").innerHTML=L2.length?L2.map(x=>{const s=x.s||{},d=s.date?new Date(s.date+"T00:00").toLocaleDateString("ko-KR",{year:"numeric",month:"long",day:"numeric",weekday:"short"}):"";
     return `<article class="trip${CUR===x.id?" cur":""}"><input class="nm" data-tname="${esc(x.id)}" value="${esc(x.name)}" aria-label="일정 이름 (눌러서 바꾸기)">
      <div class="meta">${esc([RN[s.region]||"",s.n?`${s.n}박 ${s.n+1}일`:"당일치기",d,`${s.origin||""} 출발`,MO[s.mode]||"",`성인 ${s.a||0}${s.k?` · 아동 ${s.k}`:""}`].filter(Boolean).join(" · "))}</div>
