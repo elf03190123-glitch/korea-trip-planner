@@ -18,6 +18,7 @@
 
 범위 (2026-12-08 EJ: 「한도 다 쓰면 곤란해. 경남, 경북, 전라 지역만 우선. 나머지는 물어보면 그때 결정」):
   SCOPE(부산·경남 → 경북 → 대구 → 광주·전남 → 전북, EJ: 「부산도 경남에, 대구는 경북에」)만 받는다. 그 밖의 지역은 EJ 결정 전까지 받지 않는다.
+  2026-12-24 EJ 「범위 밖 전 지역 추가」 → 서울·인천·경기·강원·충남·대전세종·충북·울산·제주도 SCOPE 뒤에 붙임(13개 지역 전부).
   하루 호출은 기본 500회(관광공사 한도 약 1,000회의 절반)로 다른 작업 몫을 남긴다.
   SCOPE를 다 채우면 그 실행이 「선택 지역 모두 완료」로 멈추고 결과 보고에서 다음 지역을 EJ에게 묻는다.
 """
@@ -35,6 +36,16 @@ SCOPE = [
     ("27a", lambda n: True),  # 대구
     ("46", lambda n: True),   # 광주·전남
     ("52", lambda n: True),   # 전북
+    # 2026-12-24 EJ: 「범위 밖 전 지역 추가」 — 단계 순서는 그대로라 새 지역도 대표 명소부터, 맛집·기타는 그 뒤
+    ("11", lambda n: True),   # 서울
+    ("28", lambda n: True),   # 인천
+    ("41", lambda n: True),   # 경기
+    ("51", lambda n: True),   # 강원
+    ("44", lambda n: True),   # 충남
+    ("30", lambda n: True),   # 대전·세종
+    ("43", lambda n: True),   # 충북
+    ("31", lambda n: True),   # 울산
+    ("50", lambda n: True),   # 제주
 ]
 DEFAULT_BUDGET = 500
 INFO_DIR = os.path.join(ROOT, "docs", "data", "info")
@@ -82,10 +93,39 @@ def keywords(name, sgg=""):
     return seen
 
 
+REG_WORDS = ("서울", "부산", "대구", "인천", "광주", "대전", "울산", "세종", "경기", "강원", "충북", "충남", "전북", "전남", "경북", "경남", "제주")
+# 이름 일부만으로 다시 찾을 때 이 낱말 하나만으로는 짝짓지 않는다(떡 박물관 → 가회민화박물관 같은 오류)
+GENERIC = {"박물관", "미술관", "갤러리", "거리", "길", "문학관", "기념관", "전시관", "체험관", "공원", "국립공원", "마을", "성당", "교회",
+           "식당", "카페", "커피", "방앗간", "방사제", "방파제", "사랑채", "요사채", "지터", "별서", "떡볶이", "커피로스터스", "시장",
+           "해변", "해수욕장", "전망대", "테마존", "광장"}
+
+
+def strict_ok(kw, title, sgg=""):
+    """이름 일부(앞 단어·끝 단어·지점명 뺀 이름)로 찾았을 때만 쓰는 엄격한 짝짓기 (2026-12-24).
+    관광공사 제목 = [지역명] + 낱말 + [과·와·및… / ○○본점 / 본관 / 일원] 꼴일 때만 받는다.
+    「샤브20 성주점」이 끝 단어 「성주점」으로 「올리브영 경북성주점」을 잡던 오류(약 300곳)를 막는다."""
+    a, b = nk(kw), nk(title)
+    if not a:
+        return False
+    if a == b:
+        return True
+    if a.endswith("점") or a in GENERIC:
+        return False
+    m = b.find(a)
+    if m < 0:
+        return False
+    pre, post = b[:m], b[m + len(a):]
+    base = nk(re.sub(r"^(대구|울산|부산|광주|대전|인천) ", "", sgg))
+    base = re.sub(r"(특별자치)?(시|군|구)$", "", base) if len(base) > 2 else base
+    pre_ok = pre == "" or pre in REG_WORDS or (base and pre.startswith(base) and len(pre) <= len(base) + 1) or pre in nk(sgg)
+    post_ok = post == "" or re.match(r"(과|와|및)", post) is not None or re.fullmatch(r".{0,4}본점|본관|일원", post) is not None
+    return pre_ok and post_ok
+
+
 def best_match(p, sgg=""):
     name, la, ln = p[3], p[4], p[5]
     lim = 5.0 if NATURE.search(re.sub(r"\(.*?\)", "", name).strip()) else 2.0  # 산·섬 등은 관광공사 좌표가 입구라 멀 수 있음
-    for kw in keywords(name, sgg):
+    for i, kw in enumerate(keywords(name, sgg)):
         items, _ = T.call("searchKeyword2", numOfRows=30, pageNo=1, keyword=kw, arrange="A")
         best, bs = None, 0
         for it in items:
@@ -95,7 +135,10 @@ def best_match(p, sgg=""):
                 continue
             a, b = nk(kw), nk(it.get("title"))
             short_ok = b.endswith(a) or re.search(re.escape(a) + "(과|와|및)", b)  # 두 글자는 끝이 맞거나 「선릉과 정릉」처럼 이어질 때만(월성 ≠ 월성이랑)
-            sim = 3 if a == b else 2 if (a and b and ((a in b and (len(a) >= 3 or short_ok)) or (b in a and len(b) >= 3))) else 0
+            if i == 0:  # 이름 전체로 찾을 때는 예전 규칙
+                sim = 3 if a == b else 2 if (a and b and ((a in b and (len(a) >= 3 or short_ok)) or (b in a and len(b) >= 3))) else 0
+            else:       # 이름 일부로 찾을 때는 엄격하게
+                sim = 3 if a == b else 2 if strict_ok(kw, it.get("title"), sgg) else 0
             if sim == 0 or d > lim:
                 continue
             sc = sim - d
