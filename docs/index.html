@@ -48,8 +48,8 @@ body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:15px/1.
 button,input,select{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 a{color:var(--accent)}
-.app{display:grid;grid-template-columns:360px minmax(0,1fr);min-height:100vh}
-aside.form{background:var(--surface);border-right:1px solid var(--line);padding:24px 20px 32px;display:flex;flex-direction:column;gap:18px;position:sticky;top:0;height:100vh;overflow:auto}
+.app{display:grid;grid-template-columns:360px minmax(0,1fr);min-height:calc(100vh / var(--fz,1));zoom:var(--fz,1)}
+aside.form{background:var(--surface);border-right:1px solid var(--line);padding:24px 20px 32px;display:flex;flex-direction:column;gap:18px;position:sticky;top:0;height:calc(100vh / var(--fz,1));overflow:auto}
 .brand h1{margin:0;font:700 26px/1.25 var(--f-head);letter-spacing:-.01em}
 .brand p{margin:4px 0 0;color:var(--muted);font-size:13.5px}
 .fld{display:flex;flex-direction:column;gap:6px}
@@ -79,7 +79,7 @@ main{padding:24px clamp(16px,3vw,36px) 48px;min-width:0;display:flex;flex-direct
 .btn{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:7px 12px;cursor:pointer;font-size:13.5px;text-decoration:none;color:inherit;display:inline-flex;align-items:center;gap:4px}
 .btn.pri{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:600}
 .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:16px;align-items:start}
-.mapbox{position:sticky;top:16px;height:calc(100vh - 32px);min-height:420px;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--sunk)}
+.mapbox{position:sticky;top:16px;height:calc(100vh / var(--fz,1) - 32px);min-height:420px;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--sunk)}
 #map{position:absolute;inset:0}
 .days{display:flex;flex-direction:column;gap:14px;min-width:0}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 16px 10px}
@@ -174,6 +174,12 @@ footer.src{font-size:12px;color:var(--muted);line-height:1.5}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 /* 언어 선택(2026-12-22 EJ): 평소엔 알약 단추 1개, 누르면 언어별 알약으로 펼침 */
 .brand{display:flex;align-items:flex-start;gap:10px}.brand .bt{flex:1;min-width:0}
+.btools{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.fs{display:inline-grid;grid-auto-flow:column;grid-auto-columns:minmax(30px,auto);border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--surface);zoom:calc(1 / var(--fz,1))}
+.fs button{font-weight:700;color:var(--muted);background:transparent;border:0;border-radius:0;padding:0 9px;min-height:28px;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.fs button+button{border-left:1px solid var(--line)}.fs button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.fs button:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
+@media print{.fs{display:none}.app{zoom:1}}
 .lpill{flex:none;margin-top:3px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 11px;font-size:13px;cursor:pointer;white-space:nowrap;color:var(--ink)}
 .lpill[aria-expanded="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}.lpill .car{font-size:10px;margin-left:1px}
 .langs{display:flex;flex-wrap:wrap;gap:6px;margin-top:-8px;padding:8px;background:var(--bg);border:1px solid var(--line);border-radius:12px}.langs[hidden]{display:none}
@@ -195,7 +201,7 @@ html:not([lang="ko"]) .seg button{white-space:normal;line-height:1.25}html:not([
 <div class="app">
 <aside class="form" aria-label="여행 조건">
   <div class="brand"><div class="bt"><h1>국내여행 플래너</h1><p>조건을 고르면 관광지·식당·숙소를 이어 일정을 짜 드립니다.</p></div>
-    <button type="button" class="lpill" id="langBtn" aria-expanded="false" aria-controls="langs" title="언어 · Language" translate="no"><span aria-hidden="true">🌐</span> <span id="langNow">한국어</span> <span class="car" aria-hidden="true">▾</span></button></div>
+    <div class="btools"><button type="button" class="lpill" id="langBtn" aria-expanded="false" aria-controls="langs" title="언어 · Language" translate="no"><span aria-hidden="true">🌐</span> <span id="langNow">한국어</span> <span class="car" aria-hidden="true">▾</span></button><div class="fs" id="fs" role="group" aria-label="글자 크기"></div></div></div>
   <div class="langs" id="langs" role="group" aria-label="언어 · Language" translate="no" hidden></div>
   <div class="row2">
     <div class="fld"><label for="origin">출발지</label><select id="origin"></select></div>
@@ -597,6 +603,14 @@ function paintFood(){if(!PLAN||!FLIST.length)return;const b=FLIST[0].base||"";
   const col=(t,a)=>`<div><h4>${t}<small>외지인 TOP${a.length}</small></h4>${a.length?`<ol class="flist">${a.map(li).join("")}</ol>`:`<p class="hint">순위가 없습니다.</p>`}</div>`;
   $("#foodBody").innerHTML=`<section class="fsg"><h3>${esc(x.n)}</h3><div class="ftwo">${col("맛집",x.food)}${col("카페·빵",x.cafe)}</div></section>`}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-fsg]");if(!b)return;FSEL=b.dataset.fsg;paintFood()});
+/* 글자 크기 3단계(2026-12-26 EJ: 「알약 3단계, 지금 크기가 가장 작은 글자」): 한 알약 안의 '가' 세 칸. .app 전체를 zoom해 표·지도도 함께 커짐. 고른 단계는 이 브라우저에 기억 */
+const FZ=[1,1.15,1.3],FG=[12,15,18],FN=["작게(기본)","크게","아주 크게"];let FZI=0;
+try{const v=parseInt(localStorage.getItem("ktp-fs"),10);if(v>=0&&v<FZ.length)FZI=v}catch{}
+function drawFs(){document.documentElement.style.setProperty("--fz",FZ[FZI]);
+  $("#fs").innerHTML=FZ.map((z,i)=>`<button type="button" data-fz="${i}" style="font-size:${FG[i]}px" aria-pressed="${i===FZI}" title="글자 ${FN[i]}" aria-label="글자 ${FN[i]}"><span translate="no" lang="ko">가</span></button>`).join("");
+  if(typeof MAP!=="undefined"&&MAP)setTimeout(()=>MAP.invalidateSize(),60)}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-fz]");if(!b)return;FZI=+b.dataset.fz;try{localStorage.setItem("ktp-fs",FZI)}catch{}drawFs();track("font_size",{step:FZI+1})});
+drawFs();
 function drawMap(){if(!MAP){MAP=L.map("map",{zoomSnap:.5});L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 기여자'}).addTo(MAP);LAYER=L.layerGroup().addTo(MAP)}
   LAYER.clearLayers();const all=[];
   PLAN.sched.forEach((items,di)=>{const dc=dcol(di),pts=[];items.forEach(it=>{if(!it.p)return;const p=it.p,q=ll(p);pts.push(q);all.push(q);
