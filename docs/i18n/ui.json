@@ -44,6 +44,12 @@
 ["내 일정 보기", "View my trips", "マイ旅程を見る", "查看我的行程", "查看我的行程", "Ver mis viajes"],
 ["화면", "Views", "画面", "页面", "頁面", "Vistas"],
 ["사진·소개", "Photos & info", "写真・紹介", "照片·介绍", "照片·介紹", "Fotos e info"],
+["맛집·카페", "Eats & cafés", "グルメ・カフェ", "美食·咖啡馆", "美食·咖啡館", "Comida y cafés"],
+["카페·빵", "Cafés & bakeries", "カフェ・ベーカリー", "咖啡馆·面包店", "咖啡館·麵包店", "Cafés y panaderías"],
+["일정에 있음", "In your trip", "旅程に含む", "已在行程中", "已在行程中", "En tu viaje"],
+["구석구석", "VisitKorea", "韓国観光公社", "韩国观光公社", "韓國觀光公社", "VisitKorea"],
+["순위가 없습니다.", "No ranking yet.", "順位がありません。", "暂无排名。", "暫無排名。", "Sin ranking."],
+["출처: 한국관광공사 대한민국 구석구석 맛집차트(티맵 내비게이션 데이터). 영업시간·메뉴는 네이버 지도에서 확인하세요.", "Source: KTO VisitKorea Restaurant Chart (T map navigation data). Check hours and menus on Naver Map.", "出典：韓国観光公社「大韓民国グソクグソク」グルメチャート（Tmapナビデータ）。営業時間・メニューはNAVERマップでご確認ください。", "来源：韩国观光公社「大韩民国角角落落」美食榜（T map导航数据）。营业时间·菜单请在Naver地图确认。", "來源：韓國觀光公社「大韓民國角角落落」美食榜（T map導航數據）。營業時間·菜單請在Naver地圖確認。", "Fuente: KTO VisitKorea Restaurant Chart (datos de navegación T map). Consulta horarios y menús en Naver Map."],
 ["내 일정", "My trips", "マイ旅程", "我的行程", "我的行程", "Mis viajes"],
 ["짜 둔 일정의 장소를 순서대로 사진과 소개로 보여 줍니다. 사진·소개: 한국관광공사 TourAPI(공공누리). 내용이 실제와 다를 수 있으니 방문 전 확인하세요.", "Shows the places in your itinerary in order, with photos and descriptions. Photos & text: Korea Tourism Organization TourAPI (KOGL). Details may have changed, so please check before you go. Descriptions without a translation are shown in Korean.", "旅程の場所を順番に写真と紹介で表示します。写真・紹介：韓国観光公社 TourAPI（公共ヌリ）。実際と異なる場合があるため、訪問前にご確認ください。翻訳のない紹介文は韓国語で表示されます。", "按顺序以照片和介绍展示行程中的地点。照片·介绍：韩国观光公社 TourAPI（公共Nuri）。内容可能与实际不同，出发前请再次确认。没有译文的介绍以韩文显示。", "依序以照片和介紹展示行程中的地點。照片·介紹：韓國觀光公社 TourAPI（公共Nuri）。內容可能與實際不同，出發前請再次確認。沒有譯文的介紹以韓文顯示。", "Muestra en orden los lugares de tu itinerario con fotos y descripciones. Fotos y textos: Organización de Turismo de Corea, TourAPI (KOGL). La información puede haber cambiado; compruébala antes de ir. Las descripciones sin traducción se muestran en coreano."],
 ["전체 파일로 내보내기", "Export all to file", "すべてファイルに書き出す", "全部导出为文件", "全部匯出為檔案", "Exportar todo a archivo"],
@@ -378,6 +384,8 @@
 ["맛집 순위 한국관광공사 대한민국 구석구석 맛집차트(티맵 내비게이션 데이터)", "Restaurant ranking: Korea Tourism Organization VISITKOREA Restaurant Chart (TMAP navigation data)", "グルメ順位：韓国観光公社「大韓民国ぐるぐる」グルメチャート（TMAPナビデータ）", "美食排名：韩国观光公社「大韩民国角角落落」美食榜（TMAP导航数据）", "美食排名：韓國觀光公社「大韓民國角角落落」美食榜（TMAP導航資料）", "Ranking de restaurantes: Organización de Turismo de Corea, Restaurant Chart de VISITKOREA (datos de navegación TMAP)"]
 ],
 "re": [
+["외지인 TOP(\\d+)", "Visitors' top {=1}", "外来客TOP{=1}", "外地游客TOP{=1}", "外地遊客TOP{=1}", "Top {=1} de visitantes"],
+["일정이 지나는 시·군·구의 한국관광공사 맛집차트 외지인 순위입니다\\((\\d{4})년 (\\d+)월 기준, 티맵 내비게이션 검색 순위\\)\\. 일정에 못 넣은 곳도 여기서 찾아보세요\\.", "Visitors' rankings from the KTO Restaurant Chart for each city and district on your trip ({=1}-{=2}, T map navigation search ranking). Find places that didn't fit into your itinerary here.", "旅程で通る市・郡・区の韓国観光公社グルメチャート外来客順位です（{=1}年{=2}月基準、Tmapナビ検索順位）。旅程に入りきらなかった店もここで探せます。", "这是行程经过的市·郡·区的韩国观光公社美食榜外地游客排名（{=1}年{=2}月，T map导航搜索排名）。没排进行程的店也可以在这里找。", "這是行程經過的市·郡·區的韓國觀光公社美食榜外地遊客排名（{=1}年{=2}月，T map導航搜尋排名）。沒排進行程的店也可以在這裡找。", "Ranking de visitantes del KTO Restaurant Chart en cada ciudad y distrito de tu viaje ({=2}/{=1}, búsquedas en T map). Aquí encontrarás lugares que no cupieron en el itinerario."],
 ["(\\d+)시간 (\\d+)분", "{=1} h {=2} min", "{=1}時間{=2}分", "{=1}小时{=2}分钟", "{=1}小時{=2}分鐘", "{=1} h {=2} min"],
 ["(\\d+)시간", "{=1} h", "{=1}時間", "{=1}小时", "{=1}小時", "{=1} h"],
 ["(\\d+)분", "{=1} min", "{=1}分", "{=1}分钟", "{=1}分鐘", "{=1} min"],
