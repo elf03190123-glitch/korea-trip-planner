@@ -20,6 +20,8 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+
+import museum_exhibits
 from datetime import date, timedelta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -157,6 +159,25 @@ def tour_lookup(tkey, site):
     return None
 
 
+MUS_WORDS = re.compile(r"특별전시|특별전|테마전시|테마전|기획전|특별공개|주제전시|\(가제\)|\[[^\]]*\]")
+
+
+def ex_norm(t, site=""):
+    t = html.unescape(html.unescape(t or ""))
+    if site:
+        t = t.replace(site, "")
+    return re.sub(r"[^\w]|_", "", MUS_WORDS.sub("", t))
+
+
+def same_exhibit(m, x):
+    """누리집 전시 m이 문화포털 항목 x와 같은 전시인지: 같은 박물관 + 제목(박물관 이름·「특별전」·괄호 꼬리표 뺀 것)이 서로 포함."""
+    site = m["eventSite"]
+    if site not in (x.get("eventSite") or "") or "_src" in x:
+        return False
+    a, b = ex_norm(m["title"], site), ex_norm(x.get("title"), site)
+    return len(a) >= 4 and len(b) >= 4 and (a in b or b in a)
+
+
 def clean_desc(s):
     s = html.unescape(re.sub(r"<[^>]+>", " ", s or ""))
     s = re.sub(r"\s+", " ", s).strip()
@@ -178,12 +199,26 @@ def main():
         print("문화데이터광장에서 전시 받는 중(10초에 1건 제한)…", flush=True)
         raw = fetch_all(e["KCISA_KEY"], today)
         json.dump(raw, open(rawp, "w", encoding="utf8"), ensure_ascii=False)
+    # 국립박물관 14곳 누리집(문화포털에 안 올린 전시가 많음, 2026-12-26 EJ 「1번」) — 문화포털에 같은 전시가 있으면 그쪽을 쓴다
+    musp = os.path.join(OUTD, "museum-latest.json")
+    if "--offline" in sys.argv:
+        mus = json.load(open(musp, encoding="utf8")) if os.path.exists(musp) else []
+    else:
+        print("국립박물관 14곳 누리집 읽는 중…", flush=True)
+        mus = museum_exhibits.collect(today)
+        json.dump(mus, open(musp, "w", encoding="utf8"), ensure_ascii=False, indent=0)
+    added = 0
+    for m in mus:
+        if not any(same_exhibit(m, x) for x in raw if (end_of(x) or "") >= today):  # 문화포털엔 기간이 끝난 걸로 남았는데 연장된 전시(경주 월성 비석)도 받게
+            raw.append(m)
+            added += 1
+    print(f"  누리집 전시 {len(mus)}건 중 문화포털에 없는 {added}건 더함", flush=True)
     seen, cur = set(), []
     for x in raw:
         st, en = start_of(x), end_of(x)
         if not st or not en or en < today or st > until or not (x.get("title") or "").strip():
             continue
-        k = x.get("url") or (x["title"] + (x.get("eventSite") or ""))
+        k = (x["title"] + x["eventSite"]) if "_src" in x else (x.get("url") or (x["title"] + (x.get("eventSite") or "")))  # 누리집 전시는 링크가 목록 주소로 같을 수 있음
         if k in seen:
             continue
         seen.add(k)

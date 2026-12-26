@@ -6,3 +6,4 @@ README.md
 data/netflix-top10/*.tsv
 .watermark.json
 data/exhibit/raw-latest.json
+data/exhibit/museum-latest.json
