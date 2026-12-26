@@ -50,7 +50,7 @@ def fetch_all(key, today):
     for pg in range(1, 9):
         body = None
         for attempt in range(6):
-            time.sleep(12 if attempt == 0 else 30)
+            time.sleep(20 if attempt == 0 else 30)  # 10초 제한이 응답 시간까지 세는 듯해 12초는 매번 429
             q = urllib.parse.urlencode(dict(serviceKey=key, numOfRows=500, pageNo=pg, dtype="전시", title=""))
             try:
                 req = urllib.request.Request(API + "?" + q, headers={"Accept": "application/json"})
