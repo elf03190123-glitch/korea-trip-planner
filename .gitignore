@@ -5,3 +5,4 @@ CLAUDE.md
 README.md
 data/netflix-top10/*.tsv
 .watermark.json
+data/exhibit/raw-latest.json
