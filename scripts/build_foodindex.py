@@ -5,10 +5,10 @@
 
 입력  data/foodchart/<가장 최근 기준월>/<차트 코드>.json (collect_foodchart.py 결과)
 출력  docs/data/fchart/<앱 파일 코드>.json
-      {"base": "202611", "s": {"<앱 시·군 이름>": [["<차트 시·군·구 이름>", 맛집[], 카페·빵[]], ...]}}
+      {"base": "202611", "s": {"<앱 시·군 이름>": [["<차트 시·군·구 이름>", 외지인 맛집[], 외지인 카페·빵[], 현지인 맛집[], 현지인 카페·빵[]], ...]}}
       가게 = [이름, 종류, 주소(시·도·시·군 뺀 부분), 구석구석 cotid 또는 ""]
 
-- 외지인(visitor)만. 프랜차이즈도 관광공사 순위 그대로 둔다(2026-12-26 EJ: 「맛집·카페 두 칸으로, 프랜차이즈 포함, 외지인만」).
+- 외지인(visitor)과 현지인(local) 순위. 프랜차이즈도 관광공사 순위 그대로 둔다(2026-12-26 EJ: 「맛집·카페 두 칸으로, 프랜차이즈 포함, 외지인만」 → 같은 날 「현지인 순위도 추가」).
 - 맛집 = 종합(all) TOP10에서 카페·빵을 뺀 순서, 10곳이 안 되면 한식·외국·전문·분식·간식 순위를 1위부터 번갈아 채운다.
 - 카페·빵 = 카페·빵(bakery) TOP10 그대로.
 - 앱 시·군 하나에 차트 구가 여러 개면(포항시 남구·북구 등) 구마다 따로 둔다.
@@ -67,9 +67,9 @@ def build(code):
     names = [s["n"] for s in app["sgg"]]
     lists = {}
     for r in fc["rows"]:
-        if r["who"] != "visitor" or not r.get("name"):
+        if r["who"] not in ("visitor", "local") or not r.get("name"):
             continue
-        lists.setdefault((r["sido"], r["sgg"]), {}).setdefault(r["cat"], []).append(r)
+        lists.setdefault((r["sido"], r["sgg"]), {}).setdefault((r["who"], r["cat"]), []).append(r)
     out, skipped = {}, []
     for (sido, sgg), cats in lists.items():
         an = match_app(names, sido, sgg)
@@ -79,19 +79,22 @@ def build(code):
         for v in cats.values():
             v.sort(key=lambda r: r["rank"])
         item = lambda r: [r["name"], r["kind"], short_addr(r["addr"]), cotid(r.get("kto"))]
-        food = [r for r in cats.get("all", []) if r["ico"] not in ("cafe", "bakery")]
-        seen = {r["name"] for r in food}
-        fill = [cats.get(c, []) for c in ("korean", "country", "etc")]
-        for i in range(10):
-            for lst in fill:
-                if len(food) >= 10:
-                    break
-                if i < len(lst) and lst[i]["name"] not in seen and lst[i]["ico"] not in ("cafe", "bakery"):
-                    food.append(lst[i])
-                    seen.add(lst[i]["name"])
-        cafe = cats.get("bakery", [])[:10]
+
+        def two(who):
+            food = [r for r in cats.get((who, "all"), []) if r["ico"] not in ("cafe", "bakery")]
+            seen = {r["name"] for r in food}
+            fill = [cats.get((who, c), []) for c in ("korean", "country", "etc")]
+            for i in range(10):
+                for lst in fill:
+                    if len(food) >= 10:
+                        break
+                    if i < len(lst) and lst[i]["name"] not in seen and lst[i]["ico"] not in ("cafe", "bakery"):
+                        food.append(lst[i])
+                        seen.add(lst[i]["name"])
+            return [[item(r) for r in food[:10]], [item(r) for r in cats.get((who, "bakery"), [])[:10]]]
+
         label = an if sgg == an or an.endswith(" " + sgg) or an == "세종시" else sgg
-        out.setdefault(an, []).append([label, [item(r) for r in food[:10]], [item(r) for r in cafe]])
+        out.setdefault(an, []).append([label, *two("visitor"), *two("local")])
     for an in out:
         out[an].sort(key=lambda x: x[0])
     if skipped and code not in ("27a", "31"):

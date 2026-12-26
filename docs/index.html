@@ -157,6 +157,7 @@ main{padding:24px clamp(16px,3vw,36px) 48px;min-width:0;display:flex;flex-direct
 .flist .fn{flex:1;min-width:0}.flist .fn b{font-weight:600}.flist .fn small{display:block;color:var(--muted);font-size:12px}
 .flist .inp{display:inline-block;font-weight:600;background:var(--warm-soft);color:var(--warm);font-size:11px;padding:1px 6px;border-radius:8px;margin-left:6px}
 .flist .fl{display:flex;flex-direction:column;gap:2px;font-size:12px;text-align:right}.flist .fl a{color:var(--accent);white-space:nowrap}
+.fwho{max-width:280px;margin:0 0 12px}
 .fchips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
 .minehead{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;margin-bottom:12px}
 .minehead h2{margin:0;font:700 24px/1.3 var(--f-head);flex:1 1 240px}
@@ -169,7 +170,19 @@ footer.src{font-size:12px;color:var(--muted);line-height:1.5}
 .mk.stay{border-radius:6px}
 .leaflet-container{font-family:var(--f-body)}
 .leaflet-popup-content{font-size:13.5px;line-height:1.5}
-@media (max-width:1100px){.grid{grid-template-columns:1fr}.mapbox{position:relative;top:0;height:48vh;min-height:320px}}
+main{container-type:inline-size;container-name:main}
+@container main (max-width:674px){.grid{grid-template-columns:1fr}.mapbox{position:relative;top:0;height:48vh;min-height:320px}}
+.widebtn{display:none}.rail{display:none}
+@media (min-width:821px){
+.app.hasplan .widebtn{display:inline-flex;align-items:center;gap:6px;margin-left:auto;align-self:center;border:1px solid var(--line)!important;border-radius:999px!important;background:var(--surface)!important;color:var(--ink)!important;font-size:13px!important;padding:5px 12px!important;font-weight:600}
+.app.hasplan .widebtn:hover{border-color:var(--accent)!important;color:var(--accent)!important}
+.app.wide{grid-template-columns:48px minmax(0,1fr)}
+.app.wide aside.form{padding:12px 0;align-items:center;overflow:hidden}.app.wide aside.form>*:not(.rail){display:none!important}
+.app.wide .rail{display:flex;flex-direction:column;align-items:center;gap:14px}
+.app.wide .railb{display:flex;flex-direction:column;align-items:center;gap:8px;border:0;background:none;cursor:pointer;color:var(--accent);font-weight:700;font-size:13px;padding:8px 4px;border-radius:10px}
+.app.wide .railb:hover{background:var(--accent-soft)}.app.wide .railb span.v{writing-mode:vertical-rl;letter-spacing:.12em}
+.fs.fsv{grid-auto-flow:row;grid-auto-rows:30px;grid-auto-columns:auto}.fs.fsv button{padding:0 6px}.fs.fsv button+button{border-left:0;border-top:1px solid var(--line)}
+}
 @media (max-width:820px){.app{grid-template-columns:1fr}aside.form{position:relative;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:20px 16px}main{padding:20px 16px 40px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 /* 언어 선택(2026-12-22 EJ): 평소엔 알약 단추 1개, 누르면 언어별 알약으로 펼침 */
@@ -200,6 +213,7 @@ html:not([lang="ko"]) .seg button{white-space:normal;line-height:1.25}html:not([
 <div id="photoDoc" aria-hidden="true"></div>
 <div class="app">
 <aside class="form" aria-label="여행 조건">
+  <div class="rail"><button type="button" class="railb" id="railBtn" title="여행 조건 열기"><span aria-hidden="true">»</span><span class="v">여행 조건 열기</span></button><div class="fs fsv" role="group" aria-label="글자 크기"></div></div>
   <div class="brand"><div class="bt"><h1>국내여행 플래너</h1><p>조건을 고르면 관광지·식당·숙소를 이어 일정을 짜 드립니다.</p></div>
     <div class="btools"><button type="button" class="lpill" id="langBtn" aria-expanded="false" aria-controls="langs" title="언어 · Language" translate="no"><span aria-hidden="true">🌐</span> <span id="langNow">한국어</span> <span class="car" aria-hidden="true">▾</span></button><div class="fs" id="fs" role="group" aria-label="글자 크기"></div></div></div>
   <div class="langs" id="langs" role="group" aria-label="언어 · Language" translate="no" hidden></div>
@@ -228,9 +242,9 @@ html:not([lang="ko"]) .seg button{white-space:normal;line-height:1.25}html:not([
   <footer class="src" data-tr="foot">장소·지도 데이터 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> 기여자(ODbL). 맛집 순위: 한국관광공사 <a href="https://korean.visitkorea.or.kr/main/area_chart.do" target="_blank" rel="noopener">대한민국 구석구석 맛집차트</a>(티맵 내비게이션 데이터). 한옥스테이: 한국관광공사 TourAPI 숙박 정보(공공누리 제1유형). 이동시간은 거리로 추정한 값이라 실제와 다를 수 있습니다. 운영 시간·예약은 각 장소에서 확인하세요. 방문 통계: Google 애널리틱스로 방문 수와 기능 사용(일정 만들기·공유·받기)만 셉니다(쿠키 사용). 일정 내용·숙소 주소는 보내지 않습니다.<br>© 2026 EJ. 일정 생성 방식, 촬영지·문학 배경지 정리 자료, 화면 구성은 EJ의 저작물입니다. 허락 없이 복제·재배포하거나 자동으로 수집(크롤링·AI 학습 포함)할 수 없습니다. 위 출처의 데이터는 각 출처의 이용 조건을 따릅니다.</footer>
 </aside>
 <main id="main">
-  <nav class="mtabs" role="tablist" aria-label="화면"><button type="button" role="tab" data-mtab="plan" aria-selected="true">일정 만들기</button><button type="button" role="tab" data-mtab="info" aria-selected="false" id="infoTab" hidden>사진·소개</button><button type="button" role="tab" data-mtab="food" aria-selected="false" id="foodTab" hidden>맛집·카페</button><button type="button" role="tab" data-mtab="mine" aria-selected="false">내 일정<span class="cnt" id="mineN">0</span></button></nav>
+  <nav class="mtabs" role="tablist" aria-label="화면"><button type="button" role="tab" data-mtab="plan" aria-selected="true">일정 만들기</button><button type="button" role="tab" data-mtab="info" aria-selected="false" id="infoTab" hidden>사진·소개</button><button type="button" role="tab" data-mtab="food" aria-selected="false" id="foodTab" hidden>맛집·카페</button><button type="button" role="tab" data-mtab="mine" aria-selected="false">내 일정<span class="cnt" id="mineN">0</span></button><button type="button" class="widebtn" id="wideBtn" aria-pressed="false"></button></nav>
   <section id="info" hidden><div class="minehead"><h2 id="infoTitle" translate="no">사진·소개</h2></div><p class="hint" style="margin:-4px 0 12px">짜 둔 일정의 장소를 순서대로 사진과 소개로 보여 줍니다. 사진·소개: 한국관광공사 TourAPI(공공누리). 내용이 실제와 다를 수 있으니 방문 전 확인하세요.</p><div id="infoBody"></div></section>
-  <section id="food" hidden><div class="minehead"><h2 id="foodTitle" translate="no">맛집·카페</h2></div><p class="hint" id="foodHint" style="margin:-4px 0 12px"></p><div class="fchips" id="foodChips"></div><div id="foodBody"></div><p class="hint" style="margin-top:4px">출처: 한국관광공사 대한민국 구석구석 맛집차트(티맵 내비게이션 데이터). 영업시간·메뉴는 네이버 지도에서 확인하세요.</p></section>
+  <section id="food" hidden><div class="minehead"><h2 id="foodTitle" translate="no">맛집·카페</h2></div><p class="hint" id="foodHint" style="margin:-4px 0 12px"></p><div class="seg fwho" id="foodWho" role="group" aria-label="순위 기준"><button type="button" data-fwho="v">외지인 순위</button><button type="button" data-fwho="l">현지인 순위</button></div><div class="fchips" id="foodChips"></div><div id="foodBody"></div><p class="hint" style="margin-top:4px">출처: 한국관광공사 대한민국 구석구석 맛집차트(티맵 내비게이션 데이터). 영업시간·메뉴는 네이버 지도에서 확인하세요.</p></section>
   <section id="mine" hidden>
     <div class="minehead"><h2>내 일정</h2><div class="acts"><button class="btn" id="expAll" type="button">전체 파일로 내보내기</button><button class="btn" id="impBtn" type="button">파일에서 불러오기</button><input type="file" id="impFile" accept=".json,application/json" hidden></div></div>
     <p class="hint" style="margin:-4px 0 12px">저장한 일정은 이 브라우저에만 남습니다. 다른 기기에서 보려면 ‘파일로 내보내기’ 한 파일을 그 기기에서 ‘파일에서 불러오기’ 하세요.</p>
@@ -562,7 +576,7 @@ function render(){const plan=PLAN,sch=plan.sched,data=plan.data,nD=plan.days.len
   const a=plan.there;
   $("#days").innerHTML=staysHTML()+`${S.mode!=="car"?`<div class="note">${S.mode==="metro"?"전철 시간은 거리로 추정한 값입니다. 실제 경로는 카카오맵 대중교통 길찾기에서 확인하세요.":"기차·버스 시간은 거리로 추정한 값입니다. 실제 시간표는 예매 사이트에서 확인하세요."} 여행지 안 이동은 택시·시내버스 기준입니다.</div>`:""}`+H.join("")+
     `<div class="note">식당·카페는 한국관광공사 맛집차트(티맵 내비게이션 검색 순위${D[S.region].foodBase?`, ${D[S.region].foodBase.slice(0,4)}년 ${+D[S.region].foodBase.slice(4)}월 기준`:""}) 식당을 먼저 고르고, 근처에 없으면 OpenStreetMap에 등록된 곳으로 채웁니다. 영업시간·메뉴는 ‘네이버 지도’ 링크에서 확인하세요.</div>`;
-  $("#empty").hidden=true;$("#result").hidden=false;$("#shNative").hidden=!navigator.share;drawMap();writeHash();refreshInfoTab();refreshFoodTab()}
+  $("#empty").hidden=true;$("#result").hidden=false;$("#shNative").hidden=!navigator.share;drawMap();writeHash();setWide();refreshInfoTab();refreshFoodTab()}
 /* ---------- 사진·소개 탭 (data/info/<파일>.json: 장소 id → 관광공사 사진·소개) ---------- */
 const INFOF={};let INFOM=new Map();
 const infoKey=p=>{const g=PLAN&&PLAN.data.sgg[p[6]];return g?(g.f||regionFiles()[0])+"|"+g.n:""};
@@ -584,33 +598,41 @@ function paintInfo(){if(!PLAN)return;const H=[];$("#infoTitle").textContent=$("#
     H.push(`</section>`)});
   $("#infoBody").innerHTML=H.join("")}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-more]");if(!b)return;const ov=b.previousElementSibling;ov.classList.toggle("open");b.textContent=ov.classList.contains("open")?"접기":"더 보기"});
-/* ---------- 맛집·카페 탭 (data/fchart/<파일>.json: 시·군 → [[차트 시·군·구, 맛집 10, 카페·빵 10]], 맛집차트 외지인 순위) ---------- */
-const FCH={};let FSEL="";
+/* ---------- 맛집·카페 탭 (data/fchart/<파일>.json: 시·군 → [[차트 시·군·구, 외지인 맛집·카페·빵, 현지인 맛집·카페·빵 각 10]], 맛집차트) ---------- */
+const FCH={};let FSEL="",FWHO=(()=>{try{return localStorage.getItem("ktp-fwho")==="l"?"l":"v"}catch{return "v"}})();
 async function loadFood(){if(!PLAN)return [];const fs=new Set(),out=[],seen=new Set();
   PLAN.sched.forEach(d=>d.forEach(it=>{const p=it.p;if(!p||p[2]==="my")return;const g=PLAN.data.sgg[p[6]];if(!g)return;const f=g.f||regionFiles()[0];fs.add(f);if(!seen.has(f+"|"+g.n)){seen.add(f+"|"+g.n);out.push([f,g.n])}}));
   await Promise.all([...fs].map(async f=>{if(f in FCH)return;FCH[f]=null;try{const r=await fetch("data/fchart/"+f+".json");if(r.ok)FCH[f]=await r.json()}catch{}}));
-  const L=[];out.forEach(([f,n])=>{const d=FCH[f];((d&&d.s[n])||[]).forEach(x=>L.push({k:f+"|"+x[0],n:x[0],food:x[1],cafe:x[2],base:d.base}))});return L}
+  const L=[];out.forEach(([f,n])=>{const d=FCH[f];((d&&d.s[n])||[]).forEach(x=>L.push({k:f+"|"+x[0],n:x[0],food:x[1],cafe:x[2],lfood:x[3]||[],lcafe:x[4]||[],base:d.base}))});return L}
 let FLIST=[];
 async function refreshFoodTab(){FLIST=await loadFood();const has=FLIST.length>0;$("#foodTab").hidden=!has;
   if(!FLIST.some(x=>x.k===FSEL))FSEL=has?FLIST[0].k:"";
   if(!has&&$("#foodTab").getAttribute("aria-selected")==="true")showTab("plan");else if(has&&!$("#food").hidden)paintFood()}
 function paintFood(){if(!PLAN||!FLIST.length)return;const b=FLIST[0].base||"";
   $("#foodTitle").textContent=$("#title").textContent+" · "+tr("맛집·카페");
-  $("#foodHint").textContent=`일정이 지나는 시·군·구의 한국관광공사 맛집차트 외지인 순위입니다${b?`(${b.slice(0,4)}년 ${+b.slice(4)}월 기준, 티맵 내비게이션 검색 순위)`:""}. 일정에 못 넣은 곳도 여기서 찾아보세요.`;
+  $("#foodHint").textContent=`일정이 지나는 시·군·구의 한국관광공사 맛집차트 순위입니다${b?`(${b.slice(0,4)}년 ${+b.slice(4)}월 기준, 티맵 내비게이션 검색 순위)`:""}. 외지인은 다른 지역에서 온 사람, 현지인은 그 지역 사람의 검색 순위예요. 일정에 못 넣은 곳도 여기서 찾아보세요.`;
+  $$("#foodWho button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.fwho===FWHO));const W=FWHO==="l"?"현지인":"외지인";
   $("#foodChips").innerHTML=FLIST.length>1?FLIST.map(x=>`<button type="button" class="chip" data-fsg="${esc(x.k)}" aria-pressed="${x.k===FSEL}">${esc(x.n)}</button>`).join(""):"";
   const x=FLIST.find(y=>y.k===FSEL)||FLIST[0],inP=new Set(PLAN.sched.flat().filter(it=>it.p).map(it=>it.p[3]));
   const li=(r,i)=>{const q=encodeURIComponent(r[0]+" "+x.n);return `<li><span class="rk">${i+1}</span><div class="fn"><b>${esc(r[0])}</b>${inP.has(r[0])?`<span class="inp">일정에 있음</span>`:""}<small>${esc(r[1])} · ${esc(r[2])}</small></div><div class="fl"><a href="https://map.naver.com/p/search/${q}" target="_blank" rel="noopener">네이버 지도</a>${r[3]?`<a href="https://korean.visitkorea.or.kr/detail/detail_view.do?cotid=${esc(r[3])}" target="_blank" rel="noopener">구석구석</a>`:""}</div></li>`};
-  const col=(t,a)=>`<div><h4>${t}<small>외지인 TOP${a.length}</small></h4>${a.length?`<ol class="flist">${a.map(li).join("")}</ol>`:`<p class="hint">순위가 없습니다.</p>`}</div>`;
-  $("#foodBody").innerHTML=`<section class="fsg"><h3>${esc(x.n)}</h3><div class="ftwo">${col("맛집",x.food)}${col("카페·빵",x.cafe)}</div></section>`}
-document.addEventListener("click",e=>{const b=e.target.closest("[data-fsg]");if(!b)return;FSEL=b.dataset.fsg;paintFood()});
+  const col=(t,a)=>`<div><h4>${t}<small>${W} TOP${a.length}</small></h4>${a.length?`<ol class="flist">${a.map(li).join("")}</ol>`:`<p class="hint">순위가 없습니다.</p>`}</div>`;
+  $("#foodBody").innerHTML=`<section class="fsg"><h3>${esc(x.n)}</h3><div class="ftwo">${FWHO==="l"?col("맛집",x.lfood)+col("카페·빵",x.lcafe):col("맛집",x.food)+col("카페·빵",x.cafe)}</div></section>`}
+document.addEventListener("click",e=>{const w=e.target.closest("[data-fwho]");if(w){FWHO=w.dataset.fwho;try{localStorage.setItem("ktp-fwho",FWHO)}catch{}paintFood();track("food_rank",{who:FWHO==="l"?"local":"visitor"});return}const b=e.target.closest("[data-fsg]");if(!b)return;FSEL=b.dataset.fsg;paintFood()});
 /* 글자 크기 3단계(2026-12-26 EJ: 「알약 3단계, 지금 크기가 가장 작은 글자」): 한 알약 안의 '가' 세 칸. .app 전체를 zoom해 표·지도도 함께 커짐. 고른 단계는 이 브라우저에 기억 */
 const FZ=[1,1.15,1.3],FG=[12,15,18],FN=["작게(기본)","크게","아주 크게"];let FZI=0;
 try{const v=parseInt(localStorage.getItem("ktp-fs"),10);if(v>=0&&v<FZ.length)FZI=v}catch{}
 function drawFs(){document.documentElement.style.setProperty("--fz",FZ[FZI]);
-  $("#fs").innerHTML=FZ.map((z,i)=>`<button type="button" data-fz="${i}" style="font-size:${FG[i]}px" aria-pressed="${i===FZI}" title="글자 ${FN[i]}" aria-label="글자 ${FN[i]}"><span translate="no" lang="ko">가</span></button>`).join("");
+  $$(".fs").forEach(el=>el.innerHTML=FZ.map((z,i)=>`<button type="button" data-fz="${i}" style="font-size:${FG[i]}px" aria-pressed="${i===FZI}" title="글자 ${FN[i]}" aria-label="글자 ${FN[i]}"><span translate="no" lang="ko">가</span></button>`).join(""));
   if(typeof MAP!=="undefined"&&MAP)setTimeout(()=>MAP.invalidateSize(),60)}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-fz]");if(!b)return;FZI=+b.dataset.fz;try{localStorage.setItem("ktp-fs",FZI)}catch{}drawFs();track("font_size",{step:FZI+1})});
 drawFs();
+/* 넓게 보기(2026-12-26 EJ: 일정이 나오면 오른쪽 정보 칸을 넓힐 수 있게): 왼쪽 조건 칸을 48px 띠로 접음. 일정이 있을 때만, 821px 이상에서만. 브라우저에 기억 */
+let WIDE=(()=>{try{return localStorage.getItem("ktp-wide")==="1"}catch{return false}})();
+function setWide(v){if(v!==undefined){WIDE=v;try{localStorage.setItem("ktp-wide",v?"1":"0")}catch{}}
+  const app=$(".app"),has=!!PLAN&&!$("#result").hidden;app.classList.toggle("hasplan",has);app.classList.toggle("wide",has&&WIDE);
+  const b=$("#wideBtn");b.setAttribute("aria-pressed",has&&WIDE);b.innerHTML=WIDE?`<span aria-hidden="true">«</span> 여행 조건 보기`:`넓게 보기 <span aria-hidden="true">»</span>`;b.title=WIDE?"왼쪽 여행 조건 칸을 다시 엽니다":"왼쪽 여행 조건 칸을 접어 일정·사진·맛집 칸을 넓힙니다";
+  if(MAP)setTimeout(()=>MAP.invalidateSize(),60)}
+document.addEventListener("click",e=>{const b=e.target.closest("#wideBtn,#railBtn");if(!b)return;setWide(b.id==="wideBtn"?!WIDE:false);if(b.id==="wideBtn")track("wide_view",{on:WIDE?1:0})});
 function drawMap(){if(!MAP){MAP=L.map("map",{zoomSnap:.5});L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 기여자'}).addTo(MAP);LAYER=L.layerGroup().addTo(MAP)}
   LAYER.clearLayers();const all=[];
   PLAN.sched.forEach((items,di)=>{const dc=dcol(di),pts=[];items.forEach(it=>{if(!it.p)return;const p=it.p,q=ll(p);pts.push(q);all.push(q);
