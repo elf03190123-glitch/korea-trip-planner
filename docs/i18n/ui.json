@@ -165,6 +165,7 @@
 ["자연", "Nature", "自然", "自然", "自然", "Naturaleza"],
 ["해변", "Beach", "ビーチ", "海滩", "海灘", "Playa"],
 ["박물관", "Museum", "博物館", "博物馆", "博物館", "Museo"],
+["고른 지역에는 미술관 정보가 적어 이번 일정에 미술관을 넣지 못했습니다. 서울·경기·부산·제주처럼 미술관이 많은 지역을 고르거나 다른 스타일을 더해 보세요.", "There is little art museum data for the chosen area, so no art museum could be added to this trip. Try an area with many museums, such as Seoul, Gyeonggi, Busan or Jeju, or add another style.", "選んだ地域は美術館の情報が少なく、今回の日程に美術館を入れられませんでした。ソウル・京畿・釜山・済州など美術館の多い地域を選ぶか、ほかのスタイルを追加してください。", "所选地区的美术馆信息较少，本次行程未能加入美术馆。请选择首尔、京畿、釜山、济州等美术馆较多的地区，或添加其他风格。", "所選地區的美術館資訊較少，本次行程未能加入美術館。請選擇首爾、京畿、釜山、濟州等美術館較多的地區，或加入其他風格。", "Hay pocos datos de museos de arte en la zona elegida, así que no se pudo añadir ninguno a este viaje. Elige una zona con muchos museos, como Seúl, Gyeonggi, Busan o Jeju, o añade otro estilo."],
 ["미술관", "Art museum", "美術館", "美术馆", "美術館", "Museo de arte"],
 ["명소", "Attraction", "名所", "名胜", "名勝", "Atracción"],
 ["호텔", "Hotel", "ホテル", "酒店", "飯店", "Hotel"],
