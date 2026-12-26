@@ -223,7 +223,7 @@ def main():
             continue
         img = (x.get("imageObject") or "").replace("http://www.culture.go.kr/", "https://www.culture.go.kr/")
         url = (x.get("url") or "").replace("http://", "https://")
-        title = html.unescape(re.sub(r"\s+", " ", x["title"])).strip()
+        title = html.unescape(html.unescape(re.sub(r"\s+", " ", x["title"]))).strip()  # 원자료에 &amp;#39; 처럼 두 번 감싼 것이 있음
         out.append([title, site, start_of(x), end_of(x), img, url, clean_desc(x.get("description")), loc[0], loc[1]])
     json.dump(sites, open(sitep, "w", encoding="utf8"), ensure_ascii=False, indent=0, sort_keys=True)
     out.sort(key=lambda r: (r[7], r[8], r[2]))
