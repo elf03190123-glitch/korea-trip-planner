@@ -405,7 +405,17 @@
 ["사진·소개 한국관광공사 TourAPI(공공누리)", "Photos & info: Korea Tourism Organization TourAPI (KOGL)", "写真・紹介：韓国観光公社 TourAPI（公共ヌリ）", "照片与介绍：韩国观光公社 TourAPI（公共Nuri）", "照片與介紹：韓國觀光公社 TourAPI（公共Nuri）", "Fotos e información: Organización de Turismo de Corea, TourAPI (KOGL)"],
 ["사진 한국관광공사 TourAPI(공공누리)", "Photos: Korea Tourism Organization TourAPI (KOGL)", "写真：韓国観光公社 TourAPI（公共ヌリ）", "照片：韩国观光公社 TourAPI（公共Nuri）", "照片：韓國觀光公社 TourAPI（公共Nuri）", "Fotos: Organización de Turismo de Corea, TourAPI (KOGL)"],
 ["한국관광공사 TourAPI(공공누리)", "Korea Tourism Organization TourAPI (KOGL)", "韓国観光公社 TourAPI（公共ヌリ）", "韩国观光公社 TourAPI（公共Nuri）", "韓國觀光公社 TourAPI（公共Nuri）", "Organización de Turismo de Corea, TourAPI (KOGL)"],
-["맛집 순위 한국관광공사 대한민국 구석구석 맛집차트(티맵 내비게이션 데이터)", "Restaurant ranking: Korea Tourism Organization VISITKOREA Restaurant Chart (TMAP navigation data)", "グルメ順位：韓国観光公社「大韓民国ぐるぐる」グルメチャート（TMAPナビデータ）", "美食排名：韩国观光公社「大韩民国角角落落」美食榜（TMAP导航数据）", "美食排名：韓國觀光公社「大韓民國角角落落」美食榜（TMAP導航資料）", "Ranking de restaurantes: Organización de Turismo de Corea, Restaurant Chart de VISITKOREA (datos de navegación TMAP)"]
+["맛집 순위 한국관광공사 대한민국 구석구석 맛집차트(티맵 내비게이션 데이터)", "Restaurant ranking: Korea Tourism Organization VISITKOREA Restaurant Chart (TMAP navigation data)", "グルメ順位：韓国観光公社「大韓民国ぐるぐる」グルメチャート（TMAPナビデータ）", "美食排名：韩国观光公社「大韩民国角角落落」美食榜（TMAP导航数据）", "美食排名：韓國觀光公社「大韓民國角角落落」美食榜（TMAP導航資料）", "Ranking de restaurantes: Organización de Turismo de Corea, Restaurant Chart de VISITKOREA (datos de navegación TMAP)"],
+["고르기", "Pick", "選ぶ", "选择", "選擇", "Elegir"],
+["마음에 드는 곳을 ‘고르기’로 표시하면 그곳만 남기고 일정을 다시 짤 수 있습니다. 식당·카페도 고를 수 있어요.", "Mark the places you like with ‘Pick’ to keep them and rebuild the rest of the itinerary. Restaurants and cafés can be picked too.", "気に入った場所に「選ぶ」を付けると、そこだけ残して日程を作り直せます。食堂・カフェも選べます。", "用“选择”标出喜欢的地点，即可只保留这些地点重新安排行程。餐厅、咖啡馆也可以选。", "用「選擇」標出喜歡的地點，即可只保留這些地點重新安排行程。餐廳、咖啡館也可以選。", "Marca con «Elegir» los lugares que te gusten para conservarlos y rehacer el resto del itinerario. También puedes elegir restaurantes y cafés."],
+["선택 지우기", "Clear picks", "選択を解除", "清除选择", "清除選擇", "Borrar selección"],
+["나머지 새로 짜기", "Replace the rest", "残りを作り直す", "重排其余地点", "重排其餘地點", "Cambiar el resto"],
+["고른 곳은 같은 날 그대로 두고, 나머지 장소만 새로 고릅니다", "Picked places stay on the same day; only the other places are replaced", "選んだ場所は同じ日のまま、残りの場所だけ選び直します", "已选地点保留在同一天，只更换其余地点", "已選地點保留在同一天，只更換其餘地點", "Los lugares elegidos se quedan el mismo día; solo se cambian los demás"],
+["고른 곳만으로 다시 짜기", "Rebuild with picks only", "選んだ場所だけで作り直す", "只用已选地点重排", "只用已選地點重排", "Rehacer solo con lo elegido"],
+["빈 시간", "Free time", "空き時間", "空闲时间", "空閒時間", "Tiempo libre"],
+["비워 두기", "Leave free", "空けておく", "留空", "留空", "Dejar libre"],
+["새 곳으로 채우기", "Fill with new places", "新しい場所で埋める", "用新地点填满", "用新地點填滿", "Rellenar con lugares nuevos"],
+["이날은 고른 곳이 없어 자유 시간으로 비워 두었습니다.", "No picked places on this day, so it is left as free time.", "この日は選んだ場所がないため、自由時間にしました。", "这一天没有已选地点，留作自由活动时间。", "這一天沒有已選地點，留作自由活動時間。", "Este día no tiene lugares elegidos, así que queda como tiempo libre."]
 ],
 "re": [
 ["현지인 TOP(\\d+)", "Locals' top {=1}", "地元客TOP{=1}", "本地人TOP{=1}", "本地人TOP{=1}", "Top {=1} de locales"],
@@ -477,7 +487,12 @@
 ["([^,「」·]{1,14}) 「([^「」]+)」", "{q2} by {1}", "{1}「{2}」", "{1}《{2}》", "{1}《{2}》", "{q2}, de {1}"],
 ["(.+) 등", "{1} and others", "{1}など", "{1}等", "{1}等", "{1} y otros"],
 ["(.+) 문인", "Writers of {1}", "{1}の文人", "{1}文人", "{1}文人", "Escritores de {1}"],
-["DAY (\\d+) 경로", "DAY {=1} route", "DAY {=1} ルート", "DAY {=1} 路线", "DAY {=1} 路線", "Ruta del DÍA {=1}"]
+["DAY (\\d+) 경로", "DAY {=1} route", "DAY {=1} ルート", "DAY {=1} 路线", "DAY {=1} 路線", "Ruta del DÍA {=1}"],
+["(\\d+)곳 고름", "{=1} picked", "{=1}か所選択", "已选{=1}处", "已選{=1}處", "{=1} elegidos"],
+["고른 (\\d+)곳으로 다시 짰습니다", "Rebuilt with your {=1} picks", "選んだ{=1}か所で作り直しました", "已用所选{=1}处重新安排", "已用所選{=1}處重新安排", "Rehecho con tus {=1} lugares elegidos"],
+["고른 (\\d+)곳은 그대로 두고 나머지를 새로 골랐습니다", "Kept your {=1} picks and replaced the rest", "選んだ{=1}か所はそのままに、残りを選び直しました", "保留所选{=1}处，其余已更换", "保留所選{=1}處，其餘已更換", "Se conservaron tus {=1} lugares y se cambió el resto"],
+["근처에 바꿀 곳이 없어 (\\d+)곳은 그대로입니다", "{=1} places unchanged (no alternatives nearby)", "近くに代わりがなく{=1}か所はそのままです", "附近没有可替换的地点，{=1}处保持不变", "附近沒有可替換的地點，{=1}處保持不變", "{=1} lugares sin cambios (no hay alternativas cerca)"],
+["끼니가 겹쳐 식당 (\\d+)곳은 뺐습니다", "{=1} restaurants removed (meal slots overlapped)", "食事の時間が重なり食堂{=1}か所を外しました", "用餐时段重叠，已去掉{=1}家餐厅", "用餐時段重疊，已去掉{=1}家餐廳", "Se quitaron {=1} restaurantes (comidas superpuestas)"]
 ],
 "sfx": [
 ["역", "{x} Station", "{x}駅", "{x}站", "{x}站", "Estación de {x}"],
