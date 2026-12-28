@@ -78,7 +78,9 @@ def classify(t):
     if am == "marketplace":
         return ("shop", "market", 60)
     if shop in ("mall", "department_store"):
-        return ("shop", "mall", 60)
+        return ("shop", "mall", 90)
+    if shop in ("supermarket", "wholesale", "hypermarket"):
+        return ("shop", "mart", 60)  # 대형마트 체인만 남긴다(아래 MART_RE, shopping.json)
     if tour in ("museum",):
         return ("culture", "museum", 75)
     if tour == "gallery":
@@ -135,8 +137,15 @@ def score(t, cat, sub, name):
 
 
 HANGUL = re.compile(r"[가-힣]")
+# 쇼핑(2026-12-29 EJ: 「백화점·아울렛·대형쇼핑몰·이마트·홈플러스 등 비회원제로 방문 가능한 곳」)
+MART_RE = re.compile(r"(^|\s)(농협\s*)?이마트|홈플러스|롯데마트|트레이더스|메가마트|하나로클럽")  # 「이마트」는 앞이 글자면 안 됨(케이마트·오케이마트)
+SHOP_NO = re.compile(r"24|에브리데이|익스프레스|슈퍼|하이마트|코스트코|빅마켓|면세|폐점|\(폐|농기계|자재|중고|철물|공구|가전|가구|출입구|출구|휴대폰|다이소|아파트|프레지던스|^상가$|식품관|별관|Gate|게이트")
+SHOP_BIG = re.compile(r"백화점|아울렛|아웃렛|스타필드|쇼핑몰|월드몰|더현대|타임스퀘어|IFC|코엑스몰|롯데몰|현대시티몰|AK플라자|갤러리아|신세계")
+SHOP_EN = [(re.compile(r"^(E-?Mart|Emart|emart)\s*", re.I), "이마트 "), (re.compile(r"^Homeplus\s*", re.I), "홈플러스 "), (re.compile(r"^Lotte\s*Mart\s*", re.I), "롯데마트 ")]
 places, seen = [], set()
-for fn in ("pois.json", "nature.json"):
+for fn in ("pois.json", "nature.json", "shopping.json"):
+    if not os.path.exists(os.path.join(SRC, fn)):
+        continue
     for e in load(fn):
         t = e.get("tags", {})
         name = (t.get("name") or "").strip()
@@ -152,6 +161,20 @@ for fn in ("pois.json", "nature.json"):
         if not k:
             continue
         cat, sub, dwell = k
+        if cat == "shop" and sub in ("mall", "mart"):
+            if not HANGUL.search(name):
+                for rx, ko in SHOP_EN:
+                    name = rx.sub(ko, name).strip()
+            if not HANGUL.search(name) or SHOP_NO.search(name):
+                continue
+            if re.fullmatch(r"현대|신세계|롯데|갤러리아", name):
+                name += "백화점"  # 상호만 적힌 백화점(「현대」 → 「현대백화점」)
+            if MART_RE.search(name):
+                sub, dwell = "mart", 60
+            elif sub == "mart" or re.search(r"마트(\s*\S+점)?$", name):
+                continue  # 체인이 아닌 동네 슈퍼마켓·하나로마트(하나로클럽만 남김)
+            elif re.search(r"아울렛|아웃렛", name):
+                dwell = 120
         if cat in ("sight", "culture") and not HANGUL.search(name):
             continue  # 한국어 이름이 없는 관광지(대개 영문 중복 항목)는 뺀다
         if cat in ("sight", "culture") and re.search(r"주차장|화장실|매표소|관리사무소|안내소|관리소$|공영주차|수련원|연수원|청소년수련", name):
@@ -183,7 +206,18 @@ for fn in ("pois.json", "nature.json"):
             extra["wp"] = t["wikipedia"]
         if t.get("opening_hours"):
             extra["oh"] = t["opening_hours"][:60]
-        places.append([f"{e['type'][0]}{e['id']}", cat, sub, name, round(c["lat"], 5), round(c["lon"], 5), si, score(t, cat, sub, name), dwell, extra])
+        sc = score(t, cat, sub, name) + (2 if cat == "shop" and sub == "mall" and SHOP_BIG.search(name) else 0)
+        places.append([f"{e['type'][0]}{e['id']}", cat, sub, name, round(c["lat"], 5), round(c["lon"], 5), si, sc, dwell, extra])
+
+# 같은 백화점·마트가 node·건물로 두 번 들어온 것 지우기(같은 종류, 앞 4글자 같고 200m 안 — 마리오아울렛 2관·3관, 아이파크몰 ○○파크 등)
+_shops = []
+for p in places:
+    if p[1] == "shop" and p[2] in ("mall", "mart"):
+        if any(q[2] == p[2] and q[3][:4] == p[3][:4] and abs(q[4] - p[4]) < 0.0018 and abs(q[5] - p[5]) < 0.0022 for q in _shops):
+            p[1] = "_dup"
+        else:
+            _shops.append(p)
+places = [p for p in places if p[1] != "_dup"]
 
 # ---------- 큐레이션 보강 (data/curated/<시도>.json) ----------
 cur_fn = os.path.join(ROOT, "data", "curated", f"{AREA}.json")

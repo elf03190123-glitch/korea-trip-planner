@@ -415,7 +415,11 @@
 ["빈 시간", "Free time", "空き時間", "空闲时间", "空閒時間", "Tiempo libre"],
 ["비워 두기", "Leave free", "空けておく", "留空", "留空", "Dejar libre"],
 ["새 곳으로 채우기", "Fill with new places", "新しい場所で埋める", "用新地点填满", "用新地點填滿", "Rellenar con lugares nuevos"],
-["이날은 고른 곳이 없어 자유 시간으로 비워 두었습니다.", "No picked places on this day, so it is left as free time.", "この日は選んだ場所がないため、自由時間にしました。", "这一天没有已选地点，留作自由活动时间。", "這一天沒有已選地點，留作自由活動時間。", "Este día no tiene lugares elegidos, así que queda como tiempo libre."]
+["이날은 고른 곳이 없어 자유 시간으로 비워 두었습니다.", "No picked places on this day, so it is left as free time.", "この日は選んだ場所がないため、自由時間にしました。", "这一天没有已选地点，留作自由活动时间。", "這一天沒有已選地點，留作自由活動時間。", "Este día no tiene lugares elegidos, así que queda como tiempo libre."],
+["백화점·쇼핑몰", "Department store / mall", "百貨店・ショッピングモール", "百货商店·购物中心", "百貨公司·購物中心", "Grandes almacenes / centro comercial"],
+["대형마트", "Hypermarket", "大型スーパー", "大型超市", "大型超市", "Hipermercado"],
+["쇼핑: 백화점·아울렛·쇼핑몰·대형마트(누구나 들어갈 수 있는 곳, 회원제·면세점 제외).", "Shopping: department stores, outlets, malls and hypermarkets open to everyone (no membership warehouses or duty-free shops).", "ショッピング：百貨店・アウトレット・ショッピングモール・大型スーパー（誰でも入れる店。会員制・免税店は除く）。", "购物：百货商店、奥特莱斯、购物中心、大型超市（任何人都可进入，不含会员制和免税店）。", "購物：百貨公司、暢貨中心、購物中心、大型超市（任何人都可進入，不含會員制與免稅店）。", "Compras: grandes almacenes, outlets, centros comerciales e hipermercados abiertos a todos (sin clubes de socios ni tiendas libres de impuestos)."],
+["고른 지역에는 백화점·아울렛·대형마트 정보가 적어 이번 일정에 쇼핑할 곳을 넣지 못했습니다. 도시 지역을 고르거나 다른 스타일을 더해 보세요.", "There is little data on department stores, outlets or hypermarkets in the chosen area, so no shopping stop could be added. Try a city area or add another style.", "選んだ地域は百貨店・アウトレット・大型スーパーの情報が少なく、今回の日程にショッピングを入れられませんでした。都市部を選ぶか、ほかのスタイルを追加してください。", "所选地区的百货商店、奥特莱斯、大型超市信息较少，本次行程未能加入购物地点。请选择城市地区或添加其他风格。", "所選地區的百貨公司、暢貨中心、大型超市資訊較少，本次行程未能加入購物地點。請選擇城市地區或加入其他風格。", "Hay pocos datos de grandes almacenes, outlets o hipermercados en la zona elegida, así que no se pudo añadir ninguna parada de compras. Elige una zona urbana o añade otro estilo."]
 ],
 "re": [
 ["현지인 TOP(\\d+)", "Locals' top {=1}", "地元客TOP{=1}", "本地人TOP{=1}", "本地人TOP{=1}", "Top {=1} de locales"],
